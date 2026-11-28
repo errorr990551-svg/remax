@@ -9,8 +9,8 @@ const FlangePressureClassGuide = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Flange Pressure Classes: 150# to 2500# Guide | Remax"
-        description="ASME B16.5 flange pressure classes explained: 150, 300, 600, 900, 1500, and 2500#. Pressure-temperature ratings, hydrostatic test rules, and selection."
+        title="Flange Pressure Class Chart: 150 to 2500 Ratings Explained"
+        description="ASME B16.5 flange classes 150 to 2500: pressure-temperature ratings, A105 derating worked example, hydrostatic test pressures, and why class is not PN."
         keywords="Flange pressure classes, ASME B16.5 pressure ratings, Class 150 vs Class 300, 600# flange pressure limit, flange pressure temperature derating"
       />
       

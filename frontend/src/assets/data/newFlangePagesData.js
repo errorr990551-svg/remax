@@ -1558,7 +1558,7 @@ export const newFlangePagesData = {
     "url": "/blogs/weld-neck-vs-slip-on-flange/",
     "primaryKw": "weld neck vs slip on flange",
     "secondaryKw": "weld neck vs slip on flange difference, which flange to use",
-    "title": "Weld Neck vs Slip-On Flange: Strength & Cost Guide | Remax",
+    "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
     "description": "Compare Weld Neck (WNRF) vs Slip-On (SORF) flanges. Analysis of fatigue strength, welding costs, pressure limits (ASME B16.5), and engineering selection.",
     "h1": "Weld Neck vs Slip-On Flange — Full Cost & Strength Comparison",
     "outline": [
@@ -1750,8 +1750,8 @@ export const newFlangePagesData = {
     "url": "/about/iso-9001-certified-flange-manufacturer/",
     "primaryKw": "iso 9001 certified forged flange procurement",
     "secondaryKw": "iso 9001 certified forged flange procurement",
-    "title": "ISO 9001 Certified Forged Flange Procurement | Remax Forge",
-    "description": "ISO 9001:2015 certified forged flange manufacturer, Mumbai. ASME B16.5/B16.47 flanges with EN 10204 3.1 MTC, PMI and UT for bulk procurement. Send an RFQ.",
+    "title": "ISO 9001:2015 Certified Flange Manufacturer, Mumbai | Remax",
+    "description": "Buying flanges in bulk? See what our ISO 9001:2015 quality system covers: EN 10204 3.1 MTC, PMI and UT, ASME B16.5/B16.47. Send an RFQ, get a written quote in 30 minutes.",
     "h1": "ISO 9001 Certified Forged Flanges & Bulk Procurement",
     "outline": [
       "Direct answer to the specific buyer need in the H1 (don't bury it).",

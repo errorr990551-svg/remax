@@ -8,8 +8,8 @@ const WeldNeckVsSlipOn = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Weld Neck vs Slip-On Flange: Strength & Cost Guide | Remax"
-        description="Compare Weld Neck (WNRF) vs Slip-On (SORF) flanges. Analysis of fatigue strength, welding costs, pressure limits (ASME B16.5), and engineering selection."
+        title="Weld Neck vs Slip On Flange: Differences & When to Use"
+        description="Weld neck (WNRF) vs slip-on (SORF): hub design, fatigue strength, cost to buy and to weld, ASME B16.5 pressure limits, and when to specify each."
         keywords="weld neck vs slip on flange, WNRF vs SORF, ASME B16.5 flanges, flange fatigue strength, flange cost comparison, piping engineering"
       />
       

@@ -12,13 +12,13 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/blogs/oil-and-gas-pipe-fittings-guide/": {
-    "title": "Oil and Gas Pipe Fittings Guide: Sour Service & NACE MR0175",
-    "description": "Pipe fittings for oil & gas and refineries: pressure class selection, sour service (H2S) to NACE MR0175 / ISO 15156, material specs and inspection.",
+    "title": "Oil & Gas Pipe Fittings: NACE MR0175 Sour Service Explained",
+    "description": "Specifying fittings for H2S service? NACE MR0175 / ISO 15156 hardness limits (22 HRC), pressure class selection, material specs and the inspection refineries ask for.",
     "h1": "The Complete Guide to Oil Refinery Fittings and Pipe Components",
     "priority": "P0"
   },
   "/blogs/stainless-steel-grades-explained/": {
-    "title": "Stainless Steel Grades: 304 vs 316 vs 316L vs Duplex",
+    "title": "SS 304 vs 316 vs 316L vs Duplex: Which Grade Should You Use?",
     "description": "Every stainless steel grade compared - 304/304L, 316/316L, 321, 347, duplex & super duplex. Composition, properties & selection chart from Remax Forge.",
     "h1": "Stainless Steel Grades Explained (304, 316, Duplex + Chart)",
     "priority": "P0"
@@ -72,20 +72,20 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/tech-info/dimensions/": {
-    "title": "Flange Dimension Charts | ASME B16.5 Class 150 & 300 | Remax",
-    "description": "ASME B16.5 flange dimension charts for Class 150 and Class 300, NPS 1/2 to 24: flange OD, minimum thickness, bolt circle, bolt holes and hole size, in inches.",
+    "title": "ASME B16.5 Flange Dimensions Chart: Class 150 & 300",
+    "description": "Look up flange OD, thickness, bolt circle, number of bolts and hole size in seconds. Free ASME B16.5 Class 150 and 300 chart, NPS 1/2 to 24, in inches.",
     "h1": "Flange Dimension Charts (ASME B16.5)",
     "priority": "P0"
   },
   "/product-details/hardox-plate/": {
-    "title": "Hardox Plate Supplier India | Hardox 400, 450, 500 | Remax",
-    "description": "Hardox 400, 450 & 500 wear plate: hardness (HBW) by grade, which grade to choose, cutting & welding guidance. Cut-to-size with MTC. Get a written quote.",
+    "title": "Hardox 400 vs 450 vs 500 Plate: Which Grade to Buy? | Remax",
+    "description": "Compare Hardox 400, 450 and 500 wear plate by hardness (HBW), pick the right grade for your wear, then cut and weld it right. Cut-to-size with MTC. Written quote in 30 minutes.",
     "h1": "Hardox Wear Plate Supplier - Hardox 400, 450, 500",
     "priority": "P0"
   },
   "/products/flanges/spectacle-blind-flange/": {
-    "title": "Spectacle Blind Flange (Figure 8) | ASME B16.48 Dimensions",
-    "description": "Spectacle (figure-8) blind dimensions to ASME B16.48, NPS 1/2\"-24\", Class 150-2500, RF/FF/RTJ. How to swing one, materials and spectacle vs paddle blind.",
+    "title": "Spectacle Blind Dimensions Chart: ASME B16.48, All Classes",
+    "description": "Need figure-8 blind sizes fast? Full ASME B16.48 table, NPS 1/2 to 24, Class 150-2500, RF/FF/RTJ, plus how to swing one safely and spectacle vs paddle blind.",
     "h1": "Spectacle Blind Flange Manufacturer (Figure-8 Blind, ASME B16.48)",
     "product": {
       "name": "Spectacle Blind Flange (Figure-8 Blind)",
@@ -141,8 +141,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/slip-on-flange/": {
-    "title": "Slip On Flange Manufacturer India | ASME B16.5 | Remax Forge",
-    "description": "Slip-on flanges (SORF) in carbon steel A105, SS 304/316L & alloys. ASME B16.5 Class 150-1500. Factory-direct pricing, MTC 3.1, fast dispatch from Mumbai.",
+    "title": "Slip On Flange (SORF) | ASME B16.5 Dimensions & Grades",
+    "description": "Slip-on flanges (SORF) to ASME B16.5, Class 150-1500, in A105, SS 304/316L and alloys: dimensions table, uses and limits. 3.1 MTC. Written quote in 30 minutes.",
     "h1": "Slip On Flange Manufacturer (SORF) - ASME B16.5",
     "priority": "P1"
   },
@@ -153,8 +153,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/threaded-flange/": {
-    "title": "Threaded Flange Manufacturer India | NPT/BSP | Remax Forge",
-    "description": "Threaded (screwed) flanges NPT & BSP, A105/SS316L, Class 150-1500 ASME B16.5. No-weld installation for low-pressure lines. MTC 3.1. Get a written quote.",
+    "title": "Threaded Flange (NPT/BSP) | ASME B16.5 Dimensions & Grades",
+    "description": "Threaded (screwed) flanges to ASME B16.5, NPT or BSP, Class 150-1500, in A105 and SS 316L: dimensions table, uses and limits. Written quote in 30 minutes.",
     "h1": "Threaded Flange Manufacturer (NPT / BSP)",
     "priority": "P1"
   },
@@ -264,14 +264,14 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/tech-info/mechanical-properties/": {
-    "title": "Steel Mechanical Properties Chart | Yield & Tensile Values",
-    "description": "Mechanical property tables - yield, tensile, elongation & hardness for SS, CS, alloy & duplex grades. Free engineering reference by Remax Forge.",
+    "title": "SS Mechanical Properties Chart: 304, 316L Tensile & Yield",
+    "description": "Minimum tensile strength, yield strength, elongation and hardness (BHN, Rb) for stainless steel 304, 304L, 316, 316L, 321, 410 and more, and how to read an MTC.",
     "h1": "Mechanical Properties Chart - All Steel Grades",
     "priority": "P2"
   },
   "/tech-info/weight-chart/": {
-    "title": "Flange & Pipe Weight Chart | ASME B16.5 kg Calculator",
-    "description": "Flange weight charts Class 150-2500 + pipe weight per meter tables. Plan freight & tonnage accurately. Free download by Remax Forge, Mumbai.",
+    "title": "Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m)",
+    "description": "Weight formulas for stainless and carbon steel pipe, sheet, plate, round, hex and square bar, plus copper, lead and aluminium, with worked examples.",
     "h1": "Flange & Pipe Weight Chart (kg)",
     "priority": "P2"
   },
@@ -283,20 +283,20 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/blogs/butt-weld-fittings-guide/": {
-    "title": "Butt Weld Fittings Guide: Types, Standards & Schedules",
-    "description": "Butt weld fitting types, ASME B16.9 & MSS SP-75 standards, ASTM A234/A403/A420 grades, schedules, bevel preparation and welding practice for pipe fittings.",
+    "title": "Butt Weld Fittings: Types, B16.9 Standards & Grades Explained",
+    "description": "Elbows, tees, reducers and caps on one page: ASME B16.9 vs MSS SP-75, A234 WPB vs A403 vs A420, schedules and bevel prep, explained in plain words.",
     "h1": "The Complete Guide to Butt Weld Pipe Fittings",
     "priority": "P1"
   },
   "/blogs/forged-vs-cast-fittings/": {
-    "title": "Forged vs Cast Fittings: Which Is Stronger? | Remax Forge",
-    "description": "Forged vs cast pipe fittings - strength, grain structure, pressure ratings, cost & when to use each. Engineer-reviewed comparison by Remax Forge.",
+    "title": "Forged vs Cast Fittings: Strength, Standards & When to Use",
+    "description": "Forged vs cast pipe fittings compared: grain flow, defects, pressure ratings (ASME B16.11 3000#/6000#), standards and which to specify for your service.",
     "h1": "Forged vs Cast Fittings: Full Comparison",
     "priority": "P2"
   },
   "/blogs/alloy-steel-power-gen-guide/": {
-    "title": "Alloy Steel for Power Plants: P11, P22, P91 Guide | Remax",
-    "description": "Why P-grade alloy steels dominate power generation - creep strength, P11 vs P22 vs P91 selection, IBR notes. Guide by Remax Forge, Mumbai.",
+    "title": "Alloy Steel Fittings for Power Plants: F11, F22, P91 Guide",
+    "description": "Alloy steel fittings for power plants: high-temperature grades F11, F22 and P91, creep and thermal fatigue, flow-accelerated corrosion and IBR compliance.",
     "h1": "Alloy Steel Grades for Power Generation (P11/P22/P91)",
     "priority": "P2"
   },
@@ -307,8 +307,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/about-us/": {
-    "title": "About Remax Forge | 20+ Years Flange Manufacturing | Mumbai",
-    "description": "ISO 9001:2015 flange & fittings manufacturer since 2004. In-house forging, CNC & testing lab in Mumbai. Supplying ONGC, Tata Steel, L&T & 45+ countries.",
+    "title": "About Remax Forge & Fittings | Flange Manufacturer, Mumbai",
+    "description": "ISO 9001:2015 certified manufacturer of flanges and forged and buttweld fittings in Mumbai. EN 10204 3.1 MTC with every order. Send an RFQ for a written quote.",
     "h1": "About Remax Forge & Fittings",
     "priority": "P2"
   },
@@ -526,8 +526,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/standards/asme-b16-5/": {
-    "title": "ASME B16.5 Flanges & Dimensions | Class 150-2500 Supply",
-    "description": "ASME B16.5 flanges NPS 1/2-24, Class 150-2500, all 6 types: dimension and bolting reference, plus supply in carbon, stainless and alloy with 3.1 MTC.",
+    "title": "ASME B16.5 Flanges: Dimensions & Classes 150-2500 | Remax",
+    "description": "All 6 ASME B16.5 flange types, NPS 1/2 to 24, Class 150-2500, in one dimension reference, plus supply in carbon, stainless and alloy with 3.1 MTC.",
     "h1": "ASME B16.5 Flange Standard — Complete Dimensional Reference",
     "priority": "P1"
   },
@@ -1038,8 +1038,8 @@ export const sheet4MetaData = {
     "h1": "Lap Joint vs Weld Neck Flange — When to Choose Each"
   },
   "/blogs/weld-neck-vs-slip-on-flange/": {
-    "title": "Weld Neck vs Slip-On Flange: Strength & Cost Guide | Remax",
-    "description": "Compare Weld Neck (WNRF) vs Slip-On (SORF) flanges. Analysis of fatigue strength, welding costs, pressure limits (ASME B16.5), and engineering selection.",
+    "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
+    "description": "Weld neck (WNRF) vs slip-on (SORF): hub design, fatigue strength, cost to buy and to weld, ASME B16.5 pressure limits, and when to specify each.",
     "h1": "Weld Neck vs. Slip-On Flange: Strength, Fatigue & Cost Analysis"
   },
   "/blogs/weld-neck-vs-slip-on-flange": {
@@ -1098,8 +1098,8 @@ export const sheet4MetaData = {
     "h1": "Flanges for Subsea & Offshore Piping"
   },
   "/about/iso-9001-certified-flange-manufacturer/": {
-    "title": "ISO 9001 Certified Forged Flange Procurement | Remax Forge",
-    "description": "ISO 9001:2015 certified forged flange manufacturer, Mumbai. ASME B16.5/B16.47 flanges with EN 10204 3.1 MTC, PMI and UT for bulk procurement. Send an RFQ.",
+    "title": "ISO 9001:2015 Certified Flange Manufacturer, Mumbai | Remax",
+    "description": "Buying flanges in bulk? See what our ISO 9001:2015 quality system covers: EN 10204 3.1 MTC, PMI and UT, ASME B16.5/B16.47. Send an RFQ, get a written quote in 30 minutes.",
     "h1": "ISO 9001 Certified Forged Flange Manufacturing & Bulk Orders"
   },
   "/about/iso-9001-certified-flange-manufacturer": {
@@ -1314,13 +1314,13 @@ export const sheet4MetaData = {
     "h1": "Import Forged Flanges from India to the USA"
   },
   "/oil-gas-pipe-fittings/": {
-    "title": "Oil & Gas Pipe Fittings & Flanges | NACE MR0175 | Remax",
-    "description": "Flanges and fittings for oil & gas: Class 150–2500, NACE MR0175 sour service, duplex and F91. EN 10204 3.1/3.2 MTC. Send your MTO for a written quote.",
+    "title": "Oil & Gas Flanges & Fittings: NACE, Class 150-2500 | Remax",
+    "description": "Sour-service flanges and fittings to NACE MR0175, Class 150-2500, duplex and F91, with EN 10204 3.1/3.2 MTC. Send your MTO, get a written quote in 30 minutes.",
     "h1": "Oil & Gas Pipe Fittings & Flanges"
   },
   "/oil-gas-pipe-fittings": {
-    "title": "Oil & Gas Pipe Fittings & Flanges | NACE MR0175 | Remax",
-    "description": "Flanges and fittings for oil & gas: Class 150–2500, NACE MR0175 sour service, duplex and F91. EN 10204 3.1/3.2 MTC. Send your MTO for a written quote.",
+    "title": "Oil & Gas Flanges & Fittings: NACE, Class 150-2500 | Remax",
+    "description": "Sour-service flanges and fittings to NACE MR0175, Class 150-2500, duplex and F91, with EN 10204 3.1/3.2 MTC. Send your MTO, get a written quote in 30 minutes.",
     "h1": "Oil & Gas Pipe Fittings & Flanges"
   },
   "/tech-info/pipe-dimensions/": {
@@ -1394,8 +1394,8 @@ export const sheet4MetaData = {
     "h1": "MTC EN 10204 Explained: 2.1, 2.2, 3.1 & 3.2 Certificates"
   },
   "/blogs/flange-pressure-class-guide/": {
-    "title": "Flange Pressure Classes: 150# to 2500# Guide | Remax",
-    "description": "ASME B16.5 flange pressure classes explained: 150, 300, 600, 900, 1500, and 2500#. Pressure-temperature ratings, hydrostatic test rules, and selection.",
+    "title": "Flange Pressure Class Chart: 150 to 2500 Ratings Explained",
+    "description": "ASME B16.5 flange classes 150 to 2500: pressure-temperature ratings, A105 derating worked example, hydrostatic test pressures, and why class is not PN.",
     "h1": "Flange Pressure Classes Explained: Class 150 to 2500#"
   },
   "/blogs/flange-pressure-class-guide": {
