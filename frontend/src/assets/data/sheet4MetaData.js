@@ -12,13 +12,13 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/blogs/oil-and-gas-pipe-fittings-guide/": {
-    "title": "Oil and Gas Pipe Fittings Guide: Sour Service & NACE MR0175",
-    "description": "Pipe fittings for oil & gas and refineries: pressure class selection, sour service (H2S) to NACE MR0175 / ISO 15156, material specs and inspection.",
+    "title": "Oil & Gas Pipe Fittings: NACE MR0175 Sour Service Explained",
+    "description": "Specifying fittings for H2S service? NACE MR0175 / ISO 15156 hardness limits (22 HRC), pressure class selection, material specs and the inspection refineries ask for.",
     "h1": "The Complete Guide to Oil Refinery Fittings and Pipe Components",
     "priority": "P0"
   },
   "/blogs/stainless-steel-grades-explained/": {
-    "title": "Stainless Steel Grades: 304 vs 316 vs 316L vs Duplex",
+    "title": "SS 304 vs 316 vs 316L vs Duplex: Which Grade Should You Use?",
     "description": "Every stainless steel grade compared - 304/304L, 316/316L, 321, 347, duplex & super duplex. Composition, properties & selection chart from Remax Forge.",
     "h1": "Stainless Steel Grades Explained (304, 316, Duplex + Chart)",
     "priority": "P0"
@@ -72,20 +72,20 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/tech-info/dimensions/": {
-    "title": "Flange Dimension Charts | ASME B16.5 Class 150 & 300 | Remax",
-    "description": "ASME B16.5 flange dimension charts for Class 150 and Class 300, NPS 1/2 to 24: flange OD, minimum thickness, bolt circle, bolt holes and hole size, in inches.",
+    "title": "ASME B16.5 Flange Dimensions Chart: Class 150 & 300",
+    "description": "Look up flange OD, thickness, bolt circle, number of bolts and hole size in seconds. Free ASME B16.5 Class 150 and 300 chart, NPS 1/2 to 24, in inches.",
     "h1": "Flange Dimension Charts (ASME B16.5)",
     "priority": "P0"
   },
   "/product-details/hardox-plate/": {
-    "title": "Hardox Plate Supplier India | Hardox 400, 450, 500 | Remax",
-    "description": "Hardox 400, 450 & 500 wear plate: hardness (HBW) by grade, which grade to choose, cutting & welding guidance. Cut-to-size with MTC. Get a written quote.",
+    "title": "Hardox 400 vs 450 vs 500 Plate: Which Grade to Buy? | Remax",
+    "description": "Compare Hardox 400, 450 and 500 wear plate by hardness (HBW), pick the right grade for your wear, then cut and weld it right. Cut-to-size with MTC. Written quote in 30 minutes.",
     "h1": "Hardox Wear Plate Supplier - Hardox 400, 450, 500",
     "priority": "P0"
   },
   "/products/flanges/spectacle-blind-flange/": {
-    "title": "Spectacle Blind Flange (Figure 8) | ASME B16.48 Dimensions",
-    "description": "Spectacle (figure-8) blind dimensions to ASME B16.48, NPS 1/2\"-24\", Class 150-2500, RF/FF/RTJ. How to swing one, materials and spectacle vs paddle blind.",
+    "title": "Spectacle Blind Dimensions Chart: ASME B16.48, All Classes",
+    "description": "Need figure-8 blind sizes fast? Full ASME B16.48 table, NPS 1/2 to 24, Class 150-2500, RF/FF/RTJ, plus how to swing one safely and spectacle vs paddle blind.",
     "h1": "Spectacle Blind Flange Manufacturer (Figure-8 Blind, ASME B16.48)",
     "product": {
       "name": "Spectacle Blind Flange (Figure-8 Blind)",
@@ -283,8 +283,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/blogs/butt-weld-fittings-guide/": {
-    "title": "Butt Weld Fittings Guide: Types, Standards & Schedules",
-    "description": "Butt weld fitting types, ASME B16.9 & MSS SP-75 standards, ASTM A234/A403/A420 grades, schedules, bevel preparation and welding practice for pipe fittings.",
+    "title": "Butt Weld Fittings: Types, B16.9 Standards & Grades Explained",
+    "description": "Elbows, tees, reducers and caps on one page: ASME B16.9 vs MSS SP-75, A234 WPB vs A403 vs A420, schedules and bevel prep, explained in plain words.",
     "h1": "The Complete Guide to Butt Weld Pipe Fittings",
     "priority": "P1"
   },
@@ -526,8 +526,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/standards/asme-b16-5/": {
-    "title": "ASME B16.5 Flanges & Dimensions | Class 150-2500 Supply",
-    "description": "ASME B16.5 flanges NPS 1/2-24, Class 150-2500, all 6 types: dimension and bolting reference, plus supply in carbon, stainless and alloy with 3.1 MTC.",
+    "title": "ASME B16.5 Flanges: Dimensions & Classes 150-2500 | Remax",
+    "description": "All 6 ASME B16.5 flange types, NPS 1/2 to 24, Class 150-2500, in one dimension reference, plus supply in carbon, stainless and alloy with 3.1 MTC.",
     "h1": "ASME B16.5 Flange Standard — Complete Dimensional Reference",
     "priority": "P1"
   },
@@ -1098,8 +1098,8 @@ export const sheet4MetaData = {
     "h1": "Flanges for Subsea & Offshore Piping"
   },
   "/about/iso-9001-certified-flange-manufacturer/": {
-    "title": "ISO 9001 Certified Forged Flange Procurement | Remax Forge",
-    "description": "ISO 9001:2015 certified forged flange manufacturer, Mumbai. ASME B16.5/B16.47 flanges with EN 10204 3.1 MTC, PMI and UT for bulk procurement. Send an RFQ.",
+    "title": "ISO 9001:2015 Certified Flange Manufacturer, Mumbai | Remax",
+    "description": "Buying flanges in bulk? See what our ISO 9001:2015 quality system covers: EN 10204 3.1 MTC, PMI and UT, ASME B16.5/B16.47. Send an RFQ, get a written quote in 30 minutes.",
     "h1": "ISO 9001 Certified Forged Flange Manufacturing & Bulk Orders"
   },
   "/about/iso-9001-certified-flange-manufacturer": {
@@ -1314,13 +1314,13 @@ export const sheet4MetaData = {
     "h1": "Import Forged Flanges from India to the USA"
   },
   "/oil-gas-pipe-fittings/": {
-    "title": "Oil & Gas Pipe Fittings & Flanges | NACE MR0175 | Remax",
-    "description": "Flanges and fittings for oil & gas: Class 150–2500, NACE MR0175 sour service, duplex and F91. EN 10204 3.1/3.2 MTC. Send your MTO for a written quote.",
+    "title": "Oil & Gas Flanges & Fittings: NACE, Class 150-2500 | Remax",
+    "description": "Sour-service flanges and fittings to NACE MR0175, Class 150-2500, duplex and F91, with EN 10204 3.1/3.2 MTC. Send your MTO, get a written quote in 30 minutes.",
     "h1": "Oil & Gas Pipe Fittings & Flanges"
   },
   "/oil-gas-pipe-fittings": {
-    "title": "Oil & Gas Pipe Fittings & Flanges | NACE MR0175 | Remax",
-    "description": "Flanges and fittings for oil & gas: Class 150–2500, NACE MR0175 sour service, duplex and F91. EN 10204 3.1/3.2 MTC. Send your MTO for a written quote.",
+    "title": "Oil & Gas Flanges & Fittings: NACE, Class 150-2500 | Remax",
+    "description": "Sour-service flanges and fittings to NACE MR0175, Class 150-2500, duplex and F91, with EN 10204 3.1/3.2 MTC. Send your MTO, get a written quote in 30 minutes.",
     "h1": "Oil & Gas Pipe Fittings & Flanges"
   },
   "/tech-info/pipe-dimensions/": {
