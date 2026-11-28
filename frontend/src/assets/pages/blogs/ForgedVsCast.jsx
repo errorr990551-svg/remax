@@ -7,8 +7,8 @@ const ForgedVsCast = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Forged vs Cast Fittings: Which is Best? | Remax Forge"
-        description="Compare forged vs cast fittings for industrial piping. Learn about grain structure, pressure ratings, ASME standards, and durability to choose the best."
+        title="Forged vs Cast Fittings: Strength, Standards & When to Use"
+        description="Forged vs cast pipe fittings compared: grain flow, defects, pressure ratings (ASME B16.11 3000#/6000#), standards and which to specify for your service."
         keywords="Forged Fittings vs Cast Fittings, Industrial pipe fittings, High-pressure forged components, Casting vs Forging process, ASME B16.11 standards, Stainless steel fittings manufacturer"
       />
       

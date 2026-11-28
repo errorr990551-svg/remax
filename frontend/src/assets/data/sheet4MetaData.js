@@ -141,8 +141,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/slip-on-flange/": {
-    "title": "Slip On Flange Manufacturer India | ASME B16.5 | Remax Forge",
-    "description": "Slip-on flanges (SORF) in carbon steel A105, SS 304/316L & alloys. ASME B16.5 Class 150-1500. Factory-direct pricing, MTC 3.1, fast dispatch from Mumbai.",
+    "title": "Slip On Flange (SORF) | ASME B16.5 Dimensions & Grades",
+    "description": "Slip-on flanges (SORF) to ASME B16.5, Class 150-1500, in A105, SS 304/316L and alloys: dimensions table, uses and limits. 3.1 MTC. Written quote in 30 minutes.",
     "h1": "Slip On Flange Manufacturer (SORF) - ASME B16.5",
     "priority": "P1"
   },
@@ -153,8 +153,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/threaded-flange/": {
-    "title": "Threaded Flange Manufacturer India | NPT/BSP | Remax Forge",
-    "description": "Threaded (screwed) flanges NPT & BSP, A105/SS316L, Class 150-1500 ASME B16.5. No-weld installation for low-pressure lines. MTC 3.1. Get a written quote.",
+    "title": "Threaded Flange (NPT/BSP) | ASME B16.5 Dimensions & Grades",
+    "description": "Threaded (screwed) flanges to ASME B16.5, NPT or BSP, Class 150-1500, in A105 and SS 316L: dimensions table, uses and limits. Written quote in 30 minutes.",
     "h1": "Threaded Flange Manufacturer (NPT / BSP)",
     "priority": "P1"
   },
@@ -264,14 +264,14 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/tech-info/mechanical-properties/": {
-    "title": "Steel Mechanical Properties Chart | Yield & Tensile Values",
-    "description": "Mechanical property tables - yield, tensile, elongation & hardness for SS, CS, alloy & duplex grades. Free engineering reference by Remax Forge.",
+    "title": "SS Mechanical Properties Chart: 304, 316L Tensile & Yield",
+    "description": "Minimum tensile strength, yield strength, elongation and hardness (BHN, Rb) for stainless steel 304, 304L, 316, 316L, 321, 410 and more, and how to read an MTC.",
     "h1": "Mechanical Properties Chart - All Steel Grades",
     "priority": "P2"
   },
   "/tech-info/weight-chart/": {
-    "title": "Flange & Pipe Weight Chart | ASME B16.5 kg Calculator",
-    "description": "Flange weight charts Class 150-2500 + pipe weight per meter tables. Plan freight & tonnage accurately. Free download by Remax Forge, Mumbai.",
+    "title": "Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m)",
+    "description": "Weight formulas for stainless and carbon steel pipe, sheet, plate, round, hex and square bar, plus copper, lead and aluminium, with worked examples.",
     "h1": "Flange & Pipe Weight Chart (kg)",
     "priority": "P2"
   },
@@ -289,14 +289,14 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/blogs/forged-vs-cast-fittings/": {
-    "title": "Forged vs Cast Fittings: Which Is Stronger? | Remax Forge",
-    "description": "Forged vs cast pipe fittings - strength, grain structure, pressure ratings, cost & when to use each. Engineer-reviewed comparison by Remax Forge.",
+    "title": "Forged vs Cast Fittings: Strength, Standards & When to Use",
+    "description": "Forged vs cast pipe fittings compared: grain flow, defects, pressure ratings (ASME B16.11 3000#/6000#), standards and which to specify for your service.",
     "h1": "Forged vs Cast Fittings: Full Comparison",
     "priority": "P2"
   },
   "/blogs/alloy-steel-power-gen-guide/": {
-    "title": "Alloy Steel for Power Plants: P11, P22, P91 Guide | Remax",
-    "description": "Why P-grade alloy steels dominate power generation - creep strength, P11 vs P22 vs P91 selection, IBR notes. Guide by Remax Forge, Mumbai.",
+    "title": "Alloy Steel Fittings for Power Plants: F11, F22, P91 Guide",
+    "description": "Alloy steel fittings for power plants: high-temperature grades F11, F22 and P91, creep and thermal fatigue, flow-accelerated corrosion and IBR compliance.",
     "h1": "Alloy Steel Grades for Power Generation (P11/P22/P91)",
     "priority": "P2"
   },
@@ -307,8 +307,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/about-us/": {
-    "title": "About Remax Forge | 20+ Years Flange Manufacturing | Mumbai",
-    "description": "ISO 9001:2015 flange & fittings manufacturer since 2004. In-house forging, CNC & testing lab in Mumbai. Supplying ONGC, Tata Steel, L&T & 45+ countries.",
+    "title": "About Remax Forge & Fittings | Flange Manufacturer, Mumbai",
+    "description": "ISO 9001:2015 certified manufacturer of flanges and forged and buttweld fittings in Mumbai. EN 10204 3.1 MTC with every order. Send an RFQ for a written quote.",
     "h1": "About Remax Forge & Fittings",
     "priority": "P2"
   },
@@ -1038,8 +1038,8 @@ export const sheet4MetaData = {
     "h1": "Lap Joint vs Weld Neck Flange — When to Choose Each"
   },
   "/blogs/weld-neck-vs-slip-on-flange/": {
-    "title": "Weld Neck vs Slip-On Flange: Strength & Cost Guide | Remax",
-    "description": "Compare Weld Neck (WNRF) vs Slip-On (SORF) flanges. Analysis of fatigue strength, welding costs, pressure limits (ASME B16.5), and engineering selection.",
+    "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
+    "description": "Weld neck (WNRF) vs slip-on (SORF): hub design, fatigue strength, cost to buy and to weld, ASME B16.5 pressure limits, and when to specify each.",
     "h1": "Weld Neck vs. Slip-On Flange: Strength, Fatigue & Cost Analysis"
   },
   "/blogs/weld-neck-vs-slip-on-flange": {
@@ -1394,8 +1394,8 @@ export const sheet4MetaData = {
     "h1": "MTC EN 10204 Explained: 2.1, 2.2, 3.1 & 3.2 Certificates"
   },
   "/blogs/flange-pressure-class-guide/": {
-    "title": "Flange Pressure Classes: 150# to 2500# Guide | Remax",
-    "description": "ASME B16.5 flange pressure classes explained: 150, 300, 600, 900, 1500, and 2500#. Pressure-temperature ratings, hydrostatic test rules, and selection.",
+    "title": "Flange Pressure Class Chart: 150 to 2500 Ratings Explained",
+    "description": "ASME B16.5 flange classes 150 to 2500: pressure-temperature ratings, A105 derating worked example, hydrostatic test pressures, and why class is not PN.",
     "h1": "Flange Pressure Classes Explained: Class 150 to 2500#"
   },
   "/blogs/flange-pressure-class-guide": {

@@ -161,7 +161,7 @@ const OilAndGasFittings = () => {
                 High-pressure oil and gas service makes no allowances for substandard components. The fittings that connect your production system must be manufactured, tested, and documented to standards that match the severity of the service.
               </p>
               <p className="text-slate-300 leading-relaxed mb-8 relative z-10 font-medium">
-                Remax Forge & Fittings delivers forged pipe fittings and flanges engineered for the most demanding oil and gas applications — from onshore production to offshore installations worldwide.
+                Remax Forge & Fittings delivers forged pipe fittings and flanges engineered for the most demanding oil and gas applications — from onshore production to offshore installations worldwide. See our <Link to="/oil-gas-pipe-fittings/" className="text-white underline">oil and gas flanges and fittings range</Link>.
               </p>
               
               <Link 

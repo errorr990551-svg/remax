@@ -7,8 +7,8 @@ const MechanicalProperties = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Stainless Steel Mechanical Properties Chart | Remax"
-        description="Mechanical properties chart for stainless steel 304, 316L, 321 & 410. Tensile strength, yield strength, elongation, and hardness to ensure compliance."
+        title="SS Mechanical Properties Chart: 304, 316L Tensile & Yield"
+        description="Minimum tensile strength, yield strength, elongation and hardness (BHN, Rb) for stainless steel 304, 304L, 316, 316L, 321, 410 and more, and how to read an MTC."
         keywords="Stainless Steel Mechanical Properties, Tensile Strength of SS 304, Yield Strength 316L, Steel Hardness Chart BHN, Elongation Percentage of Steel, ASTM Mechanical Requirements, Industrial Forging Specifications, Remax Forge Tech Info."
       />
       {/* Breadcrumb Header */}

@@ -100,7 +100,7 @@ const FittingBuyerGuide = ({ slug }) => {
 
       <section className="bg-[#0F172A] text-white rounded-xl p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
-          <h2 className="text-2xl font-bold mb-2">Get a {g.name} Price Today</h2>
+          <h2 className="text-2xl font-bold mb-2">Get a Written {g.name} Quote</h2>
           <p className="text-slate-300">Send your size, grade and quantity. We reply with an itemised written quotation and delivery date.</p>
         </div>
         <button onClick={() => openQuotePopup()} className="px-8 py-3 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all flex items-center gap-2 shrink-0">

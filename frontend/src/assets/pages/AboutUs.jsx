@@ -8,8 +8,8 @@ const AboutUs = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="About Remax Forge & Fittings | 25+ Years of Excellence"
-        description="Learn about Remax Forge & Fittings, a leading ISO 9001:2015 certified manufacturer of flanges & fittings. Serving 45+ countries with precision since 1995."
+        title="About Remax Forge & Fittings | Flange Manufacturer, Mumbai"
+        description="ISO 9001:2015 certified manufacturer of flanges and forged and buttweld fittings in Mumbai. EN 10204 3.1 MTC with every order. Send an RFQ for a written quote."
         keywords="Industrial Pipe Fittings Manufacturer, Remax Forge History, Forging Industry Experts India, ISO 9001 Certified Forging Company, Metal Manufacturing Experience, Global Fittings Exporter, Precision Engineering Company Mumbai."
       />
       {/* Breadcrumb Header */}

@@ -1558,7 +1558,7 @@ export const newFlangePagesData = {
     "url": "/blogs/weld-neck-vs-slip-on-flange/",
     "primaryKw": "weld neck vs slip on flange",
     "secondaryKw": "weld neck vs slip on flange difference, which flange to use",
-    "title": "Weld Neck vs Slip-On Flange: Strength & Cost Guide | Remax",
+    "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
     "description": "Compare Weld Neck (WNRF) vs Slip-On (SORF) flanges. Analysis of fatigue strength, welding costs, pressure limits (ASME B16.5), and engineering selection.",
     "h1": "Weld Neck vs Slip-On Flange — Full Cost & Strength Comparison",
     "outline": [
