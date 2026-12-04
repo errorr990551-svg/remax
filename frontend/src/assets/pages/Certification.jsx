@@ -21,6 +21,7 @@ import {
   ArrowRight
 } from 'lucide-react';
 import SEOManager from '../components/common/SEOManager';
+import PageGuide from '../components/common/PageGuide.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
 
 const Certification = () => {
@@ -412,6 +413,7 @@ const Certification = () => {
           </div>
         </div>
 
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><PageGuide path="/certification/" /></div>
       </div>
     </div>
   );
