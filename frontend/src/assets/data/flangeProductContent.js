@@ -629,6 +629,9 @@ export const flangeProductContent = {
       { q: 'Is a Class 150 flange the same as PN16?', a: 'No. They are different standards, and bolt circle, bolt count and hole size differ in several sizes. Specify which standard the mating flange follows.' },
       { q: 'Can a Class 150 flange mate with a cast iron valve?', a: 'Yes. Class 150 drilling matches ASME B16.1 Class 125 cast iron flanges. Use a flat face steel flange with a full-face gasket so the cast iron is not overstressed.' },
       { q: 'Are Class 150 flanges hydrostatically tested?', a: 'ASME B16.5 does not require it for individual flanges. Hydrostatic testing can be added to the order, and the results are reported with the MTC.' },
+      { q: 'What does flange class or rating mean (150, 300, 600, 900, 1500, 2500)?', a: 'The class is a pressure rating designation in ASME B16.5, not a pressure in psi. Each class has a pressure-temperature table for each material group: the allowed pressure is highest at ambient temperature and falls as the temperature rises. For A105 (Group 1.1) at ambient the ratings are about 285 psi for Class 150, 740 psi for Class 300, 1480 psi for Class 600 and 2220 psi for Class 900.' },
+      { q: 'What is the difference between Class 150 and Class 300 flanges?', a: 'Class 300 carries roughly two and a half times the pressure of Class 150 in the same material, and it is thicker with a larger bolt circle and, in many sizes, more or bigger bolts. The two do not bolt together, so the class must match the valve or equipment flange it mates with.' },
+      { q: 'How do I check whether Class 150 is enough for my line?', a: 'Find the material group of the flange grade, take the design temperature and design pressure of the line, and read the Class 150 rating at that temperature in the ASME B16.5 table. If the rating is below the design pressure, go up to Class 300. Our flange pressure class guide has a worked example.' },
     ],
     related: [
       ['/products/flanges/weld-neck-flange/', 'Weld neck flange dimensions'],
@@ -915,6 +918,10 @@ export const flangeProductContent = {
       { q: 'What is the difference between R and RX rings?', a: 'R rings are plain oval or octagonal rings. RX rings have a pressure-energised profile, so line pressure increases their seating force. Both fit ASME B16.5 RTJ grooves of the matching ring number.' },
       { q: 'Why must the ring be softer than the flange?', a: 'The ring has to deform to seal. If it is harder than the groove, it damages the groove and the joint can leak. ASME B16.20 sets a maximum hardness for each ring material.' },
       { q: 'Can an RTJ ring be reused?', a: 'No. Once a ring has been deformed into the grooves, it is replaced every time the joint is opened.' },
+      { q: 'What is the difference between an RTJ flange and a raised face (RF) flange?', a: 'A raised face flange seals with a flat gasket (spiral wound or soft cut) on a raised ring with a serrated finish. An RTJ flange has a machined groove and seals with a solid metal ring that is crushed into the groove when the bolts are tightened. RTJ is used for high pressure and high temperature service; raised face covers most other piping.' },
+      { q: 'Which gasket goes with an RTJ flange?', a: 'A metal ring gasket to ASME B16.20: an oval or octagonal R ring, or a pressure-energised RX ring. The ring number must match the groove of the flange size and class, and the ring should be softer than the flange material.' },
+      { q: 'Can an RTJ flange be bolted to a raised face flange?', a: 'No. The ring gasket needs a matching groove on both flanges, so an RTJ flange must mate with another RTJ flange of the same size, class and ring number.' },
+      { q: 'Why are raised face flanges used?', a: 'The raised ring concentrates the bolt load on a smaller gasket area, so a soft or spiral wound gasket seals at a lower bolt load. That makes raised face the standard facing for most process piping in Class 150 to 600.' },
     ],
     related: [
       ['/products/flanges/rtj-flange-ring-type-joint-for-oil-and-gas/', 'RTJ flanges for oil and gas lines'],

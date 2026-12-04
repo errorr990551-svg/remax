@@ -90,6 +90,10 @@ export const pageGuides = {
       { h2: 'Pressure class and PN are not interchangeable', paras: [
         'EN 1092-1 PN ratings and ASME classes are sometimes listed side by side, for example Class 150 next to PN20 and Class 300 next to PN50, but the flanges have different drilling and dimensions. A PN16 flange will not bolt to a Class 150 flange. When a project mixes European and American equipment, state both standards on the RFQ so adaptors or the right drilling are quoted.'] },
     ],
+    faqs: [
+      { q: 'Is there a flange pressure-temperature rating chart?', a: 'Yes. ASME B16.5 gives a pressure-temperature table for each material group and class; the table above shows the A105 (Group 1.1) values at key temperatures. Stainless and alloy grades sit in other groups with their own ratings.' },
+      { q: 'Does a Class 150 flange hold 150 psi?', a: 'No. The class is a designation, not the working pressure. An A105 Class 150 flange is rated at about 285 psi at ambient temperature, and the rating falls as the temperature rises.' },
+    ],
   },
   '/tech-info/mechanical-properties/': {
     sections: [
@@ -164,6 +168,13 @@ export const pageGuides = {
         'If the flange must mate with an existing flange on site, send the measured outside diameter, bolt circle diameter and the number and size of bolt holes; they are compared with the standard before quoting.',
         'State the material grade and certificate type on each line.'] },
     ],
+    faqs: [
+      { q: 'What flange size do I need?', a: 'Flange size follows the nominal pipe size (NPS) of the line, not the pipe outside diameter: an NPS 4 pipe takes an NPS 4 flange. Then choose the class from the design pressure and temperature, and for weld neck flanges give the pipe schedule so the bore matches the pipe.' },
+      { q: 'How do I measure a flange?', a: 'Measure the outside diameter, the thickness, the bolt circle (centre to centre across opposite holes) and the number and diameter of bolt holes, and note the face type. Bolt circle and hole count usually identify the standard and class; compare them with the tables on this page.' },
+      { q: 'Which standard covers which flange sizes?', a: 'ASME B16.5 covers NPS ½ to 24 in Classes 150 to 2500. ASME B16.47 covers NPS 26 to 60 in two series, A and B, which have different outside diameters and bolting, so the series must be stated on the order.' },
+      { q: 'Are Class 150 and Class 300 dimensions the same?', a: 'No. A Class 300 flange of the same size is thicker, has a larger bolt circle and in many sizes more or larger bolts, so it will not bolt to a Class 150 flange.' },
+      { q: 'Do you have dimensions for spectacle blinds and RTJ flanges?', a: 'Spectacle blinds and paddle blinds are dimensioned to ASME B16.48 and RTJ groove sizes to ASME B16.5 with ring gaskets to ASME B16.20. Send the size, class and facing with your enquiry and the quote is made to the matching standard.' },
+    ],
   },
   '/tech-info/weight-chart/': {
     sections: [
@@ -178,6 +189,11 @@ export const pageGuides = {
         'Freight cost and packing: crate and pallet sizes depend on total weight.',
         'Handling: large blinds and high-class flanges need lifting gear on site.',
         'Pipe supports: heavy flanges and valves add load at supports and nozzles.'] },
+    ],
+    faqs: [
+      { q: 'Is there a flange weight chart?', a: 'Flange weights depend on type, size, class and facing, so they are best taken from the manufacturer data for the exact item. For a blind flange the disc method on this page gives a close estimate; the quote states the weight of each line item for freight planning.' },
+      { q: 'Where can I find the take-off length of a weld neck flange?', a: 'The take-off of a weld neck flange is its length through hub, dimension Y in the ASME B16.5 tables, plus the gasket thickness where the piping drawing counts it. See the dimension chart for the Y dimension of each size and class.' },
+      { q: 'What bolt torque should I use on a flange?', a: 'There is no single torque per flange size: it depends on the bolt material, thread lubricant, gasket type and the bolt stress the gasket needs. ASME PCC-1 gives the method for bolted flange joint assembly; use the torque from your gasket supplier or project procedure.' },
     ],
   },
   '/product-details/boiler-quality-plate/': {
@@ -259,6 +275,24 @@ export const pageGuides = {
       ] } },
       { h2: 'Quality and certification', paras: [
         'Remax Forge & Fittings works under an ISO 9001:2015 quality management system and is registered for GST and as an MSME (Udyam). Flanges are dispatched from Mumbai with EN 10204 3.1 mill test certificates, and inspection reports are issued for the tests the order specifies.'] },
+    ],
+  },
+  '/products/flanges/': {
+    sections: [],
+    faqs: [
+      { q: 'Which flange type should I choose?', a: 'Weld neck for high pressure, high temperature, cyclic or fully radiographed service; slip-on for low-pressure general service; socket weld or threaded for small bore; lap joint with a stub end where bolt holes must be aligned or the backing flange can be a cheaper material; blind flanges and spectacle blinds to close or isolate a line. Your piping specification usually fixes the choice.' },
+      { q: 'Which flange material grade should I use?', a: 'Match the flange to the pipe material and the service: ASTM A105 carbon steel for general service, A350 LF2 for low temperature, A182 F304/F316 stainless for corrosion resistance, F11, F22 or F91 alloy steel for high temperature, and duplex or super duplex for chlorides and seawater. Each grade has its own page under Materials.' },
+      { q: 'What details do I need to give for a flange quote?', a: 'For each line: flange type, standard (for example ASME B16.5), nominal size, class, facing (RF, FF or RTJ), bore or pipe schedule for weld neck flanges, material grade, quantity and the certificate required (EN 10204 3.1 or 3.2). Add any extra tests or third-party inspection.' },
+      { q: 'Where is Remax Forge & Fittings based, and do you supply all of India?', a: 'Our works and dispatch point are in Mumbai. We supply flanges to buyers across India and export them; send your delivery location with the enquiry.' },
+      { q: 'Do you make flanges with tapped or threaded holes?', a: 'Yes. Blind flanges can be supplied with a threaded tapping for a vent, drain or gauge. Give the tapping size, thread type and position in the enquiry.' },
+    ],
+  },
+  '/certification/': {
+    sections: [],
+    faqs: [
+      { q: 'Do you supply a mill test certificate with every flange?', a: 'Yes. Every order is supplied with an EN 10204 3.1 mill test certificate showing the heat number, chemical analysis and mechanical test results. An EN 10204 3.2 certificate, countersigned by a third-party inspector, can be arranged on request.' },
+      { q: 'Are test certificates available for both stainless steel and carbon steel flanges?', a: 'Yes. Stainless steel, carbon steel (MS) and alloy steel flanges all ship with a mill test certificate for the heat they were made from.' },
+      { q: 'What is the difference between EN 10204 3.1 and 3.2 certificates?', a: "A 3.1 certificate is issued and signed by the manufacturer's own inspection department. A 3.2 certificate is also signed by an independent inspector, either the buyer's representative or a third-party agency, who witnessed the tests." },
     ],
   },
 };

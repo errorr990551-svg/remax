@@ -1,4 +1,5 @@
 import React from 'react';
+import PageGuide from '../../../components/common/PageGuide.jsx';
 import { Home, ChevronRight, CheckCircle2, ArrowRight } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { 
@@ -161,6 +162,7 @@ const FlangesCategoryHub = () => {
         <WhyChooseRemax />
         <ExportMarkets />
         <HowToOrder productName="Forged Flanges" />
+        <PageGuide path="/products/flanges/" />
       </div>
     </div>
   );

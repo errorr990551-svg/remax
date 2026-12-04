@@ -149,6 +149,10 @@ export const materialsData = {
       {
         "q": "What Mill Test Reports (MTC) are supplied with Carbon Steel flanges?",
         "a": "Every shipment is accompanied by EN 10204 3.1 Certified Material Test Reports detailing actual heat heat analysis, mechanical tensile values, hardness testing, and Charpy impact values for LF2."
+      },
+      {
+        "q": "Is there a flange material grade chart?",
+        "a": "Yes. ASTM A105 is the standard forged carbon steel grade for ambient and elevated temperature, A350 LF2 is used for low temperature down to -46 °C. Stainless, duplex, alloy and nickel alloy grades each have their own page under Materials, and the tech info section lists chemical composition and mechanical properties by grade."
       }
     ],
     "relatedLinks": [
@@ -419,6 +423,10 @@ export const materialsData = {
       {
         "q": "Do you test 316 flanges for intergranular corrosion?",
         "a": "ASTM A262 practice testing can be added when your specification requires it. Name the practice (for example Practice E) in the RFQ and it will be listed on the quotation."
+      },
+      {
+        "q": "Which stainless steel flange types do you make?",
+        "a": "The flange types in our range (weld neck, slip-on, blind, socket weld, threaded and lap joint among them) are supplied in 304/304L and 316/316L to ASME B16.5 and B16.47 sizes. State the type, size, class and facing on the enquiry."
       }
     ],
     "relatedLinks": [

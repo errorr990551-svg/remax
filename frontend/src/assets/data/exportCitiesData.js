@@ -3177,16 +3177,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "doha",
     "url": "/export/qatar/doha/",
-    "whyThisCity": "Capital and primary trading/procurement hub.",
-    "h1": "Flange Supplier in Doha | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Doha | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Doha, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving doha; flange supplier doha; flange wholesaler doha; flange exporter to doha",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Which flange materials and grades are most common for Qatar buyers?",
+    "h1": "Flange Supplier in Doha, Qatar",
+    "metaTitle": "Flange Supplier in Doha, Qatar | Remax Forge",
+    "metaDescription": "Forged flanges for Doha contractors and buyers: weld neck, slip-on, blind and RTJ to ASME B16.5/B16.47, A105 to F316L, 3.1 MTC, shipped to Hamad Port.",
+    "keywords": "flange supplier doha; flange manufacturer for doha; flange price doha; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Doha?",
     "faqQ3": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge makes forged flanges in Mumbai for EPC buyers, MEP contractors, traders and maintenance teams in Doha, and quotes every line in writing against your specification.",
+    "local": {
+      "region": "Doha Municipality (national capital)",
+      "paragraphs": [
+        "Doha is the capital and largest city of Qatar and its main financial hub, declared the capital in 1971. The city covers 132 km² and had 1,186,023 residents in 2020, with about two million across the metropolitan area. Doha Municipality takes in the old core around Mushayrib and Souq Waqif, the towers of West Bay and Al Dafna, and residential districts reaching out to the ring roads, so one city order can feed tower basements, district cooling plants and utility networks at the same time.",
+        "Procurement for most Qatari projects runs through Doha offices, even when the pipe goes to Mesaieed, Ras Laffan or Dukhan. Send the full flange schedule from the line list and we price it in one quote: Class 150 and 300 slip-on and weld neck flanges for chilled water and fire systems, Class 600 to 2500 weld neck and RTJ flanges for plant work, ASME B16.47 Series A or B flanges above NPS 24, and blinds or spectacle blinds. Each piece carries its heat number to the EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "EPC and procurement offices",
+        "District cooling and MEP contractors",
+        "Stockists and trading houses"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doha",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you quote a whole Doha project flange schedule at once?",
+        "a": "Yes. Send the line list or bill of materials with type, NPS, class, facing, schedule and grade, and the quote returns one priced line for each item, with the certificate each one carries."
+      },
+      {
+        "q": "Can flanges for several Qatar sites travel in one shipment to Doha?",
+        "a": "Yes. One consignment to Hamad Port can be packed and marked per site, so your forwarder sends cases on to Doha, Mesaieed or Ras Laffan without opening them."
+      },
+      {
+        "q": "Do you make ASME B16.47 flanges for Doha district cooling headers?",
+        "a": "Yes, NPS 26 to 60. Series A and Series B have different bolt circles and do not mate, so give the series of the valve or pump flange each one meets."
+      }
+    ]
   },
   "qatar/abu-dhalouf": {
     "tier": "1",
@@ -3579,16 +3610,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "bu-fasseela",
     "url": "/export/qatar/bu-fasseela/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Bu Fasseela | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Bu Fasseela | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Bu Fasseela, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving bu fasseela; flange supplier bu fasseela; flange wholesaler bu fasseela; flange exporter to bu fasseela",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Bu Fasseela, Qatar",
+    "metaTitle": "Flange Supplier in Bu Fasseela, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Bu Fasseela, Umm Salal: slip-on, weld neck and blind flanges for health-centre, warehouse and logistics projects, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier bu fasseela; flange manufacturer for bu fasseela; flange price bu fasseela; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Bu Fasseela?",
     "faqQ3": "What quality testing is performed before export to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors in Bu Fasseela, a village of Umm Salal Municipality with a growing health and logistics base.",
+    "local": {
+      "region": "Umm Salal Municipality (Zone 71)",
+      "paragraphs": [
+        "Bu Fasseela is a 6.8 km² village in Zone 71 of Umm Salal Municipality, named after a palm tree, fasseela. The Umm Salal Health Centre opened there in July 2016: a QR 115 million building of over 50,000 m² with 64 clinics, planned to serve up to 50,000 people. In 2017 more than 190,000 m² of land was announced for the Abu Fasseela Logistics Hub for warehousing.",
+        "A health centre and a warehouse hub need very different pipework: medical water, chilled water and steam in one, fire sprinklers and drainage in the other. We quote Class 150 slip-on and blind flanges for sprinkler mains, A105 weld neck flanges for chilled water and steam, and F316L for treated water, all to ASME B16.5."
+      ],
+      "industries": [
+        "Health centre building services",
+        "Warehouse fire-sprinkler contractors",
+        "Logistics hub utilities"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bu_Fasseela",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for warehouse sprinkler mains?",
+        "a": "Yes. A105 slip-on, weld neck and blind flanges in the class the sprinkler design names, with 3.1 certificates."
+      },
+      {
+        "q": "Can you supply both stainless and carbon steel flanges for a health-centre job?",
+        "a": "Yes. One quote can list F316L flanges for treated water and A105 flanges for chilled water and steam, each line priced on its own."
+      }
+    ]
   },
   "qatar/bu-samra": {
     "tier": "1",
@@ -3615,16 +3673,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "bu-sidra",
     "url": "/export/qatar/bu-sidra/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Bu Sidra | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Bu Sidra | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Bu Sidra, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving bu sidra; flange supplier bu sidra; flange wholesaler bu sidra; flange exporter to bu sidra",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What quality testing is performed before export to Qatar?",
+    "h1": "Flange Supplier in Bu Sidra, Qatar",
+    "metaTitle": "Flange Supplier in Bu Sidra, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Bu Sidra, Al Rayyan: Class 150 slip-on, weld neck and blind flanges for schools, mosques and housing. 3.1 MTC, written quote.",
+    "keywords": "flange supplier bu sidra; flange manufacturer for bu sidra; flange price bu sidra; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Qatar projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Bu Sidra?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to building contractors in Bu Sidra, also spelled Abu Sidra, a district of Al Rayyan Municipality.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 55)",
+      "paragraphs": [
+        "Bu Sidra, also Abu Sidra, is a 9.2 km² district of Al Rayyan Municipality in Zone 55, which had 283,675 residents in 2015. It sits 23 m above sea level and Fereej Al Manaseer lies just to the east. In November 2013 Ashghal began a QR 2.6 million religious complex there with a 200-worshipper mosque, an imam's house and an ablution block. Three schools serve the district. The name comes from the sidr tree.",
+        "Schools, mosques and housing in a fast-growing zone need water, drainage, ablution and air-conditioning systems. These run on Class 150 slip-on and blind flanges, weld neck flanges on chiller pumps, and F304L or F316L stainless on hot and treated water. Public projects are usually checked against Ashghal or consultant specifications, so send the specification clause with the RFQ."
+      ],
+      "industries": [
+        "Public building contractors (schools, mosques)",
+        "Housing plumbing and drainage",
+        "Air-conditioning and chiller installers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bu_Sidra",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for mosque ablution and water systems?",
+        "a": "Yes. Class 150 slip-on and threaded flanges in A105 or stainless, as the consultant specifies, with 3.1 certificates."
+      },
+      {
+        "q": "Should I send the project specification with my RFQ?",
+        "a": "Yes. It sets the standard, grade, coating and testing, so the quote matches what the consultant will check on delivery."
+      }
+    ]
   },
   "qatar/al-bidda": {
     "tier": "1",
@@ -3697,16 +3782,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "doha-international-airport",
     "url": "/export/qatar/doha-international-airport/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Doha International Airport | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Doha International Airport | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Doha International Airport, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving doha international airport; flange supplier doha international airport; flange wholesaler doha international airport; flange exporter to doha international airport",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
+    "h1": "Flange Supplier in Doha International Airport, Qatar",
+    "metaTitle": "Flange Supplier, Doha International Airport | Remax",
+    "metaDescription": "Flanges for Doha International Airport hangar, fuel and building-services work: weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC.",
+    "keywords": "flange supplier doha international airport; flange manufacturer for doha international airport; flange price doha international airport; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Qatar buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Doha International Airport?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for hangar, fuel and building-services contractors at Doha International Airport, Qatar's original airport.",
+    "local": {
+      "region": "Doha (old airport site, 4 km west of Hamad International)",
+      "paragraphs": [
+        "Doha International Airport opened in 1959 and was Qatar's main airport until commercial flights moved to Hamad International Airport, 4 km to the east, on 27 May 2014. It handled 23,266,187 passengers in 2013. Its 4,570 m asphalt runway is one of the longest at any civil airport. It reopened on 14 September 2022 to take overflow traffic during the World Cup and is now used mostly for government, diplomatic and general aviation.",
+        "Airport sites run aviation fuel, fire-fighting foam and water, and large HVAC systems in hangars and terminals. Fuel lines usually call for weld neck flanges in A105 or stainless, Class 150 or 300, and fire systems for slip-on and blind flanges. Airside deliveries go through security, so we mark every case with its contents and gross weight for gate checks."
+      ],
+      "industries": [
+        "Hangar and terminal building services",
+        "Aviation fuel and hydrant systems",
+        "Fire-fighting water and foam lines"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doha_International_Airport",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for aviation fuel lines?",
+        "a": "Yes. Weld neck flanges in A105 or F316L, Class 150 or 300 to ASME B16.5, as the fuel system specification states, with 3.1 certificates."
+      },
+      {
+        "q": "Can cases be marked for airside delivery checks?",
+        "a": "Yes. Every case lists its contents, gross weight and heat numbers on the outside, and the packing list matches case by case."
+      }
+    ]
   },
   "qatar/doha-port": {
     "tier": "1",
@@ -4222,16 +4334,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-bin-mahmoud",
     "url": "/export/qatar/fereej-bin-mahmoud/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Bin Mahmoud | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Bin Mahmoud | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Bin Mahmoud, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej bin mahmoud; flange supplier fereej bin mahmoud; flange wholesaler fereej bin mahmoud; flange exporter to fereej bin mahmoud",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "How can I get a flange price quote for a project in Fereej Bin Mahmoud?",
+    "h1": "Flange Supplier in Fereej Bin Mahmoud, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Bin Mahmoud, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Bin Mahmoud apartment blocks in central Doha: Class 150 slip-on, threaded and blind flanges with 3.1 MTC. Request a written quote.",
+    "keywords": "flange supplier fereej bin mahmoud; flange manufacturer for fereej bin mahmoud; flange price fereej bin mahmoud; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Qatar?",
     "faqQ3": "What flange standards do you certify to for Qatar projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for apartment, plumbing and building-services work in Fereej Bin Mahmoud, the downtown Doha district beside Mushayrib.",
+    "local": {
+      "region": "Doha Municipality (Zones 22 and 23, beside Mushayrib)",
+      "paragraphs": [
+        "Fereej Bin Mahmoud is a 1.8 km² neighbourhood of downtown Doha, next to Mushayrib, spread over Zones 22 and 23. The 2010 census counted 24,172 residents in 8,398 housing units, and apartment buildings are the main type of housing. Al Rayyan Road, Suhaim Bin Hamad Street, Al Khaleej Street and Salwa Road all run through or beside it, and Bin Mahmoud station on the Gold Line of the Doha Metro serves the district.",
+        "Dense apartment stock means frequent riser, pump-room and water-tank work. Most orders are Class 150 slip-on and blind flanges in A105, threaded flanges for small-bore lines, and F316L where the consultant wants stainless on potable water. Access in a built-up street is tight, so cases can be split by building and marked with the block number your store gives us."
+      ],
+      "industries": [
+        "Apartment block plumbing and risers",
+        "Pump-room and water-tank upgrades",
+        "Building maintenance contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Bin_Mahmoud",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you mark flange cases by building for Fereej Bin Mahmoud jobs?",
+        "a": "Yes. Give the building or block reference for each line and every case is marked with it alongside the contents and heat numbers."
+      },
+      {
+        "q": "Do you supply threaded flanges for small-bore riser work?",
+        "a": "Yes. ASME B16.5 threaded flanges are made with NPT threads to ASME B1.20.1, usually up to NPS 4 for this kind of service."
+      }
+    ]
   },
   "qatar/fereej-bin-omran": {
     "tier": "1",
@@ -4338,16 +4477,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-mohammed-bin-jassim",
     "url": "/export/qatar/fereej-mohammed-bin-jassim/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Mohammed Bin Jassim | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Mohammed Bin Jassim | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Mohammed Bin Jassim, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej mohammed bin jassim; flange supplier fereej mohammed bin jassim; flange wholesaler fereej mohammed bin jassim; flange exporter to fereej mohammed bin jassim",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Fereej Mohammed Bin Jassim?",
+    "h1": "Flange Supplier in Fereej Mohammed Bin Jassim, Qatar",
+    "metaTitle": "Flange Supplier, Fereej Mohammed Bin Jassim | Remax",
+    "metaDescription": "Flanges for Fereej Mohammed Bin Jassim, central Doha: Class 150 slip-on, blind and weld neck flanges for building services, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej mohammed bin jassim; flange manufacturer for fereej mohammed bin jassim; flange price fereej mohammed bin jassim; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to building-services contractors working in Fereej Mohammed Bin Jassim, a small district in the old centre of Doha.",
+    "local": {
+      "region": "Doha Municipality (Zone 3, with Mushayrib)",
+      "paragraphs": [
+        "Fereej Mohammed Bin Jasim is one of the smallest districts of Doha, just 0.13 km² in Zone 3, which it shares with Mushayrib. It had 4,886 residents in 2010. First recorded in the 1940s, it takes its name from Mohammed bin Jassim Al Thani, who owned much of the land there.",
+        "In a compact old-centre district, work is mostly refurbishment and new mixed-use buildings close to Mushayrib. Orders are small but exact: Class 150 slip-on and blind flanges, weld neck flanges for pump sets and chilled water, and matching bolt patterns for existing pipework. Send the pipe schedule for every weld neck so the bore suits the pipe."
+      ],
+      "industries": [
+        "Building refurbishment contractors",
+        "Mixed-use MEP packages",
+        "Small pump and chilled-water upgrades"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Mohammed_Bin_Jasim",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you take small flange orders for single buildings?",
+        "a": "Yes. Small orders are quoted line by line in the same way as large ones, with a 3.1 certificate for each batch."
+      },
+      {
+        "q": "Why do you ask for the pipe schedule on weld neck flanges?",
+        "a": "The bore of a weld neck flange must match the pipe's inside diameter, which depends on the schedule. A wrong bore leaves a step at the weld."
+      },
+      {
+        "q": "Which facing should match old flanges near Mushayrib?",
+        "a": "Check the installed flange. Building-services flanges are usually raised face, but pumps and valves with flat-face cast flanges need a flat-face mating flange so the casting does not crack when the bolts are tightened."
+      }
+    ]
   },
   "qatar/fereej-al-amir": {
     "tier": "1",
@@ -4616,16 +4786,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "hamad-medical-city",
     "url": "/export/qatar/hamad-medical-city/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Hamad Medical City | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Hamad Medical City | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Hamad Medical City, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving hamad medical city; flange supplier hamad medical city; flange wholesaler hamad medical city; flange exporter to hamad medical city",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Hamad Medical City, Qatar",
+    "metaTitle": "Flange Supplier in Hamad Medical City, Qatar | Remax Forge",
+    "metaDescription": "Flanges for hospital plant rooms at Hamad Medical City, Doha: stainless and carbon steel slip-on, weld neck and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier hamad medical city; flange manufacturer for hamad medical city; flange price hamad medical city; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Hamad Medical City?",
     "faqQ3": "What quality testing is performed before export to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for hospital utility and plant-room work at Hamad Medical City, with stainless and carbon steel grades made in Mumbai.",
+    "local": {
+      "region": "Doha Municipality (Zone 37)",
+      "paragraphs": [
+        "Hamad Medical City is a 0.65 km² district of Doha in Zone 37, run by Hamad Medical Corporation, which operates Hamad Hospital and the Women's Hospital there. Zone 37, shared with New Al Hitmi and Fereej Bin Omran, had 26,121 residents in the 2015 census. The district borders Al Sadd to the south, New Al Hitmi to the west, Rumeilah to the east, and Fereej Bin Omran and Wadi Al Sail to the north. Hamad Hospital station on the Green Line opened on 10 December 2019.",
+        "Hospitals run steam, hot and chilled water, medical water treatment and fire-water systems around the clock, so maintenance orders often come at short notice and must match what is already installed. We supply ASTM A182 F304L and F316L flanges for treated-water and sterile-service lines, A105 weld neck flanges for steam and chilled water, and blinds for isolation during shutdown work."
+      ],
+      "industries": [
+        "Hospital steam and chilled-water plant",
+        "Treated and medical water lines",
+        "Facility shutdown and isolation work"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hamad_Medical_City",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges to match an existing hospital plant room?",
+        "a": "Yes. Send the size, class, facing and bolt pattern of the installed flange, or a photo with its markings, and we quote an ASME B16.5 flange that bolts to it."
+      },
+      {
+        "q": "Which stainless grade do you supply for hospital treated-water lines?",
+        "a": "Usually ASTM A182 F316L or F304L, as the specification states. PMI confirms the grade before dispatch and the 3.1 certificate gives the chemistry."
+      }
+    ]
   },
   "qatar/hazm-al-markhiya": {
     "tier": "1",
@@ -4652,16 +4849,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "al-hilal",
     "url": "/export/qatar/al-hilal/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Hilal | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Hilal | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Hilal, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al hilal; flange supplier al hilal; flange wholesaler al hilal; flange exporter to al hilal",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What quality testing is performed before export to Qatar?",
+    "h1": "Flange Supplier in Al Hilal, Qatar",
+    "metaTitle": "Flange Supplier in Al Hilal, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Al Hilal, Doha: Class 150 slip-on, weld neck and blind flanges for retail, school and housing building services, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al hilal; flange manufacturer for al hilal; flange price al hilal; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Qatar projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Al Hilal?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to MEP contractors in Al Hilal, the Doha district around Doha Mall, made in Mumbai to ASME B16.5.",
+    "local": {
+      "region": "Doha Municipality (Zone 42)",
+      "paragraphs": [
+        "Al Hilal is a 1.8 km² district of Doha in Zone 42, home to Doha Mall, described as the city's first shopping centre. Its population grew from 4,907 in 1986 to 6,913 in 1997, 8,567 in 2004 and 11,257 in 2010. C Ring Road, D Ring Road and Airport Street are its main roads, and it has seven public mosques and the Al Khansa Library for Women. An Al Hilal Metro station is planned for the Green and Blue Lines.",
+        "A growing mix of retail, housing and community buildings keeps building-services contractors busy with chilled-water, plumbing and fire-protection lines. Most of this work uses Class 150 slip-on, weld neck and blind flanges in A105, with F304L or F316L on treated water. Each flange is marked with size, class, grade and heat number."
+      ],
+      "industries": [
+        "Retail and mall MEP contractors",
+        "School and library building services",
+        "Residential plumbing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Hilal_(district)",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "What flange markings should I check on delivery in Al Hilal?",
+        "a": "Each flange carries the maker's mark, size, class, material grade and heat number, as ASME B16.5 requires. The heat number links it to the 3.1 certificate."
+      },
+      {
+        "q": "Do you supply flanges for fire-protection lines?",
+        "a": "Yes. Weld neck and slip-on flanges in A105 for fire-water systems, in the class your fire engineer's specification names."
+      },
+      {
+        "q": "Do you make reducing flanges for chiller connections?",
+        "a": "Yes. A reducing slip-on or weld neck flange joins a smaller pipe to a larger flanged nozzle. Give both sizes, the class and the pipe schedule."
+      }
+    ]
   },
   "qatar/industrial-area": {
     "tier": "1",
@@ -4670,16 +4898,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "industrial-area",
     "url": "/export/qatar/industrial-area/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Industrial Area | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Industrial Area | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Industrial Area, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving industrial area; flange supplier industrial area; flange wholesaler industrial area; flange exporter to industrial area",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What flange standards do you certify to for Qatar projects?",
+    "h1": "Flange Supplier in Industrial Area, Qatar",
+    "metaTitle": "Flange Supplier in Industrial Area, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Doha Industrial Area workshops, fabricators and traders: weld neck, slip-on, blind and RTJ flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier industrial area; flange manufacturer for industrial area; flange price industrial area; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Industrial Area?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to fabrication shops, stockists and contractors in Doha's Industrial Area, made in Mumbai and shipped through Hamad Port.",
+    "local": {
+      "region": "Doha Municipality (formerly Al Rayyan; Zone 57)",
+      "paragraphs": [
+        "The Industrial Area is a 32.1 km² district of Doha Municipality, formerly part of Al Rayyan. Its population rose from 62,555 in 2004 to 261,401 in 2010 and 364,710 in 2015, then 313,754 in 2020. Asian Town, once West End Park, is its main commercial complex, Hazm Mebaireek General Hospital opened there in December 2018, six bus lines serve it and an Industrial Area station is planned on the Green Line.",
+        "This is where much of Qatar's pipe fabrication, stockholding and workshop repair happens. Fabricators order full ranges: slip-on, weld neck, socket weld, threaded, blind and RTJ flanges, Class 150 to 2500, in A105, A350 LF2, F304L and F316L. Mixed orders can be packed by job number so the shop can issue each case straight to the bench."
+      ],
+      "industries": [
+        "Pipe spool fabrication shops",
+        "Stockists and resellers",
+        "Workshop repair and maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Industrial_Area_(Doha)",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply stockists in the Industrial Area for resale?",
+        "a": "Yes. Traders send their range by type, size, class and grade, and we quote each line with its certificate, packed and labelled for their store."
+      },
+      {
+        "q": "Can cases be packed by job number for a fabrication shop?",
+        "a": "Yes. Give the job or spool reference per line and every case is marked with it, along with contents and heat numbers."
+      },
+      {
+        "q": "Do you make socket weld flanges for small-bore spools?",
+        "a": "Yes, to ASME B16.5, normally NPS 1/2 to 3. Give the pipe schedule so the socket bore matches."
+      }
+    ]
   },
   "qatar/izghawa-al-rayyan": {
     "tier": "1",
@@ -4706,16 +4965,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "izghawa-umm-salal",
     "url": "/export/qatar/izghawa-umm-salal/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Izghawa Umm Salal | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Izghawa Umm Salal | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Izghawa Umm Salal, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving izghawa umm salal; flange supplier izghawa umm salal; flange wholesaler izghawa umm salal; flange exporter to izghawa umm salal",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
+    "h1": "Flange Supplier in Izghawa, Qatar",
+    "metaTitle": "Flange Supplier in Izghawa, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Izghawa, split between Umm Salal and Al Rayyan: Class 150 slip-on, weld neck and blind flanges for housing and utilities. Get a quote.",
+    "keywords": "flange supplier izghawa umm salal; flange manufacturer for izghawa umm salal; flange price izghawa umm salal; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Qatar buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Izghawa Umm Salal?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors in Izghawa, the district shared by Umm Salal and Al Rayyan municipalities, north-west of Doha.",
+    "local": {
+      "region": "Umm Salal Municipality (Zone 71) and Al Rayyan (Zone 51)",
+      "paragraphs": [
+        "Izghawa is an 11.8 km² district split between two municipalities: its western part is in Zone 71 of Umm Salal and its eastern part in Zone 51 of Al Rayyan. It sits 25 m above sea level. Izghawa Park, more than 14,000 m², opened in 2006, and an elevated Izghawa Metro station is planned on the Green Line of the Doha Metro.",
+        "Because the district straddles two municipalities, a contractor can be working on both sides at once: new housing, park irrigation, road drainage and utility diversions for the metro. These jobs use Class 150 slip-on and blind flanges and Class 300 weld neck flanges on mains, mostly in A105, with stainless where lines are buried in wet ground."
+      ],
+      "industries": [
+        "Housing developers and plumbing",
+        "Park and landscape irrigation",
+        "Utility diversions for transport works"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Izghawa",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can one quote cover jobs on both sides of Izghawa?",
+        "a": "Yes. List each site's lines, and cases are marked for the Umm Salal or Al Rayyan job they belong to."
+      },
+      {
+        "q": "Do you supply blind flanges for utility diversion works?",
+        "a": "Yes. ASME B16.5 blind flanges in A105 or stainless close off lines during diversions and tests, in the class of the line."
+      }
+    ]
   },
   "qatar/jabal-thuaileb": {
     "tier": "1",
@@ -4871,16 +5157,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "jeryan-nejaima",
     "url": "/export/qatar/jeryan-nejaima/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Jeryan Nejaima | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jeryan Nejaima | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jeryan Nejaima, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jeryan nejaima; flange supplier jeryan nejaima; flange wholesaler jeryan nejaima; flange exporter to jeryan nejaima",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "How can I get a flange price quote for a project in Jeryan Nejaima?",
+    "h1": "Flange Supplier in Jeryan Nejaima, Qatar",
+    "metaTitle": "Flange Supplier in Jeryan Nejaima, Qatar | Remax Forge",
+    "metaDescription": "Flanges for villa and retail building services in Jeryan Nejaima, north Doha: Class 150 slip-on and blind flanges, A105 and F316L, 3.1 MTC.",
+    "keywords": "flange supplier jeryan nejaima; flange manufacturer for jeryan nejaima; flange price jeryan nejaima; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Qatar?",
     "faqQ3": "What flange standards do you certify to for Qatar projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to villa and retail building-services contractors in Jeryan Nejaima, a residential district in north Doha.",
+    "local": {
+      "region": "Doha Municipality (Zone 68, with Al Tarfa and Jelaiah)",
+      "paragraphs": [
+        "Jeryan Nejaima is a 1.3 km² residential district of Doha with many villas, part of Zone 68 with Al Tarfa and Jelaiah; the zone had 5,521 residents in 2015. Jeryan Nejaima Street separates it from Al Tarfa. Its landmarks include the Al Meera Supercenter on Al Dehailiyat Street, Jeryan Nejaima Park on Saha 261 Street and several Al Furjan Markets.",
+        "Villa compounds and neighbourhood shops need water tanks, booster pumps, irrigation and small chilled-water systems. These run on Class 150 slip-on, threaded and blind flanges, mostly in A105 with F316L where the line is buried or carries potable water. Park irrigation adds lines that sit in wet soil, where coated or stainless flanges last longer."
+      ],
+      "industries": [
+        "Villa compound plumbing",
+        "Supermarket and retail building services",
+        "Park irrigation systems"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeryan_Nejaima",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for park irrigation pump sets?",
+        "a": "Yes. Class 150 slip-on and weld neck flanges for pump suction and discharge lines, in coated A105 or F316L for wet ground."
+      },
+      {
+        "q": "Can a Jeryan Nejaima order be delivered with Al Tarfa and Jelaiah jobs?",
+        "a": "Yes. The three districts share Zone 68, so one consignment through Hamad Port can be packed and marked for each site."
+      },
+      {
+        "q": "What should a villa contractor in Jeryan Nejaima put on an RFQ?",
+        "a": "Flange type, NPS, class, facing, schedule or bore, grade, finish, quantity and the site address. A short line list with those columns lets us quote every item in one go."
+      }
+    ]
   },
   "qatar/al-jasrah": {
     "tier": "1",
@@ -5523,16 +5840,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "leqtaifiya",
     "url": "/export/qatar/leqtaifiya/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Leqtaifiya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Leqtaifiya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Leqtaifiya, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving leqtaifiya; flange supplier leqtaifiya; flange wholesaler leqtaifiya; flange exporter to leqtaifiya",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Leqtaifiya, Qatar",
+    "metaTitle": "Flange Supplier in Leqtaifiya, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Leqtaifiya (West Bay Lagoon) villas and towers: stainless and coated flanges for sea-air sites, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier leqtaifiya; flange manufacturer for leqtaifiya; flange price leqtaifiya; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Leqtaifiya?",
     "faqQ3": "What quality testing is performed before export to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for villa, tower and marina building services in Leqtaifiya, the West Bay Lagoon district on Doha's coast.",
+    "local": {
+      "region": "Doha Municipality (Zone 66, West Bay Lagoon)",
+      "paragraphs": [
+        "Leqtaifiya, also called West Bay Lagoon, is an 8.6 km² district of Doha in Zone 66, built on land reclaimed in the 1970s and 1980s and reaching up to 2 km into the Persian Gulf. Zone 66, which also covers Onaiza and Al Qassar, had 22,024 residents in 2015. It is a freehold area where non-Qataris can buy property, and Legtaifiya station is on the Red Line North of the Doha Metro.",
+        "Reclaimed waterfront land means salt air and high groundwater, which shortens the life of plain carbon steel. Building-services contractors here specify F316L stainless, duplex or coated A105 flanges for pump rooms, irrigation and seawater-exposed lines, and standard Class 150 flanges inside plant rooms. Send the coating system with the RFQ so it is priced in."
+      ],
+      "industries": [
+        "Villa and compound building services",
+        "Waterfront irrigation and pump rooms",
+        "Tower MEP contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/West_Bay_Lagoon",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange grade lasts on a waterfront site in Leqtaifiya?",
+        "a": "F316L stainless is the usual choice in salt air, and duplex F51 for seawater-wetted lines. Carbon steel can be coated if your specification allows it."
+      },
+      {
+        "q": "Can you supply flanges with a specified paint system?",
+        "a": "Yes. Give the paint system and dry film thickness, and the flanges are coated before packing, with the faces left bare or protected as you specify."
+      }
+    ]
   },
   "qatar/lijmiliya": {
     "tier": "1",
@@ -5852,16 +6196,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "madinat-khalifa-south",
     "url": "/export/qatar/madinat-khalifa-south/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Madinat Khalifa South | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Madinat Khalifa South | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Madinat Khalifa South, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving madinat khalifa south; flange supplier madinat khalifa south; flange wholesaler madinat khalifa south; flange exporter to madinat khalifa south",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Madinat Khalifa South, Qatar",
+    "metaTitle": "Flange Supplier in Madinat Khalifa South, Qatar",
+    "metaDescription": "Flanges for villa and utility work in Madinat Khalifa South, Doha: Class 150 slip-on, blind and weld neck flanges in A105 and F316L. Get a quote.",
+    "keywords": "flange supplier madinat khalifa south; flange manufacturer for madinat khalifa south; flange price madinat khalifa south; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Madinat Khalifa South?",
     "faqQ3": "What quality testing is performed before export to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to plumbing, villa and utility contractors in Madinat Khalifa South, a residential district of western Doha.",
+    "local": {
+      "region": "Doha Municipality (Zone 34)",
+      "paragraphs": [
+        "Madinat Khalifa South is a 2.6 km² district of Doha in Zone 34, built in the 1970s by Sheikh Khalifa bin Hamad Al Thani mainly as homes for Qatari families. It had 19,821 residents in 2004 and has 17 public mosques. Al Jazira Al Arabiya Street, Jassim Bin Hamad Street, 22 February Street and Khalifa Street are its main roads, and three Mowasalat bus lines link it to Al Ghanim Bus Station.",
+        "Housing from the 1970s is now being renovated and rebuilt, which means replacing old water tanks, pumps and supply lines. Villa and mosque work mostly calls for Class 150 slip-on and blind flanges in A105, galvanised or painted, with stainless where the line is buried or carries potable water."
+      ],
+      "industries": [
+        "Villa renovation and plumbing contractors",
+        "Mosque building services",
+        "Water tank and pump replacement"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Madinat_Khalifa_South",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply galvanised flanges for villa water lines?",
+        "a": "Yes. A105 flanges can be supplied hot-dip galvanised or painted. State the finish on the RFQ as it changes the price and the lead time."
+      },
+      {
+        "q": "What is the usual flange class for villa water supply?",
+        "a": "Class 150 is normal for low-pressure domestic water. Give the design pressure and temperature if you are unsure and we confirm the class against ASME B16.5."
+      },
+      {
+        "q": "Can you match the bolt pattern of 1970s pipework?",
+        "a": "Yes, if the old flange follows ASME B16.5 or a known DIN or BS pattern. Measure the outside diameter, bolt circle and number and size of holes, or send a photo of the markings, and we confirm the match."
+      }
+    ]
   },
   "qatar/mebaireek": {
     "tier": "1",
@@ -6019,16 +6394,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "mesaieed-industrial-area",
     "url": "/export/qatar/mesaieed-industrial-area/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Mesaieed Industrial Area | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mesaieed Industrial Area | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mesaieed Industrial Area, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mesaieed industrial area; flange supplier mesaieed industrial area; flange wholesaler mesaieed industrial area; flange exporter to mesaieed industrial area",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Mesaieed Industrial Area?",
+    "h1": "Flange Supplier in Mesaieed Industrial Area, Qatar",
+    "metaTitle": "Flange Supplier, Mesaieed Industrial Area | Remax",
+    "metaDescription": "Flanges for Mesaieed Industrial Area: weld neck, RTJ and blind flanges to Class 2500 for refinery, smelter and port work, 3.1/3.2 MTC. Get a quote.",
+    "keywords": "flange supplier mesaieed industrial area; flange manufacturer for mesaieed industrial area; flange price mesaieed industrial area; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for refinery, smelter and port contractors in Mesaieed Industrial Area, Qatar's southern industrial zone.",
+    "local": {
+      "region": "Al Wakrah Municipality (Zone 93, about 40 km south of Doha)",
+      "paragraphs": [
+        "Mesaieed Industrial Area lies about 40 km south of Doha in Zone 93 of Al Wakrah Municipality and covers 60.7 km². It is run by Mesaieed Industry City Management, part of QatarEnergy, and part of it passed to Manateq from January 2017. The area hosts the Qatalum aluminium smelter, launched in April 2010 with 585,000 tonnes a year of capacity by September 2011, refineries with a combined 137,000 barrels a day, and Mesaieed Port with 29 active berths. Only 106 people lived there in 2015.",
+        "Plant work here runs at higher pressures and temperatures than building services. We supply Class 600 to 2500 weld neck and RTJ flanges, blinds and spectacle blinds, in A105, A350 LF2, ASTM A182 F11/F22 alloy and stainless grades, with EN 10204 3.1 or third-party 3.2 certificates and NACE MR0175 statements where sour service applies. Cargo can land at Mesaieed Port or come by road from Hamad Port."
+      ],
+      "industries": [
+        "Refinery shutdowns and turnarounds",
+        "Aluminium smelter maintenance",
+        "Port and terminal works"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mesaieed_Industrial_Area",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Mesaieed Port, or Hamad Port and road (sea freight); Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges for Mesaieed Industrial Area land at Mesaieed Port?",
+        "a": "Yes, if your forwarder books it. We quote FOB Mumbai, or CFR/CIF to Mesaieed Port or Hamad Port, whichever suits the site."
+      },
+      {
+        "q": "Do you supply alloy flanges for high-temperature refinery lines?",
+        "a": "Yes. ASTM A182 F11 and F22 flanges are made for high-temperature service, with heat treatment and hardness stated on the 3.1 certificate."
+      },
+      {
+        "q": "Can a third-party inspector witness tests before dispatch?",
+        "a": "Yes. Name the agency on the order and we arrange witness points and an EN 10204 3.2 certificate."
+      }
+    ]
   },
   "qatar/mesaimeer": {
     "tier": "1",
@@ -7170,16 +7576,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "ras-laffan",
     "url": "/export/qatar/ras-laffan/",
-    "whyThisCity": "QatarEnergy's LNG industrial city; North Field expansion.",
-    "h1": "Flange Supplier in Ras Laffan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ras Laffan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ras Laffan, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ras laffan; flange supplier ras laffan; flange wholesaler ras laffan; flange exporter to ras laffan",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What flange standards do you certify to for Qatar projects?",
+    "h1": "Flange Supplier in Ras Laffan, Qatar",
+    "metaTitle": "Flange Supplier in Ras Laffan, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Ras Laffan Industrial City: weld neck, RTJ and blind flanges to Class 2500, low-temperature LF2 and alloy grades, 3.1/3.2 MTC.",
+    "keywords": "flange supplier ras laffan; flange manufacturer for ras laffan; flange price ras laffan; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Ras Laffan?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors working in Ras Laffan Industrial City, Qatar's main LNG and gas-to-liquids site.",
+    "local": {
+      "region": "Al Khor Municipality (Zone 75, 80 km north of Doha)",
+      "paragraphs": [
+        "Ras Laffan Industrial City lies 80 km north of Doha in Zone 75 of Al Khor Municipality. Commissioned in 1996, it covers 55.5 km² and had a population of 30,000 in 2017. It is Qatar's main centre for liquefied natural gas and gas-to-liquids, and its port is described as the largest artificial harbour in the world. The 16 km Al Huwailah Link Road to Al Khor was widened to four lanes in November 2014.",
+        "Gas processing and LNG plants run cold and high-pressure lines, so orders here go well beyond building services: Class 600 to 2500 weld neck and RTJ flanges, A350 LF2 for low-temperature service, stainless and alloy grades, ASME B16.47 large flanges, and spectacle blinds. We supply NACE MR0175 statements for sour service and arrange third-party inspection with EN 10204 3.2 certificates where the order requires it."
+      ],
+      "industries": [
+        "Gas plant maintenance contractors",
+        "Shutdown and turnaround spares",
+        "Port and marine terminal works"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ras_Laffan_Industrial_City",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port and road, or Ras Laffan port by arrangement (sea freight); Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply low-temperature flanges for Ras Laffan?",
+        "a": "Yes. ASTM A350 LF2 flanges are impact tested at −46 °C, and the test results are shown on the 3.1 certificate."
+      },
+      {
+        "q": "Can flanges ship straight to Ras Laffan port?",
+        "a": "We quote FOB Mumbai or CFR/CIF to Hamad Port. For a delivery to Ras Laffan port, give us your forwarder's booking and we pack and mark to suit."
+      },
+      {
+        "q": "Do you supply spectacle blinds for plant isolation?",
+        "a": "Yes. Spectacle blinds, spades and spacers are made to ASME B16.48 in the class and facing of the line."
+      }
+    ]
   },
   "qatar/rawdat-al-hamama": {
     "tier": "1",
@@ -7224,16 +7661,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "rawdat-egdaim",
     "url": "/export/qatar/rawdat-egdaim/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Rawdat Egdaim | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Rawdat Egdaim | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Rawdat Egdaim, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving rawdat egdaim; flange supplier rawdat egdaim; flange wholesaler rawdat egdaim; flange exporter to rawdat egdaim",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Which flange materials and grades are most common for Qatar buyers?",
+    "h1": "Flange Supplier in Rawdat Egdaim, Qatar",
+    "metaTitle": "Flange Supplier in Rawdat Egdaim, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Rawdat Egdaim and Zone 51, Al Rayyan: Class 150 and 300 slip-on, weld neck and blind flanges for housing and utility work. Get a quote.",
+    "keywords": "flange supplier rawdat egdaim; flange manufacturer for rawdat egdaim; flange price rawdat egdaim; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Rawdat Egdaim?",
     "faqQ3": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to housing and utility contractors in Rawdat Egdaim, part of Zone 51 in Al Rayyan Municipality.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 51)",
+      "paragraphs": [
+        "Rawdat Egdaim is a 12.7 km² district of Al Rayyan Municipality in Zone 51, at 33 m above sea level. Zone 51, which also includes Izghawa, Al Gharrafa, Al Seej, Bani Hajer and Al Themaid, had 56,027 residents in 2015. It borders Bani Hajer to the south, Gharrafat Al Rayyan to the east and Umm Salal Municipality to the north. The name joins rawda, a depression, with egdaim, from qadam (foot), after the foot-shaped hollow.",
+        "A large residential zone on the edge of Doha keeps contractors busy on new villas, water networks and drainage. A low-lying rawda also collects water after rain, so drainage and pumping lines are part of local work. Most orders are Class 150 slip-on and blind flanges, with Class 300 weld neck flanges on network mains and pump stations."
+      ],
+      "industries": [
+        "Villa construction and plumbing",
+        "Water network contractors",
+        "Drainage and pumping stations"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rawdat_Egdaim",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange class do Zone 51 water mains usually need?",
+        "a": "Class 150 or 300 under ASME B16.5, depending on design pressure. A105 in Class 150 is rated 19.6 bar at ambient and Class 300 is 51.1 bar."
+      },
+      {
+        "q": "Do you supply flanges for drainage pumping stations?",
+        "a": "Yes. Weld neck and blind flanges for pump sets, in coated A105 or stainless as the specification states, with EN 1092-1 flanges for metric pumps."
+      }
+    ]
   },
   "qatar/rawdat-rashed": {
     "tier": "1",
@@ -7341,16 +7805,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "ar-ru-ays",
     "url": "/export/qatar/ar-ru-ays/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ar Ru'ays | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ar Ru'ays | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ar Ru'ays, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ar ru'ays; flange supplier ar ru'ays; flange wholesaler ar ru'ays; flange exporter to ar ru'ays",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "How can I get a flange price quote for a project in Ar Ru'ays?",
+    "h1": "Flange Supplier in Ar Ru'ays, Qatar",
+    "metaTitle": "Flange Supplier in Ar Ru'ays (Al Ruwais) | Remax Forge",
+    "metaDescription": "Flanges for Ar Ru'ays (Al Ruwais) port and coastal works in north Qatar: stainless, coated and A105 flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ar ru'ays; flange manufacturer for ar ru'ays; flange price ar ru'ays; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Qatar?",
     "faqQ3": "What flange standards do you certify to for Qatar projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for port, coastal and utility contractors in Ar Ru'ays, also called Al Ruwais, on Qatar's northern tip.",
+    "local": {
+      "region": "Al Shamal Municipality (Zone 79, 127 km north of Doha)",
+      "paragraphs": [
+        "Ar Ru'ays, also known as Al Ruwais, is a 3.5 km² town in Zone 79 of Al Shamal Municipality, about 127 km north of Doha. Al Ruwais Port is described as the second most important port in Qatar, and its expansion raised capacity from 1,000 to 20,000 containers a year after phase one. Al Ruwais Mosque, which holds about 100 worshippers, is believed to be the oldest surviving mosque in the country, and the Al Shamal Corniche, a 2,570 m promenade, opened in May 2018.",
+        "A port town on the open sea needs flanges that survive salt spray: F316L stainless and duplex F51 for seawater and wash-down lines, and coated A105 for fire-water and utility mains. Port and corniche works also use blind flanges for test ends and Class 150 slip-ons for building services. Remote northern sites need clear marking, so each case lists contents and heat numbers."
+      ],
+      "industries": [
+        "Port expansion and marine works",
+        "Coastal fire-water and utility lines",
+        "Corniche and public building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ar-Ruʼays",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange grades do you recommend for port works at Al Ruwais?",
+        "a": "F316L stainless or duplex F51 for seawater-wetted lines and coated A105 for dry utility lines, as the project specification states."
+      },
+      {
+        "q": "Can flanges for Ar Ru'ays be shipped through Hamad Port?",
+        "a": "Yes. We quote CFR/CIF Hamad Port, and your forwarder takes the cases on by road to the north or to Al Ruwais Port."
+      }
+    ]
   },
   "qatar/al-rufaa": {
     "tier": "1",
@@ -7772,16 +8263,44 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "al-shahaniya",
     "url": "/export/qatar/al-shahaniya/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al-Shahaniya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al-Shahaniya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al-Shahaniya, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al-shahaniya; flange supplier al-shahaniya; flange wholesaler al-shahaniya; flange exporter to al-shahaniya",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What flange standards do you certify to for Qatar projects?",
+    "h1": "Flange Supplier in Al-Shahaniya, Qatar",
+    "metaTitle": "Flange Supplier in Al-Shahaniya, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Al-Shahaniya on the Dukhan Highway: slip-on, weld neck and blind flanges for farm, utility and venue work, ASME B16.5, 3.1 MTC.",
+    "keywords": "flange supplier al-shahaniya; flange manufacturer for al-shahaniya; flange price al-shahaniya; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Al-Shahaniya?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for utility, farm and venue projects in Al-Shahaniya, the inland city halfway between Doha and Dukhan.",
+    "local": {
+      "region": "Al-Shahaniya Municipality (Zone 80, about 30 km from Doha)",
+      "paragraphs": [
+        "Al-Shahaniya is the main city of Al-Shahaniya Municipality, in Zone 80, about 30 km from Doha and midway between Doha and Dukhan, just off the Dukhan Highway. It covers 39 km². The municipality had 187,571 residents in the 2015 census. The city is known for the Al-Shahaniya Camel Racetrack, and the Sheikh Faisal bin Qassim Al Thani Museum lies just outside it; Al-Shahaniya Park, about 26,000 m², opened in 2014.",
+        "Inland work here mixes farm water, irrigation, venue building services and road utilities. Orders are mostly Class 150 slip-on, weld neck and blind flanges in A105, with stainless or coated flanges for buried irrigation lines. Cases come by road from Hamad Port, so they are packed for truck delivery and marked with gross weight."
+      ],
+      "industries": [
+        "Farm water and irrigation",
+        "Racetrack and venue building services",
+        "Road and utility contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Shahaniya_(city)",
+        "https://en.wikipedia.org/wiki/Al-Shahaniya",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for farm irrigation in Al-Shahaniya?",
+        "a": "Yes. Class 150 slip-on and blind flanges in A105 or F316L for pump sets and distribution lines."
+      },
+      {
+        "q": "How do flanges reach an inland site like Al-Shahaniya?",
+        "a": "By sea to Hamad Port, then by road. Tell us the site and the Incoterm and we quote to the port or include onward delivery terms."
+      }
+    ]
   },
   "qatar/al-souq": {
     "tier": "1",
@@ -8316,16 +8835,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "umm-salal-ali",
     "url": "/export/qatar/umm-salal-ali/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Umm Salal Ali | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Umm Salal Ali | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Umm Salal Ali, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving umm salal ali; flange supplier umm salal ali; flange wholesaler umm salal ali; flange exporter to umm salal ali",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Umm Salal Ali, Qatar",
+    "metaTitle": "Flange Supplier in Umm Salal Ali, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Umm Salal Ali utility, sewage and sports-venue work: weld neck, slip-on and blind flanges, ASME B16.5/B16.47, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier umm salal ali; flange manufacturer for umm salal ali; flange price umm salal ali; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Umm Salal Ali?",
     "faqQ3": "What quality testing is performed before export to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for wastewater, utility and venue projects in Umm Salal Ali, the seat of Umm Salal Municipality north of Doha.",
+    "local": {
+      "region": "Umm Salal Municipality (municipal seat, Zone 71)",
+      "paragraphs": [
+        "Umm Salal Ali is the seat of Umm Salal Municipality, in Zone 71, 27 km from Doha and 7 km from Umm Salal Mohammed, covering 11.1 km². It hosts the main plant of the North Doha Sewage Treatment Works, a QR 3.63 billion scheme planned for 245,000 cubic metres a day. Umm Salal Stadium, built in 1996, covers 34,500 m², and Barzan Olympic Park opened in 2012.",
+        "Sewage treatment means large-bore pipe, pumps and valves in wet, corrosive conditions. We supply ASME B16.5 and B16.47 weld neck and blind flanges, EN 1092-1 flanges where pumps or valves come from European makers, and F316L or duplex where the process line calls for it. Large flanges are packed one per pallet or case, with lifting points marked."
+      ],
+      "industries": [
+        "Sewage treatment plant works",
+        "Municipal utility networks",
+        "Sports venue building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Umm_Salal_Ali",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply large flanges for wastewater plants near Umm Salal Ali?",
+        "a": "Yes. ASME B16.47 covers NPS 26 to 60 in Series A and B, and EN 1092-1 covers DN sizes for metric pumps and valves. Tell us which standard each tie-in follows."
+      },
+      {
+        "q": "Which grade suits flanges on treated effluent lines?",
+        "a": "That depends on the medium and the specification: coated A105 is common for treated effluent, and F316L or duplex where chlorides are high. Send the line class and we quote the grade it names."
+      }
+    ]
   },
   "qatar/umm-salal-mohammed": {
     "tier": "1",
@@ -8334,16 +8880,43 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "umm-salal-mohammed",
     "url": "/export/qatar/umm-salal-mohammed/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Umm Salal Mohammed | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Umm Salal Mohammed | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Umm Salal Mohammed, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving umm salal mohammed; flange supplier umm salal mohammed; flange wholesaler umm salal mohammed; flange exporter to umm salal mohammed",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "How can I get a flange price quote for a project in Umm Salal Mohammed?",
+    "h1": "Flange Supplier in Umm Salal Mohammed, Qatar",
+    "metaTitle": "Flange Supplier in Umm Salal Mohammed, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Umm Salal Mohammed retail, building and equipment work: slip-on, weld neck and blind flanges, ASME B16.5, 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier umm salal mohammed; flange manufacturer for umm salal mohammed; flange price umm salal mohammed; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Qatar?",
     "faqQ3": "What flange standards do you certify to for Qatar projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors and equipment firms in Umm Salal Mohammed, north of Doha, made in Mumbai to ASME B16.5.",
+    "local": {
+      "region": "Umm Salal Municipality (Zone 71)",
+      "paragraphs": [
+        "Umm Salal Mohammed is a town in Zone 71 of Umm Salal Municipality, established in 1910 and lying 21 km from Doha, with an area of 8.1 km². Its Barzan Towers date from 1895. Doha Festival City, valued at QR 6.4 billion and planned for 540 stores, partly opened in April 2017. The town is also home to Delta Doha Corporation, an oilfield equipment company founded in 1995.",
+        "Large retail centres need chilled water, fire protection and plumbing on a big scale, while oilfield equipment firms need higher-class weld neck and RTJ flanges for skids and test rigs. We quote both kinds of order: Class 150 slip-on and blind flanges for building services, and Class 600 to 2500 weld neck and RTJ flanges in A105 or A350 LF2 for equipment."
+      ],
+      "industries": [
+        "Retail and mall building services",
+        "Oilfield equipment and skid fabrication",
+        "Fire-protection contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Umm_Salal_Mohammed",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply RTJ flanges for equipment fabricators in Umm Salal Mohammed?",
+        "a": "Yes. Ring-type joint weld neck and blind flanges are made to ASME B16.5 with grooves to B16.20 for R or RX gaskets. Give the ring number with each line."
+      },
+      {
+        "q": "Can one quote cover building-services and equipment flanges?",
+        "a": "Yes. Each line is priced on its own, so a quote can mix Class 150 slip-ons and Class 1500 RTJ weld necks."
+      }
+    ]
   },
   "qatar/al-utouriya": {
     "tier": "1",

@@ -2,7 +2,7 @@
   "slip-on-flange": [
     {
       "question": "Can slip on flanges be used for Class 900 pressure service?",
-      "answer": "Not recommended — ASME B16.5 limits SO flanges to Class 300 and below for most services. WNRF preferred above Class 300."
+      "answer": "ASME B16.5 lists slip-on flanges in classes above 300, but most piping specifications limit them to Class 150 and 300 and call for weld neck flanges at higher classes. Follow your project piping spec; if it is silent, a weld neck flange is the safer choice for Class 600 and above."
     },
     {
       "question": "What is the welding procedure for slip on flanges?",
@@ -15,6 +15,26 @@
     {
       "question": "What facing finish do you provide?",
       "answer": "125–250 AARH serrated finish standard; smooth finish on request."
+    },
+    {
+      "question": "What is the difference between a weld neck flange and a slip-on flange?",
+      "answer": "A weld neck flange has a long tapered hub that is butt welded to the pipe, so stress passes smoothly from pipe to flange and the joint can be fully radiographed. A slip-on flange slides over the pipe and is fixed with two fillet welds, one inside and one outside. Slip-ons are easier to align and cost less to fit; weld necks have better fatigue strength and are the normal choice for high pressure, high temperature and cyclic service."
+    },
+    {
+      "question": "Socket weld or slip-on flange: which is better?",
+      "answer": "For small-bore lines a socket weld flange gives a smoother bore and needs only one fillet weld, but it leaves a small crevice between the pipe end and the socket shoulder, so avoid it where crevice corrosion or erosion is a risk. A slip-on flange suits larger, low-pressure lines and is welded inside and out."
+    },
+    {
+      "question": "What is the difference between a slip-on flange and a lap joint flange?",
+      "answer": "A slip-on flange is welded to the pipe. A lap joint flange is not welded at all: it sits loose behind a stub end that is butt welded to the pipe, so it can be turned to line up the bolt holes and can be made of cheaper carbon steel when the pipe and stub end are stainless or alloy."
+    },
+    {
+      "question": "Slip-on flange or blind flange: when do I need a blind flange?",
+      "answer": "A slip-on flange joins a pipe to another flange, valve or nozzle. A blind flange has no bore: it closes off the end of a line, a valve or a vessel nozzle, for example at a future tie-in point or where a line is opened for inspection."
+    },
+    {
+      "question": "Can slip-on flanges be used for corrosive, hydrogen or high-pressure service?",
+      "answer": "Many refinery and plant piping specifications do not allow slip-ons in hydrogen, toxic, severe cyclic or high-pressure service and require weld neck flanges instead, because the fillet welds and the gap between pipe and bore are weaker points than a full-penetration butt weld. Check the piping class of the line; we quote the flange type it calls for."
     }
   ],
   "weld-neck-flange": [
@@ -53,6 +73,10 @@
     {
       "question": "What tests are done on weld neck flanges?",
       "answer": "Standard checks are visual and dimensional inspection, hardness and PMI on alloy grades, with an EN 10204 3.1 MTC. Ultrasonic, magnetic particle or dye penetrant testing, impact testing for low temperature grades and third-party inspection are available on request."
+    },
+    {
+      "question": "Socket weld or weld neck flange: which is better?",
+      "answer": "A weld neck flange is butt welded and can be radiographed, so it is used on all sizes where strength, fatigue resistance or full inspection matter. A socket weld flange is limited to small bore, is quicker to fit and needs only a fillet weld, but it leaves a crevice behind the pipe end and cannot be radiographed in the same way."
     }
   ],
   "blind-flange": [
@@ -87,6 +111,10 @@
     {
       "question": "Can a blind flange have a tapped hole?",
       "answer": "Yes. Blind flanges can be supplied with a threaded (NPT) tapping for a vent, drain or pressure gauge, or with a reduced bore to drill out later. Specify the tapping size and position when ordering."
+    },
+    {
+      "question": "Which gasket goes with a blind flange?",
+      "answer": "The same gasket as the flange it closes: a spiral wound or soft cut gasket for a raised face blind, a full-face gasket for a flat face blind, and a metal ring gasket (R or RX per ASME B16.20) for an RTJ blind."
     }
   ],
   "socket-weld-flange": [
@@ -105,6 +133,10 @@
     {
       "question": "Is one fillet weld sufficient?",
       "answer": "One weld is standard; for cyclic or vibration service, double-weld socket per client specification."
+    },
+    {
+      "question": "Socket weld vs slip-on vs weld neck flange: which should I use?",
+      "answer": "Socket weld flanges are for small-bore lines: one fillet weld, smooth bore, quick to fit. Slip-ons suit larger low-pressure lines. Weld neck flanges are used where strength, fatigue resistance or radiography is needed. Avoid socket welds where crevice corrosion or erosion can occur, because of the gap left at the bottom of the socket."
     }
   ],
   "threaded-flange": [
@@ -145,6 +177,14 @@
     {
       "question": "Are Lap Joint Flanges the same as Swivel Flanges?",
       "answer": "Similar concept. A Swivel Flange is a specific type of backing flange with a machined groove/ring that retains the stub end in position while still allowing rotation — providing more structural rigidity. Standard Lap Joint Flanges simply lap over the stub end with no groove retention. Swivel Flanges are more common in subsea/offshore applications."
+    },
+    {
+      "question": "Which flange is used with a stub end?",
+      "answer": "The lap joint flange. The stub end is butt welded to the pipe and the lap joint flange slides over it as a loose backing ring that clamps the stub end lap against the gasket."
+    },
+    {
+      "question": "What is the difference between a lap joint flange and a slip-on flange?",
+      "answer": "They look alike, but a lap joint flange has a rounded corner at the bore to fit the stub end radius and is never welded to the pipe. A slip-on flange has a square bore corner and is fillet welded to the pipe inside and out."
     }
   ],
   "long-weld-neck-flange": [
@@ -201,6 +241,10 @@
     {
       "question": "What information is needed to quote a spectacle blind?",
       "answer": "Send NPS, pressure class, facing (RF, FF or RTJ), material grade, standard (ASME B16.48 or a project drawing), quantity and any extras such as NACE, low-temperature impact testing, PMI or third-party inspection. If the line is to a non-standard pressure or temperature, include the design conditions so the thickness can be checked."
+    },
+    {
+      "question": "Is a spectacle blind the same as a figure 8 blind?",
+      "answer": "Yes. Spectacle blind and figure 8 blind are two names for the same one-piece plate: a solid blind disc and an open spacer ring joined by a web, so it looks like the number 8."
     }
   ],
   "mumbai": [
