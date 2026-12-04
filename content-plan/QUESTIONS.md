@@ -85,3 +85,4 @@ a question and the next daily run will use it.
 30. **Brochure and exit-intent forms:** they only push a dataLayer event to GTM-RF2026X, and that container has no tags. So they count as neither an Ads conversion nor a GA4 lead. Should they count as leads like the 3 quote forms? And is the GTM container meant to be empty? Removing it would save about 88 KB of script.
 
 - Do we make orifice flanges (ASME B16.36, with pressure taps and jack screws)? Buyers search for them, but no product page lists them. If yes, an orifice flange page can be added.
+- 2026-12-04: Nu'ayjah and Bu Samra (Qatar) have no Wikipedia article and no other source checked. Is there local information (zone, landmarks, projects) for these two towns, or should their pages stay as they are?
