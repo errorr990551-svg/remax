@@ -341,16 +341,14 @@ export const TestingInspection = () => {
   const { openQuotePopup } = useQuotePopup();
 
   const tests = [
-    { title: "Hydrostatic / Hydro Pressure Test", desc: "Each flange pressure tested at 1.5x working pressure per ASME code requirements." },
-    { title: "Ultrasonic Testing (UT)", desc: "Non-destructive testing to detect internal sub-surface cracks, inclusions and forging defects." },
-    { title: "Radiographic Testing (RT / X-Ray)", desc: "100% radiography available; mandatory for critical Class 900+ high pressure services." },
-    { title: "Positive Material Identification (PMI)", desc: "Spectrometer validation to verify alloy chemistry precisely matches the Mill Test Certificate." },
-    { title: "Dye Penetrant Test (DPT / LPT)", desc: "Detects micro surface cracking and porosity on critical machined seating surfaces." },
-    { title: "Magnetic Particle Inspection (MPI)", desc: "For ferromagnetic alloys; flags surface and near-surface structural discontinuities." },
-    { title: "Hardness Test (Brinell/Rockwell)", desc: "Verifies correct heat treatment structure and ensures mechanical properties are hit." },
-    { title: "Direct-Reading Spectrograph", desc: "In-house lab chemical checks of billets before forging process begins." },
-    { title: "Impact / Charpy Test", desc: "Crucial for low-temperature applications to verify ductility (e.g. A350 LF2, LTCS)." },
-    { title: "NACE Compliance Testing", desc: "Verifies sour-gas / H2S environment service capability (NACE MR0175 / MR0103)." }
+    { title: "Dimensional Inspection", desc: "OD, bolt circle, bolt holes, bore, hub and thickness checked against the ordered standard (ASME B16.5, B16.47, EN 1092-1) and recorded." },
+    { title: "Positive Material Identification (PMI)", desc: "Alloy chemistry checked with an analyser so the grade stamped on the flange matches the grade on the mill test certificate." },
+    { title: "Ultrasonic Testing (UT)", desc: "Volumetric check for internal laminations, inclusions and forging defects, carried out where the order or the service calls for it." },
+    { title: "Hydrostatic Testing", desc: "Carried out when the purchase order specifies it; state the test pressure and hold time on your RFQ." },
+    { title: "Face Finish Check", desc: "Raised and flat faces are machined with a serrated finish of 125–250 µin Ra (3.2–6.3 µm) unless your order asks for a smooth or other finish." },
+    { title: "Hardness Testing", desc: "Confirms the heat treatment. For sour service to NACE MR0175 / ISO 15156, carbon steel is limited to 22 HRC maximum: state NACE on the RFQ." },
+    { title: "Charpy Impact Testing", desc: "For low-temperature service. ASTM A350 LF2 Class 1 is impact tested at −46 °C (−50 °F); A105 is not impact tested unless the order adds it." },
+    { title: "Marking Check", desc: "ASME B16.5 flanges are marked to the MSS SP-25 system: maker, material grade, size, class and the B16 designation. On arrival, match the heat number on each flange to its MTC." }
   ];
 
   return (
@@ -385,16 +383,15 @@ export const TestingInspection = () => {
    ---------------------------------------------------- */
 export const DocumentsCertificates = () => {
   const docs = [
-    { name: "Mill Test Certificate (MTC)", detail: "Provided as per EN 10204 3.1 detailing chemical & mechanical analysis." },
-    { name: "EN 10204 3.2 Certificate", detail: "Independent third-party inspection validation (available upon request)." },
-    { name: "NACE MR0175 / MR0103 Compliance", detail: "Certified suitability for sour gas/H2S environments." },
-    { name: "Raw Materials Certificate", detail: "Provides 100% trace origin tracking from steel billet to finished flange." },
-    { name: "Dimensional Inspection Report", detail: "All critical tolerances checked and certified against CAD designs." },
-    { name: "Heat Treatment Certificate", detail: "HTR and PWHT thermal chart records included where requested." },
-    { name: "Hydrostatic Test Certificate", detail: "Pressure log documentation verifying weld integrity." },
-    { name: "Third Party Inspection (TPI)", detail: "Bureau Veritas, SGS, Lloyds, DNV, TUV inspection options." },
-    { name: "Packing List & Weight Certificate", detail: "Proper documentation for simple custom clearance and cargo log." },
-    { name: "Country of Origin Certificate", detail: "Enables import tariff relief and compliance logging." }
+    { name: "Mill Test Certificate (MTC)", detail: "EN 10204 3.1: chemical analysis and mechanical test results for the heat, signed by the manufacturer's authorised inspector." },
+    { name: "EN 10204 3.2 Certificate", detail: "Same data co-signed by an independent inspector, usually one your client nominates. Name the inspection body on your RFQ." },
+    { name: "NACE MR0175 / ISO 15156 Statement", detail: "Hardness and heat treatment stated on the certificate when sour (H2S) service is specified." },
+    { name: "Dimensional Inspection Report", detail: "Measured dimensions against the ordered standard, by item and size." },
+    { name: "Heat Treatment Records", detail: "Normalising, quench and temper or solution annealing as the grade requires, recorded against the heat number." },
+    { name: "Test Reports", detail: "PMI, UT, hydrostatic, hardness or impact results for the tests your order specifies." },
+    { name: "Third Party Inspection (TPI)", detail: "Inspection at our Mumbai works by the agency you or your end client nominate, before dispatch." },
+    { name: "Packing List & Commercial Invoice", detail: "Item-wise weights, heat numbers and case marks to match the shipment." },
+    { name: "Certificate of Origin", detail: "Issued for export shipments, with the bill of lading or airway bill." }
   ];
 
   return (
@@ -413,7 +410,7 @@ export const DocumentsCertificates = () => {
 
       <div className="mt-8 pt-6 border-t border-slate-100 text-center">
         <span className="text-xs text-slate-600 font-semibold uppercase tracking-wider block bg-slate-50 py-3 rounded-lg border border-dashed border-slate-200">
-          🔒 Certified Compliance Guaranteed
+          Check heat numbers against the MTC on arrival
         </span>
       </div>
     </div>
