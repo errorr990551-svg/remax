@@ -79,7 +79,7 @@ masking the page's own town name, so template text does not count).
 | 8 | Saudi Arabia towns 75–110 |
 | 9 | Oman 39 |
 | 10 | Bahrain 39 |
-| 11 | Kuwait 25 + UAE 18 |
+| 11 | Kuwait 23 (kuwait-city, al-ahmadi and all 22 UAE towns done 2026-12-05, see PROGRESS "Owner 24"; do not rewrite them) |
 | 12 | Remaining 41 (Germany 6, Mexico 5, Malaysia 4, South Africa 4, Indonesia 4, South Korea 4, Turkey 3, Vietnam 3, Bangladesh 3, Nigeria 3, Netherlands 3, Singapore 2) |
 | 13 | Done early on 14 Nov (see PROGRESS.md "Product pages"). Catch-up: re-run thin_scan and fix any product, material or blog page that dropped under its bar. |
 | 14 | Product pages were done early on 14 Nov, except `/products/flanges/custom-special-flange-manufacturer/` (257 unique words): write its entry in `flangeProductContent.js` (500+, FACTS.md wording only). Then catch-up, and fold in the owner's answers from QUESTIONS.md. |
