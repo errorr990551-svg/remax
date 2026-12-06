@@ -77,7 +77,7 @@
   "region": "Emirate of Sharjah (emirate capital, Persian Gulf coast)",
   "p": [
    "Sharjah is the capital of the Emirate of Sharjah, a port city on the Persian Gulf and the third most populous city in the UAE, with 1,872,000 residents in 2024 on 235.5 km². It forms one urban area with Dubai and Ajman and produces 7.4% of UAE GDP. The Sharjah Industrial Areas and the Sharjah Airport International Free Zone (SAIF Zone) hold thousands of workshops, fabricators and trading companies, and \"flanges supplier Sharjah\" is a common search among them.",
-   "Fabrication shops in the industrial areas buy across many small jobs at once, so the useful order is a mixed one: Class 150 and 300 slip-on and weld neck flanges in ASTM A105, blinds in common sizes, and stainless F304L and F316L for food, water and chemical skids. Stockists in SAIF Zone often order the same sizes repeatedly; give us the list once and each repeat order is quoted against it, with the same marking and packing so your store can shelve it without re-labelling."
+   "Fabrication shops in the industrial areas buy across many small jobs at once, so the useful order is a mixed one: Class 150 and 300 slip-on and weld neck flanges in ASTM A105, blinds in common sizes, and stainless F304L and F316L for food, water and chemical skids. Stockists in SAIF Zone often order the same sizes repeatedly; give us the list once and each repeat order is quoted against it. State on the RFQ any marking or packing your store needs to shelve the flanges without re-labelling; the quote confirms what we can offer."
   ],
   "ind": [
    "Fabrication workshops in the Sharjah Industrial Areas",
@@ -192,7 +192,7 @@
   "faq": [
    [
     "Do you supply blind flanges in the UAE?",
-    "Yes. Blind flanges to ASME B16.5 and B16.47 in carbon, low-temperature and stainless grades, raised face, flat face or RTJ. Large blinds are packed one per case with the weight marked."
+    "Yes. Blind flanges to ASME B16.5 and B16.47 in carbon, low-temperature and stainless grades, raised face, flat face or RTJ. For large blinds, state any lifting or case-weight limit on the RFQ; the quote confirms how they will be packed."
    ],
    [
     "What is the difference between a blind flange and a spectacle blind?",
@@ -252,7 +252,7 @@
   "region": "Emirate of Ajman (emirate capital, Persian Gulf coast)",
   "p": [
    "Ajman is the capital of the Emirate of Ajman and the fifth most populous city in the UAE, with 565,767 residents in 2024 on 148 km² of land, more than 90% of the emirate's people. It sits on the Gulf, surrounded on land by Sharjah. Ajman Port has a quay of about 1,250 m handling break-bulk and RoRo cargo, the Ajman Free Zone (1988) hosts more than 9,000 companies, and real estate transactions reached AED 28 billion in 2025, 37% above 2024.",
-   "Many Ajman buyers ask for \"MS flanges\", meaning mild steel. On an engineering specification that means a forged carbon steel flange, which we supply in ASTM A105 to ASME B16.5. For the building boom, the common lines are Class 150 slip-on, weld neck and blind flanges for water tanks, pumps and fire lines; for workshops and free-zone traders, stainless F304L and F316L in the same types. Break-bulk cargo into Ajman Port suits crated flange consignments."
+   "Many Ajman buyers ask for \"MS flanges\", meaning mild steel. On an engineering specification that means a forged carbon steel flange, which we supply in ASTM A105 to ASME B16.5. For the building boom, the common lines are Class 150 slip-on, weld neck and blind flanges for water tanks, pumps and fire lines; for workshops and free-zone traders, stainless F304L and F316L in the same types. Ajman Port handles break-bulk cargo, which suits a flange consignment shipped outside a container."
   ],
   "ind": [
    "Ajman Free Zone traders",
@@ -265,7 +265,7 @@
     "Yes. What the trade calls MS (mild steel) flanges we supply as forged ASTM A105 carbon steel flanges to ASME B16.5, so the grade, dimensions and certificate are defined rather than generic."
    ],
    [
-    "Can you ship crated flanges to Ajman Port?",
+    "Can flanges be shipped into Ajman Port?",
     "Yes. Ajman Port handles break-bulk cargo; your forwarder can name it as the port of discharge, or the consignment can come through Jebel Ali or Sharjah."
    ],
    [
@@ -617,7 +617,7 @@
    ],
    [
     "Can you supply both stainless and carbon steel in one order?",
-    "Yes. Mixed grades are quoted together, each line with its grade and certificate, and cases are marked by grade so they are not mixed on site."
+    "Yes. Mixed grades are quoted together, each line with its grade and certificate, and each flange is marked with its grade. Ask on the RFQ for cases split by grade if they must not be mixed on site; the quote confirms what we can offer."
    ],
    [
     "What certificate comes with each flange?",
@@ -648,7 +648,7 @@
   "faq": [
    [
     "Can farm and plant flanges go in one Ghayathi order?",
-    "Yes. Mixed lines are quoted together and packed per job, with each case marked for its site, so one consignment serves both."
+    "Yes. Mixed lines are quoted together on one RFQ, so one consignment can serve both; ask for packing per job and case marking by site, and the quote confirms what we can offer."
    ],
    [
     "Do you supply RTJ flanges for plant work near Ruwais?",
@@ -686,8 +686,8 @@
     "Yes, to ASME B16.47, NPS 26 to 60. Series A and Series B have different bolt circles and do not mate, so give the series of the valve or pipe flange each one meets."
    ],
    [
-    "How are large flanges packed for a mountain site?",
-    "One per pallet or case, with the weight and lifting points marked, so they can be unloaded with the site crane."
+    "What should the RFQ say about unloading large flanges at a mountain site?",
+    "State the crane capacity and any weight limit per case or pallet, so large flanges can be unloaded with the site crane; the quote confirms how they will be packed."
    ],
    [
     "Do you publish a flange price list for the UAE?",
@@ -743,7 +743,7 @@
   "region": "Emirate of Abu Dhabi (administrative centre of Al Dhafra)",
   "p": [
    "Madinat Zayed is the largest city and administrative centre of the Al Dhafra region of the Emirate of Abu Dhabi, about 180 km south-west of Abu Dhabi city and 50 km from the coast. It was founded in 1968 by Sheikh Zayed bin Sultan Al Nahyan and grew from 29,095 residents in 2005 to 46,862 in 2015. The E45 links it north to the E11 and south to Liwa Oasis, and another road leads to Ghayathi.",
-   "As the administrative and service town of the region, Madinat Zayed is where many Al Dhafra contractors keep their offices and yards. We quote whole job lists from here: Class 150 flanges for municipal water, schools and housing, A105 and LF2 weld neck flanges for industrial support work, and blinds for isolation. Cases can be marked per job so a yard can send them on to sites across the region."
+   "As the administrative and service town of the region, Madinat Zayed is where many Al Dhafra contractors keep their offices and yards. We quote whole job lists from here: Class 150 flanges for municipal water, schools and housing, A105 and LF2 weld neck flanges for industrial support work, and blinds for isolation. Ask for cases marked per job on the RFQ, so a yard can send them on to sites across the region; the quote confirms what we can offer."
   ],
   "ind": [
    "Regional contractors' offices and yards",
@@ -752,8 +752,8 @@
   ],
   "faq": [
    [
-    "Can you mark cases per job site?",
-    "Yes. Give each line its site or job reference and every case is marked with it alongside the contents and heat numbers."
+    "Can cases be marked per job site?",
+    "Give each line its site or job reference and ask for it on the case marking; the quote confirms what we can offer, and the 3.1 certificates give the heat numbers."
    ],
    [
     "Do you supply low-temperature carbon steel flanges?",

@@ -7,7 +7,7 @@
   "region": "Riyadh Province (national capital)",
   "p": [
    "Riyadh is the capital and largest city of Saudi Arabia, the largest city on the Arabian Peninsula, and the administrative seat of Riyadh Province. It has been the Saudi capital since 1824, and the modern city grew mostly from the 1950s, after the walls of the 18th-century town were taken down. Riyadh is inland: King Abdulaziz Port in Dammam, roughly 410 km to the north-east in a straight line, is the usual sea entry, and the last leg is by road.",
-   "Because a Riyadh order travels twice, by sea and then by truck, flanges go in seaworthy wooden cases with covers on every raised face and RTJ groove, and the packing list carries heat numbers so your store can match each piece to its EN 10204 3.1 certificate on arrival. Building-services and utility work in the capital mostly runs Class 150 and 300 slip-on and weld neck flanges in A105; send the class, facing and bore with the RFQ and the quote comes back itemised."
+   "Because a Riyadh order travels twice, by sea and then by truck, state any packing or face-protection requirement for raised faces and RTJ grooves on the RFQ; the quote confirms what we can offer, and the EN 10204 3.1 certificate gives the heat numbers your store needs to match each piece on arrival. Building-services and utility work in the capital mostly runs Class 150 and 300 slip-on and weld neck flanges in A105; send the class, facing and bore with the RFQ and the quote comes back itemised."
   ],
   "ind": [
    "Building services and HVAC contractors",
@@ -42,7 +42,7 @@
   "region": "Mecca Province, Hejaz (Jeddah Governorate)",
   "p": [
    "Jeddah is the largest city in Mecca Province and the second-largest in Saudi Arabia, the kingdom's main commercial centre on the Red Sea coast of the Hejaz. It became the main port for travellers to Mecca in 647 CE under Caliph Uthman, and it hosts the administrative centre of the OIC. Jeddah Islamic Port is ranked the 36th-largest seaport in the world and the second-largest and second-busiest in the Middle East, so flanges for Jeddah are discharged in the city itself. Mecca lies about 65 km east and Medina about 360 km north.",
-   "With the port in town, Jeddah buyers can move full containers or single cases straight to a yard. Sites near the shore sit in salt-laden air, so carbon steel flanges can be supplied with a rust-preventive or painted finish, and stainless F316L or duplex where the line specification calls for it. Put the coating system and material per line on the RFQ, since both change the price."
+   "With the port in town, Jeddah buyers can move full containers or single cases straight to a yard. Sites near the shore sit in salt-laden air, so many line specifications call for stainless F316L or duplex instead of carbon steel. Put the material per line on the RFQ, and state any finish you need on carbon steel flanges; the quote confirms what we can offer."
   ],
   "ind": [
    "Trading houses buying flanges for resale",
@@ -91,7 +91,7 @@
    ],
    [
     "Can one shipment to Dammam mix flange types and classes?",
-    "Yes. Weld neck, blind, slip-on flanges and spectacle blinds in different classes can travel together to King Abdulaziz Port, packed and marked per item with heat numbers so receiving in Dammam is quick."
+    "Yes. Weld neck, blind, slip-on flanges and spectacle blinds in different classes can travel together to King Abdulaziz Port; every piece carries its heat number and each item is on the packing list, so receiving in Dammam is quick."
    ]
   ],
   "src": [
@@ -177,8 +177,8 @@
  "saudi-arabia/abha": {
   "h1": "Flange Supplier in Abha, Saudi Arabia",
   "mt": "Flange Supplier in Abha, Saudi Arabia | Remax Forge",
-  "md": "Flanges for Abha and the Asir highlands via Jazan or Jeddah port: Class 150/300 slip-on, weld neck and blind flanges, marked cases, 3.1 MTC. Get a quote.",
-  "intro": "Remax Forge supplies forged flanges to Abha, the mountain capital of Asir Province, packed and marked for the last leg up from the Red Sea coast.",
+  "md": "Flanges for Abha and the Asir highlands via Jazan or Jeddah port: Class 150/300 slip-on, weld neck and blind flanges with 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges to Abha, the mountain capital of Asir Province, at the top of the last leg up from the Red Sea coast.",
   "region": "Asir Province (provincial capital)",
   "p": [
    "Abha is the capital of Asir Province in south-western Saudi Arabia, about 2,270 m above sea level in the Asir Mountains, near Asir National Park. Its mild climate makes it a favourite with Saudi tourists, and its height has earned it the nickname \"Bride of the Mountain\". The nearest seaport is the Port of Jazan on the Red Sea coast, roughly 150 km to the south in a straight line, with Jeddah Islamic Port the larger alternative to the north.",
@@ -195,8 +195,8 @@
     "The Port of Jazan, roughly 150 km south of Abha in a straight line. We can also ship to Jeddah Islamic Port if your forwarder prefers; tell us which and we quote CFR or CIF."
    ],
    [
-    "Can you mark case weights for delivery up to Abha?",
-    "Yes. Each wooden case is marked with gross and net weight, the item list and heat numbers, which helps when the last leg into the Asir Mountains uses smaller vehicles."
+    "Does the packing list show case weights for delivery up to Abha?",
+    "It gives the contents and the gross and net weight of each case, which helps when the last leg into the Asir Mountains uses smaller vehicles. State any case-weight limit or extra marking on the RFQ; the quote confirms what we can offer."
    ]
   ],
   "src": [
@@ -252,7 +252,7 @@
   "region": "Rabigh area, Mecca Province (Hejaz)",
   "p": [
    "Al-Abwa' is a Hejazi village between Mecca and Medina, in the Rabigh area of Saudi Arabia's western coast. It appears in Islamic history as a place the Prophet Muhammad passed through before the Battle of Badr. As a small village, it draws its supplies from the larger Red Sea centres: Yanbu Commercial Port is roughly 150 km to the north-west in a straight line, and Jeddah Islamic Port lies to the south.",
-   "For a village site the RFQ is often for one pump set, a farm line or a small utility job. Give the flange type, NPS, class, facing and, for weld necks, the pipe schedule, and say whether the pieces need painting for outdoor storage. Everything is confirmed in writing before production, so the few pieces you need arrive right the first time."
+   "For a village site the RFQ is often for one pump set, a farm line or a small utility job. Give the flange type, NPS, class, facing and, for weld necks, the pipe schedule, and say whether the pieces will be stored outdoors, so the quote can confirm any finish we can offer. Everything is confirmed in writing before production, so the few pieces you need arrive right the first time."
   ],
   "ind": [
    "Farm and well pump installations",
@@ -385,12 +385,12 @@
  "saudi-arabia/baljurashi": {
   "h1": "Flange Supplier in Baljurashi, Saudi Arabia",
   "mt": "Flange Supplier in Baljurashi, Saudi Arabia | Remax Forge",
-  "md": "Flanges for Baljurashi, Al-Baha Province, via Jeddah port: Class 150 slip-on, weld neck and blind flanges, painted or galvanised, 3.1 MTC. Get a quote.",
+  "md": "Flanges for Baljurashi, Al-Baha Province, via Jeddah port: Class 150 slip-on, weld neck and blind flanges in A105 and F316L, 3.1 MTC. Get a quote.",
   "intro": "Remax Forge supplies forged flanges for municipal water, building and pump projects in Baljurashi, shipped through Jeddah to Al-Baha Province.",
   "region": "Baljurashi Governorate, Al-Baha Province",
   "p": [
    "Baljurashi is a city and governorate in Al-Baha Province in south-western Saudi Arabia, and the governorate takes in several towns and villages around the city. The provincial capital, Al-Baha, sits in the Sarawat Mountains. Jeddah Islamic Port on the Red Sea is the usual entry for sea freight, and shipments reach Baljurashi by road into the highlands.",
-   "Orders from Baljurashi usually serve municipal water, building services or small pump stations, and Class 150 slip-on, blind and weld neck flanges in A105 cover most of it. Painted or galvanised finishes help where pieces wait outdoors before installation; give the quantity per size and the finish with your RFQ."
+   "Flange work in Baljurashi usually serves municipal water, building services or small pump stations, and Class 150 slip-on, blind and weld neck flanges in A105 cover most of it. If pieces will wait outdoors before installation, state the finish you need with the quantity per size on your RFQ; the quote confirms what we can offer."
   ],
   "ind": [
    "Municipal water lines",
@@ -399,12 +399,16 @@
   ],
   "faq": [
    [
-    "Can you supply galvanised flanges for Baljurashi water lines?",
-    "Yes, on request. Carbon steel flanges can be hot-dip galvanised after machining. Say so in the RFQ, because galvanising adds time and cost."
+    "Which flange material suits Baljurashi water lines?",
+    "A105 carbon steel covers most Class 150 municipal water and pump lines, and F316L stainless suits lines where corrosion is a concern. If you need galvanised or another finish, state it on the RFQ; the quote confirms what we can offer."
    ],
    [
     "How do flanges reach Baljurashi?",
     "By sea to Jeddah Islamic Port and by road to Al-Baha Province. We quote FOB Mumbai or CFR/CIF Jeddah, and onward terms if you give the site address."
+   ],
+   [
+    "What pressure does a Class 150 A105 flange take on a Baljurashi water main?",
+    "ASME B16.5 rates Class 150 A105 at 19.6 bar from −29 to 38 °C, falling to 17.7 bar at 100 °C. If the working pressure plus any pump surge stays under that, Class 150 is enough; above it, move up to Class 300, rated 51.1 bar at the same temperature."
    ]
   ],
   "src": [
@@ -508,7 +512,7 @@
    ],
    [
     "Can one order for Buraydah mix carbon steel and stainless flanges?",
-    "Yes. List each line with its material; cases are packed and marked by material, so carbon steel and stainless are kept apart at your store."
+    "Yes. List each line with its material, and say if carbon steel and stainless must be packed apart for your store; the quote confirms what we can offer."
    ]
   ],
   "src": [
@@ -559,12 +563,12 @@
  "saudi-arabia/arar": {
   "h1": "Flange Supplier in Arar, Saudi Arabia",
   "mt": "Flange Supplier in Arar, Saudi Arabia | Remax Forge",
-  "md": "Flanges for Arar, Northern Borders Province: rust-protected, face-covered and case-marked for the long road haul from the Gulf, 3.1 MTC. Get a quote.",
-  "intro": "Remax Forge supplies forged flanges to Arar, the seat of the Northern Borders Province, packed for the long road haul from the Gulf coast.",
+  "md": "Flanges for Arar, Northern Borders Province: ASME B16.5 weld neck, slip-on and blind flanges for the long road haul from the Gulf, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges to Arar, the seat of the Northern Borders Province, at the end of a long road haul from the Gulf coast.",
   "region": "Northern Borders Province (provincial seat)",
   "p": [
    "Arar is the seat of the Northern Borders Province, in the far north of Saudi Arabia near the border with Iraq. The 2022 census recorded 202,719 people in the city. Arar is a long way from any Saudi seaport: Jubail on the Gulf coast is the usual entry for sea freight, followed by a long road haul north-west.",
-   "Over a long road haul, packing matters as much as price. Carbon steel flanges are coated with rust preventive, raised faces and RTJ grooves get covers, and each seaworthy wooden case lists its contents and heat numbers, so a receiving store in Arar can check the order without opening every crate."
+   "Over a long road haul, packing matters as much as price. State any packing, rust-protection or face-protection requirement for raised faces and RTJ grooves on the RFQ, and the quote confirms what we can offer; the packing list gives the contents of each case and the 3.1 certificate the heat numbers, so a receiving store in Arar can check the order without opening every crate."
   ],
   "ind": [
    "Municipal and provincial projects",
@@ -573,8 +577,8 @@
   ],
   "faq": [
    [
-    "How do you protect flanges on the long trip to Arar?",
-    "Carbon steel flanges are coated with rust preventive, faces are covered, and the order travels in seaworthy wooden cases marked with contents and heat numbers."
+    "How should flanges be protected on the long trip to Arar?",
+    "Carbon steel rusts if it sits wet, and a dented ring groove will not seal, so put your packing, rust-protection and face-protection needs on the RFQ; the quote confirms what we can offer, and the packing list lets the Arar store check each case on arrival."
    ],
    [
     "What should an RFQ from Arar include?",
@@ -664,12 +668,12 @@
  "saudi-arabia/dahaban": {
   "h1": "Flange Supplier in Dahaban, Saudi Arabia",
   "mt": "Flange Supplier in Dahaban, Saudi Arabia | Remax Forge",
-  "md": "Flanges for Dahaban resorts and seafront lines: F316L, duplex and super duplex for seawater, painted A105 for utilities, 3.1 MTC. Get a quote.",
+  "md": "Flanges for Dahaban resorts and seafront lines: F316L, duplex and super duplex for seawater, A105 for utilities, 3.1 MTC. Get a quote.",
   "intro": "Remax Forge supplies forged flanges for resorts, marine parks and seafront utilities in Dahaban, on the Red Sea coast north of Jeddah.",
   "region": "Jeddah area, Makkah Province (Red Sea coast)",
   "p": [
    "Dahaban is an old village on the Red Sea coast of Makkah Province, a few kilometres north of Jeddah on the coastal highway to Rabigh. It was a fishing centre until the Durrat Al-Arus resort opened in 1996 and made it a tourist village too; today it is a family picnic spot known for fresh-fish restaurants, and its first marine park opened in 2015. Jeddah Islamic Port is roughly 50 km to the south.",
-   "Seafront resorts, restaurants and marine parks run pumps and seawater and freshwater lines in salty air. Specify the material per line: F316L, duplex or super duplex for seawater-wetted service, and A105 with a painted or galvanised finish for utility lines. Both can go in one RFQ."
+   "Seafront resorts, restaurants and marine parks run pumps and seawater and freshwater lines in salty air. Specify the material per line: F316L, duplex or super duplex for seawater-wetted service, and A105 carbon steel for utility lines; state any finish you need, and the quote confirms what we can offer. Both can go in one RFQ."
   ],
   "ind": [
    "Resort and seafront building services",
