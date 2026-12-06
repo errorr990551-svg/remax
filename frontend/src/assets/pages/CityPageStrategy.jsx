@@ -502,14 +502,8 @@ const CityPageStrategy = ({ forcedKey }) => {
             </p>
 
             <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
-              <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">
-                Indicative Material Price Bands (Ex-Mumbai Works)
-              </div>
-              <div className="text-sm font-semibold text-slate-800 leading-relaxed mb-3">
-                {pageData.price_bands}
-              </div>
-              <p className="text-xs text-slate-500">
-                * Note: Raw material steel prices fluctuate with international billet indices. Line-by-line itemized quotations are issued for {pageData.city} consignments upon receipt of flange size, rating, and quantity.
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Steel prices move with international billet indices, so we publish no price list: line-by-line itemized quotations are issued for {pageData.city} consignments upon receipt of flange size, rating, grade and quantity.
               </p>
             </div>
           </div>
