@@ -142,6 +142,37 @@ export const pageGuides = {
         'Send the line list with size, schedule and grade for each line, and the quotation for pipe, flanges and fittings is itemised to match.'] },
     ],
   },
+  '/tech-info/dimensions/': {
+    sections: [
+      { h2: 'Identify an unknown flange from three measurements', paras: [
+        'Measure the outside diameter, count the bolt holes and measure the bolt circle (PCD) from the centre of one hole to the centre of the hole directly opposite. B16.5 flanges always have a multiple of four holes, so there is always an opposite hole. Then find the row that matches all three: at NPS 4, a Class 150 flange has a 230 mm OD and a 190.5 mm bolt circle, while a Class 300 flange has a 255 mm OD and a 200 mm bolt circle, both with 8 holes.',
+        'Size alone cannot separate every class. From NPS 1/2 to 3-1/2, Class 400 and Class 600 flanges share the same OD and drilling, as do Class 900 and Class 1500 from NPS 1/2 to 2-1/2, so read the class marked on the flange before you order a replacement.',
+        'A flange that matches no row is probably drilled to another standard. A DN 100 PN 16 flange to EN 1092-1 has a 220 mm OD and a 180 mm bolt circle with 8 holes for M16 bolts, so it will not bolt to an NPS 4 Class 150 flange. The flange compatibility checker compares B16.5 with EN 1092-1 and JIS B2220 drillings, and we supply EN 1092-1 flanges on request.'] },
+      { h2: 'Class 150 and Class 300 pressure ratings in bar', paras: [
+        'A pressure class is not a pressure. The working pressure a flange may carry depends on its material group and falls as the temperature rises. These figures are from the pressure-temperature tables of ASME B16.5:'],
+        table: { head: ['Material (B16.5 group)', 'Class 150, −29 to 38 °C', 'Class 150, 100 °C', 'Class 300, −29 to 38 °C', 'Class 300, 100 °C'], rows: [
+          ['A105, A350 LF2 (1.1)', '19.6 bar', '17.7 bar', '51.1 bar', '46.6 bar'],
+          ['F316 (2.2)', '19.0 bar', '16.2 bar', '49.6 bar', '42.2 bar'],
+          ['F304L, F316L (2.3)', '15.9 bar', '13.3 bar', '41.4 bar', '34.8 bar'],
+          ['F51 duplex, F53 super duplex (2.8)', '20.0 bar', '17.7 bar', '51.7 bar', '50.7 bar'],
+        ] },
+        list: [
+          'Give the design pressure and temperature with your enquiry, and the quotation states the class for the grade you choose.',
+          'For other temperatures, and for Classes 400 to 2500, use the pressure-temperature rating checker.'] },
+      { h2: 'Ordering flanges from this chart', list: [
+        'Give the size and class together, for example NPS 4 Class 150 or 6 inch Class 300: the size alone does not fix the drilling.',
+        'Name the flange type (weld neck, slip-on, blind, socket weld, threaded or lap joint); all of them share the drilling shown here.',
+        'Give the facing (raised face, flat face or ring-type joint) and, for weld neck flanges, the pipe schedule the bore has to match.',
+        'State the grade, such as A105, F316L or F51, and the quantity per size; every line is quoted with its EN 10204 3.1 certificate.'] },
+    ],
+    faqs: [
+      { q: 'What is the PCD of a 4 inch Class 150 flange?', a: '190.5 mm (7.5 in), with 8 bolt holes of 3/4 in for 5/8 in bolts and a 230 mm outside diameter. A 4 inch Class 300 flange has a 200 mm (7.88 in) PCD with 8 holes for 3/4 in bolts.' },
+      { q: 'What is the outside diameter of a 6 inch flange in mm?', a: 'Under ASME B16.5 it is 280 mm (11 in) for Class 150 and 320 mm (12.5 in) for Class 300. The Class 150 flange takes 8 bolts of 3/4 in on a 241.3 mm bolt circle; the Class 300 flange takes 12 bolts of 3/4 in on a 269.9 mm circle.' },
+      { q: 'What is the pressure rating of a Class 150 flange in bar?', a: 'For A105 carbon steel, 19.6 bar from −29 to 38 °C, 17.7 bar at 100 °C and 13.8 bar at 200 °C. F316L stainless is rated lower, at 15.9 bar up to 38 °C, which is why a class has to be read together with the material and the temperature.' },
+      { q: 'What bolts does a 2 inch Class 150 flange take?', a: 'Four 5/8 in bolts on a 120.7 mm (4.75 in) bolt circle, through 3/4 in holes. A 2 inch Class 300 flange takes eight 5/8 in bolts on a 127 mm (5 in) circle. Stud lengths are in the bolt and gasket chart.' },
+      { q: 'Is a Class 150 flange the same as PN 16?', a: 'No. They look alike, but the drilling differs: at NPS 4 and DN 100 both have 8 holes, yet the Class 150 bolt circle is 190.5 mm and the EN 1092-1 PN 16 bolt circle is 180 mm, so the bolts will not line up. Use one standard on both sides of a joint.' },
+    ],
+  },
   '/tech-info/dimension-chart/': {
     sections: [
       { h2: 'Key dimensions on a flange drawing', table: { head: ['Dimension', 'Meaning'], rows: [

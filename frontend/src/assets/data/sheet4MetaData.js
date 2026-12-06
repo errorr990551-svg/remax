@@ -102,8 +102,8 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/tech-info/dimensions/": {
-    "title": "ASME B16.5 Flange Dimensions Chart: Class 150 & 300",
-    "description": "Look up flange OD, thickness, bolt circle, number of bolts and hole size in seconds. Free ASME B16.5 Class 150 and 300 chart, NPS 1/2 to 24, in inches.",
+    "title": "ASME B16.5 Flange Dimensions Chart in mm: Class 150 & 300",
+    "description": "Flange OD, thickness, bolt circle (PCD) and bolts for ASME B16.5 Class 150 and 300, NPS 1/2 to 24, in mm and inches, with pressure ratings in bar.",
     "h1": "Flange Dimension Charts (ASME B16.5)",
     "priority": "P0"
   },
