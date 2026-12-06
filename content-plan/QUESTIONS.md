@@ -59,6 +59,13 @@ a question and the next daily run will use it.
     to 45+ countries ... held in stock" card. FACTS.md has no evidence for 7–15 days or 45+ countries,
     and 24–48 h is pending (Q3). Can these rows be replaced with "stated on your written quote"? They
     were left as they are because they are shared template text.
+    The same template data (`marketAreaData.js`) also says "road freight ≈ N days to <city>" on 98
+    city pages and "Packing: (seaworthy) crates or pallets with rust-preventive coating" on all 132,
+    and each page shows a "Seaworthy Packing" card. Some India strategy pages (`cityStrategyData.js`)
+    describe packing in detail (rust-preventive grease or varnish, plastic face protectors,
+    moisture-barrier film, VCI wrapping, treated wooden crates). None of this is confirmed. Confirm
+    the road transit times and your standard packing, or allow these lines to say "stated on your
+    written quote", as the export town pages now do (Q34). Left unchanged until you answer.
 20. **Removed from the 20 improved city pages (2026-11-14):** the "We keep MOQs low ... roughly 100 pieces
     or 500 kg per grade" FAQ (see Q4), "Documentation is aligned to operator vendor-approval formats"
     (Dibrugarh, see Q6), "100% PMI is standard on alloy and stainless", "grades held in stock", and the
