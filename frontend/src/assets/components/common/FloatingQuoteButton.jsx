@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { FileText, X, Send, CheckCircle2 } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import api from '../../services/api.js';
@@ -19,6 +19,8 @@ const FloatingQuoteButton = () => {
   const closeQuotePopup = quotePopupContext?.closeQuotePopup;
   const openQuotePopup = quotePopupContext?.openQuotePopup;
   const quoteContextProduct = quotePopupContext?.quoteProduct;
+  const quoteMessage = quotePopupContext?.quoteMessage;
+  const prefill = useRef('');
   // Unlocked by a successful submission (services/api.js) - shown on the thank-you screen
   const contact = quotePopupContext?.isUnlocked ? getContactDetails() : null;
 
@@ -32,6 +34,18 @@ const FloatingQuoteButton = () => {
   });
 
   const isModalVisible = isOpen || !!isQuoteOpen;
+
+  // Prefill the spec sent by a tool; keep anything the visitor already typed
+  useEffect(() => {
+    if (!isQuoteOpen || !quoteMessage) return;
+    // Read the old prefill now: React may run the updater later, after the ref has moved on
+    const prev = prefill.current;
+    prefill.current = quoteMessage;
+    setFormData((f) => ({
+      ...f,
+      message: !f.message || f.message === prev ? quoteMessage : f.message.includes(quoteMessage) ? f.message : `${f.message}\n${quoteMessage}`,
+    }));
+  }, [isQuoteOpen, quoteMessage]);
 
   const handleOpen = () => {
     setIsOpen(true);
@@ -141,6 +155,7 @@ const FloatingQuoteButton = () => {
             {/* Close Button */}
             <button
               onClick={handleClose}
+              aria-label="Close"
               className="absolute top-4 right-4 text-slate-400 hover:text-red-600 bg-slate-100 p-1.5 rounded-full transition-colors"
             >
               <X className="w-5 h-5" />

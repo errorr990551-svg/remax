@@ -234,6 +234,21 @@ const Navbar = () => {
                   <Link to="/tech-info/dimension-chart/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
                     Dimension Chart
                   </Link>
+                  <Link to="/tech-info/flange-dimension-finder/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
+                    Flange Dimension Finder
+                  </Link>
+                  <Link to="/tech-info/flange-pressure-temperature-rating/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
+                    Pressure-Temperature Rating
+                  </Link>
+                  <Link to="/tech-info/flange-bolt-gasket-chart/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
+                    Bolt and Gasket Chart
+                  </Link>
+                  <Link to="/tech-info/flange-compatibility-checker/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
+                    Will It Mate? Checker
+                  </Link>
+                  <Link to="/tech-info/flange-material-selector/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
+                    Material Selector
+                  </Link>
                 </div>
               </div>
 
@@ -384,11 +399,16 @@ const Navbar = () => {
               Tech Info
               <ChevronDown size={20} className={`transition-transform duration-300 ${techDropdownOpen ? 'rotate-180 text-[#D71920]' : ''}`} />
             </button>
-            <div className={`pl-4 border-l-2 border-slate-100 ml-4 overflow-hidden transition-all duration-300 ${techDropdownOpen ? 'max-h-64 mt-2 opacity-100' : 'max-h-0 opacity-0'}`}>
+            <div className={`pl-4 border-l-2 border-slate-100 ml-4 overflow-hidden transition-all duration-300 ${techDropdownOpen ? 'max-h-[36rem] mt-2 opacity-100' : 'max-h-0 opacity-0'}`}>
               <Link to="/tech-info/chemical-composition/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Chemical Composition</Link>
               <Link to="/tech-info/mechanical-properties/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Mechanical Properties</Link>
               <Link to="/tech-info/weight-chart/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Weight Chart</Link>
               <Link to="/tech-info/dimension-chart/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Dimension Chart</Link>
+              <Link to="/tech-info/flange-dimension-finder/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Flange Dimension Finder</Link>
+              <Link to="/tech-info/flange-pressure-temperature-rating/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Pressure-Temperature Rating</Link>
+              <Link to="/tech-info/flange-bolt-gasket-chart/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Bolt and Gasket Chart</Link>
+              <Link to="/tech-info/flange-compatibility-checker/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Will It Mate? Checker</Link>
+              <Link to="/tech-info/flange-material-selector/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Material Selector</Link>
             </div>
           </div>
 

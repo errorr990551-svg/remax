@@ -11,7 +11,7 @@ const CLASS_150 = [
   ['4', '9.00', '0.88', '7.50', 8, '0.75'], ['5', '10.00', '0.88', '8.50', 8, '0.88'], ['6', '11.00', '0.94', '9.50', 8, '0.88'],
   ['8', '13.50', '1.06', '11.75', 8, '0.88'], ['10', '16.00', '1.12', '14.25', 12, '1.00'], ['12', '19.00', '1.19', '17.00', 12, '1.00'],
   ['14', '21.00', '1.31', '18.75', 12, '1.12'], ['16', '23.50', '1.38', '21.25', 16, '1.12'], ['18', '25.00', '1.50', '22.75', 16, '1.25'],
-  ['20', '27.50', '1.62', '25.00', 20, '1.25'], ['22', '29.50', '1.75', '27.25', 20, '1.38'], ['24', '32.00', '1.81', '29.50', 20, '1.38'],
+  ['20', '27.50', '1.62', '25.00', 20, '1.25'], ['24', '32.00', '1.81', '29.50', 20, '1.38'],
 ];
 const CLASS_300 = [
   ['1/2', '3.75', '0.50', '2.62', 4, '0.62'], ['3/4', '4.62', '0.56', '3.25', 4, '0.75'], ['1', '4.88', '0.62', '3.50', 4, '0.75'],
@@ -20,11 +20,13 @@ const CLASS_300 = [
   ['4', '10.00', '1.19', '7.88', 8, '0.88'], ['5', '11.00', '1.31', '9.25', 8, '0.88'], ['6', '12.50', '1.38', '10.62', 12, '0.88'],
   ['8', '15.00', '1.56', '13.00', 12, '1.00'], ['10', '17.50', '1.81', '15.25', 16, '1.12'], ['12', '20.50', '1.94', '17.75', 16, '1.25'],
   ['14', '23.00', '2.06', '20.25', 20, '1.25'], ['16', '25.50', '2.19', '22.50', 20, '1.38'], ['18', '28.00', '2.31', '24.75', 24, '1.38'],
-  ['20', '30.50', '2.44', '27.00', 24, '1.38'], ['22', '33.00', '2.57', '29.25', 24, '1.62'], ['24', '36.00', '2.69', '32.00', 24, '1.62'],
+  ['20', '30.50', '2.44', '27.00', 24, '1.38'], ['24', '36.00', '2.69', '32.00', 24, '1.62'],
 ];
 const HEAD = ['Nominal size (NPS)', 'Flange OD (in)', 'Min. thickness (in)', 'Bolt circle (in)', 'No. of bolt holes', 'Bolt hole dia. (in)'];
 
 const LINKS = [
+  ['/tech-info/flange-dimension-finder/', 'Flange dimension finder', 'Every flange type and class to NPS 24, plus B16.47 Series A and B.'],
+  ['/tech-info/flange-bolt-gasket-chart/', 'Flange bolt and gasket chart', 'Stud size, length and ring-joint ring for each size and class.'],
   ['/standards/asme-b16-5/', 'ASME B16.5 standard overview', 'Scope, pressure classes, facings and materials.'],
   ['/standards/asme-b16-47/', 'ASME B16.47 large-diameter flanges', 'NPS 26 and above, Series A and Series B.'],
   ['/products/flanges/weld-neck-flange/', 'Weld neck flange', 'Hub and bore details for butt-welded joints.'],
@@ -76,7 +78,7 @@ const FlangeDimensionCharts = () => (
       <section className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 mb-10 space-y-4 text-slate-700 leading-relaxed">
         <h2 className="text-2xl font-bold text-[#0F172A]">How to Read These Flange Dimension Tables</h2>
         <p>ASME B16.5 sets the dimensions of pipe flanges from NPS 1/2 to NPS 24 in pressure classes 150, 300, 400, 600, 900, 1500 and 2500. The two tables below give the Class 150 and Class 300 figures buyers ask for most: flange outside diameter, minimum flange thickness, bolt circle diameter and the number and size of bolt holes. All values are in inches, the units in which B16.5 tables are usually quoted.</p>
-        <p>For a given size and class, the outside diameter, bolt circle and drilling are the same for weld neck, slip-on, socket weld, threaded, lap joint and blind flanges, so any two of them bolt together. Thickness and hub dimensions vary by flange type; the thickness column here is for weld neck flanges. Each bolt hole is 1/8 inch larger than the bolt it takes, so a 0.62 in hole takes a 1/2 in bolt.</p>
+        <p>For a given size and class, the outside diameter, bolt circle and drilling are the same for weld neck, slip-on, socket weld, threaded, lap joint and blind flanges, so any two of them bolt together. Hub dimensions vary by flange type. The minimum thickness is the same for every type except Class 150 and 300 lap joint flanges, which are thicker, and it does not include the raised face. Each bolt hole is 1/8 inch larger than the bolt it takes, so a 0.62 in hole takes a 1/2 in bolt.</p>
         <p>Flanges above NPS 24 are covered by ASME B16.47, whose Series A and Series B drillings differ from each other. Use these tables to check fit-up and to prepare an enquiry. For design and inspection, work from the current edition of the standard.</p>
       </section>
 

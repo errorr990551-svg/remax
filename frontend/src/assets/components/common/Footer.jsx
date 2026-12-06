@@ -198,6 +198,16 @@ const Footer = () => {
             <span className="text-slate-700">•</span>
             <Link to="/tech-info/pipe-dimensions/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Pipe Dimensions Guide</Link>
             <span className="text-slate-700">•</span>
+            <Link to="/tech-info/flange-dimension-finder/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Flange Dimension Finder</Link>
+            <span className="text-slate-700">•</span>
+            <Link to="/tech-info/flange-pressure-temperature-rating/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Flange Pressure-Temperature Rating</Link>
+            <span className="text-slate-700">•</span>
+            <Link to="/tech-info/flange-bolt-gasket-chart/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Flange Bolt and Gasket Chart</Link>
+            <span className="text-slate-700">•</span>
+            <Link to="/tech-info/flange-compatibility-checker/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Flange Compatibility Checker</Link>
+            <span className="text-slate-700">•</span>
+            <Link to="/tech-info/flange-material-selector/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Flange Material Selector</Link>
+            <span className="text-slate-700">•</span>
             <Link to="/pipe-fittings-manufacturer-india/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Pipe Fittings Manufacturer India</Link>
             <span className="text-slate-700">•</span>
             <Link to="/export/uae/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Export to UAE</Link>
