@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight } from 'lucide-react';
+import PageGuide from '../../components/common/PageGuide.jsx';
+import { QuoteCta } from '../../components/common/FlangeToolShell.jsx';
 
 // ASME B16.5, inches. OD, bolt circle and drilling cross-checked in two published B16.5 tables; thickness from one.
 // [NPS, OD, min. thickness, bolt circle, holes, hole dia]
@@ -11,7 +13,7 @@ const CLASS_150 = [
   ['4', '9.00', '0.88', '7.50', 8, '0.75'], ['5', '10.00', '0.88', '8.50', 8, '0.88'], ['6', '11.00', '0.94', '9.50', 8, '0.88'],
   ['8', '13.50', '1.06', '11.75', 8, '0.88'], ['10', '16.00', '1.12', '14.25', 12, '1.00'], ['12', '19.00', '1.19', '17.00', 12, '1.00'],
   ['14', '21.00', '1.31', '18.75', 12, '1.12'], ['16', '23.50', '1.38', '21.25', 16, '1.12'], ['18', '25.00', '1.50', '22.75', 16, '1.25'],
-  ['20', '27.50', '1.62', '25.00', 20, '1.25'], ['22', '29.50', '1.75', '27.25', 20, '1.38'], ['24', '32.00', '1.81', '29.50', 20, '1.38'],
+  ['20', '27.50', '1.62', '25.00', 20, '1.25'], ['24', '32.00', '1.81', '29.50', 20, '1.38'],
 ];
 const CLASS_300 = [
   ['1/2', '3.75', '0.50', '2.62', 4, '0.62'], ['3/4', '4.62', '0.56', '3.25', 4, '0.75'], ['1', '4.88', '0.62', '3.50', 4, '0.75'],
@@ -20,11 +22,37 @@ const CLASS_300 = [
   ['4', '10.00', '1.19', '7.88', 8, '0.88'], ['5', '11.00', '1.31', '9.25', 8, '0.88'], ['6', '12.50', '1.38', '10.62', 12, '0.88'],
   ['8', '15.00', '1.56', '13.00', 12, '1.00'], ['10', '17.50', '1.81', '15.25', 16, '1.12'], ['12', '20.50', '1.94', '17.75', 16, '1.25'],
   ['14', '23.00', '2.06', '20.25', 20, '1.25'], ['16', '25.50', '2.19', '22.50', 20, '1.38'], ['18', '28.00', '2.31', '24.75', 24, '1.38'],
-  ['20', '30.50', '2.44', '27.00', 24, '1.38'], ['22', '33.00', '2.57', '29.25', 24, '1.62'], ['24', '36.00', '2.69', '32.00', 24, '1.62'],
+  ['20', '30.50', '2.44', '27.00', 24, '1.38'], ['24', '36.00', '2.69', '32.00', 24, '1.62'],
 ];
 const HEAD = ['Nominal size (NPS)', 'Flange OD (in)', 'Min. thickness (in)', 'Bolt circle (in)', 'No. of bolt holes', 'Bolt hole dia. (in)'];
 
+// Same flanges in mm: OD and thickness are the B16.5 metric values (data/flangeTools.js); bolt circle converted from the exact inch value, half up to 0.1 mm.
+// [NPS, DN, OD, min. thickness, bolt circle, bolts]
+const MM_150 = [
+  ['1/2', '15', '90', '9.6', '60.3', '4 × 1/2 in'], ['3/4', '20', '100', '11.2', '69.9', '4 × 1/2 in'], ['1', '25', '110', '12.7', '79.4', '4 × 1/2 in'],
+  ['1-1/4', '32', '115', '14.3', '88.9', '4 × 1/2 in'], ['1-1/2', '40', '125', '15.9', '98.4', '4 × 1/2 in'], ['2', '50', '150', '17.5', '120.7', '4 × 5/8 in'],
+  ['2-1/2', '65', '180', '20.7', '139.7', '4 × 5/8 in'], ['3', '80', '190', '22.3', '152.4', '4 × 5/8 in'], ['3-1/2', '90', '215', '22.3', '177.8', '8 × 5/8 in'],
+  ['4', '100', '230', '22.3', '190.5', '8 × 5/8 in'], ['5', '125', '255', '22.3', '215.9', '8 × 3/4 in'], ['6', '150', '280', '23.9', '241.3', '8 × 3/4 in'],
+  ['8', '200', '345', '27.0', '298.5', '8 × 3/4 in'], ['10', '250', '405', '28.6', '362.0', '12 × 7/8 in'], ['12', '300', '485', '30.2', '431.8', '12 × 7/8 in'],
+  ['14', '350', '535', '33.4', '476.3', '12 × 1 in'], ['16', '400', '595', '35.0', '539.8', '16 × 1 in'], ['18', '450', '635', '38.1', '577.9', '16 × 1-1/8 in'],
+  ['20', '500', '700', '41.3', '635.0', '20 × 1-1/8 in'], ['24', '600', '815', '46.1', '749.3', '20 × 1-1/4 in'],
+];
+const MM_300 = [
+  ['1/2', '15', '95', '12.7', '66.7', '4 × 1/2 in'], ['3/4', '20', '115', '14.3', '82.6', '4 × 5/8 in'], ['1', '25', '125', '15.9', '88.9', '4 × 5/8 in'],
+  ['1-1/4', '32', '135', '17.5', '98.4', '4 × 5/8 in'], ['1-1/2', '40', '155', '19.1', '114.3', '4 × 3/4 in'], ['2', '50', '165', '20.7', '127.0', '8 × 5/8 in'],
+  ['2-1/2', '65', '190', '23.9', '149.2', '8 × 3/4 in'], ['3', '80', '210', '27.0', '168.3', '8 × 3/4 in'], ['3-1/2', '90', '230', '28.6', '184.2', '8 × 3/4 in'],
+  ['4', '100', '255', '30.2', '200.0', '8 × 3/4 in'], ['5', '125', '280', '33.4', '235.0', '8 × 3/4 in'], ['6', '150', '320', '35.0', '269.9', '12 × 3/4 in'],
+  ['8', '200', '380', '39.7', '330.2', '12 × 7/8 in'], ['10', '250', '445', '46.1', '387.4', '16 × 1 in'], ['12', '300', '520', '49.3', '450.9', '16 × 1-1/8 in'],
+  ['14', '350', '585', '52.4', '514.4', '20 × 1-1/8 in'], ['16', '400', '650', '55.6', '571.5', '20 × 1-1/4 in'], ['18', '450', '710', '58.8', '628.7', '24 × 1-1/4 in'],
+  ['20', '500', '775', '62.0', '685.8', '24 × 1-1/4 in'], ['24', '600', '915', '68.3', '812.8', '24 × 1-1/2 in'],
+];
+const HEAD_MM = ['Nominal size (NPS)', 'DN', 'Flange OD (mm)', 'Min. thickness (mm)', 'Bolt circle / PCD (mm)', 'Bolts (number × size)'];
+
 const LINKS = [
+  ['/tech-info/flange-dimension-finder/', 'Flange dimension finder', 'Every flange type and class to NPS 24, plus B16.47 Series A and B.'],
+  ['/tech-info/flange-bolt-gasket-chart/', 'Flange bolt and gasket chart', 'Stud size, length and ring-joint ring for each size and class.'],
+  ['/tech-info/flange-pressure-temperature-rating/', 'Pressure-temperature rating checker', 'Working pressure in bar for each B16.5 class, material group and temperature.'],
+  ['/tech-info/flange-compatibility-checker/', 'Flange compatibility checker', 'ASME B16.5 and B16.47 against EN 1092-1 and JIS B2220 drilling.'],
   ['/standards/asme-b16-5/', 'ASME B16.5 standard overview', 'Scope, pressure classes, facings and materials.'],
   ['/standards/asme-b16-47/', 'ASME B16.47 large-diameter flanges', 'NPS 26 and above, Series A and Series B.'],
   ['/products/flanges/weld-neck-flange/', 'Weld neck flange', 'Hub and bore details for butt-welded joints.'],
@@ -35,13 +63,13 @@ const LINKS = [
   ['/tech-info/weight-chart/', 'Weight chart', 'Approximate weights for estimating freight and handling.'],
 ];
 
-const Table = ({ title, rows }) => (
+const Table = ({ title, rows, head = HEAD }) => (
   <section className="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-10">
     <h2 className="px-6 py-4 bg-[#0F172A] text-lg font-bold text-white">{title}</h2>
     <div className="overflow-x-auto">
       <table className="w-full text-sm text-center whitespace-nowrap">
         <thead className="bg-slate-100 text-[#0F172A]">
-          <tr>{HEAD.map((h) => <th key={h} scope="col" className="px-3 py-2 border border-slate-300">{h}</th>)}</tr>
+          <tr>{head.map((h) => <th key={h} scope="col" className="px-3 py-2 border border-slate-300">{h}</th>)}</tr>
         </thead>
         <tbody>
           {rows.map((r) => (
@@ -75,13 +103,17 @@ const FlangeDimensionCharts = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <section className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 mb-10 space-y-4 text-slate-700 leading-relaxed">
         <h2 className="text-2xl font-bold text-[#0F172A]">How to Read These Flange Dimension Tables</h2>
-        <p>ASME B16.5 sets the dimensions of pipe flanges from NPS 1/2 to NPS 24 in pressure classes 150, 300, 400, 600, 900, 1500 and 2500. The two tables below give the Class 150 and Class 300 figures buyers ask for most: flange outside diameter, minimum flange thickness, bolt circle diameter and the number and size of bolt holes. All values are in inches, the units in which B16.5 tables are usually quoted.</p>
-        <p>For a given size and class, the outside diameter, bolt circle and drilling are the same for weld neck, slip-on, socket weld, threaded, lap joint and blind flanges, so any two of them bolt together. Thickness and hub dimensions vary by flange type; the thickness column here is for weld neck flanges. Each bolt hole is 1/8 inch larger than the bolt it takes, so a 0.62 in hole takes a 1/2 in bolt.</p>
+        <p>ASME B16.5 sets the dimensions of pipe flanges from NPS 1/2 to NPS 24 in pressure classes 150, 300, 400, 600, 900, 1500 and 2500. The two tables below give the Class 150 and Class 300 figures buyers ask for most: flange outside diameter, minimum flange thickness, bolt circle diameter and the number and size of bolt holes. The first two tables are in inches, the units in which B16.5 tables are usually quoted. The two after them give the same flanges in millimetres: outside diameter and thickness are the metric values of B16.5, the bolt circle (PCD) is converted from inches and rounded to 0.1 mm, and bolt sizes are given in inches.</p>
+        <p>For a given size and class, the outside diameter, bolt circle and drilling are the same for weld neck, slip-on, socket weld, threaded, lap joint and blind flanges, so any two of them bolt together. Hub dimensions vary by flange type. The minimum thickness is the same for every type except Class 150 and 300 lap joint flanges, which are thicker, and it does not include the raised face. Each bolt hole is 1/8 inch larger than the bolt it takes, so a 0.62 in hole takes a 1/2 in bolt.</p>
         <p>Flanges above NPS 24 are covered by ASME B16.47, whose Series A and Series B drillings differ from each other. Use these tables to check fit-up and to prepare an enquiry. For design and inspection, work from the current edition of the standard.</p>
       </section>
 
       <Table title="ASME B16.5 Class 150 Flange Dimensions (inches)" rows={CLASS_150} />
       <Table title="ASME B16.5 Class 300 Flange Dimensions (inches)" rows={CLASS_300} />
+      <Table title="ASME B16.5 Class 150 Flange Dimensions (mm)" rows={MM_150} head={HEAD_MM} />
+      <Table title="ASME B16.5 Class 300 Flange Dimensions (mm)" rows={MM_300} head={HEAD_MM} />
+      <QuoteCta product="ASME B16.5 flanges" message="From the flange dimension chart. Sizes, class, type, facing, grade and quantity: " label="Quote flanges to these dimensions" />
+      <PageGuide path="/tech-info/dimensions/" />
 
       <section className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
         <h2 className="text-2xl font-bold text-[#0F172A] mb-6">More Dimension Charts and Flange Pages</h2>

@@ -3,7 +3,6 @@ export const cityStrategyData = {
     "slug": "visakhapatnam",
     "url": "/visakhapatnam/",
     "transit": "4-6 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Alloy steel F11/F22: ₹230–330/kg",
     "state": "Andhra Pradesh",
     "state_hub_url": "/market-area/andhra-pradesh/",
     "city": "Visakhapatnam",
@@ -254,8 +253,8 @@ export const cityStrategyData = {
         "sec_num": "9.0",
         "sec_name": "Price guidance",
         "element": "H2 + P",
-        "heading": "Flange prices for Visakhapatnam delivery",
-        "copy": "Flange prices move with material grade, weight (size x class), forged versus plate construction, facing (RTJ grooves cost more than raised face), extra testing (NACE, impact, third-party inspection) and quantity. ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Alloy steel F11/F22: ₹230–330/kg Freight to Visakhapatnam is shown as a separate line so you can compare like with like. Upload your BOQ and you get a line-by-line price rather than a lump sum.",
+        "heading": "What drives flange prices for Visakhapatnam delivery",
+        "copy": "Flange prices move with material grade, weight (size x class), forged versus plate construction, facing (RTJ grooves cost more than raised face), extra testing (NACE, impact, third-party inspection) and quantity. Freight to Visakhapatnam is shown as a separate line so you can compare like with like. Upload your BOQ and you get a line-by-line price rather than a lump sum.",
         "dev_note": "Add the dated Rs/kg band table here once the client supplies it (tab 15 I-26)."
       },
       {
@@ -465,7 +464,6 @@ export const cityStrategyData = {
     "slug": "vijayawada",
     "url": "/vijayawada/",
     "transit": "3-5 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Alloy steel F11/F22: ₹230–330/kg",
     "state": "Andhra Pradesh",
     "state_hub_url": "/market-area/andhra-pradesh/",
     "city": "Vijayawada",
@@ -709,7 +707,7 @@ export const cityStrategyData = {
         "sec_name": "Price guidance",
         "element": "H2 + P",
         "heading": "Pricing water-project and power-plant flanges",
-        "copy": "Water-project flanges are priced mostly by weight and drilling; power-plant flanges by grade, class and testing. ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Alloy steel F11/F22: ₹230–330/kg Send the tender BOQ and we quote line by line, with freight to Vijayawada shown separately.",
+        "copy": "Water-project flanges are priced mostly by weight and drilling; power-plant flanges by grade, class and testing. Send the tender BOQ and we quote line by line, with freight to Vijayawada shown separately.",
         "dev_note": "Add the dated Rs/kg band table here once the client supplies it (tab 15 I-26)."
       },
       {
@@ -899,7 +897,6 @@ export const cityStrategyData = {
     "slug": "guntur",
     "url": "/guntur/",
     "transit": "3-5 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; Low-temp A350 LF2: ₹145–180/kg; SS 304L/316L: ₹380–580/kg",
     "state": "Andhra Pradesh",
     "state_hub_url": "/market-area/andhra-pradesh/",
     "city": "Guntur",
@@ -1143,7 +1140,7 @@ export const cityStrategyData = {
         "sec_name": "Price guidance",
         "element": "H2 + P",
         "heading": "What drives the price of refrigeration and boiler flanges",
-        "copy": "For refrigeration and boiler work, price depends mainly on grade (A105 or LF2), class, size and whether IBR documentation is needed. ASTM A105 carbon steel: ₹115–140/kg; Low-temp A350 LF2: ₹145–180/kg; SS 304L/316L: ₹380–580/kg Upload your BOQ for a line-by-line quote.",
+        "copy": "For refrigeration and boiler work, price depends mainly on grade (A105 or LF2), class, size and whether IBR documentation is needed. Upload your BOQ for a line-by-line quote.",
         "dev_note": "Add the dated Rs/kg band table here once the client supplies it (tab 15 I-26)."
       },
       {
@@ -1329,7 +1326,6 @@ export const cityStrategyData = {
     "slug": "nellore",
     "url": "/nellore/",
     "transit": "3-5 days",
-    "price_bands": "ASTM A105: ₹115–140/kg; Low-temp A350 LF2: ₹145–180/kg; Alloy steel F11/F22: ₹230–330/kg; SS 316L / Duplex: ₹420–680/kg",
     "state": "Andhra Pradesh",
     "state_hub_url": "/market-area/andhra-pradesh/",
     "city": "Nellore",
@@ -1573,7 +1569,7 @@ export const cityStrategyData = {
         "sec_name": "Price guidance",
         "element": "H2 + P",
         "heading": "How project flange packages are priced",
-        "copy": "For project buying, price is driven by grade, class, facing, testing and documentation as much as by weight. ASTM A105: ₹115–140/kg; Low-temp A350 LF2: ₹145–180/kg; Alloy steel F11/F22: ₹230–330/kg; SS 316L / Duplex: ₹420–680/kg Send the line list or MTO and we quote line by line, with freight shown separately.",
+        "copy": "For project buying, price is driven by grade, class, facing, testing and documentation as much as by weight. Send the line list or MTO and we quote line by line, with freight shown separately.",
         "dev_note": "Add the dated Rs/kg band table here once the client supplies it (tab 15 I-26)."
       },
       {
@@ -1767,7 +1763,6 @@ export const cityStrategyData = {
     "slug": "kurnool",
     "url": "/kurnool/",
     "transit": "3-4 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; Large-bore AWWA / Plate: ₹125–155/kg; SS 304L/316L: ₹380–580/kg",
     "state": "Andhra Pradesh",
     "state_hub_url": "/market-area/andhra-pradesh/",
     "city": "Kurnool",
@@ -2015,7 +2010,7 @@ export const cityStrategyData = {
         "sec_name": "Price guidance",
         "element": "H2 + P",
         "heading": "How large-bore water flanges are priced",
-        "copy": "Large water flanges are priced mainly by weight and drilling; pumped-storage auxiliaries by grade and class. ASTM A105 carbon steel: ₹115–140/kg; Large-bore AWWA / Plate: ₹125–155/kg; SS 304L/316L: ₹380–580/kg Upload your BOQ or drawings for a line-by-line quote.",
+        "copy": "Large water flanges are priced mainly by weight and drilling; pumped-storage auxiliaries by grade and class. Upload your BOQ or drawings for a line-by-line quote.",
         "dev_note": "Add the dated Rs/kg band table here once the client supplies it (tab 15 I-26)."
       },
       {
@@ -2201,7 +2196,6 @@ export const cityStrategyData = {
     "slug": "itanagar",
     "url": "/itanagar/",
     "transit": "7-10 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg",
     "state": "Arunachal Pradesh",
     "state_hub_url": "/market-area/arunachal-pradesh/",
     "city": "Itanagar & Naharlagun",
@@ -2449,7 +2443,7 @@ export const cityStrategyData = {
         "sec_name": "Price guidance",
         "element": "H2 + P",
         "heading": "Freight and pricing for small Northeast orders",
-        "copy": "Freight is a bigger share of the cost on small Northeast orders, so we show it as a separate line and suggest consolidation where it saves money. ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg",
+        "copy": "Freight is a bigger share of the cost on small Northeast orders, so we show it as a separate line and suggest consolidation where it saves money.",
         "dev_note": "Add the dated Rs/kg band table here once the client supplies it (tab 15 I-26)."
       },
       {
@@ -2631,7 +2625,6 @@ export const cityStrategyData = {
     "slug": "andhra-pradesh",
     "url": "/market-area/andhra-pradesh/",
     "transit": "3-6 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Alloy steel F11/F22: ₹230–330/kg",
     "state": "Andhra Pradesh",
     "state_hub_url": "/market-area/andhra-pradesh/",
     "city": "Andhra Pradesh",
@@ -2994,7 +2987,6 @@ export const cityStrategyData = {
     "slug": "arunachal-pradesh",
     "url": "/market-area/arunachal-pradesh/",
     "transit": "7-10 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Low-temp LF2: ₹145–180/kg",
     "state": "Arunachal Pradesh",
     "state_hub_url": "/market-area/arunachal-pradesh/",
     "city": "Arunachal Pradesh",
@@ -3349,7 +3341,6 @@ export const cityStrategyData = {
     "slug": "",
     "url": "/market-area/",
     "transit": "2-7 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Alloy steel F11/F22: ₹230–330/kg",
     "state": "India",
     "state_hub_url": "/market-area/",
     "city": "India",
@@ -3530,7 +3521,6 @@ export const cityStrategyData = {
     "slug": "naharlagun",
     "url": "/naharlagun/",
     "transit": "7-10 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg",
     "state": "Arunachal Pradesh",
     "state_hub_url": "/market-area/arunachal-pradesh/",
     "city": "Naharlagun",
@@ -3622,8 +3612,8 @@ export const cityStrategyData = {
         "sec_num": "9.0",
         "sec_name": "Price guidance",
         "element": "H2 + body",
-        "heading": "Flange Prices for Naharlagun Delivery",
-        "copy": "Flange pricing is determined by material grade, pressure rating, and machining specifications: ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg. Road or rail freight to Naharlagun is itemized transparently as a separate line on your quote.",
+        "heading": "What Drives Flange Prices for Naharlagun Delivery",
+        "copy": "Flange pricing is determined by material grade, pressure rating, and machining specifications. Road or rail freight to Naharlagun is itemized transparently as a separate line on your quote.",
         "dev_note": "Price guidance"
       },
       {
@@ -3919,7 +3909,6 @@ export const cityStrategyData = {
     "slug": "pasighat",
     "url": "/pasighat/",
     "transit": "7-10 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg",
     "state": "Arunachal Pradesh",
     "state_hub_url": "/market-area/arunachal-pradesh/",
     "city": "Pasighat",
@@ -4011,8 +4000,8 @@ export const cityStrategyData = {
         "sec_num": "9.0",
         "sec_name": "Price guidance",
         "element": "H2 + body",
-        "heading": "Flange Prices for Pasighat Delivery",
-        "copy": "Indicative prices Ex-Mumbai works: ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg. Freight to Pasighat is itemized as a separate line so landed costs are clear.",
+        "heading": "What Drives Flange Prices for Pasighat Delivery",
+        "copy": "Your quote is priced line by line from grade, size, class, quantity and testing. Freight to Pasighat is itemized as a separate line so landed costs are clear.",
         "dev_note": "Price guidance"
       },
       {
@@ -4308,7 +4297,6 @@ export const cityStrategyData = {
     "slug": "tawang",
     "url": "/tawang/",
     "transit": "8-12 days",
-    "price_bands": "ASTM A105: ₹115–140/kg; Low-temp LF2: ₹145–180/kg; SS 304L/316L: ₹380–580/kg; High-tensile alloy: ₹240–350/kg",
     "state": "Arunachal Pradesh",
     "state_hub_url": "/market-area/arunachal-pradesh/",
     "city": "Tawang",
@@ -4400,8 +4388,8 @@ export const cityStrategyData = {
         "sec_num": "9.0",
         "sec_name": "Price guidance",
         "element": "H2 + body",
-        "heading": "Flange Prices for Tawang Delivery",
-        "copy": "Material prices: ASTM A105: ₹115–140/kg; Low-temp LF2: ₹145–180/kg; SS 304L/316L: ₹380–580/kg. Freight over mountain passes to Tawang is calculated at actual transporter tariffs and itemized clearly on your quotation.",
+        "heading": "What Drives Flange Prices for Tawang Delivery",
+        "copy": "Your quote is priced line by line from grade, size, class, quantity and testing. Freight over mountain passes to Tawang is calculated at actual transporter tariffs and itemized clearly on your quotation.",
         "dev_note": "Price guidance"
       },
       {
@@ -4697,7 +4685,6 @@ export const cityStrategyData = {
     "slug": "ziro",
     "url": "/ziro/",
     "transit": "7-10 days",
-    "price_bands": "ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg",
     "state": "Arunachal Pradesh",
     "state_hub_url": "/market-area/arunachal-pradesh/",
     "city": "Ziro",
@@ -4789,8 +4776,8 @@ export const cityStrategyData = {
         "sec_num": "9.0",
         "sec_name": "Price guidance",
         "element": "H2 + body",
-        "heading": "Flange Prices for Ziro Delivery",
-        "copy": "Indicative prices Ex-Mumbai works: ASTM A105 carbon steel: ₹115–140/kg; SS 304L/316L: ₹380–580/kg; Galvanised / AWWA: ₹130–165/kg. Road transport to Ziro is itemized transparently as a separate line.",
+        "heading": "What Drives Flange Prices for Ziro Delivery",
+        "copy": "Your quote is priced line by line from grade, size, class, quantity and testing. Road transport to Ziro is itemized transparently as a separate line.",
         "dev_note": "Price guidance"
       },
       {

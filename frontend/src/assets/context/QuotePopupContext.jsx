@@ -7,6 +7,7 @@ const QuotePopupContext = createContext();
 export const QuotePopupProvider = ({ children }) => {
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
   const [quoteProduct, setQuoteProduct] = useState("");
+  const [quoteMessage, setQuoteMessage] = useState("");
   const [isCallbackOpen, setIsCallbackOpen] = useState(false);
   // Contact details (phone / email) stay hidden until a quote/contact form is submitted
   const [isUnlocked, setIsUnlocked] = useState(isContactUnlocked);
@@ -17,8 +18,10 @@ export const QuotePopupProvider = ({ children }) => {
     return () => window.removeEventListener(CONTACT_UNLOCKED_EVENT, onUnlock);
   }, []);
 
-  const openQuotePopup = (productName = "") => {
+  // message: optional spec text (e.g. from the flange tools) prefilled into the quote form
+  const openQuotePopup = (productName = "", message = "") => {
     setQuoteProduct(typeof productName === "string" ? productName : "");
+    setQuoteMessage(typeof message === "string" ? message : "");
     setIsQuoteOpen(true);
   };
 
@@ -103,6 +106,7 @@ export const QuotePopupProvider = ({ children }) => {
         openQuotePopup,
         closeQuotePopup,
         quoteProduct,
+        quoteMessage,
         isCallbackOpen,
         openCallbackPopup,
         closeCallbackPopup,

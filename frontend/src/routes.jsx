@@ -62,6 +62,11 @@ const Certification = lazyPage(() => import('./assets/pages/Certification.jsx'))
 const CareerPage = lazyPage(() => import('./assets/pages/Career.jsx'));
 const DimensionChart = lazyPage(() => import('./assets/pages/tech-info/DimensionChart.jsx'));
 const FlangeDimensionCharts = lazyPage(() => import('./assets/pages/tech-info/FlangeDimensionCharts.jsx'));
+const FlangeDimensionFinder = lazyPage(() => import('./assets/pages/tech-info/FlangeDimensionFinder.jsx'));
+const FlangePTRating = lazyPage(() => import('./assets/pages/tech-info/FlangePTRating.jsx'));
+const FlangeBoltGasketChart = lazyPage(() => import('./assets/pages/tech-info/FlangeBoltGasketChart.jsx'));
+const FlangeCompatibilityChecker = lazyPage(() => import('./assets/pages/tech-info/FlangeCompatibilityChecker.jsx'));
+const FlangeMaterialSelector = lazyPage(() => import('./assets/pages/tech-info/FlangeMaterialSelector.jsx'));
 const ButtWeldElbowFittings = lazyPage(() => import('./assets/pages/products/buttWeldFittings/ButtWeldElbowFittings.jsx'));
 const Elbow180 = lazyPage(() => import('./assets/pages/products/buttWeldFittings/Elbow180.jsx'));
 const Elbow90 = lazyPage(() => import('./assets/pages/products/buttWeldFittings/Elbow90.jsx'));
@@ -346,6 +351,16 @@ export const appRoutes = (
     <Route path='/tech-info/dimension-chart/' element={<DimensionChart />} />
     <Route path='/tech-info/dimensions' element={<FlangeDimensionCharts />} />
     <Route path='/tech-info/dimensions/' element={<FlangeDimensionCharts />} />
+    <Route path='/tech-info/flange-dimension-finder' element={<FlangeDimensionFinder />} />
+    <Route path='/tech-info/flange-dimension-finder/' element={<FlangeDimensionFinder />} />
+    <Route path='/tech-info/flange-pressure-temperature-rating' element={<FlangePTRating />} />
+    <Route path='/tech-info/flange-pressure-temperature-rating/' element={<FlangePTRating />} />
+    <Route path='/tech-info/flange-bolt-gasket-chart' element={<FlangeBoltGasketChart />} />
+    <Route path='/tech-info/flange-bolt-gasket-chart/' element={<FlangeBoltGasketChart />} />
+    <Route path='/tech-info/flange-compatibility-checker' element={<FlangeCompatibilityChecker />} />
+    <Route path='/tech-info/flange-compatibility-checker/' element={<FlangeCompatibilityChecker />} />
+    <Route path='/tech-info/flange-material-selector' element={<FlangeMaterialSelector />} />
+    <Route path='/tech-info/flange-material-selector/' element={<FlangeMaterialSelector />} />
 
     {/* Flanges Category Hub & Types */}
     <Route path='/products/flanges' element={<FlangesCategoryHub />} />

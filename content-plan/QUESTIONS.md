@@ -59,6 +59,13 @@ a question and the next daily run will use it.
     to 45+ countries ... held in stock" card. FACTS.md has no evidence for 7–15 days or 45+ countries,
     and 24–48 h is pending (Q3). Can these rows be replaced with "stated on your written quote"? They
     were left as they are because they are shared template text.
+    The same template data (`marketAreaData.js`) also says "road freight ≈ N days to <city>" on 98
+    city pages and "Packing: (seaworthy) crates or pallets with rust-preventive coating" on all 132,
+    and each page shows a "Seaworthy Packing" card. Some India strategy pages (`cityStrategyData.js`)
+    describe packing in detail (rust-preventive grease or varnish, plastic face protectors,
+    moisture-barrier film, VCI wrapping, treated wooden crates). None of this is confirmed. Confirm
+    the road transit times and your standard packing, or allow these lines to say "stated on your
+    written quote", as the export town pages now do (Q34). Left unchanged until you answer.
 20. **Removed from the 20 improved city pages (2026-11-14):** the "We keep MOQs low ... roughly 100 pieces
     or 500 kg per grade" FAQ (see Q4), "Documentation is aligned to operator vendor-approval formats"
     (Dibrugarh, see Q6), "100% PMI is standard on alloy and stainless", "grades held in stock", and the
@@ -86,3 +93,8 @@ a question and the next daily run will use it.
 
 - Do we make orifice flanges (ASME B16.36, with pressure taps and jack screws)? Buyers search for them, but no product page lists them. If yes, an orifice flange page can be added.
 - 2026-12-04: Nu'ayjah and Bu Samra (Qatar) have no Wikipedia article and no other source checked. Is there local information (zone, landmarks, projects) for these two towns, or should their pages stay as they are?
+
+31. **Thin Saudi town sources (Day 6):** Al-Oyoon has no Wikipedia article of its own (its page uses Al-Ahsa Governorate facts) and the Ghawiyah article is very short. Is there local information (projects, industrial areas, utilities) for these two towns?
+32. **Hajrah location (Day 6):** the Wikipedia article gives a 150 km distance that does not match its mapped location, so the page gives no distance. Confirm where the town is if you know it.
+33. **Duba port (Day 6):** no source confirms a container service into Duba, so the page quotes via Yanbu or Jeddah. Tell us if you have shipped flanges into Duba directly.
+34. **Finishes and packing on town pages (Day 6 fix):** 35 programme town pages (Saudi Arabia and Qatar) said we supply galvanised, painted or coated flanges, or described packing we have not confirmed (seaworthy wooden cases, covers on raised faces and RTJ grooves, rust preventive, case-weight marking). They now say "state it on the RFQ; the quote confirms what we can offer", as in Q10/Q22. Lines that began "Orders are..." (an order history we cannot show) now describe the work instead. Confirm which finishes and packing you supply and the pages can say so. A second sweep the same day rewrote 45 more lines on 30 town pages in Saudi Arabia, Qatar and the UAE (case marking, labelling, packing per site or job) as RFQ requests. Pages still say each flange is marked with grade, size, class and heat number: confirm this matches your marking.

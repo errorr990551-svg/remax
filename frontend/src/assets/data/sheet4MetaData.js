@@ -71,9 +71,39 @@ export const sheet4MetaData = {
     "h1": "Flange Supplier in Jharkhand",
     "priority": "P1"
   },
+  "/tech-info/flange-dimension-finder/": {
+    "title": "Flange Dimension Finder: ASME B16.5 & B16.47 Sizes",
+    "description": "Free flange dimension finder: OD, thickness, raised face, bolt circle, holes and hub for every B16.5 and B16.47 type, class and size, in inches or mm.",
+    "h1": "Flange Dimension Finder",
+    "priority": "P0"
+  },
+  "/tech-info/flange-pressure-temperature-rating/": {
+    "title": "Flange Pressure-Temperature Rating Calculator (B16.5)",
+    "description": "Free B16.5 flange pressure-temperature rating calculator: working pressure of 30 grades in Class 150 to 2500 at your temperature, in bar or psi.",
+    "h1": "Flange Pressure-Temperature Rating Checker",
+    "priority": "P0"
+  },
+  "/tech-info/flange-bolt-gasket-chart/": {
+    "title": "Flange Bolt & Gasket Chart: Stud Size, Length, RTJ Ring",
+    "description": "Stud bolt count, diameter and length, nuts, gasket type and RTJ ring number with groove sizes for every ASME B16.5 flange class and size.",
+    "h1": "Flange Bolt and Gasket Chart",
+    "priority": "P0"
+  },
+  "/tech-info/flange-compatibility-checker/": {
+    "title": "Will These Flanges Mate? ASME vs EN 1092-1 vs JIS Checker",
+    "description": "Check if two flanges bolt together: ASME B16.5, B16.47 Series A and B, EN 1092-1 PN 10 to 40 and JIS 10K/20K drilling, bolts and facing compared.",
+    "h1": "Will It Mate? Flange Compatibility Checker",
+    "priority": "P0"
+  },
+  "/tech-info/flange-material-selector/": {
+    "title": "Flange Material Selector: A105, F316L, Duplex F51 or F53",
+    "description": "Pick a flange material from fluid, chlorides and temperature: A105, LF2, F11/F22, F91, F316L, duplex F51 or super duplex F53/F55, with reasons.",
+    "h1": "Flange Material Selector",
+    "priority": "P0"
+  },
   "/tech-info/dimensions/": {
-    "title": "ASME B16.5 Flange Dimensions Chart: Class 150 & 300",
-    "description": "Look up flange OD, thickness, bolt circle, number of bolts and hole size in seconds. Free ASME B16.5 Class 150 and 300 chart, NPS 1/2 to 24, in inches.",
+    "title": "ASME B16.5 Flange Dimensions Chart in mm: Class 150 & 300",
+    "description": "Flange OD, thickness, bolt circle (PCD) and bolts for ASME B16.5 Class 150 and 300, NPS 1/2 to 24, in mm and inches, with pressure ratings in bar.",
     "h1": "Flange Dimension Charts (ASME B16.5)",
     "priority": "P0"
   },
