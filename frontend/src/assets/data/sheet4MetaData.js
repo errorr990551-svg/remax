@@ -134,7 +134,7 @@ export const sheet4MetaData = {
   },
   "/products/flanges/blind-flange/": {
     "title": "Blind Flange Manufacturer | ASME B16.5 Dimensions & Weight",
-    "description": "ASME B16.5 blind flange dimensions & weight (kg) chart, NPS 1/2\"-60\", Class 150-2500, RF/FF/RTJ, in A105, SS 316L & duplex. 3.1 MTC. Get a written quote.",
+    "description": "ASME B16.5 blind flange dimensions & weight (kg) chart, NPS 1/2\"-24\", Class 150-2500, RF/FF/RTJ, in A105, SS 316L & duplex. 3.1 MTC. Get a written quote.",
     "h1": "Blind Flange Manufacturer in India (ASME B16.5 / B16.47)",
     "product": {
       "name": "Blind Flange (ASME B16.5 / B16.47)",
@@ -153,7 +153,7 @@ export const sheet4MetaData = {
   },
   "/products/flanges/weld-neck-flange/": {
     "title": "Weld Neck Flange Manufacturer | ASME B16.5 Dimensions Chart",
-    "description": "ASME B16.5 weld neck flange dimensions, hub & bore chart and pressure-temperature ratings, NPS 1/2\"-60\", Class 150-2500, A105, SS 316L, duplex. 3.1 MTC.",
+    "description": "ASME B16.5 weld neck flange dimensions, hub & bore chart and pressure-temperature ratings, NPS 1/2\"-24\", Class 150-2500, A105, SS 316L, duplex. 3.1 MTC.",
     "h1": "Weld Neck Flange Manufacturer in India (WNRF, ASME B16.5 / B16.47)",
     "product": {
       "name": "Weld Neck Flange (WNRF / WNRTJ)",

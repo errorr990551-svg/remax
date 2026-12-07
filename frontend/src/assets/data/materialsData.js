@@ -140,7 +140,7 @@ export const materialsData = {
       },
       {
         "q": "What is the maximum continuous service temperature for ASTM A105?",
-        "a": "Per ASME B16.5 material group 1.1 tables, ASTM A105 is rated up to 427°C (800°F). Above 427°C, graphitization risk increases and structural strength drops significantly, requiring Cr-Mo alloy steel grades like F11 or F22."
+        "a": "ASME B16.5 Group 1.1 tables list ratings for ASTM A105 up to 538°C (1000°F), but the standard notes that on prolonged exposure above about 425°C (800°F) the carbide phase of carbon steel may convert to graphite. For long-term service above that, Cr-Mo alloy grades such as F11 or F22 are normally specified."
       },
       {
         "q": "Is ASTM A105 identical to ASTM A105N?",
