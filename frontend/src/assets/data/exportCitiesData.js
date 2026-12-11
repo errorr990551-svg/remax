@@ -507,23 +507,23 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/al-artaweeiyah/",
     "h1": "Flange Supplier in Al Artaweeiyah, Saudi Arabia",
     "metaTitle": "Flange Supplier in Al Artaweeiyah, Saudi Arabia",
-    "metaDescription": "Flanges for Al Artaweeiyah on the Riyadh–Kuwait road: threaded, socket weld, slip-on and blind flanges NPS ½–4 in A105 and stainless. Get a quote.",
+    "metaDescription": "Flanges for Al Artaweeiyah on the Riyadh–Kuwait road: slip-on, weld neck, blind and threaded flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
     "keywords": "flange supplier al artaweeiyah; flange manufacturer for al artaweeiyah; flange price al artaweeiyah; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Al Artaweeiyah?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies small-bore forged flanges for wells, farms and roadside works in Al Artaweeiyah (Al Artawiyah), on the highway between Riyadh and Kuwait.",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building work in Al Artaweeiyah, shipped from Mumbai to Jubail and trucked inland.",
     "local": {
-      "region": "Riyadh Province, on the Riyadh–Kuwait road",
+      "region": "Riyadh Province",
       "paragraphs": [
-        "Al Artawiyah is a hijrah, a settlement founded as a Bedouin camp, in Riyadh Province. It sits on the road between Riyadh and Kuwait, about 250 km north-west of Riyadh in a straight line. The nearest seaports are on the Eastern Province coast at Jubail and Dammam, from where flange orders reach the town by road.",
-        "Settlements along a long highway typically need flanges for water wells, farms, fuel stations and roadside workshops, and most of that work runs Class 150 threaded, socket weld, slip-on and blind flanges from NPS ½ to 4. For threaded flanges, state the thread (NPT to ASME B1.20.1); for socket weld flanges, the pipe schedule, because it sets the bore."
+        "Al Artaweeiyah, also written Al Artawiyah, is a settlement in Riyadh Province on the road between Riyadh and Kuwait. It began as a Bedouin hijrah, a centre for the Mutair tribe, and was one of the earliest Ikhwan settlements of the early 20th century, led by Faisal al-Dawish. The climate is dry, with about 208 mm of rain a year and July highs averaging 42.6 °C. The nearest port we ship to is Jubail Commercial Port, roughly 430 km east in a straight line.",
+        "Water storage, pumping and building services are the usual scope. Class 150 A105 covers most lines; list spares and blinds on the same RFQ so the order arrives complete. Where a pump discharge can surge past 19.6 bar, the Class 150 rating at ambient temperature, move that line to Class 300, rated 51.1 bar."
       ],
       "industries": [
-        "Water wells and farm pumping",
-        "Fuel stations and roadside workshops",
-        "Highway utility works"
+        "Water storage and pumping",
+        "Building contractors",
+        "Farm and livestock water"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Al_Artawiyah",
@@ -533,12 +533,16 @@ export const exportCitiesData = {
     },
     "faqs": [
       {
-        "q": "Do you supply threaded flanges for wells near Al Artaweeiyah?",
-        "a": "Yes. Threaded flanges to ASME B16.5 are cut with NPT threads to ASME B1.20.1, in A105 or stainless. Give the NPS and class; threaded flanges are generally kept out of cyclic or high-temperature service."
+        "q": "Does high summer heat affect the flange class?",
+        "a": "Ratings drop with temperature: A105 Class 150 is 19.6 bar at 38 °C and 17.7 bar at 100 °C. Check lines carrying hot water at their real temperature."
       },
       {
-        "q": "Which port do flanges for Al Artaweeiyah go to?",
-        "a": "Jubail Commercial Port or King Abdulaziz Port in Dammam, on the Gulf coast east of the town. Tell us your forwarder's choice and we quote CFR or CIF."
+        "q": "Jubail or Dammam for Al Artaweeiyah?",
+        "a": "Jubail is nearer in a straight line, about 430 km. We quote CFR/CIF either port, or FOB Mumbai."
+      },
+      {
+        "q": "How do we check flanges on arrival?",
+        "a": "Each flange is marked with standard, size, class, grade and heat number, matching the EN 10204 3.1 certificate and packing list."
       }
     ]
   },
@@ -551,38 +555,42 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/al-bukayriyah/",
     "h1": "Flange Supplier in Al Bukayriyah, Saudi Arabia",
     "metaTitle": "Flange Supplier in Al Bukayriyah, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Al Bukayriyah, Al-Qassim: Class 150 carbon steel and F304L/F316L stainless flanges for farm, water and food plants, 3.1 MTC. Get a quote.",
+    "metaDescription": "Flanges for Al Bukayriyah, south-west of Buraydah: slip-on, weld neck and blind flanges to ASME B16.5 in A105 and F316L, 3.1 MTC. Get a quote.",
     "keywords": "flange supplier al bukayriyah; flange manufacturer for al bukayriyah; flange price al bukayriyah; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies forged flanges to Al Bukayriyah in Al-Qassim, for farms, food plants and water pumping south-west of Buraidah.",
+    "intro": "Remax Forge supplies forged flanges for farm, orchard and building work in Al Bukayriyah, shipped from Mumbai to the Gulf and trucked to Al-Qassim.",
     "local": {
-      "region": "Al-Qassim Province (Najd)",
+      "region": "Al-Qassim Province",
       "paragraphs": [
-        "Al Bukayriyah is in the heart of Al-Qassim Province in Najd, central Saudi Arabia, about 36 km south-west of Buraidah and about 15 km west of Al-Qassim Airport. Onaizah lies about 30 km to the east and Ayyun al-Jawa about 25 km away; neighbouring places include Riyad al-Khabra, Al-Rass and Al-Fuwailiq. It belongs to the same Qassim farming region as Buraidah, known as the kingdom's agricultural capital.",
-        "Qassim orders often serve farms, date-handling plants and water pumping, which mostly use Class 150 flanges in A105, or stainless F304L/F316L on food-contact lines. Sea freight lands on the Gulf coast and travels inland by road; give the delivery point and we quote the shipment to the port your forwarder uses."
+        "Al Bukayriyah is a town in the heart of Al-Qassim Province in Najd, about 36 km south-west of Buraydah, 15 km west of Al-Qassim Airport and around 30 km from Unaizah, with 25,153 residents in 2018. Its farms and orchards are credited with giving it milder summers than much of Najd, and the Battle of Bekeriyah was fought here in 1904. The nearest port we ship to is Jubail Commercial Port, roughly 600 km east in a straight line.",
+        "Orchard irrigation and farm pumping make up most lines, in Class 150 A105 with flat-face flanges at cast iron pumps. Orders can travel with Buraydah or Unaizah deliveries. Give the pipe schedule for every weld neck, since its bore is machined to match the pipe inside diameter."
       ],
       "industries": [
-        "Date handling and packing plants",
-        "Farm irrigation and pump stations",
-        "Workshops near Al-Qassim Airport"
+        "Orchard and farm irrigation",
+        "Pump and well contractors",
+        "Building projects"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Al_Bukayriyah",
-        "https://en.wikipedia.org/wiki/Buraydah"
+        "https://en.wikipedia.org/wiki/Jubail"
       ],
-      "port": "Jubail Commercial Port or King Abdulaziz Port, Dammam, then by road to Al-Qassim (sea freight)"
+      "port": "Jubail Commercial Port, Jubail, roughly 600 km east in a straight line (sea freight)"
     },
     "faqs": [
       {
-        "q": "Can you supply pickled and passivated stainless flanges to Al Bukayriyah?",
-        "a": "Tell us the surface treatment your food line needs with the RFQ. F304L and F316L flanges to ASTM A182 come with EN 10204 3.1 certificates, and we confirm in the quote which finish we can provide."
+        "q": "Can Al Bukayriyah share a consignment with Unaizah?",
+        "a": "Yes. Mark the town against each RFQ line; the quote confirms how the consignment can be split."
       },
       {
-        "q": "Can you quote delivery to Al Bukayriyah?",
-        "a": "Yes. Sea freight goes to a Gulf port and on by road into Al-Qassim; give the site address and the Incoterm you want (FOB, CFR, CIF or a delivered term) and we quote."
+        "q": "What does an NPS 6 Class 150 flange use?",
+        "a": "Eight 3/4 in studs; the flange is 280 mm across. Class 300 at the same size has twelve studs and is 320 mm across, so count the holes on an old flange before ordering a replacement for an orchard pump set."
+      },
+      {
+        "q": "How do flanges reach Al Bukayriyah?",
+        "a": "By sea to Jubail or Dammam, then by road to Al-Qassim. We quote FOB Mumbai or CFR/CIF the port with road terms."
       }
     ]
   },
@@ -595,39 +603,42 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/badr/",
     "h1": "Flange Supplier in Badr, Saudi Arabia",
     "metaTitle": "Flange Supplier in Badr, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Badr via Yanbu port: weld neck, RTJ and blind flanges to ASME B16.5, bore to your schedule, EN 10204 3.1 or 3.2 inspection. Get a quote.",
+    "metaDescription": "Flanges for Badr, south-west of Medina: weld neck, slip-on, blind and threaded flanges to ASME B16.5, shipped via Yanbu with 3.1 MTC. Get a quote.",
     "keywords": "flange supplier badr; flange manufacturer for badr; flange price badr; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Badr?",
     "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies forged flanges to Badr in Medina Province, shipped through Yanbu, the Red Sea port and industrial city about 80 km away.",
+    "intro": "Remax Forge supplies forged flanges for water, building and maintenance work in Badr, shipped from Mumbai to Yanbu Commercial Port and taken a short way inland.",
     "local": {
-      "region": "Badr Governorate, Medina Province (Hejaz)",
+      "region": "Medina Province (Badr Governorate)",
       "paragraphs": [
-        "Badr, also called Badr Hunayn, is a governorate of Medina Province in the Hejaz, about 130 km from Medina. It is the site of the Battle of Badr in 624 CE, one of the defining events of early Islamic history. Yanbu, a major port and industrial centre known for its oil refineries and Yanbu Industrial City, lies roughly 80 km to the north-west in a straight line, making Yanbu Commercial Port the natural entry point for flange shipments.",
-        "Being close to Yanbu, sites in Badr can draw on contractors who already work for Yanbu's industrial city and refineries. For process or plant tie-ins we supply weld neck flanges with the bore machined to your pipe schedule, raised face or RTJ, with EN 10204 3.1 certificates, or 3.2 with an inspector you appoint."
+        "Badr is a governorate in Medina Province in the Hejaz, about 130 km south-west of Medina, with 58,259 residents in 2022. It sits in a harsh landscape of desert plains, steep hills and sand dunes, with low rainfall falling mostly from November to February. In pre-Islamic times it lay on the caravan route from Mecca to Damascus and was known for its wells, and the Battle of Badr was fought here in 624. Yanbu Commercial Port is roughly 80 km north-west in a straight line, one of the shortest port-to-site legs in the region.",
+        "With the port this close, small and urgent maintenance orders make sense. Water storage, pumping and building lines are the usual scope, in Class 150 A105 with blinds and threaded flanges for small-bore work."
       ],
       "industries": [
-        "Contractors serving Yanbu industry",
-        "Water and farm pumping",
-        "Municipal and road works"
+        "Water wells and storage",
+        "Building contractors",
+        "Maintenance spares"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Badr,_Saudi_Arabia",
-        "https://en.wikipedia.org/wiki/Yanbu",
         "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
       ],
       "port": "Yanbu Commercial Port, Yanbu, roughly 80 km north-west in a straight line (sea freight)"
     },
     "faqs": [
       {
-        "q": "Can flanges for Badr be shipped to Yanbu?",
-        "a": "Yes. We quote CFR or CIF Yanbu Commercial Port, roughly 80 km from Badr in a straight line, or Jeddah Islamic Port if your forwarder prefers."
+        "q": "How close is Badr to the port?",
+        "a": "Yanbu Commercial Port is about 80 km away in a straight line. We quote FOB Mumbai or CFR/CIF Yanbu and the short road leg to Badr with the address."
       },
       {
-        "q": "Can a third-party inspector witness tests on flanges for a Badr project?",
-        "a": "Yes. Name the agency and the hold points (dimensional, hardness, PMI) on your order. The inspector witnesses at our Mumbai works and co-signs an EN 10204 3.2 certificate."
+        "q": "What does a threaded flange need from Class 600 up?",
+        "a": "ASME B16.5 requires the pipe to be Schedule 80 or heavier. For vibrating or cycling lines a welded flange is generally preferred."
+      },
+      {
+        "q": "How do we identify an unknown flange?",
+        "a": "Measure the outside diameter, the bolt circle and the number of holes, then check them in our Flange Dimension Finder against the ASME B16.5 tables."
       }
     ]
   },
@@ -689,23 +700,23 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/bisha/",
     "h1": "Flange Supplier in Bisha, Saudi Arabia",
     "metaTitle": "Flange Supplier in Bisha, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Bisha and Wadi Bisha via Jazan or Jeddah: Class 150 ASME and EN 1092-1 PN 16 flanges for pumps, irrigation and water works. Get a quote.",
+    "metaDescription": "Flanges for Bisha and Wadi Bisha: Class 150/300 weld neck, slip-on and blind flanges, ASME B16.5, via Jazan or Jeddah, 3.1 MTC. Get a quote.",
     "keywords": "flange supplier bisha; flange manufacturer for bisha; flange price bisha; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Bisha?",
     "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies forged flanges for irrigation, pumping and municipal water projects in Bisha, along Wadi Bisha in Asir Province.",
+    "intro": "Remax Forge supplies forged flanges for water, farm and municipal projects in Bisha, shipped from Mumbai to a Red Sea port and trucked inland.",
     "local": {
-      "region": "Bisha Governorate, Asir Province",
+      "region": "Asir Province (Bisha Governorate)",
       "paragraphs": [
-        "Bisha, also known as Qal'at Bishah, is a town in Asir Province that was once a province of its own. The 2022 census counted 202,096 people in the governorate, spread over nearly 240 villages and 58 larger settlements on both sides of Wadi Bisha, described as the longest valley in the Arabian Peninsula. The town stands about 610 m above sea level, and the Port of Jazan is roughly 350 km to the south in a straight line.",
-        "A long valley of farms and villages means pumping, irrigation and municipal water work, mostly at Class 150. We supply slip-on, weld neck and blind flanges in A105 and, where pumps or valves follow European standards, EN 1092-1 PN 16 flanges. Tell us the standard of the equipment you are connecting to, so the bolt pattern matches."
+        "Bisha is a city in Asir Province, once a province of its own, with 202,096 people in the metro area at the 2022 census. It stands about 610 m above sea level along the Bisha Valley, described as the longest valley in the Arabian Peninsula, with nearly 240 villages. The area is known for around three million palm trees, and water from the King Fahad Dam was redirected to drinking supply. The University of Bisha is here. The nearest port we ship to is the Port of Jazan, roughly 350 km south in a straight line.",
+        "Drinking water mains, pump stations and farm networks along the valley make up much of the demand. Most lines run in Class 150 or Class 300 A105, with F316L for treated water where the specification asks for stainless. Give the pipe schedule on weld necks so the bore matches."
       ],
       "industries": [
-        "Valley irrigation and pumping",
-        "Municipal water and sewer works",
-        "Village utility projects"
+        "Drinking water transmission",
+        "Date palm farm irrigation",
+        "Municipal and university projects"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Bisha",
@@ -715,12 +726,16 @@ export const exportCitiesData = {
     },
     "faqs": [
       {
-        "q": "Which flanges suit irrigation pumps in Wadi Bisha?",
-        "a": "Usually Class 150 raised-face slip-on or weld neck flanges in A105, or flanges to the pump maker's own standard. Under ASME B16.5 a Class 150 A105 flange is rated 19.6 bar up to 38 °C, which covers most low-pressure water service."
+        "q": "Why give the pipe schedule for Bisha weld necks?",
+        "a": "The weld neck bore is machined to match the pipe inside diameter, so a Schedule 40 flange will not line up with Schedule 80 pipe. Give the schedule or the bore for each size, and flag any line where the wall changes."
       },
       {
-        "q": "Do you ship flanges for Bisha through Jazan or Jeddah?",
-        "a": "Either. The Port of Jazan is roughly 350 km south of Bisha in a straight line, and Jeddah Islamic Port is the larger option. Tell us your forwarder's choice and we quote CFR or CIF."
+        "q": "F316L or F304L for treated water?",
+        "a": "Both sit in ASME B16.5 material group 2.3, rated 15.9 bar in Class 150 at ambient temperature and 13.3 bar at 100 °C. F316L adds molybdenum for better resistance to chloride pitting."
+      },
+      {
+        "q": "Jazan or Jeddah for a Bisha delivery?",
+        "a": "Jazan is nearer in a straight line, about 350 km; Jeddah is the alternative some forwarders prefer for the road route. We quote CFR/CIF either port, or FOB Mumbai if you book the freight."
       }
     ]
   },
@@ -821,23 +836,23 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/al-bahah/",
     "h1": "Flange Supplier in Al Bahah, Saudi Arabia",
     "metaTitle": "Flange Supplier in Al Bahah, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Al Bahah hotel, HVAC and fire-water projects: ASME B16.5, EN 1092-1 and JIS B2220 drilling, Class 150/300, 3.1 MTC. Get a quote.",
+    "metaDescription": "Flanges for Al Bahah in the Sarawat Mountains: weld neck, slip-on and blind flanges to ASME B16.5, via Jeddah, EN 10204 3.1 MTC. Get a quote.",
     "keywords": "flange supplier al bahah; flange manufacturer for al bahah; flange price al bahah; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Saudi Arabia projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Al Bahah?",
     "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies forged flanges to Al Bahah, the mountain capital of Al-Baha Province, for hotels, public buildings and tourism projects.",
+    "intro": "Remax Forge supplies forged flanges for water, building and farm work in Al Bahah, shipped from Mumbai to Jeddah Islamic Port and trucked up into the mountains.",
     "local": {
-      "region": "Al-Baha Province (provincial capital)",
+      "region": "Al-Baha Province (capital)",
       "paragraphs": [
-        "Al-Baha (also spelled Al-Bahah) is the capital and administrative centre of Al-Baha Province, a city of the Hejaz set in the Sarawat Mountains and one of the country's notable tourist destinations. Jeddah Islamic Port lies roughly 290 km to the north-west in a straight line and is the usual sea entry for the province.",
-        "Hotels, public buildings and tourism projects in the province run plumbing, HVAC and fire-water systems, typically on Class 150 and 300 flanges. Fire-water lines often connect valves and pumps from different makers, so give the flange standard of each item you are mating to (ASME B16.5, EN 1092-1 or JIS B2220) and we match the drilling."
+        "Al Bahah is the capital of Al-Baha Province, the smallest province in the kingdom at 11,000 km², with 90,515 residents in the city in 2022. It sits in the Sarawat Mountains at about 2,200 m, and the province is known for honey, vegetables, grain, fruit and dates. King Saud Domestic Airport at Al-Aqiq offers domestic flights, and residents use Abha, Taif or Jeddah for international travel. Flanges for Al Bahah come by sea to Jeddah Islamic Port, roughly 290 km north-west in a straight line, then up the mountain roads.",
+        "Mountain water lifting and town services are the main demand. Static head adds pressure fast, so give the elevation difference or the design pressure for each pumped line, and state any handling limit at the site on the RFQ."
       ],
       "industries": [
-        "Hotel and tourism construction",
-        "Fire-water and HVAC systems",
-        "Provincial government buildings"
+        "Mountain water lifting",
+        "Building and municipal work",
+        "Farm and greenhouse irrigation"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Al-Baha",
@@ -847,12 +862,16 @@ export const exportCitiesData = {
     },
     "faqs": [
       {
-        "q": "Can you match flanges to European or Japanese valves in Al Bahah?",
-        "a": "Yes. EN 1092-1 and JIS B2220 flanges have different bolt circles from ASME B16.5. Give the standard, size and PN or K rating of the valve and we supply matching flanges."
+        "q": "How much pressure does a 200 m water lift add?",
+        "a": "About 0.98 bar per 10 m, so 200 m of head is roughly 20 bar before surge, already above A105 Class 150 at 19.6 bar. Class 300, rated 51.1 bar, is the usual choice."
       },
       {
-        "q": "Which port do you use for Al Bahah deliveries?",
-        "a": "Jeddah Islamic Port, roughly 290 km north-west of Al Bahah in a straight line. We quote CFR or CIF Jeddah, with onward terms on request."
+        "q": "Which port serves Al Bahah?",
+        "a": "Jeddah Islamic Port, about 290 km away. We quote FOB Mumbai or CFR/CIF Jeddah and road terms to the site."
+      },
+      {
+        "q": "What is the raised face height on Class 300?",
+        "a": "2 mm, the same as Class 150; from Class 400 up it is 7 mm. Order flat-face flanges where they meet cast iron pumps."
       }
     ]
   },
@@ -909,23 +928,23 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/dhahran/",
     "h1": "Flange Supplier in Dhahran, Saudi Arabia",
     "metaTitle": "Flange Supplier in Dhahran, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Dhahran oil and gas work: weld neck, RTJ and blind flanges to Class 2500, NACE statements, hardness tests, EN 10204 3.2. Get a quote.",
+    "metaDescription": "Flanges for Dhahran's oil, gas and building projects: ASME B16.5 weld neck, blind and RTJ flanges, NACE sour service, 3.1/3.2 MTC. Get a quote.",
     "keywords": "flange supplier dhahran; flange manufacturer for dhahran; flange price dhahran; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies forged flanges to contractors and maintenance teams in Dhahran, the administrative centre of the Saudi oil industry, and states plainly what it is and is not approved for.",
+    "intro": "Remax Forge ships forged flanges for oil and gas, plant maintenance and building work in Dhahran, with cargo landed at King Abdulaziz Port in neighbouring Dammam.",
     "local": {
-      "region": "Eastern Province (Greater Dammam)",
+      "region": "Eastern Province (Dammam Metropolitan Area)",
       "paragraphs": [
-        "Dhahran, with 143,936 residents in 2022, is a major administrative centre of the Saudi oil industry and part of Greater Dammam with Dammam and Khobar. The concession signed in Jeddah on 29 May 1933 with Standard Oil of California led to commercial production from 1938, and the company it created, ARAMCO, is today the state-owned Saudi Aramco. King Abdulaziz Port in Dammam is about 30 km away.",
-        "Oil and gas work tied to Dhahran often follows Saudi Aramco's SAES-L-109 for flanges, stud bolts and gaskets, which also requires an approved manufacturer. Remax Forge does not claim that approval, so if your project needs it, say so at RFQ stage. For other oilfield and contractor work we supply weld neck, RTJ and blind flanges to ASME B16.5 and B16.47, with NACE statements, hardness tests and EN 10204 3.2 inspection on order."
+        "Dhahran is a city in the Eastern Province with 143,936 residents in 2022, part of a Dammam metropolitan area of about 2.2 million. It is the headquarters city of the kingdom's national oil company. An oil concession was signed in 1933, commercial oil was first produced in 1938, and Dammam Well No. 7 is described as the first commercially viable well in Saudi Arabia. The city lies about 15 km south of Dammam and a short way west of Khobar, and King Fahd International Airport is about 40 km away. King Abdulaziz Port in Dammam is roughly 30 km north in a straight line.",
+        "Oil and gas work here means higher classes, ring-joint facings and sour service paperwork. Give the ring number with every RTJ line, mark sour service line by line, and state whether the contract needs a 3.1 or a 3.2 certificate."
       ],
       "industries": [
-        "Oil and gas contractors and EPC buyers",
-        "Sour-service maintenance spares",
-        "Industrial suppliers in Greater Dammam"
+        "Oil and gas operators and contractors",
+        "Plant maintenance and shutdowns",
+        "Commercial and residential building"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Dhahran",
@@ -935,12 +954,16 @@ export const exportCitiesData = {
     },
     "faqs": [
       {
-        "q": "Are your flanges approved for Saudi Aramco projects?",
-        "a": "We do not claim Saudi Aramco approval. SAES-L-109 covers flanges for Aramco work and refers to approved manufacturers, so check your project's requirement first. Where that is not required, we quote to ASME B16.5 or B16.47 with full certificates."
+        "q": "What does sour service add to a Dhahran order?",
+        "a": "The flange must meet NACE MR0175/ISO 15156: A105 is supplied normalised, or normalised and tempered, with hardness at 22 HRC or below, reported with the mill certificate. Mark it on each RFQ line it applies to."
       },
       {
-        "q": "Do you supply RTJ flanges in Dhahran for high-pressure lines?",
-        "a": "Yes. RTJ weld neck and blind flanges in Class 600 to 2500, with grooves cut for ASME B16.20 R or RX rings. Give the ring number with the RFQ."
+        "q": "When do we need a 3.2 certificate?",
+        "a": "When the contract asks for independent validation. A 3.1 certificate is issued by the manufacturer's own inspection department; a 3.2 is also validated by an independent inspector or your representative, who witnesses the tests."
+      },
+      {
+        "q": "Which ring does an NPS 6 Class 600 RTJ flange take?",
+        "a": "Ring R45, the same as NPS 6 Class 300 and Class 900, while NPS 4 Class 600 takes R37. Naming the ring with the class avoids a mismatch with gaskets already in stock."
       }
     ]
   },
@@ -953,38 +976,42 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/dhurma/",
     "h1": "Flange Supplier in Dhurma, Saudi Arabia",
     "metaTitle": "Flange Supplier in Dhurma, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Dhurma, west of Riyadh: Class 150 and 300 slip-on, weld neck and blind flanges for farms, wells and workshops, 3.1 MTC. Get a quote.",
+    "metaDescription": "Flanges for Dhurma, west of Riyadh: Class 150/300 slip-on, weld neck and blind flanges to ASME B16.5 in A105 and F316L, 3.1 MTC. Get a quote.",
     "keywords": "flange supplier dhurma; flange manufacturer for dhurma; flange price dhurma; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Dhurma?",
     "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies forged flanges to Dhurma, just west of Riyadh, for farms, wells and small industrial units.",
+    "intro": "Remax Forge supplies forged flanges for farm, water and building work in Dhurma, shipped from Mumbai to the Gulf and trucked across Riyadh.",
     "local": {
-      "region": "Dhurma Governorate, Riyadh Province",
+      "region": "Riyadh Province (Dhurma Governorate)",
       "paragraphs": [
-        "Dhurma is a governorate of Riyadh Province about 60 km west of Riyadh, covering some 2,060 km², with 26,299 residents at the 2022 census. It lies on the inland side of the capital, so flange orders arrive by sea at King Abdulaziz Port in Dammam and cross Riyadh by road.",
-        "Farms, wells and small industrial units on the edge of the capital region need modest quantities of Class 150 and 300 flanges. To keep a small order moving, send one RFQ with every line (type, NPS, class, facing, schedule, material and quantity) and you get one itemised written quote, with the certificates listed against each item."
+        "Dhurma is a governorate in Riyadh Province, about 60 km west of Riyadh, with 26,299 residents at the 2022 census across about 2,060 km². It lies on a plain on the western slopes of the Tuwaiq Mountains, drained by three streams that fed its date palm plantations. The village of Qarqara and its historic market date to the Abbasid era, the clay Al-Fargh Palace is over 300 years old, and part of the governorate lies in the Imam Abdulrahman bin Faisal Reserve. The nearest port we ship to is Jubail Commercial Port, roughly 440 km north-east in a straight line.",
+        "Being close to Riyadh, Dhurma orders often ride with a city consignment. Farm water, pump stations and building services are the usual scope; give each line its delivery point and state any marking you need on the RFQ."
       ],
       "industries": [
-        "Farms and water wells",
-        "Small industrial units west of Riyadh",
-        "Utility tie-ins"
+        "Date palm farms",
+        "Pump and water contractors",
+        "Building projects near Riyadh"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Dhurma",
-        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+        "https://en.wikipedia.org/wiki/Jubail"
       ],
-      "port": "King Abdulaziz Port, Dammam, roughly 460 km north-east in a straight line (sea freight)"
+      "port": "Jubail Commercial Port, Jubail, roughly 440 km north-east in a straight line (sea freight)"
     },
     "faqs": [
       {
-        "q": "What is the Class 150 rating of an A105 flange for Dhurma water service?",
-        "a": "Under ASME B16.5, Class 150 in A105 is rated 19.6 bar from −29 to 38 °C, falling as temperature rises. If your line needs more, Class 300 (51.1 bar at the same temperature) is the next step."
+        "q": "Can Dhurma and Riyadh lines share a truck?",
+        "a": "Yes. Mark the site against each RFQ line and state any case marking you need; the quote confirms what we can offer."
       },
       {
-        "q": "How do you ship to Dhurma?",
-        "a": "By sea to King Abdulaziz Port, Dammam, then by road past Riyadh to Dhurma. We quote FOB Mumbai or CFR/CIF Dammam, and onward delivery terms on request."
+        "q": "Which flange for a pump discharge above 20 bar?",
+        "a": "Class 300. A105 Class 150 is rated 19.6 bar at ambient temperature and Class 300 51.1 bar, and the valves on that line must be the same class."
+      },
+      {
+        "q": "What is the bore of an NPS 3 slip-on?",
+        "a": "It passes over pipe of 88.9 mm outside diameter. In Class 150 the flange is 190 mm across with four 5/8 in studs on a 6 in bolt circle."
       }
     ]
   },
@@ -1039,16 +1066,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "diriyah",
     "url": "/export/saudi-arabia/diriyah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Diriyah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Diriyah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Diriyah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving diriyah; flange supplier diriyah; flange wholesaler diriyah; flange exporter to diriyah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Diriyah?",
+    "h1": "Flange Supplier in Diriyah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Diriyah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Diriyah's building, district cooling and water projects: ASME B16.5 weld neck, slip-on and blind flanges, A105 and F316L, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier diriyah; flange manufacturer for diriyah; flange price diriyah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Diriyah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for construction and utility work in Diriyah, on the north-western edge of Riyadh, shipped by sea to the Gulf and trucked in.",
+    "local": {
+      "region": "Riyadh Province (Diriyah Governorate)",
+      "paragraphs": [
+        "Diriyah lies on the north-western outskirts of Riyadh, on both sides of Wadi Hanifa. It was the original home of the House of Saud and capital of the Emirate of Diriyah from 1727 to 1818, and its At-Turaif District, built mostly of mud brick, was declared a UNESCO World Heritage Site in 2010. A new modern town was founded in the late 1970s and is the seat of Diriyah Governorate, which also includes Uyayna. Flanges for Diriyah arrive by sea at Jubail Commercial Port, roughly 400 km north-east in a straight line, then come in by road.",
+        "Large building programmes bring chilled water, fire, plumbing and irrigation lines together on one site. Split the RFQ by system and building so each case is marked for its own package, and list blinds and spares separately for commissioning."
+      ],
+      "industries": [
+        "Building and heritage-district contractors",
+        "District cooling and MEP",
+        "Fire protection and irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diriyah",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 400 km north-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can the order follow our building packages?",
+        "a": "Yes. Give the package or building against each RFQ line and state the marking you need; the quote confirms what we can offer."
+      },
+      {
+        "q": "Slip-on or weld neck for chilled water lines?",
+        "a": "A slip-on is fillet welded inside and out and is quicker to fit; a weld neck is butt welded through its hub, can be radiographed and suits higher pressure and cyclic service. Your line specification decides; where it allows either, slip-ons are common on low-pressure water."
+      },
+      {
+        "q": "What does an NPS 8 Class 300 flange need?",
+        "a": "Twelve 7/8 in studs, and ring R49 for the ring-joint version. The Class 150 flange of the same size has eight 3/4 in bolts, so the two cannot be mixed on one joint."
+      }
+    ]
   },
   "saudi-arabia/duba": {
     "tier": "1",
@@ -1220,16 +1277,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-ghat",
     "url": "/export/saudi-arabia/al-ghat/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al-Ghat | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al-Ghat | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al-Ghat, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al-ghat; flange supplier al-ghat; flange wholesaler al-ghat; flange exporter to al-ghat",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Al-Ghat?",
+    "h1": "Flange Supplier in Al-Ghat, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al-Ghat, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al-Ghat on Highway 65, north-west of Riyadh: weld neck, slip-on, blind and threaded flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al-ghat; flange manufacturer for al-ghat; flange price al-ghat; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and municipal work in Al-Ghat Governorate, shipped from Mumbai to the Gulf and trucked across Najd.",
+    "local": {
+      "region": "Riyadh Province (Al-Ghat Governorate)",
+      "paragraphs": [
+        "Al-Ghat is a governorate in Riyadh Province, about 240 km north-west of Riyadh along Highway 65. It covers about 5,500 km² with 13 administrative centres and had 10,799 residents at the 2022 census. Al-Ghat National Park, about 25 km², has around 30,000 planted trees, and a heritage village about 3 km from the modern town has buildings from the Abbasid period; Thamudic inscriptions line the west bank of Wadi Markh. The nearest port we ship to is Jubail Commercial Port, roughly 480 km east in a straight line.",
+        "A park irrigation network or a municipal pump station is a typical Al-Ghat job: Class 150 flanges in A105, flat-face flanges for cast iron pumps and valves, and blind flanges to cap branches. If you are matching an old flange, measure its outside diameter, bolt circle and number of holes, and our Flange Dimension Finder will give the ASME size and class."
+      ],
+      "industries": [
+        "Irrigation and park networks",
+        "Municipal pumping stations",
+        "Farm and workshop buyers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Ghat",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 480 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Why order flat-face flanges for Al-Ghat pumps?",
+        "a": "Many pumps and valves have cast iron flanges, which can crack if a raised-face steel flange is pulled hard against them. ASME B16.5 points to a flat-face steel flange with a full-face gasket for those joints."
+      },
+      {
+        "q": "What size is an NPS 3 Class 150 blind flange?",
+        "a": "190 mm across and at least 22.3 mm thick before the raised face, with four 0.75 in holes for 5/8 in studs on a 6 in bolt circle. Check those figures against the flange you need to close."
+      },
+      {
+        "q": "How does a shipment reach Al-Ghat?",
+        "a": "By sea to Jubail or Dammam, then by road inland. We quote FOB Mumbai or CFR/CIF the port, and onward road terms to Al-Ghat when you send the site address."
+      }
+    ]
   },
   "saudi-arabia/gerrha": {
     "tier": "1",
@@ -1238,16 +1325,45 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "gerrha",
     "url": "/export/saudi-arabia/gerrha/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Gerrha | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Gerrha | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Gerrha, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving gerrha; flange supplier gerrha; flange wholesaler gerrha; flange exporter to gerrha",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
+    "h1": "Flange Supplier in Gerrha, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Gerrha, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for the Al-Ahsa area, home of ancient Gerrha: weld neck, slip-on and blind flanges to ASME B16.5 via Dammam, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier gerrha; flange manufacturer for gerrha; flange price gerrha; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Gerrha?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges for oil, gas, farm and building work in the Al-Ahsa area, the region of ancient Gerrha, landed at King Abdulaziz Port in Dammam.",
+    "local": {
+      "region": "Al-Ahsa, Eastern Province",
+      "paragraphs": [
+        "Gerrha was an ancient trading city of Eastern Arabia, in the area that is now Al-Ahsa Governorate, dated from about 650 BC to 300 AD. Strabo placed it about 200 stadia, some 32 km, from the sea. In the Hellenistic period it was a major Gulf trading site and a source of aromatics, with goods from India passing through it; Antiochus III sailed there in 205 BC. Its exact site is still debated, with Hofuf and Thaj among the candidates. Searches under the old name usually mean Al-Ahsa, so we confirm the delivery point and the road leg from Dammam once you send the address.",
+        "Al-Ahsa buyers range from farms and date packers to oil and gas maintenance crews. Give the class, facing and grade for each line, the ring number for RTJ, and mark sour service where it applies."
+      ],
+      "industries": [
+        "Oil and gas maintenance",
+        "Date farms and packing",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gerrha"
+      ],
+      "port": "King Abdulaziz Port, Dammam, then by road to Al-Ahsa Governorate (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Where is a Gerrha delivery made?",
+        "a": "Gerrha is an ancient name for the Al-Ahsa area; give us the present-day site address and we quote CFR/CIF Dammam plus road terms to that point."
+      },
+      {
+        "q": "Do we need LF2 instead of A105?",
+        "a": "That depends on the design minimum temperature and your specification. Both are in ASME B16.5 material group 1.1 with the same ratings, but LF2 is impact tested at low temperature; if Charpy testing is specified, order LF2."
+      },
+      {
+        "q": "Will NPS 4 Class 1500 and Class 2500 flanges mate?",
+        "a": "No. NPS 4 Class 1500 is 310 mm across with 1-1/4 in studs and ring R39; Class 2500 is 355 mm across with 1-1/2 in studs and ring R38."
+      }
+    ]
   },
   "saudi-arabia/ghawiyah": {
     "tier": "1",
@@ -1323,16 +1439,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "hautat-sudair",
     "url": "/export/saudi-arabia/hautat-sudair/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Hautat Sudair | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Hautat Sudair | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Hautat Sudair, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving hautat sudair; flange supplier hautat sudair; flange wholesaler hautat sudair; flange exporter to hautat sudair",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Hautat Sudair, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Hautat Sudair, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Hautat Sudair, north of Riyadh: slip-on, weld neck, blind and threaded flanges to ASME B16.5, EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier hautat sudair; flange manufacturer for hautat sudair; flange price hautat sudair; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Hautat Sudair?",
     "faqQ3": "What quality testing is performed before export to Saudi Arabia?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, building and campus work in Hautat Sudair, shipped from Mumbai to Jubail and trucked south-west.",
+    "local": {
+      "region": "Riyadh Province (Sudair)",
+      "paragraphs": [
+        "Hautat Sudair, also written Hawtat Sudair, is a town in Riyadh Province about 140 km north of Riyadh, with 28,954 residents in 2010. The Majmaah University Astronomical Observatory is located in the town and takes part in sighting the Ramadan crescent. Public detail on the local economy is limited, so we confirm the road route once you send the site address. The nearest port we ship to is Jubail Commercial Port, roughly 430 km east in a straight line.",
+        "Building, campus and water lines are the likely scope, with blinds and spares for maintenance. For each line give flange type, NPS, class, facing, pipe schedule or bore and grade; the itemised written quote comes back within 30 minutes of a complete RFQ. Orders can share a consignment with Al Majma'ah or Riyadh deliveries."
+      ],
+      "industries": [
+        "University and campus services",
+        "Building contractors",
+        "Water and pumping"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hawtah_Sudayr",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 430 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Hautat Sudair lines join a Riyadh delivery?",
+        "a": "Yes. Give the address against each line and any marking you need on the RFQ."
+      },
+      {
+        "q": "What size is an NPS 4 Class 150 flange?",
+        "a": "230 mm across and at least 22.3 mm thick before the 2 mm raised face, with eight 5/8 in studs on a 190.5 mm bolt circle. Order studs long enough for two flanges, the gasket and both nuts, and note that the Class 300 flange of the same size is drilled differently."
+      },
+      {
+        "q": "Which port serves Hautat Sudair?",
+        "a": "Jubail, about 430 km east in a straight line, or Dammam. We quote CFR/CIF either port or FOB Mumbai."
+      }
+    ]
   },
   "saudi-arabia/habaala": {
     "tier": "1",
@@ -1485,16 +1631,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-hareeq",
     "url": "/export/saudi-arabia/al-hareeq/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al-Hareeq | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al-Hareeq | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al-Hareeq, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al-hareeq; flange supplier al-hareeq; flange wholesaler al-hareeq; flange exporter to al-hareeq",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Al-Hareeq?",
+    "h1": "Flange Supplier in Al-Hareeq, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al-Hareeq, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al-Hareeq's farms and dam works: Class 150/300 slip-on, weld neck and blind flanges in A105 and F316L, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al-hareeq; flange manufacturer for al-hareeq; flange price al-hareeq; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for irrigation and water projects in Al-Hareeq, shipped from Mumbai to King Abdulaziz Port in Dammam and trucked to the site.",
+    "local": {
+      "region": "Riyadh Province (Al-Hariq Governorate)",
+      "paragraphs": [
+        "Al-Hareeq, also written Al-Hariq, is a governorate in central Riyadh Province in Najd, with 10,864 residents in 2022 across 6,790 km². It is an agricultural hub: the Hareeq Dam was built in 1984 to manage seasonal floods and sustain the water table, and more than 340 specialised farms grow over 20 citrus varieties, about 5,000 tons a year, celebrated at the annual Al-Hariq Citrus Festival. The town is also known for dates and honey. Flanges for Al-Hareeq land at King Abdulaziz Port in Dammam, roughly 490 km north-east in a straight line.",
+        "Farm and orchard irrigation runs on pumped lines, so most orders are Class 150 slip-on flanges with flat-face flanges at the pumps and blinds for future branches. Group the list by farm or pump station and state any per-site marking you need on the RFQ."
+      ],
+      "industries": [
+        "Citrus and date farm irrigation",
+        "Dam and flood-control works",
+        "Pump and well contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Hariq",
+        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+      ],
+      "port": "King Abdulaziz Port, Dammam, roughly 490 km north-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can one Al-Hareeq order go to several farms?",
+        "a": "Yes. Group the line list by delivery point and state the marking each farm needs on the RFQ; the quote confirms what we can offer for splitting the consignment."
+      },
+      {
+        "q": "What slip-on flange fits 3 inch pipe?",
+        "a": "An NPS 3 slip-on, bored to pass over pipe with an 88.9 mm outside diameter. In Class 150 it is 190 mm across with four 5/8 in studs on a 6 in bolt circle. Slip-ons go by pipe outside diameter, so the wall thickness does not change the order."
+      },
+      {
+        "q": "Does pump discharge pressure change the class?",
+        "a": "It can. A105 Class 150 is rated 19.6 bar at ambient temperature and Class 300 is rated 51.1 bar. A discharge that can surge above about 19 bar needs Class 300 flanges, and the valves on that line must match."
+      }
+    ]
   },
   "saudi-arabia/harmah": {
     "tier": "1",
@@ -1503,16 +1679,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "harmah",
     "url": "/export/saudi-arabia/harmah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Harmah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Harmah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Harmah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving harmah; flange supplier harmah; flange wholesaler harmah; flange exporter to harmah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
+    "h1": "Flange Supplier in Harmah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Harmah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Harmah, beside Al Majma'ah: slip-on, weld neck, blind and threaded flanges to ASME B16.5 with EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier harmah; flange manufacturer for harmah; flange price harmah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Harmah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, building and maintenance work in Harmah, shipped from Mumbai to Jubail and trucked inland to Sudair.",
+    "local": {
+      "region": "Riyadh Province (Al Majma'ah Governorate)",
+      "paragraphs": [
+        "Harmah is a town in Riyadh Province, next to the city of Al Majma'ah and 211 km by road north-west of Riyadh, described as one of the most important historical towns of Najd. It sits in the desert, with extremely hot summers, relatively cool winters and low humidity; its districts include Al Shamaly, Ar Rawdah and Al Busairah. The author and poet Abdullah bin Idris came from Harmah. The nearest port we ship to is Jubail Commercial Port, roughly 450 km east in a straight line.",
+        "Orders for Harmah can travel with Al Majma'ah deliveries next door. Building plumbing, water storage and farm pumping are the usual lines; list spares and blinds on the same RFQ so they arrive with the main order."
+      ],
+      "industries": [
+        "Building and plumbing contractors",
+        "Water storage and pumping",
+        "Maintenance spares"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harmah",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 450 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Harmah and Al Majma'ah share a delivery?",
+        "a": "Yes. The two are side by side, so one consignment usually makes sense. Mark the address against each line on the RFQ."
+      },
+      {
+        "q": "Why do summer temperatures matter for flange class?",
+        "a": "Ratings fall as temperature rises: A105 Class 150 is 19.6 bar at 38 °C and 17.7 bar at 100 °C. Lines exposed to the sun or carrying hot water should be checked at their real temperature."
+      },
+      {
+        "q": "What does an NPS 10 Class 300 flange need?",
+        "a": "Sixteen 1 in studs on a 15.25 in bolt circle; the flange is 445 mm across and at least 46.1 mm thick before the raised face. The ring-joint version uses R53."
+      }
+    ]
   },
   "saudi-arabia/ha-il": {
     "tier": "1",
@@ -1660,16 +1866,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "jalajil",
     "url": "/export/saudi-arabia/jalajil/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Jalajil | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jalajil | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jalajil, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jalajil; flange supplier jalajil; flange wholesaler jalajil; flange exporter to jalajil",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Jalajil?",
+    "h1": "Flange Supplier in Jalajil, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Jalajil, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Jalajil in Sudair, north of Riyadh: slip-on, weld neck, blind and threaded flanges to ASME B16.5 with EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier jalajil; flange manufacturer for jalajil; flange price jalajil; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building work in Jalajil, shipped from Mumbai to Jubail and trucked south-west into Sudair.",
+    "local": {
+      "region": "Riyadh Province (Sudair area)",
+      "paragraphs": [
+        "Jalajil is a town in the Sudair area of Riyadh Province, about 180 km north of Riyadh. Its name is said to come from a word for water trickling between rocks in the valleys, and the geographer Yaqut al-Hamawi mentioned it. A cited source counts it among the most powerful territories of Sudair in the eleventh century. Public data on the town is thin, so we confirm the road route once you send the site address. Flanges for Jalajil come by sea to Jubail Commercial Port, roughly 450 km east in a straight line.",
+        "Small towns tend to order spares and short runs: blinds, threaded flanges for small-bore water and air lines, and slip-ons for pump sets. Send the whole list at once so it travels as one consignment."
+      ],
+      "industries": [
+        "Farm water and wells",
+        "Maintenance spares",
+        "Small building projects"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jalajil",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 450 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "When should we avoid threaded flanges?",
+        "a": "From Class 600 up, ASME B16.5 requires pipe threaded into the flange to be Schedule 80 or heavier. On lines with heavy vibration or temperature cycling a socket weld or weld neck flange is generally preferred."
+      },
+      {
+        "q": "Can a small order ship as a part load?",
+        "a": "Yes. A small order can travel as a part load to Jubail or Dammam, quoted FOB Mumbai or CFR/CIF the port. Ask for case dimensions and gross weight with the quote so the road leg can be booked early."
+      },
+      {
+        "q": "How do we size an old flange we need to replace?",
+        "a": "Measure the outside diameter, the bolt circle and the number and size of holes, then compare them with the ASME B16.5 tables in our Flange Dimension Finder to find the size and class."
+      }
+    ]
   },
   "saudi-arabia/jizan": {
     "tier": "1",
@@ -1732,16 +1968,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-jafr",
     "url": "/export/saudi-arabia/al-jafr/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al jafr | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al jafr | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al jafr, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al jafr; flange supplier al jafr; flange wholesaler al jafr; flange exporter to al jafr",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Al-Jafr, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al-Jafr, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al-Jafr near Hofuf, Al-Ahsa: slip-on, weld neck, blind and threaded flanges to ASME B16.5 via Dammam, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al jafr; flange manufacturer for al jafr; flange price al jafr; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Al jafr?",
     "faqQ3": "What quality testing is performed before export to Saudi Arabia?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for farm, hospital and building work in Al-Jafr, landed at King Abdulaziz Port in Dammam and trucked into Al-Ahsa.",
+    "local": {
+      "region": "Eastern Province (Al-Ahsa Governorate)",
+      "paragraphs": [
+        "Al-Jafr is one of the eastern villages of Al-Ahsa in the Eastern Province, about 10 km from Al-Hofuf. Unlike most nearby villages it hosts government offices, including a police station and Al-Jafr General Hospital, and it has an old historic castle. The nearest port we ship to is King Abdulaziz Port in Dammam, roughly 130 km north in a straight line, so the road leg runs through the oasis. Send the full list in one RFQ so everything travels together.",
+        "Hospital and building services, farm irrigation and village water lines are the usual scope. Give the facing and grade for each line, and the pipe schedule for weld necks."
+      ],
+      "industries": [
+        "Hospital and building services",
+        "Oasis farm irrigation",
+        "Village water supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Jafr,_Saudi_Arabia",
+        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+      ],
+      "port": "King Abdulaziz Port, Dammam, roughly 130 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Al-Jafr and Hofuf lines ship together?",
+        "a": "Yes. Mark the delivery point against each RFQ line and state the marking you need; the quote confirms what we can offer."
+      },
+      {
+        "q": "Why give the schedule for weld neck flanges?",
+        "a": "The bore matches the pipe inside diameter, so a Schedule 40 weld neck will not line up with Schedule 80 pipe. Give the schedule or actual bore for every size, and flag any hospital or farm line where the wall thickness changes."
+      },
+      {
+        "q": "How do flanges reach Al-Jafr?",
+        "a": "By sea to Dammam, about 130 km north, then by road. We quote FOB Mumbai or CFR/CIF Dammam with road terms."
+      }
+    ]
   },
   "saudi-arabia/irqah": {
     "tier": "1",
@@ -2038,16 +2304,45 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "lihyan",
     "url": "/export/saudi-arabia/lihyan/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Lihyan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Lihyan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Lihyan, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving lihyan; flange supplier lihyan; flange wholesaler lihyan; flange exporter to lihyan",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Lihyan?",
+    "h1": "Flange Supplier in Lihyan, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Lihyan, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for the Al-Ula area, the land of ancient Lihyan: ASME B16.5 weld neck, slip-on and blind flanges via Yanbu, with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier lihyan; flange manufacturer for lihyan; flange price lihyan; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, hospitality and building projects in the Al-Ula area, the historic land of Lihyan, shipped from Mumbai to the Red Sea coast.",
+    "local": {
+      "region": "Al-Ula area, north-western Saudi Arabia",
+      "paragraphs": [
+        "Lihyan was an ancient Arab kingdom of north-western Arabia, dated from about the 5th to the 1st century BC, and its land is today part of Saudi Arabia. Its capital was Dedan, now the Al-Ula oasis, some 110 km south-west of Teima; Dedan was one of the most important caravan centres in northern Arabia, and in antiquity the Gulf of Aqaba was called the Gulf of Lihyan. Buyers searching under the old name usually mean the Al-Ula area, so we confirm the delivery point and the road route from Yanbu Commercial Port once you send the site address.",
+        "Projects around heritage sites tend to be water, irrigation and building services, often in stainless where the water is treated. List each line with flange type, NPS, class, facing and grade, and the itemised written quote comes back within 30 minutes of a complete RFQ."
+      ],
+      "industries": [
+        "Hospitality and building projects",
+        "Water and irrigation",
+        "Site maintenance contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lihyan"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, then by road to the Al-Ula area (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Is a Lihyan delivery the same as Al-Ula?",
+        "a": "The name refers to the ancient kingdom whose capital is now the Al-Ula oasis. Give the actual site address with the RFQ and we quote road terms from the port to that point."
+      },
+      {
+        "q": "Which port serves the Al-Ula area?",
+        "a": "Yanbu Commercial Port is the Red Sea port we ship to for the north-west; Jeddah is an alternative. We quote FOB Mumbai or CFR/CIF the port you name, plus road terms to site."
+      },
+      {
+        "q": "Which raised face height applies to Class 150?",
+        "a": "2 mm on Class 150 and Class 300 flanges, and 7 mm from Class 400 up. Against a cast iron pump or valve a flat-face flange with a full-face gasket is the usual choice."
+      }
+    ]
   },
   "saudi-arabia/al-lith": {
     "tier": "1",
@@ -2092,16 +2387,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "mastoorah",
     "url": "/export/saudi-arabia/mastoorah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Mastoorah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mastoorah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mastoorah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mastoorah; flange supplier mastoorah; flange wholesaler mastoorah; flange exporter to mastoorah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Mastoorah?",
+    "h1": "Flange Supplier in Mastoorah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Mastoorah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Mastoorah (Masturah), Madinah Province: weld neck, slip-on, blind and threaded flanges to ASME B16.5 via Yanbu, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier mastoorah; flange manufacturer for mastoorah; flange price mastoorah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Mastoorah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for small projects and maintenance in Mastoorah, shipped from Mumbai to Yanbu Commercial Port and taken on by road.",
+    "local": {
+      "region": "Al Madinah Province",
+      "paragraphs": [
+        "Mastoorah, also spelt Masturah, is a village in Al Madinah Province in western Saudi Arabia. Public sources on it are thin, so we confirm the road route and delivery point once you send the site address. The nearest port we ship to is Yanbu Commercial Port, roughly 130 km north-west in a straight line, which keeps the road leg short. For a village site it pays to send the full list in one RFQ, so everything travels in one consignment and nothing waits at the port.",
+        "Typical orders are maintenance spares and short pipe runs: blind flanges to close lines, threaded flanges for small-bore piping, and slip-ons for pumps and tanks. Give the facing for every line, since flat-face flanges are needed against cast iron equipment."
+      ],
+      "industries": [
+        "Water storage and pumping",
+        "Farm and well maintenance",
+        "Small building projects"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Masturah",
+        "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, roughly 130 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which blind closes an NPS 2 Class 150 line?",
+        "a": "An NPS 2 Class 150 blind takes four 5/8 in studs, and the ring-joint version uses ring R22. Order blinds with the main list, so a small item is not left for a second shipment."
+      },
+      {
+        "q": "How far is Yanbu from Mastoorah?",
+        "a": "About 130 km in a straight line. We quote FOB Mumbai or CFR/CIF Yanbu, or Jeddah if your forwarder prefers it, and road terms to the village with the address."
+      },
+      {
+        "q": "What marking does each flange carry?",
+        "a": "Standard, size, class, grade and heat number, matched to the EN 10204 3.1 certificate and the packing list, so each piece can be checked on arrival."
+      }
+    ]
   },
   "saudi-arabia/al-mikhwah": {
     "tier": "1",
@@ -2159,16 +2484,43 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-mawain",
     "url": "/export/saudi-arabia/al-mawain/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Mawain | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Mawain | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Mawain, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al mawain; flange supplier al mawain; flange wholesaler al mawain; flange exporter to al mawain",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "How can I get a flange price quote for a project in Al Mawain?",
+    "h1": "Flange Supplier in Al Mawain, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al Mawain, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al Mawain: weld neck, slip-on, blind and threaded flanges to ASME B16.5 in A105 and F316L, with EN 10204 3.1 MTC. Send your RFQ.",
+    "keywords": "flange supplier al mawain; flange manufacturer for al mawain; flange price al mawain; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Saudi Arabia?",
     "faqQ3": "What flange standards do you certify to for Saudi Arabia projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to Al Mawain, quoted to the Saudi port that best suits the site and delivered on by road.",
+    "local": {
+      "region": "Saudi Arabia",
+      "paragraphs": [
+        "We could not match Al Mawain to a verified public profile, so this page keeps to what we can confirm: what to send, how the order ships and how it is checked. Send the site address with your RFQ and we will name the most practical port, Jeddah or Yanbu on the Red Sea or Dammam or Jubail on the Gulf, and quote the road leg to your gate. With the address known from the start, the quote covers the whole route.",
+        "Smaller towns mostly order water, farm and building lines with maintenance spares. For each line give flange type, NPS, class, facing, schedule or bore and grade; the itemised written quote comes back within 30 minutes of a complete RFQ."
+      ],
+      "industries": [
+        "Water and farm projects",
+        "Building contractors",
+        "Maintenance spares"
+      ],
+      "sources": [],
+      "port": "The Saudi port that suits the site address, confirmed with your quote (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which port will an Al Mawain order use?",
+        "a": "That depends on the site address. We quote FOB Mumbai or CFR/CIF the Saudi port that suits the route, plus road terms to site."
+      },
+      {
+        "q": "What does an NPS 2 Class 150 blind need?",
+        "a": "Four 5/8 in studs; the ring-joint version uses ring R22. Order blinds with the main list so nothing small is left behind."
+      },
+      {
+        "q": "Can we get a 3.2 certificate?",
+        "a": "Yes, where the contract requires it. A 3.2 certificate is validated by an independent inspector or your representative, who witnesses the tests; a 3.1 is issued by our own inspection department."
+      }
+    ]
   },
   "saudi-arabia/muzahmiyya": {
     "tier": "1",
@@ -2275,16 +2627,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-namas",
     "url": "/export/saudi-arabia/al-namas/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al-Namas | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al-Namas | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al-Namas, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al-namas; flange supplier al-namas; flange wholesaler al-namas; flange exporter to al-namas",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Al-Namas?",
+    "h1": "Flange Supplier in Al-Namas, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al-Namas, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al-Namas in the Asir highlands: weld neck, slip-on and blind flanges to ASME B16.5, shipped via Jazan with EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al-namas; flange manufacturer for al-namas; flange price al-namas; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, building and campus work in Al-Namas, shipped from Mumbai to the Port of Jazan and taken up into the mountains by road.",
+    "local": {
+      "region": "Asir Province (Al-Namas Governorate)",
+      "paragraphs": [
+        "Al-Namas is a governorate in Asir Province, about 120 km north of Abha, with 53,908 residents in 2016. The town stands high in the mountains at an elevation of 2,385 m, and it hosts an Al-Namas branch of Bisha University with community, arts and sciences, health sciences and technical colleges. The nearest port we ship to is the Port of Jazan, roughly 250 km south in a straight line, so the last stage is a mountain road.",
+        "Mountain water schemes lift water a long way, and static head adds pressure quickly. Give the design pressure and temperature with the line list so the class is set from data, and state any handling limit, such as no crane on site, on the RFQ."
+      ],
+      "industries": [
+        "Water supply and lifting schemes",
+        "University and campus projects",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Namas",
+        "https://en.wikipedia.org/wiki/Jizan"
+      ],
+      "port": "Port of Jazan, Jizan, roughly 250 km south in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "What class does a high water lift need?",
+        "a": "Each 10 m of water column adds about 0.98 bar, so 300 m of static head is about 29 bar before surge. That exceeds A105 Class 150 at 19.6 bar and sits within Class 300 at 51.1 bar."
+      },
+      {
+        "q": "Why does class change the handling on a mountain site?",
+        "a": "Weight climbs with class: an NPS 4 Class 600 flange is 275 mm across and 38.1 mm thick before the raised face, against 230 mm and 22.3 mm in Class 150, so state any handling limit on the RFQ and the quote confirms what we can offer."
+      },
+      {
+        "q": "Which port serves Al-Namas?",
+        "a": "The Port of Jazan, about 250 km to the south. We quote FOB Mumbai or CFR/CIF Jazan, or Jeddah if your forwarder prefers it, and road terms to Al-Namas with the site address."
+      }
+    ]
   },
   "saudi-arabia/neom": {
     "tier": "1",
@@ -2293,16 +2675,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "neom",
     "url": "/export/saudi-arabia/neom/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Neom | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Neom | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Neom, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving neom; flange supplier neom; flange wholesaler neom; flange exporter to neom",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
+    "h1": "Flange Supplier in Neom, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Neom, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for NEOM projects in Tabuk Province: ASME B16.5 weld neck, slip-on, blind and RTJ flanges in A105, F316L and duplex, 3.1/3.2 MTC. Get a quote.",
+    "keywords": "flange supplier neom; flange manufacturer for neom; flange price neom; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Neom?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors on NEOM packages in Tabuk Province, shipped from Mumbai to a Red Sea port and taken north by road.",
+    "local": {
+      "region": "Tabuk Province",
+      "paragraphs": [
+        "NEOM is a planned city and development in Tabuk Province, announced in October 2017 as part of Saudi Vision 2030, with a planned area of 26,500 km². Plans include Oxagon, an industrial complex about 25 km north of Duba with a planned desalination plant and hydrogen plant, and the former Duba port renamed the port of NEOM; The Line was planned as a 170 km linear city. Large contracts were cancelled in March 2026, so scopes change, and we quote to the package and drawings in your RFQ. Yanbu Commercial Port is roughly 550 km south-east in a straight line.",
+        "Desalination, hydrogen and utility packages need corrosion-resistant grades and complete paperwork. List each line with grade, class and facing, state the certificate type, and give the inspection plan with the RFQ."
+      ],
+      "industries": [
+        "Desalination and water packages",
+        "Industrial and utility contractors",
+        "Construction and MEP"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neom",
+        "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, roughly 550 km south-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which grade suits desalination lines?",
+        "a": "Duplex F51 is a common choice for seawater; in ASME B16.5 Class 150 it is rated 20.0 bar at ambient temperature against 15.9 bar for F316L, with more than twice the minimum yield strength. Super duplex F53 or F55 is used where chlorides are higher."
+      },
+      {
+        "q": "Can you ship into the port of NEOM?",
+        "a": "We have not confirmed a container service there, so quotes go to Yanbu or Jeddah with road delivery north. If your forwarder runs a service into the port of NEOM, name it on the RFQ."
+      },
+      {
+        "q": "What paperwork comes with the flanges?",
+        "a": "EN 10204 3.1 certificates as standard, 3.2 with independent witness when the contract requires it, and a packing list whose heat numbers match the marking on every piece."
+      }
+    ]
   },
   "saudi-arabia/umluj": {
     "tier": "1",
@@ -2657,16 +3069,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "rabigh",
     "url": "/export/saudi-arabia/rabigh/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Rabigh | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Rabigh | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Rabigh, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving rabigh; flange supplier rabigh; flange wholesaler rabigh; flange exporter to rabigh",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Rabigh?",
+    "h1": "Flange Supplier in Rabigh, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Rabigh, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Rabigh's refinery, petrochemical and port projects: ASME B16.5 weld neck, RTJ and blind flanges, sour service, 3.1/3.2 MTC. Get a quote.",
+    "keywords": "flange supplier rabigh; flange manufacturer for rabigh; flange price rabigh; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Rabigh?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges for refinery, petrochemical, port and utility work in Rabigh, landed at Jeddah Islamic Port and trucked north along the coast.",
+    "local": {
+      "region": "Makkah Province (Rabigh Governorate)",
+      "paragraphs": [
+        "Rabigh is a city and governorate on the Red Sea coast of Makkah Province, about 208 km north-west of Mecca, with 112,383 residents in the governorate at the 2022 census. Fishing was its main livelihood until oil; construction of a refinery began in 1981, and Petro Rabigh is now the second-largest integrated refinery and petrochemical complex in the kingdom. King Abdullah Port, one of the country's largest, was inaugurated in the city in 2019. We ship to Jeddah Islamic Port, roughly 150 km south in a straight line; King Abdulaziz International Airport is 148 km south.",
+        "Refinery and petrochemical buyers need hot ratings, ring-joint facings and full traceability. Give the design temperature, the ring number on RTJ lines, and whether witness inspection is required before dispatch."
+      ],
+      "industries": [
+        "Refinery and petrochemical maintenance",
+        "Port and marine works",
+        "Industrial contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rabigh",
+        "https://en.wikipedia.org/wiki/Jeddah_Islamic_Port"
+      ],
+      "port": "Jeddah Islamic Port, Jeddah, roughly 150 km south in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "How much does a Class 600 flange hold when hot?",
+        "a": "Under ASME B16.5 a Class 600 A105 flange is rated 102.1 bar up to 38 °C, 90.2 bar at 150 °C and 87.6 bar at 200 °C. Choose the class on the design-temperature figure."
+      },
+      {
+        "q": "Can inspection be witnessed before shipment?",
+        "a": "Yes. Dimensional checks, PMI on alloy grades, and UT or hydrostatic tests where ordered can be witnessed by a third-party inspector or your representative at our Mumbai works, with results sent with the certificates."
+      },
+      {
+        "q": "Can you ship into King Abdullah Port?",
+        "a": "Our standard quotes go to Jeddah Islamic Port with road delivery north. If your forwarder runs a service into King Abdullah Port, name it on the RFQ and we will quote to suit."
+      }
+    ]
   },
   "saudi-arabia/rafha": {
     "tier": "1",
@@ -2742,16 +3184,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "ras-tanura",
     "url": "/export/saudi-arabia/ras-tanura/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ras Tanura | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ras Tanura | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ras Tanura, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ras tanura; flange supplier ras tanura; flange wholesaler ras tanura; flange exporter to ras tanura",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What quality testing is performed before export to Saudi Arabia?",
+    "h1": "Flange Supplier in Ras Tanura, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Ras Tanura, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Ras Tanura's refinery, terminal and gas plants: ASME B16.5 weld neck, RTJ and blind flanges, NACE sour service, 3.1/3.2 MTC. Get a quote.",
+    "keywords": "flange supplier ras tanura; flange manufacturer for ras tanura; flange price ras tanura; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Saudi Arabia projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Ras Tanura?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges for refinery, terminal, gas plant and shutdown work in Ras Tanura, landed at King Abdulaziz Port in Dammam.",
+    "local": {
+      "region": "Eastern Province (Ras Tanura Governorate)",
+      "paragraphs": [
+        "Ras Tanura is a governorate on the Gulf coast of the Eastern Province, with 62,314 residents in 2022 across 290 km², and is also known locally as Rahima. Its refinery, established in 1939, is the largest in Saudi Arabia, with a crude distillation capacity of 550,000 barrels per day, and its port is described as the world's largest crude oil export terminal. The Ju'aymah gas plant, called the world's largest natural gas liquids fractionation plant, and the Ghazlan power plant are here too. King Abdulaziz Port in Dammam is roughly 30 km south-east in a straight line.",
+        "Refinery and terminal work calls for high classes, ring-joint facings, sour service and witnessed inspection. Give the ring number for every RTJ line, the design temperature, and the certificate type the contract requires."
+      ],
+      "industries": [
+        "Refinery and terminal maintenance",
+        "Gas processing plants",
+        "Power plant and shutdown contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ras_Tanura",
+        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+      ],
+      "port": "King Abdulaziz Port, Dammam, roughly 30 km south-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which RTJ ring for NPS 6 Class 900?",
+        "a": "Ring R45, but the flange is 380 mm across with twelve 1-1/8 in studs, while Class 600 is 355 mm with twelve 1 in studs. The ring matches; the bolt circles do not."
+      },
+      {
+        "q": "What hardness limit applies in sour service?",
+        "a": "Under NACE MR0175/ISO 15156, A105 is supplied normalised, or normalised and tempered, with hardness at 22 HRC or below, reported on the mill certificate."
+      },
+      {
+        "q": "Can shutdown spares be inspected before dispatch?",
+        "a": "Yes. Dimensional checks, PMI on alloys, and UT or hydrostatic tests where ordered can be witnessed at our Mumbai works by your inspector or a third party."
+      }
+    ]
   },
   "saudi-arabia/rumah": {
     "tier": "1",
@@ -2808,16 +3280,43 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "raghbah",
     "url": "/export/saudi-arabia/raghbah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Raghbah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Raghbah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Raghbah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving raghbah; flange supplier raghbah; flange wholesaler raghbah; flange exporter to raghbah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Raghbah?",
+    "h1": "Flange Supplier in Raghbah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Raghbah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Raghbah: weld neck, slip-on, blind and threaded flanges to ASME B16.5 in A105 and F316L, with EN 10204 3.1 MTC. Send your RFQ.",
+    "keywords": "flange supplier raghbah; flange manufacturer for raghbah; flange price raghbah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to Raghbah, quoted to the Saudi port that best suits the site and delivered on by road.",
+    "local": {
+      "region": "Saudi Arabia",
+      "paragraphs": [
+        "We do not have a verified public profile for Raghbah, so this page sticks to what we can stand behind: what to send, how the order travels and how it is checked. Send the site address with your RFQ and we will name the most practical Saudi port for the delivery, whether Dammam or Jubail on the Gulf or Jeddah or Yanbu on the Red Sea, and quote the road leg to your gate. Giving the address at the start also means the quote covers the full route from day one.",
+        "Most enquiries from smaller towns are for water, farm and building lines, with spares for maintenance. For each line give flange type, NPS, class, facing, pipe schedule or bore and material grade; the itemised written quote comes back within 30 minutes of a complete RFQ."
+      ],
+      "industries": [
+        "Water and farm projects",
+        "Building contractors",
+        "Maintenance spares"
+      ],
+      "sources": [],
+      "port": "The Saudi port that suits the site address, confirmed with your quote (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which port will a Raghbah order use?",
+        "a": "That depends on the site address, which we ask for with the RFQ. We quote FOB Mumbai or CFR/CIF the Saudi port that suits the route, plus road terms to site."
+      },
+      {
+        "q": "What does an NPS 12 Class 150 flange use?",
+        "a": "Twelve 7/8 in studs, and ring R56 for the ring-joint version. Add blinds of the same class if lines will be capped for testing, so the full joint set ships together."
+      },
+      {
+        "q": "Can one order mix carbon and stainless flanges?",
+        "a": "Yes. A105 and F316L lines can share one consignment, each marked with its grade and heat number and listed on its own certificate, so they are easy to keep apart in the store."
+      }
+    ]
   },
   "saudi-arabia/ranyah": {
     "tier": "1",
@@ -2826,16 +3325,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "ranyah",
     "url": "/export/saudi-arabia/ranyah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ranyah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ranyah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ranyah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ranyah; flange supplier ranyah; flange wholesaler ranyah; flange exporter to ranyah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
+    "h1": "Flange Supplier in Ranyah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Ranyah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Ranyah, Makkah Region: Class 150/300 slip-on, weld neck and blind flanges to ASME B16.5 via Jeddah, EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ranyah; flange manufacturer for ranyah; flange price ranyah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Ranyah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building work in Ranyah, shipped from Mumbai to Jeddah Islamic Port and trucked east.",
+    "local": {
+      "region": "Makkah Region (Ranyah Governorate)",
+      "paragraphs": [
+        "Ranyah is a governorate in the Makkah Region, lying in the valley of the same name, with 45,942 residents in 2010. Public detail on the town is limited, so we confirm the road route once you send the site address. Flanges for Ranyah come by sea to Jeddah Islamic Port, roughly 280 km west in a straight line, then go on by road. A full line list sent in one RFQ keeps the order in one consignment and avoids a second, separate road trip.",
+        "Valley towns usually order water supply, pumping and farm irrigation lines, with spares for maintenance. Class 150 A105 slip-ons cover most low-pressure water; give the pump discharge pressure where it is higher."
+      ],
+      "industries": [
+        "Water supply and pumping",
+        "Farm irrigation",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ranyah",
+        "https://en.wikipedia.org/wiki/Jeddah_Islamic_Port"
+      ],
+      "port": "Jeddah Islamic Port, Jeddah, roughly 280 km west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "How do flanges reach Ranyah?",
+        "a": "By sea to Jeddah Islamic Port, about 280 km to the west, then by road. We quote FOB Mumbai or CFR/CIF Jeddah and road terms with the site address."
+      },
+      {
+        "q": "What studs does an NPS 8 Class 150 flange take?",
+        "a": "Eight 3/4 in studs. The Class 300 flange of the same size has twelve 7/8 in studs, so the two cannot share a joint."
+      },
+      {
+        "q": "Can we ask for case weights in advance?",
+        "a": "Yes. Ask for case dimensions and gross weights with the quote, so trucks and site handling can be planned before the cargo lands."
+      }
+    ]
   },
   "saudi-arabia/riyadh-al-khabra": {
     "tier": "1",
@@ -2862,16 +3391,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "rumailah",
     "url": "/export/saudi-arabia/rumailah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Rumailah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Rumailah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Rumailah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving rumailah; flange supplier rumailah; flange wholesaler rumailah; flange exporter to rumailah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Rumailah?",
+    "h1": "Flange Supplier in Rumailah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Rumailah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Rumailah in eastern Al-Ahsa: slip-on, weld neck, blind and threaded flanges to ASME B16.5 via Dammam, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier rumailah; flange manufacturer for rumailah; flange price rumailah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Rumailah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for farm, water and building work in Rumailah, landed at King Abdulaziz Port in Dammam and trucked south into Al-Ahsa.",
+    "local": {
+      "region": "Eastern Province (Al-Ahsa)",
+      "paragraphs": [
+        "Rumailah is a small village on the eastern side of Al-Ahsa, administered from Omran, with 9,741 residents at the 2022 census and about 350 km from Riyadh. Its farms grow grapes, bananas, lemons, cantaloupes, papayas, watermelons and dates, and the village has several mosques, the largest being AlZahrah mosque. The nearest port we ship to is King Abdulaziz Port in Dammam, roughly 130 km north in a straight line, so the road leg is a short run through the oasis.",
+        "Farm irrigation and village water lines are the usual work: Class 150 slip-ons in A105, flat-face flanges at cast iron pumps, and threaded flanges for small-bore lines. If several farms share an order, group the lines by farm."
+      ],
+      "industries": [
+        "Oasis farm irrigation",
+        "Village water supply",
+        "Workshop and maintenance buyers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rumailah,_Saudi_Arabia",
+        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+      ],
+      "port": "King Abdulaziz Port, Dammam, roughly 130 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Rumailah farms share one shipment?",
+        "a": "Yes. Group the RFQ by farm and state the marking each farm needs; the quote confirms what we can offer."
+      },
+      {
+        "q": "Will an NPS 6 Class 150 flange fit a Class 300 one?",
+        "a": "No. NPS 6 Class 150 is 280 mm across with eight 3/4 in bolts; Class 300 is 320 mm across with twelve. Count the holes on the old flange before ordering."
+      },
+      {
+        "q": "How do flanges reach Rumailah?",
+        "a": "By sea to King Abdulaziz Port in Dammam, then by road to Al-Ahsa. We quote FOB Mumbai or CFR/CIF Dammam and road terms to the village with the address."
+      }
+    ]
   },
   "saudi-arabia/sabt-al-alaya": {
     "tier": "1",
@@ -2947,16 +3506,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "sarat-abidah",
     "url": "/export/saudi-arabia/sarat-abidah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Sarat Abidah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Sarat Abidah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Sarat Abidah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving sarat abidah; flange supplier sarat abidah; flange wholesaler sarat abidah; flange exporter to sarat abidah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What quality testing is performed before export to Saudi Arabia?",
+    "h1": "Flange Supplier in Sarat Abidah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Sarat Abidah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Sarat Abidah in Asir: slip-on, weld neck, blind and threaded flanges to ASME B16.5, shipped via Jazan with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier sarat abidah; flange manufacturer for sarat abidah; flange price sarat abidah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Saudi Arabia projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Sarat Abidah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building work in Sarat Abidah, shipped from Mumbai to the Port of Jazan and taken up by road.",
+    "local": {
+      "region": "Asir Province (Sarat Abidah Governorate)",
+      "paragraphs": [
+        "Sarat Abidah is one of the twelve governorates of Asir Province, on the Khamis Mushayt road in the south-west, north of the Yemen border. It lies 93 km from Abha and 40 km from Dhahran Al Janub, covers around 450 km² with about 273 villages, and has a cool mountain climate, with summer highs near 25 °C and fog on the slopes. It was historically a trading station and caravan market. The nearest port we ship to is the Port of Jazan, roughly 150 km south-west in a straight line.",
+        "Village water schemes and farm lines spread over many delivery points. Group the RFQ by village, list blinds and threaded spares, and state any handling limit for steep roads on the RFQ."
+      ],
+      "industries": [
+        "Village water schemes",
+        "Terrace and farm irrigation",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sarat_Ubaida_Governorate",
+        "https://en.wikipedia.org/wiki/Jizan"
+      ],
+      "port": "Port of Jazan, Jizan, roughly 150 km south-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can one order cover many villages?",
+        "a": "Yes. Group lines by village and state the marking each needs on the RFQ; the quote confirms what we can offer."
+      },
+      {
+        "q": "Which flanges suit small-bore village lines?",
+        "a": "Threaded or slip-on flanges in Class 150. Threaded flanges avoid site welding on small, low-pressure lines; above Class 600 they need Schedule 80 or heavier pipe."
+      },
+      {
+        "q": "How far is Jazan from Sarat Abidah?",
+        "a": "About 150 km in a straight line. We quote FOB Mumbai or CFR/CIF Jazan and road terms to the governorate."
+      }
+    ]
   },
   "saudi-arabia/saihat": {
     "tier": "1",
@@ -3013,16 +3602,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "safwa-city",
     "url": "/export/saudi-arabia/safwa-city/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Safwa city | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Safwa city | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Safwa city, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving safwa city; flange supplier safwa city; flange wholesaler safwa city; flange exporter to safwa city",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Safwa city?",
+    "h1": "Flange Supplier in Safwa, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Safwa, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Safwa in Qatif Governorate: weld neck, slip-on, blind and RTJ flanges to ASME B16.5, via Dammam, EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier safwa city; flange manufacturer for safwa city; flange price safwa city; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges for oil and gas, hospital, building and utility work in Safwa, landed at King Abdulaziz Port in Dammam.",
+    "local": {
+      "region": "Eastern Province (Qatif Governorate)",
+      "paragraphs": [
+        "Safwa is a city in Qatif Governorate in the Eastern Province, with 45,676 residents in 2022. It hosts government departments, public utilities, schools and Safwa General Hospital, and its residents work in education, healthcare, banking, mining, oil and gas, and commerce. Its Al-Zahra neighbourhood has over 1,200 homes on 336 hectares. King Abdulaziz Port in Dammam is roughly 30 km south-east in a straight line, so the road leg is short.",
+        "Contractors in Safwa serve both local building work and the oil and gas plants nearby. Give the ring number for RTJ lines, mark sour service where it applies, and state the certificate type."
+      ],
+      "industries": [
+        "Oil and gas maintenance contractors",
+        "Hospital and building services",
+        "Utilities"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Safwa_City",
+        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+      ],
+      "port": "King Abdulaziz Port, Dammam, roughly 30 km south-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Safwa and Qatif lines ship together?",
+        "a": "Yes. Mark the site against each line and state any marking you need on the RFQ."
+      },
+      {
+        "q": "What does sour service need on A105?",
+        "a": "Under NACE MR0175/ISO 15156, normalised or normalised and tempered material with hardness at 22 HRC or below, reported with the mill certificate."
+      },
+      {
+        "q": "How close is the port to Safwa?",
+        "a": "King Abdulaziz Port in Dammam is about 30 km away in a straight line. We quote CFR/CIF Dammam with road delivery, or FOB Mumbai."
+      }
+    ]
   },
   "saudi-arabia/sakakah": {
     "tier": "1",
@@ -3031,16 +3650,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "sakakah",
     "url": "/export/saudi-arabia/sakakah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Sakakah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Sakakah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Sakakah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving sakakah; flange supplier sakakah; flange wholesaler sakakah; flange exporter to sakakah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
+    "h1": "Flange Supplier in Sakakah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Sakakah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Sakakah, capital of Al-Jawf: weld neck, slip-on and blind flanges in A105 and F316L to ASME B16.5, 3.1 MTC, sea and road. Get a quote.",
+    "keywords": "flange supplier sakakah; flange manufacturer for sakakah; flange price sakakah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Sakakah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for farm, food, university and municipal work in Sakakah, shipped from Mumbai to a Saudi port and taken north by road.",
+    "local": {
+      "region": "Al-Jawf Province (capital)",
+      "paragraphs": [
+        "Sakakah is the capital of Al-Jawf Province, with 204,174 residents at the 2022 census. It is an oasis town just north of the An Nafud desert, 650 m above sea level, and its agriculture relies on abundant water: about 200,000 date palms and 12 million olive trees on some 16,000 farms, including Watania Farms, the largest organic farm in the kingdom. Al Jouf University was founded in 2005, and the city has a station on the Riyadh–Qurayyat railway. Yanbu Commercial Port is roughly 690 km south in a straight line; Gulf ports are the alternative.",
+        "Olive presses, date packers and farm irrigation need clean water lines, often in F316L, while mains and building services run in A105. Give the delivery point for each line if the order covers several farms."
+      ],
+      "industries": [
+        "Olive and date processing",
+        "Farm irrigation",
+        "University and municipal projects"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sakaka,_Saudi_Arabia",
+        "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, roughly 690 km south in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which port is used for Sakakah?",
+        "a": "Yanbu is the nearest Red Sea port in a straight line, about 690 km; your forwarder may prefer Dammam or Jubail for the road route. We quote FOB Mumbai or CFR/CIF the port you name."
+      },
+      {
+        "q": "Can rail be used for the inland leg?",
+        "a": "Rail booking is for your forwarder to arrange. State your forwarder's packing and marking instructions on the RFQ, and the quote confirms what we can offer."
+      },
+      {
+        "q": "Does LF2 matter for cold winter nights?",
+        "a": "If your specification sets a low design minimum temperature with Charpy testing, order A350 LF2. It has the same B16.5 ratings as A105: 19.6 bar in Class 150 and 51.1 bar in Class 300 up to 38 °C."
+      }
+    ]
   },
   "saudi-arabia/sharurah": {
     "tier": "1",
@@ -3098,16 +3747,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "shaqra",
     "url": "/export/saudi-arabia/shaqra/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Shaqra | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Shaqra | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Shaqra, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving shaqra; flange supplier shaqra; flange wholesaler shaqra; flange exporter to shaqra",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Shaqra?",
+    "h1": "Flange Supplier in Shaqra, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Shaqra, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Shaqra, north-west of Riyadh: Class 150/300 slip-on, weld neck and blind flanges in A105 and F316L, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier shaqra; flange manufacturer for shaqra; flange price shaqra; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Shaqra?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for farm, university and municipal work in Shaqra, shipped from Mumbai to the Gulf and trucked across Najd.",
+    "local": {
+      "region": "Riyadh Province (Shaqra Governorate)",
+      "paragraphs": [
+        "Shaqra is a governorate in Riyadh Province in Najd, about 180 km north-west of Riyadh, with 46,403 residents in 2022 over 4,110 km². Agriculture is its main activity, and the governorate has grown nearly 78% of Saudi Arabia's chilli peppers, celebrated at the annual Shaqra Pepper Festival. Its town wall, about 1.5 km long, was built in 1817, and Shaqra University was established by royal decree in 2009. The nearest port we ship to is Jubail Commercial Port, roughly 480 km north-east in a straight line.",
+        "Greenhouse and farm irrigation, plus campus services, account for most lines. Class 150 slip-on flanges in A105 handle the farm water; F316L suits treated or fertigation water. Give pressure and temperature where pumps discharge into the network."
+      ],
+      "industries": [
+        "Farm and greenhouse irrigation",
+        "University and campus services",
+        "Municipal water"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shaqra_(Saudi_Arabia)",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 480 km north-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do fertigation lines need stainless flanges?",
+        "a": "Often. Fertiliser-dosed water is more aggressive than plain water, and F316L, rated 15.9 bar in Class 150 at ambient temperature, is the usual choice. Your system specification should confirm the grade."
+      },
+      {
+        "q": "What does an NPS 4 Class 150 flange take?",
+        "a": "Eight 5/8 in studs on a 7.5 in (190.5 mm) bolt circle. The flange is 230 mm across and at least 22.3 mm thick before the 2 mm raised face."
+      },
+      {
+        "q": "Jubail or Dammam for Shaqra?",
+        "a": "Jubail is a little nearer in a straight line, about 480 km; your forwarder's road route usually decides. We quote CFR/CIF either port, or FOB Mumbai."
+      }
+    ]
   },
   "saudi-arabia/shaybah": {
     "tier": "1",
@@ -3266,16 +3945,45 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "tarout",
     "url": "/export/saudi-arabia/tarout/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Tarout | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Tarout | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Tarout, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving tarout; flange supplier tarout; flange wholesaler tarout; flange exporter to tarout",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
+    "h1": "Flange Supplier in Tarout, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Tarout, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Tarout Island, Qatif: ASME B16.5 weld neck, slip-on and blind flanges in A105, F316L and duplex, via Dammam, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier tarout; flange manufacturer for tarout; flange price tarout; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Tarout?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges for marine, water and building work on Tarout Island, landed at King Abdulaziz Port in Dammam and driven across the causeway.",
+    "local": {
+      "region": "Eastern Province (Qatif Governorate)",
+      "paragraphs": [
+        "Tarout Island lies 6 km off the coast in Qatif Governorate, Eastern Province, covering 20.3 km², and is linked to the mainland by three causeways. It had 117,646 residents in 2022. Human settlement here dates back more than 5,000 years, and the island is called the heart of the Dilmun kingdom; its traditional harbours are Sanabes in the north-east and Darin in the south. Tarout Castle stands on foundations from the Uyunid period, and the Treaty of Darin was signed on the island in 1915. King Abdulaziz Port in Dammam is close by, so the road leg is short.",
+        "Island work means seawater and salt air, so stainless and duplex grades come up more than inland. Give the grade for every line and say which carry seawater; blinds for testing can ship with the same order."
+      ],
+      "industries": [
+        "Marine and harbour works",
+        "Seawater and cooling lines",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tarout_Island"
+      ],
+      "port": "King Abdulaziz Port, Dammam, then by road across the causeway (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "F316L or duplex for harbour lines?",
+        "a": "Duplex has more than twice the yield strength of F316L and better pitting resistance; in Class 150 duplex is rated 20.0 bar at ambient temperature against 15.9 bar for F316L. The line specification should set the grade."
+      },
+      {
+        "q": "Is delivery to the island by road?",
+        "a": "Yes, the island is linked to the mainland by causeways. We quote CFR/CIF Dammam and road delivery to your site on Tarout."
+      },
+      {
+        "q": "How are flange faces protected on arrival?",
+        "a": "State any face-protection requirement on the RFQ; the quote confirms what we can offer. A scratched gasket face or dented ring groove can stop a joint sealing."
+      }
+    ]
   },
   "saudi-arabia/tayma": {
     "tier": "1",
@@ -3302,16 +4010,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "thadiq",
     "url": "/export/saudi-arabia/thadiq/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Thadiq | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Thadiq | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Thadiq, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving thadiq; flange supplier thadiq; flange wholesaler thadiq; flange exporter to thadiq",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Thadiq?",
+    "h1": "Flange Supplier in Thadiq, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Thadiq, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Thadiq in Najd, north-west of Riyadh: slip-on, weld neck, blind and threaded flanges to ASME B16.5 with EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier thadiq; flange manufacturer for thadiq; flange price thadiq; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Thadiq?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for irrigation, water and building work in Thadiq Governorate, shipped from Mumbai to Jubail and trucked inland.",
+    "local": {
+      "region": "Riyadh Province (Thadiq Governorate)",
+      "paragraphs": [
+        "Thadiq, also written Thadig, is a governorate in Riyadh Province in Najd, north-west of Riyadh, founded in the 17th century and historically known as the 'Mother of Guns' for its support of King Ibn Saud. It had 12,510 residents at the latest count across 3,510 km². The Obaitharan valley, about 40 km long, channels water into a reservoir that supports irrigation, and the North Riyadh Geopark in the governorate was named a UNESCO global geopark in 2025. Flanges for Thadiq come by sea to Jubail Commercial Port, roughly 420 km north-east in a straight line.",
+        "Reservoir-fed irrigation means pumps, valves and long Class 150 runs. Order flat-face flanges where they meet cast iron, blinds for future branches, and give the pipe schedule for weld necks."
+      ],
+      "industries": [
+        "Reservoir and irrigation schemes",
+        "Farm pump stations",
+        "Municipal and building work"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thadig",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 420 km north-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "What gasket face suits an irrigation pump?",
+        "a": "If the pump flange is cast iron, a flat-face steel flange with a full-face gasket. A raised-face flange pulled hard against cast iron can crack it."
+      },
+      {
+        "q": "How much pressure does Class 300 lose at 100 °C?",
+        "a": "A105 Class 300 falls from 51.1 bar at ambient to 46.6 bar at 100 °C; Class 150 goes from 19.6 to 17.7 bar. Size the class on the hot figure."
+      },
+      {
+        "q": "Can Thadiq and Riyadh lines travel together?",
+        "a": "Yes, in one consignment. State on the RFQ which lines go to which address and any marking you need; the quote confirms what we can offer."
+      }
+    ]
   },
   "saudi-arabia/thuwal": {
     "tier": "1",
@@ -3568,16 +4306,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "unaizah",
     "url": "/export/saudi-arabia/unaizah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Unaizah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Unaizah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Unaizah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving unaizah; flange supplier unaizah; flange wholesaler unaizah; flange exporter to unaizah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Unaizah?",
+    "h1": "Flange Supplier in Unaizah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Unaizah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Unaizah, Al-Qassim: Class 150/300 weld neck, slip-on and blind flanges in A105 and F316L to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier unaizah; flange manufacturer for unaizah; flange price unaizah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Unaizah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for farm, food processing, municipal and building work in Unaizah, shipped from Mumbai to the Gulf and trucked to Al-Qassim.",
+    "local": {
+      "region": "Al-Qassim Province (Unaizah Governorate)",
+      "paragraphs": [
+        "Unaizah is a governorate in Al-Qassim Province with 184,600 residents at the 2022 census. It lies about 27 km from the provincial capital Buraydah and 315 km north of Riyadh. Unaizah is an agricultural area producing wheat and barley, with grapes, dates, pomegranates and leeks, and next to it is the Al-Aushaziyah salt lake, the largest in the Arabian Peninsula. Summers are hot, with August maximums of 43.6 °C. The nearest port we ship to is Jubail Commercial Port, roughly 570 km east in a straight line.",
+        "Grain, date packing and food plants need clean water and process lines, often in F316L, while farms and municipal mains run in A105. List each line with type, NPS, class, facing and grade, and the itemised written quote comes back within 30 minutes of a complete RFQ."
+      ],
+      "industries": [
+        "Food and date processing plants",
+        "Farm irrigation",
+        "Municipal and building projects"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unaizah",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 570 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which grade suits food processing lines?",
+        "a": "F316L is the usual choice where product touches the pipe. It sits in ASME B16.5 material group 2.3, rated 15.9 bar in Class 150 at ambient temperature, a little below A105, so confirm the class covers the line."
+      },
+      {
+        "q": "Can Unaizah and Buraydah orders ship together?",
+        "a": "Yes. Lines for both cities can share one consignment; mark the city against each line and state any case marking you need on the RFQ."
+      },
+      {
+        "q": "Which port serves Unaizah?",
+        "a": "Jubail Commercial Port, about 570 km east in a straight line, or Dammam. We quote FOB Mumbai or CFR/CIF the port, plus road terms to Unaizah."
+      }
+    ]
   },
   "saudi-arabia/uqair": {
     "tier": "1",
@@ -3586,16 +4354,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "uqair",
     "url": "/export/saudi-arabia/uqair/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Uqair | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Uqair | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Uqair, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving uqair; flange supplier uqair; flange wholesaler uqair; flange exporter to uqair",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Uqair, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Uqair, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Uqair on the Al-Ahsa coast: weld neck, slip-on and blind flanges to ASME B16.5, shipped to Dammam with EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier uqair; flange manufacturer for uqair; flange price uqair; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Uqair?",
     "faqQ3": "What quality testing is performed before export to Saudi Arabia?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges from Mumbai for coastal and utility work around Uqair, with cargo landed at King Abdulaziz Port in Dammam and trucked south.",
+    "local": {
+      "region": "Eastern Province (Al-Ahsa Governorate)",
+      "paragraphs": [
+        "Uqair is an old seaport on the Gulf coast of the Eastern Province, opposite the Al-Ahsa Oasis. Until the 1930s most imports for Hofuf and the inland towns came through it by caravan, and the Uqair Protocol of 1922, which set borders with Iraq and Kuwait, was signed there. Its port role faded after King Abdulaziz Port in Dammam opened in 1957, and it became a quiet fishing village; a seawater desalination and power plant was planned there in the 1970s. Today flanges for Uqair land at that same Dammam port, roughly 90 km north in a straight line.",
+        "Coastal work at Uqair means salt air and seawater, so the material grade matters as much as the size. List each line with its flange type, NPS, class, facing and grade, and say which lines carry seawater; the itemised written quote comes back within 30 minutes of a complete RFQ. Blind flanges for capping and testing can ship with the main order."
+      ],
+      "industries": [
+        "Desalination and water utilities",
+        "Coastal and marine contractors",
+        "Plant maintenance teams"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uqair",
+        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+      ],
+      "port": "King Abdulaziz Port, Dammam, roughly 90 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which grade suits a seawater line near Uqair?",
+        "a": "For seawater, duplex F51 is a common step up from stainless. In ASME B16.5 it falls in material group 2.8, rated 51.7 bar in Class 300 at ambient temperature and limited to 315 °C. Where chloride or temperature is higher, super duplex F53 or F55 is specified; your line specification should name it."
+      },
+      {
+        "q": "Do Uqair deliveries go through Dammam?",
+        "a": "Yes. We quote FOB Mumbai or CFR/CIF King Abdulaziz Port in Dammam, about 90 km to the north, and road delivery to Uqair when you send the site address. Your own forwarder can also collect at the port."
+      },
+      {
+        "q": "Can blind flanges come with the same certificates?",
+        "a": "Yes. Every blind flange is marked with its standard, size, class, grade and heat number, and those heat numbers appear on the EN 10204 3.1 certificate and the packing list, the same as for the weld necks and slip-ons on the order."
+      }
+    ]
   },
   "saudi-arabia/uyayna": {
     "tier": "1",
@@ -3604,16 +4402,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "uyayna",
     "url": "/export/saudi-arabia/uyayna/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Uyayna | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Uyayna | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Uyayna, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving uyayna; flange supplier uyayna; flange wholesaler uyayna; flange exporter to uyayna",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "How can I get a flange price quote for a project in Uyayna?",
+    "h1": "Flange Supplier in Uyayna, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Uyayna, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Uyayna in Wadi Hanifa, north-west of Riyadh: Class 150 and 300 weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier uyayna; flange manufacturer for uyayna; flange price uyayna; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Saudi Arabia?",
     "faqQ3": "What flange standards do you certify to for Saudi Arabia projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for building, water and institutional projects at Uyayna, shipped from Mumbai to a Gulf port and trucked inland via Riyadh.",
+    "local": {
+      "region": "Riyadh Province (Diriyah Governorate)",
+      "paragraphs": [
+        "Uyayna is a village in Riyadh Province, about 30 km north-west of Riyadh in the dry bed of Wadi Hanifa, and part of Diriyah Governorate. Its name probably comes from a spring, al-Uyaynh. It was the birthplace of Muhammad ibn Abd al-Wahhab, lay deserted for a long period and was revived in the 20th century; King Abdulaziz Military College, which trains army officers, is located there. Flanges for Uyayna come by sea to Jubail Commercial Port, roughly 400 km north-east in a straight line, and then by road through Riyadh.",
+        "Campus and building services, pumped water and fire lines make up most orders this close to Riyadh. Class 150 slip-on and weld neck flanges in A105 cover most of them, with F316L where the water specification calls for stainless. Give the pipe schedule on each weld neck line so the bore matches the pipe."
+      ],
+      "industries": [
+        "Building and campus services",
+        "Fire protection contractors",
+        "Water and irrigation projects"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uyayna",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 400 km north-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Uyayna lines join a Riyadh consignment?",
+        "a": "Yes. Lines for Uyayna and for a Riyadh site can travel together, with the delivery point marked against each line; state any case marking you need per site on the RFQ and the quote confirms what we can offer. Mark the delivery point against each line on the RFQ."
+      },
+      {
+        "q": "Is A105 Class 150 rated for a hot water loop?",
+        "a": "Check the temperature. A105 Class 150 is rated 19.6 bar up to 38 °C but 15.8 bar at 150 °C, while Class 300 still holds 45.1 bar at 150 °C. Size the class on the hottest point of the loop."
+      },
+      {
+        "q": "What studs does an NPS 6 Class 150 flange take?",
+        "a": "Eight 3/4 in studs. The flange is 280 mm across; the Class 300 flange of the same size is 320 mm across with twelve studs, so the two cannot share a joint."
+      }
+    ]
   },
   "saudi-arabia/uyun-aljiwa": {
     "tier": "1",
@@ -3622,16 +4450,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "uyun-aljiwa",
     "url": "/export/saudi-arabia/uyun-aljiwa/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Uyun AlJiwa | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Uyun AlJiwa | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Uyun AlJiwa, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving uyun aljiwa; flange supplier uyun aljiwa; flange wholesaler uyun aljiwa; flange exporter to uyun aljiwa",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What quality testing is performed before export to Saudi Arabia?",
+    "h1": "Flange Supplier in Uyun AlJiwa, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Uyun AlJiwa, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Uyun AlJiwa, north-west of Buraydah: slip-on, weld neck and blind flanges to ASME B16.5 in A105 and F316L, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier uyun aljiwa; flange manufacturer for uyun aljiwa; flange price uyun aljiwa; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Saudi Arabia projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Uyun AlJiwa?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for farm, well and building work in Uyun AlJiwa, shipped from Mumbai to the Gulf and trucked to Al-Qassim.",
+    "local": {
+      "region": "Al-Qassim Province (Uyun AlJiwa Governorate)",
+      "paragraphs": [
+        "Uyun AlJiwa is a governorate in north-western Al-Qassim, less than 30 km north-west of Buraydah, with 26,544 residents in 2011. Its farms grow dates, carrots, okra and leeks and raise livestock, selling at the weekly Souq Al Athnain and Souq Al Jumaa; old palm farms were once watered from traditional wells. Thamudic petroglyphs and the rock drawings of Al-Hanadir, 15 km west of the town, mark its long history. The nearest port we ship to is Jubail Commercial Port, roughly 600 km east in a straight line.",
+        "Well pumps and farm irrigation set the scope: flat-face flanges at pumps, Class 150 slip-ons on the network, and blinds for branches. Buraydah deliveries can share the consignment."
+      ],
+      "industries": [
+        "Well and pump contractors",
+        "Vegetable and date farms",
+        "Building projects"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uyun_AlJiwa_governorate",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 600 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can our order travel with a Buraydah delivery?",
+        "a": "Yes. Mark the site against each line, and state any case marking you need on the RFQ."
+      },
+      {
+        "q": "What flange suits a well pump with a cast iron head?",
+        "a": "A flat-face steel flange with a full-face gasket, so the cast iron is not overstressed when the bolts are tightened. ASME B16.5 also allows a ring gasket out to the bolts with low-strength bolting for these joints."
+      },
+      {
+        "q": "Which port serves Uyun AlJiwa?",
+        "a": "Jubail Commercial Port, about 600 km east in a straight line, or Dammam. We quote FOB Mumbai or CFR/CIF the port and road terms."
+      }
+    ]
   },
   "saudi-arabia/wadi-al-dawasir": {
     "tier": "1",
@@ -3658,16 +4516,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-wajh",
     "url": "/export/saudi-arabia/al-wajh/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Wajh | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Wajh | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Wajh, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al wajh; flange supplier al wajh; flange wholesaler al wajh; flange exporter to al wajh",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Al Wajh?",
+    "h1": "Flange Supplier in Al Wajh, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al Wajh, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al Wajh on the Red Sea coast: weld neck, slip-on and blind flanges in A105, F316L and duplex to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al wajh; flange manufacturer for al wajh; flange price al wajh; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
     "faqQ3": "Which flange materials and grades are most common for Saudi Arabia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for coastal, water and building work in Al Wajh, shipped from Mumbai to Yanbu Commercial Port and trucked north along the coast.",
+    "local": {
+      "region": "Tabuk Province (Al-Wajh Governorate)",
+      "paragraphs": [
+        "Al Wajh is a coastal governorate on the Red Sea in Tabuk Province, in the Hejaz, with 49,948 residents in 2022. In 1917 the forces of Faisal I took the town, which then served as a base for raids on the Hejaz railway. Al-Wajh Domestic Airport on its outskirts has flights to Jeddah, Riyadh and Medina. Rainfall is very low, about 36 mm a year, with a recorded high of 48 °C. Yanbu Commercial Port is roughly 300 km south-east in a straight line.",
+        "Coastal hospitality, water and utility lines need seawater-ready grades in places. Give the grade per line and mark those carrying seawater or brine."
+      ],
+      "industries": [
+        "Coastal hospitality and building",
+        "Water and desalination",
+        "Utility contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Wajh",
+        "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, roughly 300 km south-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which grade for a brine or seawater line?",
+        "a": "Duplex F51, in ASME B16.5 material group 2.8, rated 51.7 bar in Class 300 at ambient temperature up to 315 °C. Super duplex F53 or F55 is used for harsher duty."
+      },
+      {
+        "q": "Can you ship directly into Al Wajh?",
+        "a": "Our quotes go to Yanbu Commercial Port with road delivery north. If your forwarder has a service into Al Wajh, name it on the RFQ."
+      },
+      {
+        "q": "What studs does an NPS 12 Class 150 flange need?",
+        "a": "Twelve 7/8 in studs; the ring-joint version uses ring R56."
+      }
+    ]
   },
   "saudi-arabia/yanbu": {
     "tier": "1",
@@ -3712,16 +4600,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "zulfi",
     "url": "/export/saudi-arabia/zulfi/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Zulfi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Zulfi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Zulfi, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving zulfi; flange supplier zulfi; flange wholesaler zulfi; flange exporter to zulfi",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Zulfi?",
+    "h1": "Flange Supplier in Zulfi, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Zulfi, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al-Zulfi, north of Riyadh: weld neck, slip-on and blind flanges to ASME B16.5 in A105 and F316L, with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier zulfi; flange manufacturer for zulfi; flange price zulfi; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Zulfi?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for date farms, water and building work in Al-Zulfi, shipped from Mumbai to Jubail and trucked inland.",
+    "local": {
+      "region": "Riyadh Province (Al-Zulfi Governorate)",
+      "paragraphs": [
+        "Al-Zulfi is a governorate in Riyadh Province in Najd, about 320 km from Riyadh, with 74,903 residents in 2022 across 5,540 km². It is one of the major date palm regions in Saudi Arabia, growing several varieties, and at 600 m it has the highest elevation in the province, with the Tuwaiq Mountains extending from its north. The Battle of Sabilla in 1929, fought nearby, played a major part in the unification of Saudi Arabia. The nearest port we ship to is Jubail Commercial Port, roughly 490 km east in a straight line.",
+        "Date farm irrigation, cold stores and municipal water are the typical jobs. Class 150 A105 covers most farm lines; give the temperature for hot or chilled water so the class is checked against the rating."
+      ],
+      "industries": [
+        "Date palm farms and cold stores",
+        "Municipal water",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Zulfi",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 490 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Does Class 150 lose rating on hot lines?",
+        "a": "Yes. A105 Class 150 is 19.6 bar up to 38 °C and 15.8 bar at 150 °C, while Class 300 holds 45.1 bar at 150 °C. Check the hottest point of the line."
+      },
+      {
+        "q": "Which ring does an NPS 4 Class 600 flange take?",
+        "a": "Ring R37. NPS 6 Class 600 takes R45. Give the ring number with every RTJ line so gaskets match."
+      },
+      {
+        "q": "How do flanges get to Al-Zulfi?",
+        "a": "By sea to Jubail or Dammam, then by road. We quote FOB Mumbai or CFR/CIF the port and road terms with the site address."
+      }
+    ]
   },
   "united-arab-emirates/dubai": {
     "tier": "1",
