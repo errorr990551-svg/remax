@@ -13212,16 +13212,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "muscat",
     "url": "/export/oman/muscat/",
-    "whyThisCity": "Capital and primary trading hub.",
-    "h1": "Flange Supplier in Muscat | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Muscat | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Muscat, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving muscat; flange supplier muscat; flange wholesaler muscat; flange exporter to muscat",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Oman buyers?",
+    "h1": "Flange Supplier in Muscat, Oman",
+    "metaTitle": "Flange Supplier in Muscat, Oman | Remax Forge",
+    "metaDescription": "Flange supplier in Muscat: weld neck, slip-on, blind, socket weld and RTJ flanges to ASME B16.5 and B16.47, EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier muscat; flange manufacturer for muscat; flange price muscat; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Muscat?",
     "faqQ3": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for Muscat contractors, consultants and traders, from small building orders to plant line lists.",
+    "local": {
+      "region": "Muscat Governorate (capital)",
+      "paragraphs": [
+        "Muscat is the capital of Oman, and its governorate had about 1.72 million people in 2022. Its economy rests on trade, petroleum, liquefied natural gas and ports; Port Sultan Qaboos in Muttrah, opened in 1974, moved its commercial cargo to Sohar in 2014 and now handles cruise traffic. Flanges for Muscat land at SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line and come down the coast highway.",
+        "Muscat offices often buy for projects across Oman. Send one RFQ with each site, its delivery point and its line list, and the quote keeps certificates grouped by site. Building work is mostly Class 150; plant work adds Class 300 to 1500 and ring-joint faces. Consultants writing specifications can name ASME B16.5 class and facing, the grade and the 3.1 certificate requirement, and we quote exactly that. Stockists who supply contractors across the capital order by type and class with quantities per size; regular lists in the same layout are quick to quote. For high-rise buildings, the static head in tall risers can push chilled water and fire lines from Class 150 into Class 300, so give the design pressure."
+      ],
+      "industries": [
+        "EPC and consultants",
+        "Building contractors",
+        "Traders and stockists"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muscat",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges larger than NPS 24 for Muscat projects?",
+        "a": "Yes. Above NPS 24 we work to ASME B16.47 Series A or B; state which series on the RFQ, because the two do not mate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 280 mm across with a minimum thickness of 33.4 mm, and takes 8 studs of 3/4 in on a 235.0 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 16.2 bar at 100 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/sohar": {
     "tier": "3",
@@ -13230,16 +13260,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "sohar",
     "url": "/export/oman/sohar/",
-    "whyThisCity": "Major industrial port and refining zone.",
-    "h1": "Flange Supplier in Sohar | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Sohar | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Sohar, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving sohar; flange supplier sohar; flange wholesaler sohar; flange exporter to sohar",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Sohar?",
+    "h1": "Flange Supplier in Sohar, Oman",
+    "metaTitle": "Flange Supplier in Sohar, Oman | Remax Forge",
+    "metaDescription": "Flange supplier in Sohar: weld neck, slip-on, blind and RTJ flanges to ASME B16.5 for port and industrial plants, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier sohar; flange manufacturer for sohar; flange price sohar; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Sohar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges to Sohar for steel, aluminium, petrochemical and port buyers in Oman's industrial hub.",
+    "local": {
+      "region": "Al Batinah North Governorate",
+      "paragraphs": [
+        "Sohar is the main city of Al Batinah North and is described as Oman's industrial hub, with 140,006 people at the 2010 census. Sohar Industrial Port opened in 2002, steel is its largest investment, and Sohar Aluminium was set up in 2004. Cargo arrives at SOHAR Port and Freezone, roughly 20 km up the coast in Liwa.",
+        "Smelters and steel plants run cooling water, compressed air and gas lines in Class 150 to 600; petrochemical units add ring-joint faces and impact-tested grades. Quote the line numbers from the requisition so certificates trace back. Contractors running shutdowns at the plants should send the line list early with the shutdown window, so the quote states what can be made in time. Blind flanges for isolation are worth adding to the same order. Food and logistics companies in the free zone need Class 150 stainless for wash water and cold rooms."
+      ],
+      "industries": [
+        "Steel and aluminium",
+        "Petrochemicals",
+        "Port and logistics"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sohar",
+        "https://en.wikipedia.org/wiki/SOHAR_Port_and_Freezone"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 20 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit cooling water at a Sohar smelter?",
+        "a": "Large-bore A105 weld necks in Class 150 or 300 are typical; above NPS 24 we work to ASME B16.47. Give NPS, class, facing and schedule for each line."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 520 mm across with a minimum thickness of 49.3 mm, and takes 16 studs of 1-1/8 in on a 450.9 mm bolt circle; the ring-joint version takes ring R57. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.7 bar at 200 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/duqm": {
     "tier": "3",
@@ -13248,16 +13308,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "duqm",
     "url": "/export/oman/duqm/",
-    "whyThisCity": "New special economic zone; refining and industrial expansion.",
-    "h1": "Flange Supplier in Duqm | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Duqm | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Duqm, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving duqm; flange supplier duqm; flange wholesaler duqm; flange exporter to duqm",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Duqm, Oman",
+    "metaTitle": "Flange Supplier in Duqm, Oman | Remax Forge",
+    "metaDescription": "Flange supplier in Duqm: weld neck, slip-on, blind and RTJ flanges to ASME B16.5 for SEZAD plants and port work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier duqm; flange manufacturer for duqm; flange price duqm; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Duqm?",
     "faqQ3": "What quality testing is performed before export to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for plant, port and town building work in Duqm and its Special Economic Zone (SEZAD).",
+    "local": {
+      "region": "Al Wusta Governorate (Wilayat of Duqm)",
+      "paragraphs": [
+        "Duqm is a wilayat of Al Wusta about 550 km from Muscat, with about 12,000 people in 2017. The Special Economic Zone at Duqm (SEZAD) holds the Duqm Refinery site of 900 ha and a 600 ha fishing port with 10 m depth, completed in 2021, and Duqm Airport opened in 2014. Duqm is far from both main cargo ports; the nearest is Port of Salalah, Raysut, roughly 490 km south-west in a straight line.",
+        "Refinery and process work needs Class 300 to 1500, ring-joint faces, A350 LF2 for cold service and hardness limits for sour lines; state them on the RFQ. Fishing port and town work is Class 150 with seawater grades at the quay. Camp and housing contractors need Class 150 water and fire lines, ordered with the plant list."
+      ],
+      "industries": [
+        "Refining and process",
+        "Fishing port services",
+        "Town and camp building"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Duqm",
+        "https://en.wikipedia.org/wiki/Port_of_Salalah"
+      ],
+      "port": "Port of Salalah, Raysut, roughly 490 km south-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply RTJ flanges for refinery lines in Duqm?",
+        "a": "Yes. Ring-joint weld necks to ASME B16.5 in Class 600 and above, with the ring number marked. Give the hardness limit for sour service and any impact test temperature."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 380 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 317.5 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 900 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 119.5 bar at 300 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/adam": {
     "tier": "3",
@@ -13266,16 +13356,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "adam",
     "url": "/export/oman/adam/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Adam | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Adam | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Adam, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving adam; flange supplier adam; flange wholesaler adam; flange exporter to adam",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Adam?",
+    "h1": "Flange Supplier in Adam, Oman",
+    "metaTitle": "Flange Supplier in Adam, Oman | Remax Forge",
+    "metaDescription": "Flanges for Adam on the Nizwa–Salalah road: weld neck, slip-on and blind flanges to ASME B16.5 for water, road and field work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier adam; flange manufacturer for adam; flange price adam; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Oman?",
     "faqQ3": "What flange standards do you certify to for Oman projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for well, pump and building work in Adam, the gateway town on the road from Nizwa south to Salalah.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Wilayat of Adam)",
+      "paragraphs": [
+        "Adam is a wilayat at the southern edge of Ad Dakhiliyah, where the Nizwa–Salalah road leaves the interior for the desert. Its fields are watered by aflaj, with old forts set at the heads of the springs, and Adam Castle was being restored in 2018; the town has an airport. Flanges reach Adam from SOHAR Port and Freezone, Liwa, roughly 250 km north in a straight line, with the last leg by road.",
+        "Contractors working south of Adam along the Salalah road often order for several sites at once. Mark each delivery point against its lines on the RFQ, and list spares separately so they can be held in a site store. The wilayat's falaj-fed fields are being joined by pumped wells and storage tanks, so orders often mix flat-face flanges for pumps with raised-face flanges for steel mains. Fuel stations and workshops along the Salalah road need small A105 flanges for fuel and compressed air lines. Restoration work at the castle may need small stainless flanges for drainage and water services. If you are replacing a flange on an old line, send its outside diameter, bolt circle and hole count."
+      ],
+      "industries": [
+        "Road and corridor contractors",
+        "Wells and water supply",
+        "Building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adam,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 250 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can one order cover sites along the road south of Adam?",
+        "a": "Yes. List each site against its lines on the RFQ; the quote covers sea freight to Oman and states how the order is split, so certificates stay grouped by site."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 165 mm across with a minimum thickness of 20.7 mm, and takes 8 studs of 5/8 in on a 127.0 mm bolt circle; the ring-joint version takes ring R23. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 45.1 bar at 150 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/as-sib": {
     "tier": "3",
@@ -13284,16 +13404,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "as-sib",
     "url": "/export/oman/as-sib/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in As Sib | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier As Sib | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to As Sib, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving as sib; flange supplier as sib; flange wholesaler as sib; flange exporter to as sib",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Oman?",
+    "h1": "Flange Supplier in As Sib, Oman",
+    "metaTitle": "Flange Supplier in As Sib, Oman | Remax Forge",
+    "metaDescription": "Flanges for Seeb in Muscat Governorate: weld neck, slip-on and blind flanges to ASME B16.5 for airport, city and housing work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier as sib; flange manufacturer for as sib; flange price as sib; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Oman projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to As Sib?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for building, infrastructure and housing projects in Seeb, the most populous wilayat of Muscat.",
+    "local": {
+      "region": "Muscat Governorate (Wilayat of Seeb)",
+      "paragraphs": [
+        "Seeb is a wilayat of Muscat Governorate with 470,878 people at the 2020 census. Muscat International Airport stands on the site of the old Seeb fort, the Muscat Expressway and the N5 road serve it, and Sultan Haitham City, a planned city of about 15 million m², began construction in February 2024 with phase one due by 2030. Flanges arrive at SOHAR Port and Freezone, Liwa, roughly 180 km north-west in a straight line and come down the coast road.",
+        "Large new districts need water, chilled water, sewage and fire mains in big bores; weld necks and B16.47 flanges cover them. Phased projects can order phase by phase with matching grades, so spares stay interchangeable."
+      ],
+      "industries": [
+        "New city and housing developers",
+        "Airport and infrastructure",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seeb",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 180 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can a phased Seeb project order in stages?",
+        "a": "Yes. Each phase is quoted on its own with the same grades, facings and markings as earlier phases, so spares and future tie-ins stay compatible."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 775 mm across with a minimum thickness of 62 mm, and takes 24 studs of 1-1/4 in on a 685.8 mm bolt circle; the ring-joint version takes ring R73. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 10.2 bar at 300 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/al-ashkharah": {
     "tier": "3",
@@ -13302,16 +13452,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "al-ashkharah",
     "url": "/export/oman/al-ashkharah/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Ashkharah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Ashkharah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Ashkharah, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al ashkharah; flange supplier al ashkharah; flange wholesaler al ashkharah; flange exporter to al ashkharah",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Oman projects?",
+    "h1": "Flange Supplier in Al Ashkharah, Oman",
+    "metaTitle": "Flange Supplier in Al Ashkharah, Oman | Remax Forge",
+    "metaDescription": "Flanges for Al Ashkharah on the Arabian Sea coast: seawater-grade and carbon steel ASME B16.5 flanges for fishing and town work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al ashkharah; flange manufacturer for al ashkharah; flange price al ashkharah; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Al Ashkharah?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for fishing harbour and town work in Al Ashkharah, on the Ja'alan coast of Ash Sharqiyah.",
+    "local": {
+      "region": "Ash Sharqiyah South (Ja'alan area)",
+      "paragraphs": [
+        "Al Ashkharah is a coastal town of the Ash Sharqiyah region in the Ja'alan area, 80 km from Ras al-Hadd and 90 km from Ras al-Jinz. Fishing is its main economic activity. It is far from both of Oman's main cargo ports, and the nearest is SOHAR Port and Freezone, Liwa, roughly 420 km north-west in a straight line, with a long road leg after.",
+        "Ice plants, fish landing and harbour pumps need F316L or duplex F51; fresh water lines use A105. Order spares with the first delivery, given the distance to the ports. Fishing boats and the landing site use seawater pumps for ice making and washing; their flanges should match the pump outlet grade, usually stainless or duplex. Fuel tanks for the fleet need A105 flanges, while fresh water storage in the town needs F316L at tank outlets. Salt air is hard on carbon steel, so name the grade for every outdoor line. Many orders here are small; mixed lots are quoted line by line."
+      ],
+      "industries": [
+        "Fishing and ice plants",
+        "Harbour services",
+        "Town water"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Ashkharah",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 420 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which spares should a fish landing site in Al Ashkharah keep?",
+        "a": "A set of blind flanges and slip-ons in each seawater line size, in the same grade as the line, plus gaskets. List them on the same RFQ so they ship with the main order."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2-1/2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 190 mm across with a minimum thickness of 23.9 mm, and takes 8 studs of 3/4 in on a 149.4 mm bolt circle; the ring-joint version takes ring R26. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 10.5 bar at 250 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/al-buraimi": {
     "tier": "3",
@@ -13320,16 +13500,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "al-buraimi",
     "url": "/export/oman/al-buraimi/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Buraimi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Buraimi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Buraimi, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al buraimi; flange supplier al buraimi; flange wholesaler al buraimi; flange exporter to al buraimi",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Al Buraimi?",
+    "h1": "Flange Supplier in Al Buraimi, Oman",
+    "metaTitle": "Flange Supplier in Al Buraimi, Oman | Remax Forge",
+    "metaDescription": "Flanges for Al Buraimi on the UAE border: weld neck, slip-on and blind flanges to ASME B16.5 for trade, water and building work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al buraimi; flange manufacturer for al buraimi; flange price al buraimi; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Oman?",
     "faqQ3": "Which flange materials and grades are most common for Oman buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to traders, contractors and water projects in Al Buraimi, the oasis city next to Al Ain.",
+    "local": {
+      "region": "Al Buraimi Governorate (capital)",
+      "paragraphs": [
+        "Al Buraimi is the capital of Al Buraimi Governorate, with 92,223 people at the 2020 census. The oasis city sits on the UAE border beside Al Ain, about 343 km from Muscat, and serves as a major market for goods from neighbouring governorates. It has around 49 aflaj, and Al-Khandaq Fort covers about 3,070 m². Sea cargo lands at SOHAR Port and Freezone, Liwa, roughly 90 km east in a straight line.",
+        "Traders here stock for buyers across the border region; group the RFQ by type and class and give stock quantities per size. Contractors should say which country the site is in, so documents and delivery are quoted correctly. Workshops and builders in the oasis need small A105 lots. The falaj and well schemes use flat-face flanges at cast iron pumps. Contractors repairing fort or market buildings should measure the old flanges before ordering replacements."
+      ],
+      "industries": [
+        "Traders and stockists",
+        "Water and aflaj",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Buraimi",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 90 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can traders in Al Buraimi order stock lists?",
+        "a": "Yes. Send a list grouped by type, class and size with quantities; every flange is marked with size, class, grade and heat, and listed on its 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on a 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 90.2 bar at 150 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/al-hamra": {
     "tier": "3",
@@ -13338,16 +13548,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "al-hamra",
     "url": "/export/oman/al-hamra/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Hamra | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Hamra | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Hamra, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al hamra; flange supplier al hamra; flange wholesaler al hamra; flange exporter to al hamra",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Oman?",
+    "h1": "Flange Supplier in Al Hamra, Oman",
+    "metaTitle": "Flange Supplier in Al Hamra, Oman | Remax Forge",
+    "metaDescription": "Flanges for Al Hamra below Jebel Shams: Class 150 slip-on, weld neck and blind flanges to ASME B16.5 for water and visitor sites, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al hamra; flange manufacturer for al hamra; flange price al hamra; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Oman buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Al Hamra?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and visitor-site work in Al Hamra, on the southern slopes of the Jebel Akhdar.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Wilayat of Al Hamra)",
+      "paragraphs": [
+        "Al Hamra is a wilayat of Ad Dakhiliyah, a town of about 400 years at 652 m on the southern slopes of the Akhdar Mountains. Jebel Shams, Oman's highest peak, rises to the north-east, and Al Hoota Cave, described as the second largest cave in Oman, lies about 10 km from the centre. Flanges come through SOHAR Port and Freezone, Liwa, roughly 170 km north-west in a straight line.",
+        "Visitor sites, guesthouses and farms need small water, fire and pump lines. For mountain deliveries, state on the RFQ how the order should be split by site; the quote confirms what we can offer. Mountain guesthouses rely on stored water, so tank outlets, overflow and drain connections need blind flanges and slip-ons in the tank's material. Hoota Cave and other visitor attractions have fire and ventilation services with steel pipe; give the class for each. Terraced farms below the old town use pumped irrigation from wells; measure the pump flange or send the pump model. Access to the steep lanes is tight, so state any delivery or handling needs on the RFQ; the quote confirms what we can offer."
+      ],
+      "industries": [
+        "Tourism and visitor sites",
+        "Farm irrigation",
+        "Water supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Hamra,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 170 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "What flanges suit a guesthouse water system in Al Hamra?",
+        "a": "Small-bore Class 150 slip-ons or threaded flanges in A105 or F316L, with blind flanges for spare tank outlets. Give the pipe size and material for each line."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 18 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 635 mm across with a minimum thickness of 38.1 mm, and takes 16 studs of 1-1/8 in on a 577.9 mm bolt circle; the ring-joint version takes ring R68. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 11.2 bar at 200 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/al-jazer": {
     "tier": "3",
@@ -13356,16 +13596,45 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "al-jazer",
     "url": "/export/oman/al-jazer/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Jazer | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Jazer | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Jazer, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al jazer; flange supplier al jazer; flange wholesaler al jazer; flange exporter to al jazer",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Oman buyers?",
+    "h1": "Flange Supplier in Al Jazer, Oman",
+    "metaTitle": "Flange Supplier in Al Jazer, Oman | Remax Forge",
+    "metaDescription": "Flanges for Al Jazer on the Arabian Sea coast of Al Wusta: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al jazer; flange manufacturer for al jazer; flange price al jazer; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Al Jazer?",
     "faqQ3": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for fishing, water and road work in Al Jazer, a coastal wilayat of Al Wusta.",
+    "local": {
+      "region": "Al Wusta Governorate (Wilayat of Al Jazer)",
+      "paragraphs": [
+        "Al Jazer is a coastal wilayat of Al Wusta with 5,658 people in 2020, bounded by Duqm to the north, Shilam in Dhofar to the south, Haima to the west and the Arabian Sea to the east. Its centre is Al-Kohal; Lakbi beach is 40 km away and pink salt lakes lie 10 km east. Flanges ship to an Omani port and come along the coast road.",
+        "With a small population spread along the coast, orders here are usually for water, fishing and road projects. Name seawater grades for anything at the shore, and send spares with the first delivery. Fishing camps and small harbours along the coast need seawater pumps for ice and washing, with stainless or duplex flanges. Coastal road and housing projects need water and fire lines in Class 150. Remote sites should order spares with the first delivery and keep blind flanges to cap lines while repairs are made."
+      ],
+      "industries": [
+        "Fishing communities",
+        "Water supply",
+        "Coastal road works"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Jazer"
+      ],
+      "port": "The Omani port that suits the site address, then by the coast road (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Al Jazer orders ride with Duqm consignments?",
+        "a": "Yes. Mark each delivery point against its lines on the RFQ and the quote sets out the split."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3/4 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 48.1 bar at 50 °C (material group 2.2), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/al-madina-a-zarqa": {
     "tier": "3",
@@ -13392,16 +13661,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "al-suwaiq",
     "url": "/export/oman/al-suwaiq/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Suwaiq | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Suwaiq | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Suwaiq, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al suwaiq; flange supplier al suwaiq; flange wholesaler al suwaiq; flange exporter to al suwaiq",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Al Suwaiq, Oman",
+    "metaTitle": "Flange Supplier in Al Suwaiq, Oman | Remax Forge",
+    "metaDescription": "Flanges for Al Suwaiq, 135 km from Muscat on the Batinah coast: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al suwaiq; flange manufacturer for al suwaiq; flange price al suwaiq; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Al Suwaiq?",
     "faqQ3": "What quality testing is performed before export to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building work in Al Suwaiq, one of the largest wilayats on the Batinah coast.",
+    "local": {
+      "region": "Al Batinah North Governorate (Wilayat of Suwayq)",
+      "paragraphs": [
+        "Suwayq is a wilayat of Al Batinah North about 135 km from Muscat, roughly 48 km wide and 80 km long, with about 140,577 people in 2021 across 32 villages. It has some 31 aflaj and four natural springs, and Al Suwaiq fort was restored in 1992. Flanges come in through SOHAR Port and Freezone, Liwa, roughly 110 km north-west in a straight line, south down the coast road.",
+        "Thirty-two villages make for many small water schemes; Class 150 A105 slip-ons and blinds are the core of most lists. Name the facing for every valve and pump joint, and give F316L where treated water is stored. Fishing harbours along the coast need seawater grades; farm and village orders can travel together. The restored fort and village schools need fire and water services in Class 150 carbon steel."
+      ],
+      "industries": [
+        "Village water schemes",
+        "Farm irrigation",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suwayq",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 110 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "What class suits village water mains in Suwayq?",
+        "a": "Most village mains run at low pressure and use Class 150. Give the design pressure and temperature and we check the class against the ASME B16.5 rating table."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 595 mm across with a minimum thickness of 35 mm, and takes 16 studs of 1 in on a 539.8 mm bolt circle; the ring-joint version takes ring R64. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 93.2 bar at 100 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/bahla": {
     "tier": "3",
@@ -13410,16 +13709,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "bahla",
     "url": "/export/oman/bahla/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Bahla | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Bahla | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Bahla, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving bahla; flange supplier bahla; flange wholesaler bahla; flange exporter to bahla",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Bahla?",
+    "h1": "Flange Supplier in Bahla, Oman",
+    "metaTitle": "Flange Supplier in Bahla, Oman | Remax Forge",
+    "metaDescription": "Flanges for Bahla, 40 km from Nizwa: Class 150 slip-on, weld neck and blind flanges to ASME B16.5 for water and building lines, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier bahla; flange manufacturer for bahla; flange price bahla; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Oman?",
     "faqQ3": "What flange standards do you certify to for Oman projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building work in Bahla, shipped from Mumbai to Oman and trucked past Nizwa.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Wilayat of Bahla)",
+      "paragraphs": [
+        "Bahla lies about 40 km from Nizwa and 200 km from Muscat. Its fort is a UNESCO World Heritage Site, ringed with a 12 km wall around the fort and town, most buildings are mud brick, and potters work clay from the wadi. Jabrin castle is about 5 km to the south-west. Sea cargo for Bahla lands at SOHAR Port and Freezone, Liwa, roughly 180 km north in a straight line.",
+        "Work in an old town like this is mostly water mains, tanks and pumps for homes, farms and public buildings. Small-bore Class 150 slip-ons and blinds in A105 are the usual buy; stainless F316L suits treated water and hot water lines. Restoration and municipal work around the fort and old town often has to fit new services into tight spaces, so compact slip-on or threaded flanges in small bores are common. Pottery kilns and workshops need small gas or water lines; tell us the fuel and pressure so the class is right. Farms in the oasis irrigate from wells and aflaj, and pump flanges must match the pump outlet. List anything going to Jabrin on the same RFQ to share the road leg."
+      ],
+      "industries": [
+        "Water and municipal lines",
+        "Heritage and public buildings",
+        "Farm irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bahla",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 180 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "What should a Bahla contractor send for a quick quote?",
+        "a": "Send each flange's type, NPS, class, facing, bore or schedule, grade and quantity, plus the delivery point. That is enough for a written quote with the 3.1 certificates listed."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 190 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 5/8 in on a 152.4 mm bolt circle; the ring-joint version takes ring R29. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 15.3 bar at 50 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/barka": {
     "tier": "3",
@@ -13428,16 +13757,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "barka",
     "url": "/export/oman/barka/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Barka | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Barka | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Barka, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving barka; flange supplier barka; flange wholesaler barka; flange exporter to barka",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Oman?",
+    "h1": "Flange Supplier in Barka, Oman",
+    "metaTitle": "Flange Supplier in Barka, Oman | Remax Forge",
+    "metaDescription": "Flanges for Barka's power, desalination and building work: weld neck, slip-on and blind flanges to ASME B16.5 with EN 10204 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier barka; flange manufacturer for barka; flange price barka; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Oman projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Barka?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors on Barka's power and water plants, villas and new roads, shipped to Oman's Batinah coast.",
+    "local": {
+      "region": "Al Batinah South Governorate (Wilayat of Barka)",
+      "paragraphs": [
+        "Barka is a coastal wilayat of Al Batinah South, home to about 130,000 people in 2017 and roughly half an hour's drive from Seeb. Its coast carries large utilities: Barka 2 combines 678 MW of power with 26.4 million gallons a day of desalination, Barka 3 is a 744 MW gas turbine plant, and a further 281,000 m³ a day desalination plant was tendered in 2015. Flanges come in through SOHAR Port and Freezone, Liwa, roughly 160 km north-west in a straight line, then down the coast road.",
+        "Desalination work mixes seawater intakes, brine returns and treated water, so the grade must be named line by line: duplex F51 or F316L where seawater or brine runs, A105 for fuel gas and firewater. Gas turbine skids usually call for Class 300 or 600 weld necks; give the pipe schedule so the bore matches. Villas and farms need small Class 150 lots, listed separately from plant orders."
+      ],
+      "industries": [
+        "Desalination and water plants",
+        "Power generation",
+        "Villa and road contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barka,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 160 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange grade suits a desalination intake in Barka?",
+        "a": "Seawater lines usually call for duplex F51 or super duplex; F316L suits treated water. Name the grade the plant specification sets on each line of the RFQ and every flange ships with a 3.1 certificate for its heat."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 485 mm across with a minimum thickness of 30.2 mm, and takes 12 studs of 7/8 in on a 431.8 mm bolt circle; the ring-joint version takes ring R56. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an duplex F51 Class 300 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 50.7 bar at 100 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/bidbid": {
     "tier": "3",
@@ -13446,16 +13805,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "bidbid",
     "url": "/export/oman/bidbid/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Bidbid | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Bidbid | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Bidbid, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving bidbid; flange supplier bidbid; flange wholesaler bidbid; flange exporter to bidbid",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Oman projects?",
+    "h1": "Flange Supplier in Bidbid, Oman",
+    "metaTitle": "Flange Supplier in Bidbid, Oman | Remax Forge",
+    "metaDescription": "Flanges for Bidbid, 70 km from Muscat at the edge of the Hajar range: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier bidbid; flange manufacturer for bidbid; flange price bidbid; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Bidbid?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors in Bidbid, the first wilayat of the interior on the road from Muscat.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Wilayat of Bidbid)",
+      "paragraphs": [
+        "Bidbid is a wilayat of Ad Dakhiliyah about 70 km from Muscat Governorate, bordering Samail to the south and Muscat to the north, beside the Al Hajar mountains. Being this close to the capital, Bidbid jobs are often run from Muscat offices. Sea freight for Bidbid lands at SOHAR Port and Freezone, Liwa, roughly 200 km north-west in a straight line, then travels by road.",
+        "Typical lines are water transmission, pumping and building services. Give the class for each main, list flat-face flanges for cast iron valves, and add blind flanges for capped branches and future connections. Water authorities buying for transmission lines through the wadi usually specify valves and flanges together; send the valve schedule with the flange list so faces, classes and bolt patterns match each valve end. Butterfly valves between flanges need the right flange bore and face, so give the valve model where you can. Road and bridge contractors crossing the wadis often need short spools with a weld neck at one end and a slip-on at the other; list both ends of each spool. Housing estates growing along the Muscat road add sewage pumping stations, where ductile iron and steel meet: flat faces and full-face gaskets protect the iron side."
+      ],
+      "industries": [
+        "Water transmission",
+        "Building contractors",
+        "Road and utility works"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bidbid",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 200 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can a Muscat office order for a Bidbid site?",
+        "a": "Yes. Put the Bidbid delivery point on the RFQ and the quote covers it; state on the RFQ how documents should be marked; the quote confirms what we can offer."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 345 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 298.5 mm bolt circle; the ring-joint version takes ring R48. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/bidiya": {
     "tier": "3",
@@ -13464,16 +13853,45 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "bidiya",
     "url": "/export/oman/bidiya/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Bidiya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Bidiya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Bidiya, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving bidiya; flange supplier bidiya; flange wholesaler bidiya; flange exporter to bidiya",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Bidiya?",
+    "h1": "Flange Supplier in Bidiya, Oman",
+    "metaTitle": "Flange Supplier in Bidiya, Oman | Remax Forge",
+    "metaDescription": "Flanges for Bidiyah at the edge of the Sharqiya Sands: ASME B16.5 slip-on, weld neck and blind flanges for water and camp work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier bidiya; flange manufacturer for bidiya; flange price bidiya; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Oman?",
     "faqQ3": "Which flange materials and grades are most common for Oman buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and desert-camp work in Bidiyah, about 233 km from Muscat.",
+    "local": {
+      "region": "Ash Sharqiyah North Governorate (Wilayat of Bidiyah)",
+      "paragraphs": [
+        "Bidiyah is a wilayat of the Ash Sharqiyah region, about 233 km from Muscat, on the edge of the Sharqiya Sands, which cover about 10,000 km². Its Al-Dhahir Falaj is one of the best known in the region, and Al-Muntarib Fortress, built in the thirteenth century, reopened as a heritage site in 1991. Flanges ship to an Omani port and travel inland by road.",
+        "Desert camps, wells and farms need small water and fuel lines; dust and heat favour sound gaskets and the right facing. Order spares with the first delivery, as the sands make repeat trips slow. Desert camps on the sands use water tankers and storage tanks, which need tank outlet flanges and blinds. Fuel lines for generators use small A105 flanges. Heritage work at the fortress and the 4x4 event each February bring short bursts of building and water work, so order a little ahead."
+      ],
+      "industries": [
+        "Desert camps and tourism",
+        "Wells and farm water",
+        "Fuel and generator lines"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bidiya"
+      ],
+      "port": "The Omani port that suits the site address, then by road (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "What spares should a desert camp keep?",
+        "a": "A few blind flanges, slip-ons and gaskets in each size used on site are enough to fix a leak or cap a line. List them on the same RFQ as the main order."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 110 mm across with a minimum thickness of 12.7 mm, and takes 4 studs of 1/2 in on a 79.2 mm bolt circle; the ring-joint version takes ring R15. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 50.1 bar at 50 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/haima": {
     "tier": "3",
@@ -13482,16 +13900,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "haima",
     "url": "/export/oman/haima/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Haima | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Haima | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Haima, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving haima; flange supplier haima; flange wholesaler haima; flange exporter to haima",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Oman?",
+    "h1": "Flange Supplier in Haima, Oman",
+    "metaTitle": "Flange Supplier in Haima, Oman | Remax Forge",
+    "metaDescription": "Flanges for Haima, capital of Al Wusta: weld neck, slip-on and blind flanges to ASME B16.5 for water, field and town services, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier haima; flange manufacturer for haima; flange price haima; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Oman buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Haima?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for wells, water, fuel and building work in Haima, the capital of Al Wusta.",
+    "local": {
+      "region": "Al Wusta Governorate (capital)",
+      "paragraphs": [
+        "Haima is the capital of Al Wusta Governorate, with 7,814 people in the town and 10,093 in the wilayat in 2020. The settlement began after oil explorers sank a water well and Harasiis families settled there; the wilayat lives on trade, livestock and textiles, and the Arabian Oryx Reserve lies in its Jalouni area. Sea cargo comes in through Port of Salalah, Raysut, roughly 410 km south-west in a straight line.",
+        "Haima sits a long way from either port, so a complete order with spares saves trips. Well and fuel lines are usually A105 Class 150 or 300; list any lines that need ring-joint faces separately. Field service companies based in the town need flanges for water, fuel and test connections. The oryx reserve and its facilities need small water lines. The town school and government offices need ordinary Class 150 building services, which can share the consignment."
+      ],
+      "industries": [
+        "Wells and water supply",
+        "Field services",
+        "Town building work"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Haima,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Salalah"
+      ],
+      "port": "Port of Salalah, Raysut, roughly 410 km south-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "How should a Haima buyer plan an order so far from the ports?",
+        "a": "Send the full list with spares in one RFQ and mark the delivery address; the quote covers sea freight and states how the road leg is handled."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 210 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 168.1 mm bolt circle; the ring-joint version takes ring R31. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 43.8 bar at 200 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/ibra": {
     "tier": "3",
@@ -13500,16 +13948,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "ibra",
     "url": "/export/oman/ibra/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ibra | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ibra | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ibra, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ibra; flange supplier ibra; flange wholesaler ibra; flange exporter to ibra",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Oman buyers?",
+    "h1": "Flange Supplier in Ibra, Oman",
+    "metaTitle": "Flange Supplier in Ibra, Oman | Remax Forge",
+    "metaDescription": "Flanges for Ibra, capital of Ash Sharqiyah North: weld neck, slip-on and blind flanges to ASME B16.5 for water and building work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ibra; flange manufacturer for ibra; flange price ibra; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Ibra?",
     "faqQ3": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, building and college work in Ibra, about 170 km from Muscat.",
+    "local": {
+      "region": "Ash Sharqiyah North Governorate (capital)",
+      "paragraphs": [
+        "Ibra is the capital of Ash Sharqiyah North Governorate, about 170 km and two hours from Muscat on a three-lane highway, and the second largest city in its region. Ibra College of Technology is there, and local crafts include weaving and leather tanning, with dates and mangoes grown nearby. Flanges come in through SOHAR Port and Freezone, Liwa, roughly 280 km north-west in a straight line.",
+        "Governorate offices, colleges and housing make building services the main business: Class 150 A105 for chilled water and fire lines, F316L for treated water. Give the line class for each system separately. Housing projects in the governorate capital often run several blocks at once; group the RFQ by block so each line is easy to trace. The college and hospitals use stainless for laboratory and treated water lines, so name F316L where the specification asks. Leather tanning and dyeing workshops in the area need stainless flanges for acidic washes rather than carbon steel. Municipal pumping stations on the highway to Muscat need weld necks on the larger mains and flat faces where they meet cast iron valves."
+      ],
+      "industries": [
+        "Public buildings and colleges",
+        "Water supply",
+        "Housing contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ibra",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 280 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit a college chilled water system in Ibra?",
+        "a": "Class 150 A105 weld necks for the main pipes and slip-ons for branches cover most chilled water systems. Give the design pressure, because tall risers can need Class 300."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 700 mm across with a minimum thickness of 41.3 mm, and takes 20 studs of 1-1/8 in on a 635.0 mm bolt circle; the ring-joint version takes ring R72. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 87.6 bar at 200 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/ibri": {
     "tier": "3",
@@ -13518,16 +13996,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "ibri",
     "url": "/export/oman/ibri/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ibri | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ibri | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ibri, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ibri; flange supplier ibri; flange wholesaler ibri; flange exporter to ibri",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Ibri?",
+    "h1": "Flange Supplier in Ibri, Oman",
+    "metaTitle": "Flange Supplier in Ibri, Oman | Remax Forge",
+    "metaDescription": "Flanges for Ibri in Ad Dhahirah: weld neck, slip-on and blind flanges to ASME B16.5 for solar, quarry, water and building work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ibri; flange manufacturer for ibri; flange price ibri; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Ibri?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for plant, quarry and building contracts in Ibri, the main town of Ad Dhahirah.",
+    "local": {
+      "region": "Ad Dhahirah Governorate (Wilayat of Ibri)",
+      "paragraphs": [
+        "Ibri is a wilayat of Ad Dhahirah with 163,473 people in 2020. It is a marble quarrying centre, and the Ibri 2 solar plant, completed in 2022 with 500 MW and 1.4 million panels, is described as Oman's largest renewable project. Roads run to Al Ain through the Mezyad border post and to Al-Ahsa in Saudi Arabia, and the Bat archaeological site lies about 24 km east. Flanges come through SOHAR Port and Freezone, Liwa, roughly 140 km north in a straight line.",
+        "Quarries need water, dust suppression and compressed air lines, while the solar field needs washing water mains. Most are Class 150 A105; give the size range and quantity of blind flanges for capped ends. The solar plant's cleaning water system runs long mains with many branch valves across the field, so give the size of each branch and the quantity of blind flanges for capped ends. Marble quarries cut with water and need dust suppression and slurry lines; slurry wears flanges, so name the line contents. Roads to Al Ain and Saudi Arabia bring traffic through Ibri, with fuel stations and workshops that buy small A105 flanges."
+      ],
+      "industries": [
+        "Marble quarries",
+        "Solar and power",
+        "Water and building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ibri",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 140 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit quarry water and air lines in Ibri?",
+        "a": "Class 150 A105 slip-ons or weld necks with raised faces cover most quarry water and compressed air lines. Give the design pressure; higher-pressure air lines may need Class 300."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 3/4 in on a 215.9 mm bolt circle; the ring-joint version takes ring R40. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 39.8 bar at 300 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/izki": {
     "tier": "3",
@@ -13536,16 +14044,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "izki",
     "url": "/export/oman/izki/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Izki | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Izki | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Izki, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving izki; flange supplier izki; flange wholesaler izki; flange exporter to izki",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Izki, Oman",
+    "metaTitle": "Flange Supplier in Izki, Oman | Remax Forge",
+    "metaDescription": "Flanges for Izki, 138 km from Muscat: Class 150 and 300 weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier izki; flange manufacturer for izki; flange price izki; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Izki?",
     "faqQ3": "What quality testing is performed before export to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to workshops, farms and contractors in Izki, in the Ad Dakhiliyah interior.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Wilayat of Izki)",
+      "paragraphs": [
+        "Izki is a wilayat of Ad Dakhiliyah about 138 km from Muscat, covering about 2,500 km² at roughly 544 m, with 36,296 people in 2012. Its trades include construction, woodworking, blacksmithing, silverware, leather tanning and weaving, and it has an agricultural development centre and ancient aflaj. Flanges for Izki come through SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line.",
+        "Builders and blacksmiths here buy mixed lots of slip-ons, blinds and threaded flanges, while farms need flat faces for cast iron pumps. Give the quantity per size, and add gasket and facing details for each line. Blacksmiths and fabricators who build gates, tanks and frames often need flanges for the water and air lines they add; a short list in two or three sizes is fine. Construction firms that build villas in the wilayat can order pump, tank and fire hydrant flanges together and list them by plot on the RFQ. For farm wells, measure the pump outlet flange before ordering, since pump makers use different drillings. The agricultural development centre and schools need ordinary building services lines in Class 150, while workshops working with silver or leather usually need only small stainless lines for water and drains."
+      ],
+      "industries": [
+        "Construction and blacksmith workshops",
+        "Farm irrigation",
+        "Water supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Izki",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply threaded flanges for small lines in Izki?",
+        "a": "Yes, threaded flanges in A105 and stainless to ASME B16.5, usually for small low-pressure lines where welding is not practical. Give the thread type and size on the RFQ."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/4 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 135 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 98.6 mm bolt circle; the ring-joint version takes ring R18. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 47.8 bar at 50 °C (material group 2.1), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/jabrin": {
     "tier": "3",
@@ -13554,16 +14092,47 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "jabrin",
     "url": "/export/oman/jabrin/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Jabrin | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jabrin | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jabrin, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jabrin; flange supplier jabrin; flange wholesaler jabrin; flange exporter to jabrin",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Jabrin?",
+    "h1": "Flange Supplier in Jabrin, Oman",
+    "metaTitle": "Flange Supplier in Jabrin, Oman | Remax Forge",
+    "metaDescription": "Flanges for Jabrin near Bahla and Nizwa: Class 150 slip-on, weld neck and blind flanges to ASME B16.5 for water and farm lines, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier jabrin; flange manufacturer for jabrin; flange price jabrin; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Oman?",
     "faqQ3": "What flange standards do you certify to for Oman projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and visitor-site work in Jabrin, a small town in the Ad Dakhiliyah interior.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate",
+      "paragraphs": [
+        "Jabrin is a small town near Nizwa and the Jebel Akhdar, about 5 km south-west of Bahla. It is best known for its large castle, now open to visitors, which the Wikipedia article credits to Imam Bil'arab bin Sultan in the late seventeenth century. Flanges for Jabrin arrive at SOHAR Port and Freezone, Liwa, roughly 190 km north in a straight line and finish the trip by road.",
+        "Orders here are small: pumps, tanks, irrigation and services for homes and visitor buildings. Mixed lots of slip-ons and blinds in A105 are normal, and they can ride with a Bahla or Nizwa consignment if the delivery points are marked. The castle and the visitor buildings around it need fire hydrant and sprinkler lines, normally Class 150 carbon steel with blind flanges where a hydrant branch is capped for later. Farms round the town draw water from wells, and pump outlet flanges must match the pump drilling exactly; measure them, or send the pump model. For buried lines in wet ground, F316L or a heavier wall carbon steel flange lasts longer; say which on the RFQ. If you are unsure of a size, our Flange Dimension Finder turns measurements into the ASME size."
+      ],
+      "industries": [
+        "Farm irrigation",
+        "Visitor and public buildings",
+        "Water supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jabrin",
+        "https://en.wikipedia.org/wiki/Bahla",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 190 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Jabrin lines share a consignment with Bahla or Nizwa?",
+        "a": "Yes. Mark each delivery point against its lines on the RFQ and state how the order should be split; the quote confirms what we can offer."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 1/2 in on a 98.6 mm bolt circle; the ring-joint version takes ring R19. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 19.2 bar at 50 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/jalan-bani-bu-hassan": {
     "tier": "3",
@@ -13590,16 +14159,45 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "khasab",
     "url": "/export/oman/khasab/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Khasab | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Khasab | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Khasab, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving khasab; flange supplier khasab; flange wholesaler khasab; flange exporter to khasab",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Oman projects?",
+    "h1": "Flange Supplier in Khasab, Oman",
+    "metaTitle": "Flange Supplier in Khasab, Oman | Remax Forge",
+    "metaDescription": "Flanges for Khasab in Musandam: seawater-grade and carbon steel weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier khasab; flange manufacturer for khasab; flange price khasab; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Khasab?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for port, marine and town work in Khasab, the capital of Musandam on the Strait of Hormuz.",
+    "local": {
+      "region": "Musandam Governorate (capital)",
+      "paragraphs": [
+        "Khasab is the capital of Musandam Governorate, at the tip of the Musandam Peninsula on the Strait of Hormuz, with 21,651 people in 2020. The Port of Khasab handles livestock trade from Iran, the town has an airport, a government ferry and the Khasab–Tibat road, and three large dams protect it from floods. Musandam is cut off from the rest of Oman by UAE territory, so delivery is quoted to suit the route.",
+        "Port and marine work calls for F316L or duplex F51 on seawater lines, and Class 150 A105 for town water. Send everything on one RFQ; a remote enclave rewards a complete order with spares. The ferry and port services need fuel and seawater lines in suitable grades. The flood dams need large valves and their flanges; give the valve size and class. The airport and town water supply need fuel and water flanges in Class 150 carbon steel."
+      ],
+      "industries": [
+        "Port and ferry services",
+        "Marine and fishing",
+        "Town water and dams"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khasab"
+      ],
+      "port": "The port and route that suit Musandam, confirmed with your quote (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "How are flanges delivered to Khasab?",
+        "a": "Musandam is separated from the rest of Oman by UAE territory, so the quote names the port and route that suit your site address. State the consignee and Incoterm on the RFQ."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 24 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an duplex F51 Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/liwa": {
     "tier": "3",
@@ -13608,16 +14206,47 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "liwa",
     "url": "/export/oman/liwa/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Liwa | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Liwa | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Liwa, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving liwa; flange supplier liwa; flange wholesaler liwa; flange exporter to liwa",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Liwa?",
+    "h1": "Flange Supplier in Liwa, Oman",
+    "metaTitle": "Flange Supplier in Liwa, Oman | Remax Forge",
+    "metaDescription": "Flanges for Liwa, home of SOHAR Port and Freezone: weld neck, slip-on, blind and RTJ flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier liwa; flange manufacturer for liwa; flange price liwa; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Oman?",
     "faqQ3": "Which flange materials and grades are most common for Oman buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for plant, port and building work in Liwa, the wilayat that holds SOHAR Port and Freezone.",
+    "local": {
+      "region": "Al Batinah North Governorate (Wilayat of Liwa)",
+      "paragraphs": [
+        "Liwa is a wilayat of Al Batinah North with 65,291 people in 2025, about 277 km from Muscat, covering 925 km² and 51 villages near the UAE border. SOHAR Port and Freezone, a deep-sea port and free zone of over 4,500 ha with logistics, metals, petrochemical and food clusters, sits in the wilayat, and the copper smelting site at Al-Arja dates to the third millennium BC. Flanges land at SOHAR Port and Freezone, Liwa, in or beside the city.",
+        "Plants in the port clusters usually issue material requisitions; quote line numbers on the RFQ so each heat can be traced. Petrochemical lines may need Class 600 or ring-joint faces, and cold service needs impact-tested A350 LF2. Farms and villages in the wilayat need Class 150 water lines with flat faces at pumps; port and plant orders can share a consignment."
+      ],
+      "industries": [
+        "Petrochemical plants",
+        "Metals and logistics",
+        "Port services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Liwa,_Oman",
+        "https://en.wikipedia.org/wiki/SOHAR_Port_and_Freezone",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, in or beside the city (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship straight to the SOHAR Port free zone?",
+        "a": "Yes. Name the consignee in the free zone and the Incoterm on the RFQ; we quote CFR or CIF Sohar, or FOB Mumbai for your forwarder."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 355 mm across with a minimum thickness of 47.7 mm, and takes 12 studs of 1 in on a 292.1 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 79.6 bar at 300 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/manah": {
     "tier": "3",
@@ -13626,16 +14255,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "manah",
     "url": "/export/oman/manah/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Manah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Manah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Manah, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving manah; flange supplier manah; flange wholesaler manah; flange exporter to manah",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Oman?",
+    "h1": "Flange Supplier in Manah, Oman",
+    "metaTitle": "Flange Supplier in Manah, Oman | Remax Forge",
+    "metaDescription": "Flanges for Manah near Nizwa: Class 150 slip-on, weld neck and blind flanges to ASME B16.5 for water, farm and college work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier manah; flange manufacturer for manah; flange price manah; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Oman buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Manah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building work in Manah, a wilayat of Ad Dakhiliyah about 160 km from Muscat.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Wilayat of Manah)",
+      "paragraphs": [
+        "Manah borders Adam to the south, Izki to the east and Nizwa to the west, and had 7,749 people at the 2010 census. It has about 13 aflaj and the springs of Ain Al-Bilad and Ain Al-Ma'ia, Al-Fiqain Fort reopened in 1994 after restoration, and the Sultan Qaboos College for Teaching Arabic to Non-Native Speakers is based there. Cargo lands at SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line.",
+        "Water and campus buildings make up most orders: pumps, tanks and mains in Class 150, with F316L where treated water is stored. Give the building or site for each line so delivery can be split. Springs feed farm tanks; tank outlets need blind flanges and slip-ons in the tank's material."
+      ],
+      "industries": [
+        "Water supply",
+        "College and public buildings",
+        "Farm irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manah,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Manah orders travel with Nizwa or Izki orders?",
+        "a": "Yes. List each town against its lines on the RFQ and state how the order should be split; the quote confirms what we can offer."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1/2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 90 mm across with a minimum thickness of 9.6 mm, and takes 4 studs of 1/2 in on a 60.5 mm bolt circle. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 12 bar at 150 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/masirah": {
     "tier": "3",
@@ -13644,16 +14303,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "masirah",
     "url": "/export/oman/masirah/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Masirah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Masirah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Masirah, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving masirah; flange supplier masirah; flange wholesaler masirah; flange exporter to masirah",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Oman buyers?",
+    "h1": "Flange Supplier in Masirah, Oman",
+    "metaTitle": "Flange Supplier in Masirah, Oman | Remax Forge",
+    "metaDescription": "Flanges for Masirah Island: seawater-grade and carbon steel weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier masirah; flange manufacturer for masirah; flange price masirah; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Masirah?",
     "faqQ3": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for fish processing, marine and island utility work on Masirah, shipped to Oman and taken across on the Shannah ferry.",
+    "local": {
+      "region": "Ash Sharqiyah South Governorate (Wilayat of Masirah)",
+      "paragraphs": [
+        "Masirah is an island about 95 km long and 649 km² in area, separated from the mainland by the Masirah Channel and home to about 15,945 people. Fishing and traditional textiles are its main industries; Ra's Hilf, the main village, has a fish factory and an air base, and ferries run from Shannah six times a day. Cargo lands at SOHAR Port and Freezone, Liwa, roughly 500 km north-west in a straight line and crosses by road and ferry.",
+        "Everything on the island lives in salt air, so name F316L or duplex F51 for seawater, cooling and fish plant lines, and keep A105 for dry service. Send a full list in one go, as the ferry leg makes small repeat orders slow. The air base and fish factory both need fuel and fire lines; state any inspection the client requires on the RFQ. Boat builders and repairers on the island need small stainless flanges for engine cooling and bilge pumps."
+      ],
+      "industries": [
+        "Fish processing",
+        "Marine and ferry services",
+        "Island water and power"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Masirah_Island",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 500 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which grade suits a fish factory on Masirah?",
+        "a": "Stainless F316L suits washdown and process water; duplex F51 suits seawater intakes. Name the grade for each line on the RFQ and the 3.1 certificate shows the heat chemistry."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 280 mm across with a minimum thickness of 23.9 mm, and takes 8 studs of 3/4 in on a 241.3 mm bolt circle; the ring-joint version takes ring R43. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 18.4 bar at 50 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/mudhaybi": {
     "tier": "3",
@@ -13662,16 +14351,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "mudhaybi",
     "url": "/export/oman/mudhaybi/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Mudhaybi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mudhaybi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mudhaybi, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mudhaybi; flange supplier mudhaybi; flange wholesaler mudhaybi; flange exporter to mudhaybi",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Mudhaybi?",
+    "h1": "Flange Supplier in Mudhaybi, Oman",
+    "metaTitle": "Flange Supplier in Mudhaybi, Oman | Remax Forge",
+    "metaDescription": "Flanges for Al-Mudhaibi, the largest wilayat of Ash Sharqiyah: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier mudhaybi; flange manufacturer for mudhaybi; flange price mudhaybi; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Mudhaybi?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to farms, workshops and contractors in Al-Mudhaibi, including Sinaw and Samad Ash Shan.",
+    "local": {
+      "region": "Ash Sharqiyah North Governorate (Wilayat of Al-Mudhaibi)",
+      "paragraphs": [
+        "Al-Mudhaibi is the largest wilayat of Ash Sharqiyah, with 115,040 people in 2020 and two niabas, Sinaw and Samad Ash Shan. Suq Sinaw is a busy regional market, local trades include weaving, mat making, agricultural equipment and Omani sweets, and farms grow palms, lemons, alfalfa and vegetables, watered by aflaj and the Ain al-Harid spring. Flanges come in through SOHAR Port and Freezone, Liwa, roughly 260 km north-west in a straight line.",
+        "Workshops that build farm equipment buy small mixed lots of slip-ons, blinds and threaded flanges, while sweet makers and food workshops need stainless F304 or F316L. Group the RFQ by buyer if a trader orders for several. Sinaw's market serves traders from across the Sharqiyah, and some buy flanges for resale to farms and workshops; a stock list grouped by type, class and size is quoted line by line. Spinning and weaving units need small water and air lines. Palm and lemon farms pump from wells into storage, and need flat faces on cast iron pumps. Samad Ash Shan orders can share the consignment if the delivery point is marked."
+      ],
+      "industries": [
+        "Agricultural equipment workshops",
+        "Farms and aflaj",
+        "Food workshops"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Mudhaibi",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 260 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply small mixed lots for workshops in Sinaw?",
+        "a": "Yes. A mixed list of slip-ons, blinds and threaded flanges in A105 or stainless is quoted line by line, with each heat on the 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/4 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 18.3 bar at 50 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/mudhaireb": {
     "tier": "3",
@@ -13680,16 +14399,43 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "mudhaireb",
     "url": "/export/oman/mudhaireb/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Mudhaireb | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mudhaireb | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mudhaireb, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mudhaireb; flange supplier mudhaireb; flange wholesaler mudhaireb; flange exporter to mudhaireb",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Mudhaireb, Oman",
+    "metaTitle": "Flange Supplier in Mudhaireb, Oman | Remax Forge",
+    "metaDescription": "Flanges for Mudhaireb buyers: weld neck, slip-on, blind and socket weld flanges to ASME B16.5 in A105 and stainless, with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier mudhaireb; flange manufacturer for mudhaireb; flange price mudhaireb; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Mudhaireb?",
     "faqQ3": "What quality testing is performed before export to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to buyers in Mudhaireb, shipped from Mumbai to an Omani port and delivered by road to the address on your RFQ.",
+    "local": {
+      "region": "Oman",
+      "paragraphs": [
+        "We have not yet verified local details for Mudhaireb, so this page sticks to what a buyer needs to order. Give the site address on the RFQ and the quote names the port and road leg. Small mixed orders are welcome: a few slip-ons, a set of blinds and some socket weld flanges for small-bore lines can travel together.",
+        "If you are replacing existing flanges, measure the outside diameter, bolt circle, hole count and thickness, or read the marking stamped on the rim; our Flange Dimension Finder turns those into the ASME size and class. Name the facing as well, since raised-face, flat-face and ring-joint flanges do not mate with each other. For pumps, give the pump model or outlet drilling. For tanks, list each outlet with its size. Mixed lots of slip-ons and blinds ship together."
+      ],
+      "industries": [
+        "Water and farm lines",
+        "Building services",
+        "Maintenance spares"
+      ],
+      "sources": [],
+      "port": "The Omani port that suits the site address, confirmed with your quote (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "How do I identify a flange I need to replace?",
+        "a": "Read the rim marking (standard, size, class, grade, heat) if it is legible. If not, measure the outside diameter, bolt circle, number of holes and thickness and enter them in our Flange Dimension Finder."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 150 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 120.7 mm bolt circle; the ring-joint version takes ring R22. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/muttrah": {
     "tier": "3",
@@ -13698,16 +14444,47 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "muttrah",
     "url": "/export/oman/muttrah/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Muttrah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Muttrah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Muttrah, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving muttrah; flange supplier muttrah; flange wholesaler muttrah; flange exporter to muttrah",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Muttrah?",
+    "h1": "Flange Supplier in Muttrah, Oman",
+    "metaTitle": "Flange Supplier in Muttrah, Oman | Remax Forge",
+    "metaDescription": "Flanges for Muttrah in Muscat: weld neck, slip-on, blind and socket weld flanges to ASME B16.5 for building, marine and port work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier muttrah; flange manufacturer for muttrah; flange price muttrah; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Oman?",
     "faqQ3": "What flange standards do you certify to for Oman projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for building, marine and waterfront projects in Muttrah, the old port district of Muscat.",
+    "local": {
+      "region": "Muscat Governorate (Wilayat of Muttrah)",
+      "paragraphs": [
+        "Muttrah is a wilayat of Muscat Governorate and its most densely populated one, with 223,590 people in 2022. It holds Souq Muttrah and Port Sultan Qaboos, opened in 1974; the port moved its commercial cargo to Sohar in 2014 and now serves cruise and tourism traffic, with a waterfront redevelopment of over 1 million m² agreed in 2026. Flanges for Muttrah land at SOHAR Port and Freezone, Liwa, roughly 220 km north-west in a straight line and come down the coast by road.",
+        "Waterfront and hotel work needs seawater-resistant grades for cooling and fire mains near the sea, plus Class 150 carbon steel for building services. Contractors on dense city sites should give delivery windows and the unloading point on the RFQ. Hotels and shops round the souq and corniche need fire, chilled water and drainage lines; give the class for each and name stainless or duplex for anything near the sea. The redevelopment of the old port area will run in phases; each phase can be quoted on its own with matching grades."
+      ],
+      "industries": [
+        "Waterfront and hotel contractors",
+        "Marine services",
+        "Building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muttrah",
+        "https://en.wikipedia.org/wiki/Port_Sultan_Qaboos",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 220 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges for Muttrah be shipped into Port Sultan Qaboos?",
+        "a": "Port Sultan Qaboos moved its commercial cargo to Sohar in 2014, so we quote sea freight to a cargo port and the road leg to Muttrah. State your preferred port and Incoterm on the RFQ."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 405 mm across with a minimum thickness of 28.6 mm, and takes 12 studs of 7/8 in on a 362.0 mm bolt circle; the ring-joint version takes ring R52. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 13.3 bar at 100 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/nizwa": {
     "tier": "3",
@@ -13716,16 +14493,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "nizwa",
     "url": "/export/oman/nizwa/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Nizwa | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Nizwa | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Nizwa, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving nizwa; flange supplier nizwa; flange wholesaler nizwa; flange exporter to nizwa",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Oman?",
+    "h1": "Flange Supplier in Nizwa, Oman",
+    "metaTitle": "Flange Supplier in Nizwa, Oman | Remax Forge",
+    "metaDescription": "Flanges for Nizwa and the Ad Dakhiliyah interior: Class 150 and 300 weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier nizwa; flange manufacturer for nizwa; flange price nizwa; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Oman projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Nizwa?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for water, farm and building contracts in Nizwa, shipped from Mumbai to Oman and trucked inland through the Samail gap.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (capital)",
+      "paragraphs": [
+        "Nizwa is the capital of Ad Dakhiliyah Governorate, about 140 km and an hour and a half by road from Muscat, with a road on to Al Ain in the UAE. Date palm farms stretch about 8 km along the Kalbouh and Al Abiad wadis, watered by aflaj such as Falaj Daris, the largest in Oman and a UNESCO site. Cargo lands at SOHAR Port and Freezone, Liwa, roughly 200 km north-west in a straight line and comes inland by road.",
+        "Most orders here serve water supply, pumping stations, farm mains and new buildings. Class 150 A105 slip-ons and weld necks cover the steel lines; ask for flat faces where a flange meets a cast iron pump or valve, and F316L for treated water tanks. The souq and the fort attract visitors, so hotels and shops need fire and chilled water lines. Metal workshops in the town can order small lots of blinds and slip-ons to fabricate. Contractors on the road to Al Ain can mark each site on one RFQ."
+      ],
+      "industries": [
+        "Water supply and pumping",
+        "Date farms and irrigation",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nizwa",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 200 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flat-face flanges for pumps in Nizwa farms?",
+        "a": "Yes. Flat-face steel flanges with full-face gaskets are the safe match for cast iron pump and valve flanges. List them separately from raised-face lines on the RFQ so each joint gets the right face."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 4 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 230 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 5/8 in on a 190.5 mm bolt circle; the ring-joint version takes ring R36. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/quriyat": {
     "tier": "3",
@@ -13734,16 +14541,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "quriyat",
     "url": "/export/oman/quriyat/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Quriyat | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Quriyat | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Quriyat, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving quriyat; flange supplier quriyat; flange wholesaler quriyat; flange exporter to quriyat",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Oman projects?",
+    "h1": "Flange Supplier in Quriyat, Oman",
+    "metaTitle": "Flange Supplier in Quriyat, Oman | Remax Forge",
+    "metaDescription": "Flanges for Qurayyat in Muscat Governorate: Class 150 and 300 weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier quriyat; flange manufacturer for quriyat; flange price quriyat; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Quriyat?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for coastal, fishing harbour and building work in Qurayyat, about 83 km south-east of Muscat.",
+    "local": {
+      "region": "Muscat Governorate (Wilayat of Qurayyat)",
+      "paragraphs": [
+        "Qurayyat is a fishing town of Muscat Governorate with 63,133 residents in 2019, neighbouring Sur and Al Amrat. Salt is still taken by hand at Khor al-Milh, an estuary about 6 km south of the centre, and the town fort became a museum in 1987. On 28 June 2018 it set a world record for the highest daily low temperature, 42.6 °C. Flanges arrive through SOHAR Port and Freezone, Liwa, roughly 270 km north-west in a straight line and travel by road.",
+        "Heat like that matters for plant rooms: give the design temperature of each line, because a flange's rating drops as temperature rises. Seawater lines at the harbour should be in F316L or duplex, building lines in A105. The fishing harbour and salt workings at Khor al-Milh sit in salty, hot air, so carbon steel needs care and stainless or duplex lasts longer on outdoor lines. Ice plants and fish markets use seawater pumps; name the grade on each line. Villas and public buildings in the wilayat need Class 150 building services. Contractors working on the coast road toward Sur can mark each site on the same order."
+      ],
+      "industries": [
+        "Fishing harbour services",
+        "Building and villa contractors",
+        "Water and utilities"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qurayyat,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 270 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Does Qurayyat's heat change which flange class I need?",
+        "a": "It can. ASME B16.5 ratings fall as temperature rises, so give the design temperature for each line and we check the class against the rating table before quoting."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 320 mm across with a minimum thickness of 35 mm, and takes 12 studs of 3/4 in on a 269.7 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 12.1 bar at 250 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/raysut": {
     "tier": "3",
@@ -13752,16 +14589,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "raysut",
     "url": "/export/oman/raysut/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Raysut | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Raysut | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Raysut, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving raysut; flange supplier raysut; flange wholesaler raysut; flange exporter to raysut",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Raysut?",
+    "h1": "Flange Supplier in Raysut, Oman",
+    "metaTitle": "Flange Supplier in Raysut, Oman | Remax Forge",
+    "metaDescription": "Flanges for Raysut, home of the Port of Salalah: weld neck, slip-on, blind and RTJ flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier raysut; flange manufacturer for raysut; flange price raysut; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Oman?",
     "faqQ3": "Which flange materials and grades are most common for Oman buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges into Raysut, where the Port of Salalah stands, for port, free zone and industrial buyers in Dhofar.",
+    "local": {
+      "region": "Dhofar Governorate",
+      "paragraphs": [
+        "Raysut is a port town south-west of Salalah in Dhofar, about 20 km from the city. It holds the Port of Salalah, opened in 1998 and managed by APM Terminals, with six berths that handled 4.3 million TEU and 26.4 million tonnes of general cargo in 2025. The port is the largest private employer in Dhofar, with the Salalah Free Zone beside it. Flanges arrive straight at the port.",
+        "Port and free zone plants buy for cranes' hydraulic systems, fuel, cooling water and fire mains. Name seawater grades for anything near the quay and give the line class and facing for each list. Shipping lines, bunker suppliers and terminal contractors at the port buy flanges for fuel lines, firewater mains and equipment repairs. Give the line class and facing, and name duplex or F316L for anything that sees seawater. Free zone plants should quote the consignee in the zone. Ships' agents can order spares for vessels calling at the port, marked to the vessel name for delivery."
+      ],
+      "industries": [
+        "Port and terminal services",
+        "Free zone industry",
+        "Fuel and marine supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raysut",
+        "https://en.wikipedia.org/wiki/Port_of_Salalah"
+      ],
+      "port": "Port of Salalah, Raysut, in the town (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges be delivered straight to Raysut?",
+        "a": "Yes. We quote CFR or CIF Salalah, which lands the order at Raysut; state the consignee and whether it clears into the free zone."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 4 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 30.2 mm, and takes 8 studs of 3/4 in on a 200.2 mm bolt circle; the ring-joint version takes ring R37. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/rustaq": {
     "tier": "3",
@@ -13770,16 +14637,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "rustaq",
     "url": "/export/oman/rustaq/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Rustaq | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Rustaq | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Rustaq, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving rustaq; flange supplier rustaq; flange wholesaler rustaq; flange exporter to rustaq",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Oman?",
+    "h1": "Flange Supplier in Rustaq, Oman",
+    "metaTitle": "Flange Supplier in Rustaq, Oman | Remax Forge",
+    "metaDescription": "Flanges for Rustaq in Al Batinah South: weld neck, slip-on, blind and threaded flanges to ASME B16.5 for workshops and water, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier rustaq; flange manufacturer for rustaq; flange price rustaq; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Oman buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Rustaq?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to the industrial area, workshops and water contractors of Rustaq.",
+    "local": {
+      "region": "Al Batinah South Governorate (Wilayat of Rustaq)",
+      "paragraphs": [
+        "Rustaq is a wilayat of Al Batinah South with about 120,000 people in 2017, roughly 160 km from Muscat. Its industrial area holds car parts and repair shops, aluminium shops, blacksmiths and lathe work, alongside mining, leather tanning and date palms, and its Falaj Al-Meisar has been on the World Heritage List since 2006. Sea cargo comes in through SOHAR Port and Freezone, Liwa, roughly 150 km north-west in a straight line.",
+        "Lathe and fabrication shops often buy blank or blind flanges to machine, and small threaded flanges for compressors and pumps. Say whether you need finished bores or blanks, and give the grade so the 3.1 certificate matches. Car repair and parts shops in the industrial area use flanges on compressors, hydraulic test rigs and exhaust fabrication; give the pressure for each so the class is right. Mining sites need water and dust suppression lines in Class 150 or 300 carbon steel, with blind flanges for future branches. Tanneries need stainless for their washes. The hospital, schools and fort restoration in the town round out the demand with building services lines."
+      ],
+      "industries": [
+        "Fabrication and lathe workshops",
+        "Mining",
+        "Water and farm lines"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rustaq",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 150 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Rustaq workshops order blind flanges to machine?",
+        "a": "Yes. Blind flanges in A105 or stainless ship with 3.1 certificates; say on the RFQ if you will bore them yourselves so the facing and thickness suit the work."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1/2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 95 mm across with a minimum thickness of 12.7 mm, and takes 4 studs of 1/2 in on a 66.5 mm bolt circle; the ring-joint version takes ring R11. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 100.2 bar at 50 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/ruwi": {
     "tier": "3",
@@ -13788,16 +14685,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "ruwi",
     "url": "/export/oman/ruwi/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ruwi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ruwi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ruwi, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ruwi; flange supplier ruwi; flange wholesaler ruwi; flange exporter to ruwi",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Oman buyers?",
+    "h1": "Flange Supplier in Ruwi, Oman",
+    "metaTitle": "Flange Supplier in Ruwi, Oman | Remax Forge",
+    "metaDescription": "Flanges for Ruwi, Muscat's business district: weld neck, slip-on and blind flanges to ASME B16.5 for buildings and plant, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ruwi; flange manufacturer for ruwi; flange price ruwi; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Ruwi?",
     "faqQ3": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to engineering offices, contractors and traders in Ruwi, the main business district of Muscat.",
+    "local": {
+      "region": "Muscat Governorate",
+      "paragraphs": [
+        "Ruwi is the main business district of Muscat, with about 85,600 residents. The Central Bank of Oman has its head office there, and Ruwi bus station is the hub for Mwasalat city and intercity routes. Bait Al Falaj, Oman's first airport, stood on this site and served flights to the Fahud and Qarn Alam oil fields; it is now offices and housing. Flanges ordered from Ruwi land at SOHAR Port and Freezone, Liwa, roughly 220 km north-west in a straight line.",
+        "Many Ruwi buyers order for projects elsewhere in Oman. Put each site and delivery point on the RFQ, and send the line list with type, NPS, class, facing, schedule and grade so the quote can be compared line by line with others. Banks and offices in the district run large chilled water plants on the roofs and basements of their buildings. Facility managers replacing flanges should measure the existing parts or read the rim marking, and our Flange Dimension Finder will give the ASME size and class. Trading houses in Ruwi buying for resale can send stock lists grouped by type and class. Fire protection contractors need Class 150 or 300 depending on the pump pressure."
+      ],
+      "industries": [
+        "Engineering and procurement offices",
+        "Traders and stockists",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ruwi",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 220 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can a Ruwi office order for oil field or interior sites?",
+        "a": "Yes. List each site's delivery point against its lines; the quote states sea freight to Oman and how the consignment is split, with each heat traced to its line."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 650 mm across with a minimum thickness of 55.6 mm, and takes 20 studs of 1-1/4 in on a 571.5 mm bolt circle; the ring-joint version takes ring R65. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 41.9 bar at 250 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/saham": {
     "tier": "3",
@@ -13806,16 +14733,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "saham",
     "url": "/export/oman/saham/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Saham | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Saham | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Saham, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving saham; flange supplier saham; flange wholesaler saham; flange exporter to saham",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Saham?",
+    "h1": "Flange Supplier in Saham, Oman",
+    "metaTitle": "Flange Supplier in Saham, Oman | Remax Forge",
+    "metaDescription": "Flanges for Saham between Al Khaboura and Sohar: ASME B16.5 weld neck, slip-on and blind flanges for coastal and farm work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier saham; flange manufacturer for saham; flange price saham; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Saham?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for fishing, farm and building work in Saham, on the Batinah coast south of Sohar.",
+    "local": {
+      "region": "Al Batinah North Governorate",
+      "paragraphs": [
+        "Saham lies on the Batinah coast between Al Khaboura and Sohar in Al Batinah North, with a population of about 140,000 in 2017. Fishing and farming are its main industries, a livestock market runs before Eid Al Adha, and khors line the shore, among them Khor Al Milh, long a source of salt. Flanges reach Saham from SOHAR Port and Freezone, Liwa, roughly 50 km north-west in a straight line.",
+        "Fish landing sites need seawater grades for pumps and ice plants, while farms need Class 150 carbon steel with flat faces for cast iron pumps. Saham is close enough to Sohar that its lines can share a consignment. Salt workings in the khors and fish markets need corrosion-resistant grades. The livestock market and slaughter facilities need stainless wash water lines. Farms use Class 150 carbon steel from wells to storage. Ice plants at the landing sites run brine and seawater circuits that need duplex or stainless throughout."
+      ],
+      "industries": [
+        "Fishing and ice plants",
+        "Farm irrigation",
+        "Building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saham",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 50 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit seawater pumps at a Saham landing site?",
+        "a": "Duplex F51 or F316L, depending on the pump makers' specification; name it on the RFQ. Carbon steel suits the fresh water side."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3/4 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 100 mm across with a minimum thickness of 11.2 mm, and takes 4 studs of 1/2 in on a 69.9 mm bolt circle. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/shinas": {
     "tier": "3",
@@ -13824,16 +14781,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "shinas",
     "url": "/export/oman/shinas/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Shinas | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Shinas | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Shinas, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving shinas; flange supplier shinas; flange wholesaler shinas; flange exporter to shinas",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Shinas, Oman",
+    "metaTitle": "Flange Supplier in Shinas, Oman | Remax Forge",
+    "metaDescription": "Flanges for Shinas near the UAE border: ASME B16.5 weld neck, slip-on and blind flanges for coastal, farm and building work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier shinas; flange manufacturer for shinas; flange price shinas; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Shinas?",
     "faqQ3": "What quality testing is performed before export to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for building, farm and coastal work in Shinas, the northernmost coastal wilayat of Al Batinah North.",
+    "local": {
+      "region": "Al Batinah North Governorate (Wilayat of Shinas)",
+      "paragraphs": [
+        "Shinas is one of six coastal wilayats of Al Batinah North, next to the UAE border, with 53,949 people in 2023. In 1810 it was a stronghold on the approaches to the Strait of Hormuz; today it is a farming and fishing town on the coast road north of Liwa. Flanges arrive at SOHAR Port and Freezone, Liwa, roughly 30 km south-east in a straight line, a short road leg away.",
+        "Being this close to the Sohar port and free zone, Shinas buyers can collect or take delivery quickly. Coastal lines need seawater grades; farm lines are Class 150 carbon steel with flat faces at cast iron pumps. Shinas farms grow dates and vegetables on wells, needing flat faces at pumps. Traders close to the border buying for resale can send stock lists grouped by type and class. Fishing harbours on the coast need stainless or duplex for seawater pumps and ice making."
+      ],
+      "industries": [
+        "Farming and fishing",
+        "Building contractors",
+        "Water supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shinas",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 30 km south-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "How quickly can flanges reach Shinas from Sohar?",
+        "a": "Shinas is a short road leg from SOHAR Port. The quote gives a firm dispatch date from Mumbai and the delivery terms you choose."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 155 mm across with a minimum thickness of 19.1 mm, and takes 4 studs of 3/4 in on a 114.3 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 83.9 bar at 250 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/saiq": {
     "tier": "3",
@@ -13842,16 +14829,47 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "saiq",
     "url": "/export/oman/saiq/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Saiq | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Saiq | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Saiq, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving saiq; flange supplier saiq; flange wholesaler saiq; flange exporter to saiq",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Saiq?",
+    "h1": "Flange Supplier in Saiq, Oman",
+    "metaTitle": "Flange Supplier in Saiq, Oman | Remax Forge",
+    "metaDescription": "Flanges for Saiq on the Jebel Akhdar plateau at 2,000 m: Class 150 slip-on, weld neck and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier saiq; flange manufacturer for saiq; flange price saiq; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Oman?",
     "faqQ3": "What flange standards do you certify to for Oman projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for resort, water and farm work at Saiq, on the Jebel Akhdar plateau in Ad Dakhiliyah.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Jebel Akhdar)",
+      "paragraphs": [
+        "Saiq stands at about 2,002 m on the Saiq Plateau of Jebel Akhdar, about 150 km from Muscat and reached only by four-wheel drive. It has its own airport, the area is known for rose water and falaj irrigation, and Jebel Akhdar was named a UNESCO biosphere reserve in 2025. Temperatures run from a recorded -3.6 °C to 40.4 °C. Sea cargo lands at SOHAR Port and Freezone, Liwa, roughly 190 km north-west in a straight line.",
+        "That range matters: give the minimum design temperature for outdoor lines so the grade suits it, and plan deliveries for vehicles that can climb the mountain road. Resort plant rooms need hot water, chilled water and fire lines, each with its own class. Mountain farms grow roses, pomegranates and fruit on terraces fed by falaj and pumped water; pump flanges must match the pump outlet, and small stainless flanges suit rose water distilling equipment. The airport and hotels need fuel and fire lines. Plan deliveries with four-wheel-drive transport from the foot of the mountain, and state any handling needs on the RFQ; the quote confirms what we can offer."
+      ],
+      "industries": [
+        "Resorts and hotels",
+        "Rose and fruit farms",
+        "Water supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saiq",
+        "https://en.wikipedia.org/wiki/Jebel_Akhdar_(Oman)",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 190 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do cold winters on Jebel Akhdar affect flange choice?",
+        "a": "They can. Give the lowest design temperature on the RFQ; for very cold service an impact-tested grade such as A350 LF2 replaces A105, and the quote states the grade we propose."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2-1/2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 180 mm across with a minimum thickness of 20.7 mm, and takes 4 studs of 5/8 in on a 139.7 mm bolt circle; the ring-joint version takes ring R25. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 15.7 bar at 100 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/salalah": {
     "tier": "3",
@@ -13860,16 +14878,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "salalah",
     "url": "/export/oman/salalah/",
-    "whyThisCity": "Major southern port and free zone.",
-    "h1": "Flange Supplier in Salalah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Salalah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Salalah, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving salalah; flange supplier salalah; flange wholesaler salalah; flange exporter to salalah",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Oman?",
+    "h1": "Flange Supplier in Salalah, Oman",
+    "metaTitle": "Flange Supplier in Salalah, Oman | Remax Forge",
+    "metaDescription": "Flange supplier in Salalah: weld neck, slip-on, blind and RTJ flanges to ASME B16.5 shipped to the Port of Salalah with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier salalah; flange manufacturer for salalah; flange price salalah; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Oman projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Salalah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge ships forged flanges to Salalah for free zone plants, port services and contractors across Dhofar.",
+    "local": {
+      "region": "Dhofar Governorate (Wilayat of Salalah)",
+      "paragraphs": [
+        "Salalah is the main city of Dhofar, with a metro population of about 440,000 in 2020. The Port of Salalah, about 20 km out at Raysut, is the largest private employer in Dhofar, and the Salalah Free Zone beside it is described as an emerging centre for heavy industry. Tourism peaks in the June to September khareef season. Flanges land at the port, a short road leg from the city.",
+        "Free zone plants issue line lists with class, facing and grade; send them whole and the quote traces each heat to its line. Hotels and housing need Class 150 building services, and coastal lines need seawater grades. During the khareef season, building work and maintenance pick up in hotels; plan orders ahead so flanges arrive before the busy months. Farms on the plain pump well water and need flat-face flanges at cast iron pumps."
+      ],
+      "industries": [
+        "Free zone heavy industry",
+        "Port and logistics",
+        "Hotels and building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Salalah",
+        "https://en.wikipedia.org/wiki/Port_of_Salalah"
+      ],
+      "port": "Port of Salalah, Raysut, about 20 km from the city (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote CIF Salalah for free zone plants?",
+        "a": "Yes. We quote CFR or CIF Salalah, or FOB Mumbai for your own forwarder. Name the consignee and whether the goods clear into the free zone."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 445 mm across with a minimum thickness of 46.1 mm, and takes 16 studs of 1 in on a 387.4 mm bolt circle; the ring-joint version takes ring R53. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 14.8 bar at 150 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/samail": {
     "tier": "3",
@@ -13878,16 +14926,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "samail",
     "url": "/export/oman/samail/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Samail | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Samail | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Samail, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving samail; flange supplier samail; flange wholesaler samail; flange exporter to samail",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Oman projects?",
+    "h1": "Flange Supplier in Samail, Oman",
+    "metaTitle": "Flange Supplier in Samail, Oman | Remax Forge",
+    "metaDescription": "Flanges for Samail on the Muscat–Nizwa road: weld neck, slip-on and blind flanges to ASME B16.5 for water, farm and road work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier samail; flange manufacturer for samail; flange price samail; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Samail?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Oman?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors in Samail, on the main road from Muscat through Wadi Samail to Nizwa.",
+    "local": {
+      "region": "Ad Dakhiliyah Governorate (Wilayat of Samail)",
+      "paragraphs": [
+        "Samail is a wilayat of Ad Dakhiliyah with 80,538 people in 2020, about 50 km from Muscat. Wadi Samail, the Sumail Gap, runs about 60 km from Muscat Airport to Samail and carries the main road to Nizwa, and the wilayat has some 194 aflaj and a hilltop fortress. Flanges for Samail land at SOHAR Port and Freezone, Liwa, roughly 190 km north-west in a straight line.",
+        "Water and roads are the main jobs here. Transmission mains run in larger bores where weld necks suit; farm and building lines use Class 150 slip-ons. Ask for flat faces on cast iron valves and pumps. The wilayat's many aflaj run beside modern pumped schemes, so contractors often tie new steel pipe into older concrete or iron works. Give the outside diameter of what you are joining, and say whether the other side is steel, iron or concrete, so the right face and gasket can be chosen. Hospital and school buildings in the town need chilled water, hot water and fire lines; list each system separately with its class. Contractors working the length of Wadi Samail can mark each site on one order so the delivery can drop flanges along the road."
+      ],
+      "industries": [
+        "Water transmission",
+        "Road and corridor works",
+        "Farm irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Samail",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 190 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange suits a large water main through Samail?",
+        "a": "Weld neck flanges, bored to the pipe schedule, are the usual choice for large mains. Give NPS, class, facing and schedule, and we quote to ASME B16.5 or B16.47 above NPS 24."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 535 mm across with a minimum thickness of 33.4 mm, and takes 12 studs of 1 in on a 476.3 mm bolt circle; the ring-joint version takes ring R59. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 10.2 bar at 300 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/sur": {
     "tier": "3",
@@ -13896,16 +14974,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "sur",
     "url": "/export/oman/sur/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Sur | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Sur | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Sur, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving sur; flange supplier sur; flange wholesaler sur; flange exporter to sur",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Sur?",
+    "h1": "Flange Supplier in Sur, Oman",
+    "metaTitle": "Flange Supplier in Sur, Oman | Remax Forge",
+    "metaDescription": "Flange supplier in Sur, Oman: weld neck, slip-on, blind and RTJ flanges to ASME B16.5 for marine and industrial work, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier sur; flange manufacturer for sur; flange price sur; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Oman?",
     "faqQ3": "Which flange materials and grades are most common for Oman buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for marine, boatyard and industrial work in Sur, about 203 km south-east of Muscat.",
+    "local": {
+      "region": "Ash Sharqiyah South Governorate (Wilayat of Sur)",
+      "paragraphs": [
+        "Sur is a wilayat of Ash Sharqiyah South with 122,533 people in 2023, about 203 km south-east of Muscat. It is known for building wooden ships such as the sambuk and ghanjah, the Ras al-Jinz turtle reserve lies about 60 km away, and an airport at Ras Al Hadd was begun in 2011. Sea cargo arrives at SOHAR Port and Freezone, Liwa, roughly 370 km north-west in a straight line, then travels down the coast.",
+        "Boatyards need small flanges for engine cooling, bilge and fuel lines, in F316L or duplex where seawater runs. Industrial buyers should send line lists with class and facing; RTJ faces suit higher-pressure gas lines."
+      ],
+      "industries": [
+        "Boatbuilding and marine",
+        "Industrial plants",
+        "Town water and building"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sur,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 370 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit seawater lines on a boat built in Sur?",
+        "a": "Small-bore F316L or duplex F51 slip-ons or weld necks, with the grade named on the RFQ. Carbon steel suits dry fuel lines."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 585 mm across with a minimum thickness of 52.4 mm, and takes 20 studs of 1-1/8 in on a 514.4 mm bolt circle; the ring-joint version takes ring R61. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an duplex F51 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/tan-am": {
     "tier": "3",
@@ -13914,16 +15022,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "tan-am",
     "url": "/export/oman/tan-am/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Tan`am | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Tan`am | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Tan`am, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving tan`am; flange supplier tan`am; flange wholesaler tan`am; flange exporter to tan`am",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Oman?",
+    "h1": "Flange Supplier in Tan'am, Oman",
+    "metaTitle": "Flange Supplier in Tan'am, Oman | Remax Forge",
+    "metaDescription": "Flanges for Tan'am near Ibri: Class 150 slip-on, weld neck and blind flanges to ASME B16.5 for farm, water and hospital lines, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier tan`am; flange manufacturer for tan`am; flange price tan`am; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Oman buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Tan`am?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for farm, water and hospital work in Tan'am, a village just south-west of Ibri.",
+    "local": {
+      "region": "Ad Dhahirah Governorate",
+      "paragraphs": [
+        "Tan'am is a village in Wadi Aswad just south-west of Ibri, in the Ad Dhahirah region. It is an important centre for date production and has the 200-bed Tanam Hospital. Flanges come through SOHAR Port and Freezone, Liwa, roughly 150 km north in a straight line, then by road via Ibri.",
+        "Date farms need Class 150 carbon steel for wells and mains, with flat faces at cast iron pumps. Hospital plant rooms need chilled water, hot water and fire lines; name F316L for medical or treated water where the specification asks for it."
+      ],
+      "industries": [
+        "Date farms",
+        "Hospital services",
+        "Water supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tanam,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 150 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can Tan'am lines travel with an Ibri order?",
+        "a": "Yes. Mark each delivery point against its lines on the RFQ and state how the order should be split; the quote confirms what we can offer."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 18 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 710 mm across with a minimum thickness of 58.8 mm, and takes 24 studs of 1-1/4 in on a 628.7 mm bolt circle; the ring-joint version takes ring R69. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 12.1 bar at 250 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/thumrait": {
     "tier": "3",
@@ -13932,16 +15070,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "thumrait",
     "url": "/export/oman/thumrait/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Thumrait | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Thumrait | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Thumrait, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving thumrait; flange supplier thumrait; flange wholesaler thumrait; flange exporter to thumrait",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Oman buyers?",
+    "h1": "Flange Supplier in Thumrait, Oman",
+    "metaTitle": "Flange Supplier in Thumrait, Oman | Remax Forge",
+    "metaDescription": "Flanges for Thumrait in Dhofar: weld neck, slip-on and blind flanges to ASME B16.5 for fuel, water and base services via Salalah, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier thumrait; flange manufacturer for thumrait; flange price thumrait; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Thumrait?",
     "faqQ3": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for fuel, water and building work in Thumrait, inland from Salalah in Dhofar.",
+    "local": {
+      "region": "Dhofar Governorate (Wilayat of Thumrait)",
+      "paragraphs": [
+        "Thumrait is a wilayat of Dhofar with 10,552 people in the town at the 2020 census. RAFO Thumrait, an air base of the Royal Air Force of Oman, began as an oil depot, and the town's farms grow fruit, vegetables and fodder. Flanges come through Port of Salalah, Raysut, roughly 80 km south in a straight line, then north by road.",
+        "Fuel depots and base services use carbon steel A105 in Class 150 or 300 for fuel, water and fire lines. State any inspection or documentation the client sets on the RFQ; the quote confirms what we can offer. Farms around the town grow fruit, vegetables and fodder from wells, so pump flanges must match the pump outlet, flat-faced for cast iron. Road contractors on the Salalah–Thumrait road need water bowser and plant connections in small A105 flanges."
+      ],
+      "industries": [
+        "Fuel depots and storage",
+        "Farm irrigation",
+        "Base and building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thumrait",
+        "https://en.wikipedia.org/wiki/Port_of_Salalah"
+      ],
+      "port": "Port of Salalah, Raysut, roughly 80 km south in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit fuel storage lines in Thumrait?",
+        "a": "Carbon steel A105 weld necks or slip-ons, usually Class 150 or 300 with raised faces and spiral wound gaskets. Give the design pressure and temperature and we confirm the class."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 380 mm across with a minimum thickness of 39.7 mm, and takes 12 studs of 7/8 in on a 330.2 mm bolt circle; the ring-joint version takes ring R49. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 46.6 bar at 100 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bahrain/manama": {
     "tier": "3",
