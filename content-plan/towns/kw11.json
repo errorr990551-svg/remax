@@ -1,0 +1,922 @@
+{
+ "kuwait/shuwaikh": {
+  "h1": "Flange Supplier in Shuwaikh, Kuwait",
+  "mt": "Flange Supplier in Shuwaikh, Kuwait | Remax Forge",
+  "md": "Flanges for Shuwaikh's port, industrial area and power plant work: weld neck, blind and slip-on flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for traders, workshops and plant contractors in Shuwaikh, shipped by sea straight into the port in the district.",
+  "region": "Capital Governorate (seaside district of Kuwait City)",
+  "p": [
+   "Shuwaikh is a seaside district of Kuwait City on the south shore of Kuwait Bay, eight blocks that hold an industrial area, healthcare and education zones, and the commercial port that shares its name. Shuwaikh Port, managed by the Kuwait Ports Authority, covers 320 hectares of land and 120 of water, with 21 berths along 4,055 m of quay and an approach channel dredged to 8.5 m for about 8 km. The district also has a 200 MW peaking power plant, built to supply Kuwait City through the months of highest demand.",
+   "Because the cargo arrives a short drive from the workshops, Shuwaikh buyers often consolidate several jobs in one container: stockist replenishment, fabricator cut lists and shutdown spares for the peaking plant. Power station work needs weld necks in Class 300 and 600 with bores machined to the pipe schedule, plus blinds for isolation during inspections. Fabrication yards and traders tend to want a broad spread of slip-ons, socket welds and threaded pieces from 1/2 to 4 inch. Tell us which lines are replacements: give the outside diameter, bolt circle and stud count of the flange coming out, so the new piece mates without rework."
+  ],
+  "ind": [
+   "Industrial area workshops and traders",
+   "Power plant maintenance",
+   "Port and marine services"
+  ],
+  "faq": [
+   [
+    "Can you ship flanges directly to Shuwaikh Port?",
+    "Yes. Shuwaikh Port is Kuwait's main commercial port and sits inside the district, so most Shuwaikh orders are shipped by sea to it. State the consignee and whether you want CFR or CIF terms; the quote confirms the shipping basis and documents."
+   ],
+   [
+    "What are the main dimensions of an NPS 10 Class 300 flange?",
+    "Per ASME B16.5 it is 445 mm across with a minimum thickness of 46.1 mm, and takes 16 studs of 1 in on a 387.4 mm bolt circle; the ring-joint version takes ring R53. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 600 flange rated for at 250 °C?",
+    "ASME B16.5 rates it 83.9 bar at 250 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Shuwaikh",
+   "Shuwaikh Port",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.355,
+   47.95583
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port, inside the district itself (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/sulaibikhat": {
+  "h1": "Flange Supplier in Sulaibikhat, Kuwait",
+  "mt": "Flange Supplier in Sulaibikhat, Kuwait | Remax Forge",
+  "md": "Flanges for Sulaibikhat's housing, schools and utility work: slip-on, weld neck and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+  "intro": "Remax Forge supplies forged flanges for housing, utility and maintenance contractors working in Sulaibikhat, on the western side of Kuwait City.",
+  "region": "Capital Governorate (district of Kuwait City)",
+  "p": [
+   "Sulaibikhat is a district of Kuwait City in the Capital Governorate, five blocks spread over 16.1 km² with 34,361 residents counted in 2022. It lies west of the city centre, at an elevation of about 9 m. During the British period a residential camp of some 200 bungalows stood here beside the water. Freight for Sulaibikhat lands at Shuwaikh Port on Kuwait Bay, roughly 10 km north-east in a straight line.",
+   "Work here is mostly residential and civic: villas, apartment blocks, schools, mosques and the pumping stations that feed them. Those jobs use Class 150 slip-on and weld neck flanges in A105 for firewater and irrigation mains, with stainless F304L or F316L where potable water or treated effluent flows. Housing contractors usually order small quantities across many sizes, so group the lines by building or by pump room on your enquiry; that lets us batch the forging and mark each bundle for its destination if you ask, with the quote confirming what is possible."
+  ],
+  "ind": [
+   "Residential and villa construction",
+   "Schools and civic buildings",
+   "Water pumping stations"
+  ],
+  "faq": [
+   [
+    "Which flanges do pump rooms in Sulaibikhat usually need?",
+    "Pump suction and discharge headers mostly take Class 150 weld neck flanges, with slip-ons on lower-duty branches and blinds on future tie-ins. Give the pump nozzle rating so the flange class matches it rather than the pipe alone."
+   ],
+   [
+    "What are the main dimensions of an NPS 4 Class 150 flange?",
+    "Per ASME B16.5 it is 230 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 5/8 in on a 190.5 mm bolt circle; the ring-joint version takes ring R36. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F304 Class 150 flange rated for at 50 °C?",
+    "ASME B16.5 rates it 18.3 bar at 50 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Sulaibikhat",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.31528,
+   47.84667
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km north-east in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/jahra": {
+  "h1": "Flange Supplier in Jahra, Kuwait",
+  "mt": "Flange Supplier in Jahra, Kuwait | Remax Forge",
+  "md": "Flanges for Jahra's farms, water and building projects: Class 150 to 600 weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for contractors, farms and utility teams in Jahra, the capital of Kuwait's north-western governorate.",
+  "region": "Al Jahra Governorate (governorate capital)",
+  "p": [
+   "Al Jahra lies 32 km west of central Kuwait City and is the capital of both Al Jahra Governorate and Al Jahra District, with 73,656 residents recorded in 2025. It grew as an agricultural settlement of date palms, wheat and barley and as a trading stop on the way into the capital, and today Highway 80 runs from it to Abdaly on the Iraqi border. The town is among the hottest places on record: 53.5 °C was measured here on 1 July 2021. The nearest seaport is Shuwaikh Port on Kuwait Bay, roughly 25 km east in a straight line.",
+   "Desert heat matters for the joint as much as for the crew. Sun-exposed piping on farms, reservoirs and roadside pumping plants can run well above ambient, so give the real design temperature for every line rather than a nominal figure; the class and the gasket are chosen against it. Irrigation and agricultural networks mostly take Class 150 slip-on and blind flanges, while booster stations, district cooling and fuel lines move up to weld necks. Contractors building along the highway corridor often combine several work packages, and a single enquiry with each package itemised keeps the certification tidy."
+  ],
+  "ind": [
+   "Farms and irrigation",
+   "Water and booster stations",
+   "Highway-corridor construction"
+  ],
+  "faq": [
+   [
+    "Does Jahra's heat change the flange I should order?",
+    "It can. ASME B16.5 ratings fall as temperature rises, so a line that sits in full sun may need a higher class than the same line indoors. Give the design temperature on the RFQ and we check the rating for that grade and class before quoting."
+   ],
+   [
+    "What are the main dimensions of an NPS 8 Class 150 flange?",
+    "Per ASME B16.5 it is 345 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 298.5 mm bolt circle; the ring-joint version takes ring R48. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 150 flange rated for at 150 °C?",
+    "ASME B16.5 rates it 15.8 bar at 150 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Al Jahra",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.35,
+   47.683
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 25 km east in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/ardhiya": {
+  "h1": "Flange Supplier in Ardhiya, Kuwait",
+  "mt": "Flange Supplier in Ardhiya, Kuwait | Remax Forge",
+  "md": "Flanges for Ardhiya's industrial, crafts and storage zones: weld neck, slip-on, socket weld and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges to workshops, storage operators and contractors in Ardhiya, on the inland side of Farwaniya Governorate.",
+  "region": "Farwaniya Governorate (near Kuwait City)",
+  "p": [
+   "Ardiya, also spelt Ardhiya, is an area of Farwaniya Governorate near Kuwait City with 65,850 residents counted in June 2024. Its sub-areas include an industrial and crafts zone, a governmental zone and a storage district, and it is home to Jaber Al-Ahmad International Stadium, the largest stadium in Kuwait. Imports reach the area through Shuwaikh Port on Kuwait Bay, roughly 5 km north-east in a straight line.",
+   "The crafts and industrial blocks are full of small fabricators, pump repairers and HVAC installers who buy in mixed lots. Socket weld and threaded flanges up to 2 inch suit instrument and utility tie-ins; slip-ons and weld necks cover larger process and chilled-water runs. Storage operators replacing tank nozzles or loading-arm connections should send the nozzle schedule and existing facing, because a flat face mating a raised face is a common source of leaks. When stadium or arena services are involved, firewater and chilled-water lines typically run Class 150 in A105, with blinds on the future connections."
+  ],
+  "ind": [
+   "Industrial and crafts workshops",
+   "Storage and warehousing",
+   "Stadium and venue services"
+  ],
+  "faq": [
+   [
+    "Do you sell small lots to Ardhiya workshops?",
+    "Yes. Workshops can enquire for mixed small quantities across sizes and types; list each line with its size, class, facing and grade, and the quote states what can be supplied on that order."
+   ],
+   [
+    "What are the main dimensions of an NPS 2 Class 300 flange?",
+    "Per ASME B16.5 it is 165 mm across with a minimum thickness of 20.7 mm, and takes 8 studs of 5/8 in on a 127.0 mm bolt circle; the ring-joint version takes ring R23. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F316 Class 300 flange rated for at 100 °C?",
+    "ASME B16.5 rates it 42.2 bar at 100 °C (material group 2.2), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Ardiya",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.3,
+   47.9
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 5 km north-east in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/fahaheel": {
+  "h1": "Flange Supplier in Fahaheel, Kuwait",
+  "mt": "Flange Supplier in Fahaheel, Kuwait | Remax Forge",
+  "md": "Flanges for Fahaheel's refinery-belt contractors and coastal plant: weld neck, RTJ and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for maintenance contractors, fabricators and marine buyers based in Fahaheel on Kuwait's southern coast.",
+  "region": "Ahmadi Governorate (coastal, east of Ahmadi)",
+  "p": [
+   "Fahaheel is a coastal area of Ahmadi Governorate on the Persian Gulf, east of the oil town of Ahmadi. Its fish market is supplied directly by fishermen landing at the local wharf, with the shrimp season running from September into early February, and the area also holds Al Kout Mall among a mix of traditional and modern shops. The name comes from a diminutive of the Arabic word for a male palm tree. Cargo is routed through Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line.",
+   "Being next door to Ahmadi, Fahaheel is a natural base for crews that service the southern oil and refining installations, so enquiries here lean towards weld neck flanges in Class 300 to 1500, ring-type-joint grooves and blinds for isolation. Carbon steel A105 and low-temperature LF2 cover most hydrocarbon service; duplex F51 is worth considering for seawater cooling and anything near the wharf. Send the line class or piping specification with the enquiry: it lets us check the material, rating and facing against the operator's requirements instead of guessing."
+  ],
+  "ind": [
+   "Refinery and oilfield maintenance",
+   "Marine and wharf work",
+   "Commercial building services"
+  ],
+  "faq": [
+   [
+    "Can you supply RTJ weld neck flanges for work near Fahaheel?",
+    "Yes. Weld neck and blind flanges can be machined with ring-joint grooves to ASME B16.5; state the ring number, size and class on the RFQ, plus the pipe schedule so the bore matches."
+   ],
+   [
+    "What are the main dimensions of an NPS 6 Class 900 flange?",
+    "Per ASME B16.5 it is 380 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 317.5 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 900 flange rated for at 100 °C?",
+    "ASME B16.5 rates it 139.8 bar at 100 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Fahaheel",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.08333,
+   48.12667
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/mangaf": {
+  "h1": "Flange Supplier in Mangaf, Kuwait",
+  "mt": "Flange Supplier in Mangaf, Kuwait | Remax Forge",
+  "md": "Flanges for Mangaf's apartment, hotel and contractor work: Class 150 and 300 weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges for building-services and maintenance contractors in Mangaf, on the Gulf coast south of Kuwait City.",
+  "region": "Ahmadi Governorate (coastal, east of Ahmadi)",
+  "p": [
+   "Mangaf is a small coastal area of about 1.8 km² in Ahmadi Governorate, east of Ahmadi town and south of Kuwait City. Tens of thousands of people live there, many of them workers from India, Bangladesh and Egypt in apartment blocks, and the Al Azeeziya strip of shops and restaurants sits beside a waterfront resort. Shipments come in via Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line.",
+   "Dense apartment districts put the weight on life-safety services: wet riser and sprinkler mains, fire pump discharge and booster sets, plus domestic water tanks on the roofs. Those systems commonly run Class 150 or 300 A105 weld necks and slip-ons with raised faces and need test records that the building's fire consultant can trace. Ask for hydrostatic test certificates where your specification calls for them, and tell us the approval body the design follows; the quote states which inspection documents accompany each flange. Hotel plant rooms nearby add chilled-water headers and stainless F316L for treated water."
+  ],
+  "ind": [
+   "Apartment fire and water services",
+   "Hotel and resort plant rooms",
+   "Contractor workforce housing"
+  ],
+  "faq": [
+   [
+    "Which flanges suit fire pump and riser work in Mangaf?",
+    "Fire mains usually take A105 weld neck or slip-on flanges in Class 150 or 300 with raised faces. Give the system working and test pressures, and we confirm the class against ASME B16.5 for that temperature."
+   ],
+   [
+    "What are the main dimensions of an NPS 3 Class 300 flange?",
+    "Per ASME B16.5 it is 210 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 168.1 mm bolt circle; the ring-joint version takes ring R31. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 300 flange rated for at 150 °C?",
+    "ASME B16.5 rates it 45.1 bar at 150 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Mangaf",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.10528,
+   48.12694
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/mahboula": {
+  "h1": "Flange Supplier in Mahboula, Kuwait",
+  "mt": "Flange Supplier in Mahboula, Kuwait | Remax Forge",
+  "md": "Flanges for Mahboula's new apartment blocks and services: weld neck, slip-on and threaded flanges to ASME B16.5 with 3.1 MTC. Ask for a quote today.",
+  "intro": "Remax Forge forges flanges in Mumbai for the developers and MEP contractors who have built Mahboula's apartment districts on Kuwait's southern coast.",
+  "region": "Ahmadi Governorate (coastal, 36 km south of Kuwait City)",
+  "p": [
+   "Mahboula is a district on the Persian Gulf in Ahmadi Governorate, about 36 km south of Kuwait City, between Fintas and Abu Halifa. Expansion plans announced for the southern oil industry in 2013 brought a wave of residential building to nearby areas, Mahboula among them, and by 2016 dozens of new apartment buildings had gone up. Freight for the district arrives at Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line.",
+   "Fast-built residential districts depend on MEP packages delivered in repeating sets: one stack of risers, pumps and tank connections per tower. Put your order together the same way, one block of lines per building type, and include the drawing reference for each; identical sets can then be forged and checked as a batch. Most of it is Class 150 A105 slip-on and weld neck with raised faces, threaded flanges on small water branches, and stainless F304L for potable runs. Retrofits in older blocks should include the measured dimensions of the flange being replaced."
+  ],
+  "ind": [
+   "Apartment tower MEP packages",
+   "Residential water and drainage",
+   "Building retrofits"
+  ],
+  "faq": [
+   [
+    "Can you quote repeat flange sets for several Mahboula towers?",
+    "Yes. List one set per building type with quantities per tower; the quote covers the set and states how the lines will be marked, so each tower's flanges can be traced to their 3.1 certificates."
+   ],
+   [
+    "What are the main dimensions of an NPS 2-1/2 Class 150 flange?",
+    "Per ASME B16.5 it is 180 mm across with a minimum thickness of 20.7 mm, and takes 4 studs of 5/8 in on a 139.7 mm bolt circle; the ring-joint version takes ring R25. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F304 Class 150 flange rated for at 100 °C?",
+    "ASME B16.5 rates it 15.7 bar at 100 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Mahboula",
+   "Mahboula (Arabic Wikipedia)",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.145,
+   48.130278
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/fintas": {
+  "h1": "Flange Supplier in Fintas, Kuwait",
+  "mt": "Flange Supplier in Fintas, Kuwait | Remax Forge",
+  "md": "Flanges for Fintas' homes, coastal services and contractors: slip-on, weld neck and blind flanges to ASME B16.5 with 3.1 MTC. Get a written quote.",
+  "intro": "Remax Forge supplies forged flanges to contractors and facility teams in Fintas, a coastal suburb on the southern side of Kuwait City.",
+  "region": "South of Kuwait City (Ahmadi / Mubarak Al-Kabeer)",
+  "p": [
+   "Al Fintas is a suburb south of Kuwait City with about 23,000 inhabitants, standing some 17 m above sea level on the Gulf shore; sources place it in Ahmadi Governorate or in Mubarak Al-Kabeer. Its beach lies on the shipping side of the coast, where studies have recorded tar washed up from passing tankers. Goods arrive through Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line.",
+   "A shoreline suburb means salt-laden air and splash, which shortens the life of plain carbon steel exposed outdoors. For seafront pumping, cooling-tower and irrigation outlets, consider stainless F316L or duplex F51 flanges, and keep A105 for buried or indoor service in sheltered positions. Villas and low-rise apartments mostly need small Class 150 slip-ons and threaded pieces; municipal sewer lifts and stormwater outfalls need larger weld necks and blinds. Tell us whether the flange will sit above ground, buried or in a chamber, so the grade choice follows the exposure."
+  ],
+  "ind": [
+   "Villa and apartment contractors",
+   "Stormwater and sewer lifts",
+   "Seafront pumping"
+  ],
+  "faq": [
+   [
+    "Which flange grade should I use near the Fintas seafront?",
+    "For exposed seawater or salt-spray service, stainless F316L or duplex F51 resist corrosion far better than carbon steel. Give the fluid, temperature and location on the RFQ and we quote the grade that fits."
+   ],
+   [
+    "What are the main dimensions of an NPS 5 Class 150 flange?",
+    "Per ASME B16.5 it is 255 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 3/4 in on a 215.9 mm bolt circle; the ring-joint version takes ring R40. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+    "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Fintās",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.17,
+   48.12
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/abu-halifa": {
+  "h1": "Flange Supplier in Abu Halifa, Kuwait",
+  "mt": "Flange Supplier in Abu Halifa, Kuwait | Remax Forge",
+  "md": "Flanges for Abu Halifa's malls, schools and beachfront services: Class 150 and 300 weld neck and slip-on flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for facility managers and building-services contractors in Abu Halifa, on the Gulf coast of Ahmadi Governorate.",
+  "region": "Ahmadi Governorate",
+  "p": [
+   "Abu Halifa is an area of Ahmadi Governorate on the coast south of Kuwait City, lying only about 5 m above sea level. It holds a vocational training campus, the Kuwait Magic Mall, parks, walking tracks, beaches, schools and mosques, and much of its population is made up of workers from India. Imports are landed at Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line.",
+   "Shopping centres, training campuses and seaside facilities share the same core services: chilled water from central plants, firewater mains, domestic water and drainage lift stations. Mall chiller plants run large-diameter Class 150 weld necks and blinds; training workshops often need a variety of small socket weld pieces for compressed air and process demonstrations. With the ground so low and close to the shore, chambers can flood with brackish water, so specify stainless or duplex for valves pits and outfalls. Note on the enquiry which lines feed occupied buildings so the documentation pack can be arranged per facility."
+  ],
+  "ind": [
+   "Shopping mall central plant",
+   "Training campus workshops",
+   "Beachfront facilities"
+  ],
+  "faq": [
+   [
+    "What flanges does a mall chiller plant in Abu Halifa need?",
+    "Chiller headers and cooling-water lines mostly take Class 150 weld neck flanges in A105, sized from 6 to 24 inch, with blinds on spare connections. Send the plant schedule and we quote every line against it."
+   ],
+   [
+    "What are the main dimensions of an NPS 12 Class 150 flange?",
+    "Per ASME B16.5 it is 485 mm across with a minimum thickness of 30.2 mm, and takes 12 studs of 7/8 in on a 431.8 mm bolt circle; the ring-joint version takes ring R56. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 150 flange rated for at 50 °C?",
+    "ASME B16.5 rates it 19.2 bar at 50 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Abu Halifa",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.13222,
+   48.12611
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/al-khiran": {
+  "h1": "Flange Supplier in Al Khiran, Kuwait",
+  "mt": "Flange Supplier in Al Khiran, Kuwait | Remax Forge",
+  "md": "Flanges for Al Khiran's Sea City canal, marina and housing work: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges for the canal, marina and residential contractors building out Al Khiran on Kuwait's southern coast.",
+  "region": "Ahmadi Governorate (far south coast)",
+  "p": [
+   "Al Khiran, in Ahmadi Governorate near the southern border, is the setting of Sabah Al Ahmad Sea City, a town made by digging canals into the desert rather than reclaiming land from the sea. The canals give about 200 km of artificial shoreline; the first phase was opened to the sea in 2004 and the city was inaugurated in mid-2016. It is described as the first urban area in Kuwait built entirely by the private sector, on a plan of ten phases over 25 years.",
+   "A canal city brings marine-grade work into ordinary housing: seawater intakes and circulation pumps that keep the waterways moving, marina fuel and freshwater pedestals, and pumped drainage behind every quay wall. For anything wetted by seawater, duplex F51 or super duplex F53 is the safer choice; A105 suits fuel and freshwater lines in sheltered service. Phased developments order in waves, so quote references by phase help match each delivery to its handover. Tell us the delivery address for the site compound, as the road haul from the port is arranged on the quote."
+  ],
+  "ind": [
+   "Canal and seawater pumping",
+   "Marina services",
+   "Phased residential construction"
+  ],
+  "faq": [
+   [
+    "Which flanges suit seawater pumping in Al Khiran's canals?",
+    "Duplex F51 or super duplex F53 weld neck flanges handle seawater far better than carbon or 316 steel. Give the pump rating, temperature and pipe schedule, and the quote states the grade, class and documents."
+   ],
+   [
+    "What are the main dimensions of an NPS 14 Class 150 flange?",
+    "Per ASME B16.5 it is 535 mm across with a minimum thickness of 33.4 mm, and takes 12 studs of 1 in on a 476.3 mm bolt circle; the ring-joint version takes ring R59. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an duplex F51 Class 300 flange rated for at 50 °C?",
+    "ASME B16.5 rates it 51.7 bar at 50 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Sabah Al Ahmad Sea City",
+   "Shuwaikh Port"
+  ],
+  "ll": null,
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay (sea freight), with the road haul south to Al Khiran arranged on the quote"
+ },
+ "kuwait/al-nuwaiseeb": {
+  "h1": "Flange Supplier in Al Nuwaiseeb, Kuwait",
+  "mt": "Flange Supplier in Al Nuwaiseeb, Kuwait | Remax Forge",
+  "md": "Flanges for Al Nuwaiseeb's border-area utilities and coastal works: weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for contractors and utility teams working in Al Nuwaiseeb, the district on Kuwait's southern border.",
+  "region": "Ahmadi Governorate (southern border district)",
+  "p": [
+   "Al-Nuwaiseeb is a district in the far south of Ahmadi Governorate, bordering both the Persian Gulf and Saudi Arabia, with a recorded population of just 537. Its weather station logged 53.2 °C on 22 June 2021, cited as the highest temperature ever recorded in the Middle East. Sea cargo is landed at Shuwaikh Port on Kuwait Bay, roughly 95 km north-west in a straight line and taken south by road.",
+   "With so few residents, demand here comes from infrastructure rather than housing: border facilities, roadside utilities, desalinated water transfer and coastal pumping. Extreme surface temperatures make the rated pressure at the true metal temperature essential, so state the maximum design temperature for each line. Remote sites also gain from complete deliveries; include gaskets and bolting in your scope only if your specification lists them, otherwise flanges are quoted alone. Ask for each crate to be packed and labelled by line or by tie-in point, and the quote will confirm what packing and marking can be offered."
+  ],
+  "ind": [
+   "Border and roadside facilities",
+   "Water transfer and pumping",
+   "Coastal infrastructure"
+  ],
+  "faq": [
+   [
+    "How do you deliver flanges to a remote site like Al Nuwaiseeb?",
+    "Sea freight goes to Shuwaikh Port and the onward road delivery south is agreed on the quote. Give the site location and the Incoterm you prefer, and the quote sets out the shipping basis and documents."
+   ],
+   [
+    "What are the main dimensions of an NPS 16 Class 150 flange?",
+    "Per ASME B16.5 it is 595 mm across with a minimum thickness of 35 mm, and takes 16 studs of 1 in on a 539.8 mm bolt circle; the ring-joint version takes ring R64. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 150 flange rated for at 200 °C?",
+    "ASME B16.5 rates it 13.8 bar at 200 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Al-Nuwaiseeb",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   28.574,
+   48.375
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 95 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/salmiya": {
+  "h1": "Flange Supplier in Salmiya, Kuwait",
+  "mt": "Flange Supplier in Salmiya, Kuwait | Remax Forge",
+  "md": "Flanges for Salmiya's commercial towers, hotels and seafront: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote today.",
+  "intro": "Remax Forge supplies forged flanges for MEP contractors and facility teams serving Salmiya's towers, hotels and shopping streets on the Gulf coast.",
+  "region": "Hawalli Governorate (coastal)",
+  "p": [
+   "Salmiya is a coastal area of Hawalli Governorate covering about 14.2 km² in 12 blocks; the seaward blocks are mostly commercial and residential and the inland ones mostly residential. Salem Al-Mubarak Street is one of Kuwait's oldest and largest shopping districts, once known for pearls, gold and jewellery, and the Sheikh Abdullah Al-Salem Cultural Centre houses six museums. Badly damaged in the Gulf War, the area was rebuilt from 1993. Imports reach Salmiya via Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line.",
+   "High-rise commercial blocks and hotels on the seafront rely on pressurised services: transfer pumps lifting water to roof tanks, high-zone sprinkler risers and district-cooling interface stations. Pressure grows with building height, so the lowest floors of a tall riser may need Class 300 where the upper zones manage with Class 150; mark the zone on each line. Museums and cultural venues add humidity-control plant with stainless pipework. For refurbishments in the older blocks, send a photo and the stamped markings of existing flanges, which tell us the standard and class to match."
+  ],
+  "ind": [
+   "High-rise and hotel MEP",
+   "District-cooling interfaces",
+   "Cultural venue plant"
+  ],
+  "faq": [
+   [
+    "Do Salmiya high-rise risers need a higher flange class?",
+    "Often the lower zones do. Static head adds to pump pressure, so give the working pressure at each zone and we match the ASME B16.5 class to it, usually Class 150 above and Class 300 at the base."
+   ],
+   [
+    "What are the main dimensions of an NPS 6 Class 300 flange?",
+    "Per ASME B16.5 it is 320 mm across with a minimum thickness of 35 mm, and takes 12 studs of 3/4 in on a 269.7 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F316L Class 300 flange rated for at 50 °C?",
+    "ASME B16.5 rates it 40 bar at 50 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Salmiya",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.33333,
+   48.08333
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/hawalli": {
+  "h1": "Flange Supplier in Hawalli, Kuwait",
+  "mt": "Flange Supplier in Hawalli, Kuwait | Remax Forge",
+  "md": "Flanges for Hawalli's commercial buildings, MEP and maintenance: Class 150 and 300 weld neck, slip-on and blind flanges, ASME B16.5. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for traders, MEP contractors and maintenance teams in Hawalli, the area that gives its governorate its name.",
+  "region": "Hawalli Governorate (namesake area)",
+  "p": [
+   "Hawally, the area that gives Hawalli Governorate its name, covers about 6.7 km² and had an estimated 218,141 residents in 2022. It began in 1906 as a coastal fishing and pearling village, its name said to come from the sweetness of its well water, and it is now Kuwait's main trading centre for computer goods. Landmarks include the Bin Owaid Mosque of 1920, Bait al-Othman museum and Mohammed Al-Hamad Stadium. Freight comes in through Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line.",
+   "A trading district is full of resellers who stock standard pieces for walk-in buyers and small contractors, so Hawalli enquiries often run as a stock list: common sizes in Class 150 and 300, A105 and F316L, raised face, weld neck and slip-on. Data rooms and electronics showrooms add chilled-water and precision cooling lines. If you resell, say so and give the marking you need on each piece; heat numbers stay on every flange so your customer's certificate still matches. Mixed-container shipments are quoted line by line so you can see what goes into each consignment."
+  ],
+  "ind": [
+   "Traders and stockists",
+   "Commercial and data-room cooling",
+   "Building maintenance"
+  ],
+  "faq": [
+   [
+    "Can a Hawalli trader order a standard stock list?",
+    "Yes. Send the list with sizes, classes, types and grades for each line and the quantities you hold; the quote covers every line with its EN 10204 3.1 certificate."
+   ],
+   [
+    "What are the main dimensions of an NPS 1-1/2 Class 300 flange?",
+    "Per ASME B16.5 it is 155 mm across with a minimum thickness of 19.1 mm, and takes 4 studs of 3/4 in on a 114.3 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F316L Class 150 flange rated for at 100 °C?",
+    "ASME B16.5 rates it 13.3 bar at 100 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Hawally, Kuwait",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.333,
+   48.033
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/jabriya": {
+  "h1": "Flange Supplier in Jabriya, Kuwait",
+  "mt": "Flange Supplier in Jabriya, Kuwait | Remax Forge",
+  "md": "Flanges for Jabriya's hospital, embassy and residential plant rooms: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges for healthcare, residential and institutional building services in Jabriya, in Hawalli Governorate.",
+  "region": "Hawalli Governorate",
+  "p": [
+   "Jabriya is a large, mainly residential area of Hawalli Governorate, bordering Surra, Hawalli, Salmiya and Bayan, with an estimated 66,056 residents at the end of 2007. Mubarak Al-Kabeer Hospital, one of Kuwait's six public hospitals, was built here in 1982, and the Tariq Rajab Museum opened in 1980; several embassies also stand in the area. The Fahaheel Expressway gives access south. Cargo arrives at Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line.",
+   "Hospital plant is the most demanding work here: chilled water, heating hot water and steam for sterilisation, firewater and medical-grade water treatment, all running round the clock with little room for shutdowns. Weld neck flanges in A105 and F316L, Class 150 and 300, cover most of it; steam headers need the rating checked at operating temperature. Plan replacement flanges so they arrive before the isolation window, and ask for the documents to be issued ahead of dispatch so your engineers can review them. Embassies and villas mostly want small slip-on and threaded flanges for water and irrigation."
+  ],
+  "ind": [
+   "Hospital central plant",
+   "Embassy and institutional buildings",
+   "Residential services"
+  ],
+  "faq": [
+   [
+    "Which flanges does a Jabriya hospital steam line need?",
+    "Steam headers usually take A105 weld neck flanges in Class 150 or 300; the class depends on steam pressure at its temperature. Give both on the RFQ and we confirm the rating from ASME B16.5."
+   ],
+   [
+    "What are the main dimensions of an NPS 3 Class 150 flange?",
+    "Per ASME B16.5 it is 190 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 5/8 in on a 152.4 mm bolt circle; the ring-joint version takes ring R29. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 300 flange rated for at 200 °C?",
+    "ASME B16.5 rates it 43.8 bar at 200 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Jabriya",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.317,
+   48.033
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/salwa": {
+  "h1": "Flange Supplier in Salwa, Kuwait",
+  "mt": "Flange Supplier in Salwa, Kuwait | Remax Forge",
+  "md": "Flanges for Salwa's villas, embassies and seafront plant: Class 150 slip-on, weld neck and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for villa builders, embassy facility teams and contractors in Salwa, on the coast of Hawalli Governorate.",
+  "region": "Hawalli Governorate (coastal)",
+  "p": [
+   "Salwa is an area of Hawalli Governorate with 36,108 residents, bordered by Rumaithiya to the north, Bayan and Mishref to the west, Messila to the south and the Persian Gulf to the east. Kuwait's first zoo opened here in 1954 before moving to the Kuwait Zoo in 1968, and the South African Embassy is located in the area. Shipments land at Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line.",
+   "Villas and diplomatic compounds call for well-finished small-bore work: swimming-pool circulation, irrigation, generator fuel and domestic water, typically Class 150 slip-on and threaded flanges up to 4 inch. Pool and seafront plant can see chlorinated or brackish water, so stainless F316L is the usual pick there. Compounds with their own standby generators need fuel day-tank connections in A105 with weld necks. Small orders are welcome; keep each villa or compound as its own list on the enquiry, and the quote confirms the marking and packing options for each. Garden pumping for mature trees and lawns tends to run continuously through summer nights, and bronze-coloured corrosion stains around joints usually mean a gasket or grade mismatch worth correcting during the next replacement."
+  ],
+  "ind": [
+   "Villa construction",
+   "Diplomatic compounds",
+   "Pool and seafront plant"
+  ],
+  "faq": [
+   [
+    "Do you supply small flange orders for Salwa villas?",
+    "Yes. Send each villa's list with size, type, class, facing and grade per line; small and mixed lots are quoted the same way as large ones, with a 3.1 certificate for every flange."
+   ],
+   [
+    "What are the main dimensions of an NPS 1 Class 150 flange?",
+    "Per ASME B16.5 it is 110 mm across with a minimum thickness of 12.7 mm, and takes 4 studs of 1/2 in on a 79.2 mm bolt circle; the ring-joint version takes ring R15. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F316L Class 150 flange rated for at 150 °C?",
+    "ASME B16.5 rates it 12 bar at 150 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Salwa, Kuwait",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.3,
+   48.083
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/messilah": {
+  "h1": "Flange Supplier in Messilah, Kuwait",
+  "mt": "Flange Supplier in Messilah, Kuwait | Remax Forge",
+  "md": "Flanges for Messilah's beach hotels, water park and coastal plant: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges for hotel, leisure and coastal contractors in Messilah, on the Gulf shore of Mubarak Al-Kabeer Governorate.",
+  "region": "Mubarak Al-Kabeer Governorate (coastal)",
+  "p": [
+   "Messila is a coastal area of Mubarak Al-Kabeer Governorate, south of Salwa. It is home to the Messila Water Village, founded in 1992, and to a large beach hotel resort on the shore. Freight for Messilah lands at Shuwaikh Port on Kuwait Bay, roughly 20 km north-west in a straight line.",
+   "Leisure sites move huge volumes of water: wave and slide pumps, filtration skids, balancing tanks and the chilled-water plant behind every hotel wing. Filtration and pool circuits carry chlorine and salt, so stainless F316L or duplex F51 flanges outlast carbon steel; large circulation mains are usually Class 150 weld necks in 8 to 20 inch. Kitchens and laundries add steam and hot-water lines rated at temperature. Seasonal resorts often do their maintenance in the cooler months, so plan the enquiry early and note the target arrival date; the quote confirms whether that date can be met. Wave machines create surging loads, so heavier weld necks resist fatigue better than slip-ons on those discharges; mention cyclic duty if it applies. Sand carried in from the beach wears pump casings and erodes gasket seats, which is why maintenance teams keep a few spare blinds and companion flanges in their storeroom ahead of the busy summer weekends."
+  ],
+  "ind": [
+   "Water park pumping and filtration",
+   "Beach hotel plant rooms",
+   "Coastal maintenance"
+  ],
+  "faq": [
+   [
+    "Which flanges suit water park filtration in Messilah?",
+    "Filtration and circulation lines with chlorinated water are best in stainless F316L or duplex F51, usually Class 150 weld neck or slip-on. Give the pipe size, schedule and chemistry, and we quote a grade to match."
+   ],
+   [
+    "What are the main dimensions of an NPS 20 Class 150 flange?",
+    "Per ASME B16.5 it is 700 mm across with a minimum thickness of 41.3 mm, and takes 20 studs of 1-1/8 in on a 635.0 mm bolt circle; the ring-joint version takes ring R72. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F316 Class 150 flange rated for at 100 °C?",
+    "ASME B16.5 rates it 16.2 bar at 100 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Messila",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.249611,
+   48.093972
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 20 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/mubarak-al-kabeer": {
+  "h1": "Flange Supplier in Mubarak Al-Kabeer, Kuwait",
+  "mt": "Flange Supplier in Mubarak Al-Kabeer, Kuwait | Remax Forge",
+  "md": "Flanges for Mubarak Al-Kabeer's manufacturing, port and building work: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for manufacturers, contractors and facility teams in Mubarak Al-Kabeer, Kuwait's newest governorate.",
+  "region": "Mubarak Al-Kabeer Governorate (namesake area)",
+  "p": [
+   "Mubarak Al-Kabeer is the area that names Kuwait's newest governorate, created on 27 November 1999 when it was split from Hawalli and named after Mubarak Al-Sabah, ruler from 1896 to 1915. The governorate covers 104 km² along the Gulf and had 279,666 residents in the 2021 census; of its 141,205 employed people, manufacturing accounted for 68,755, ahead of transport and storage at 26,191. Mubarak Al-Kabeer Port is also in the governorate. Sea cargo is landed at Shuwaikh Port on Kuwait Bay, roughly 25 km north-west in a straight line.",
+   "A workforce weighted towards manufacturing and logistics means steady maintenance demand: compressed air, cooling water, process steam and fuel lines in factories, and firewater and chilled water in warehouses. Weld neck, slip-on and socket weld flanges in A105 and F316L cover most of it, Class 150 to 600. Plant engineers can send the maintenance spares list with drawing tag numbers; matching tags on the marking makes stores receiving faster. For new plants, give the piping class sheet and we quote every flange item it calls for."
+  ],
+  "ind": [
+   "Manufacturing plants",
+   "Transport and storage",
+   "Residential and civic building"
+  ],
+  "faq": [
+   [
+    "Can you quote a factory's flange spares list in Mubarak Al-Kabeer?",
+    "Yes. Send the spares list with tag numbers, sizes, classes, facings and grades; the quote covers each line and states how the tags can be marked on the flanges."
+   ],
+   [
+    "What are the main dimensions of an NPS 8 Class 600 flange?",
+    "Per ASME B16.5 it is 420 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 349.3 mm bolt circle; the ring-joint version takes ring R49. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F316 Class 600 flange rated for at 150 °C?",
+    "ASME B16.5 rates it 77 bar at 150 °C (material group 2.2), against 99.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Mubarak Al-Kabeer (area)",
+   "Mubarak Al-Kabeer (governorate)",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.18861,
+   48.08028
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 25 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/farwaniya": {
+  "h1": "Flange Supplier in Farwaniya, Kuwait",
+  "mt": "Flange Supplier in Farwaniya, Kuwait | Remax Forge",
+  "md": "Flanges for Farwaniya's housing, hospitals and airport-side work: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges for contractors and facility teams in Farwaniya, inside the Kuwait City agglomeration and close to the airport.",
+  "region": "Farwaniya Governorate (Kuwait City agglomeration)",
+  "p": [
+   "Farwaniya is an area of Farwaniya Governorate within the Kuwait City agglomeration, described as the most populated area in Kuwait. The Ghazali Expressway runs along its west side and the airport road along its east, and its neighbourhoods hold mosques, hospitals, a university and parks. Kuwait International Airport lies in the same governorate, and sea cargo comes in through Shuwaikh Port on Kuwait Bay, roughly 10 km north in a straight line.",
+   "The airport next door makes urgent air shipments practical for small, critical items such as a few replacement weld necks for a hospital chiller, while full container loads go by sea. Say which lines are urgent so they can be split from the main order, and the quote states the options for each. The densely built residential blocks create constant replacement demand for pump-room, tank and riser flanges, mostly Class 150 A105 and F304L. University and hospital campuses add larger chilled-water and steam services needing weld necks and blinds."
+  ],
+  "ind": [
+   "Residential pump rooms and risers",
+   "Hospital and university plant",
+   "Airport-area facilities"
+  ],
+  "faq": [
+   [
+    "Can urgent flanges for Farwaniya go by air?",
+    "Yes, small urgent lines can be quoted for air freight to Kuwait International Airport, which is in the same governorate. Mark the urgent lines on the RFQ and the quote shows sea and air options."
+   ],
+   [
+    "What are the main dimensions of an NPS 5 Class 300 flange?",
+    "Per ASME B16.5 it is 280 mm across with a minimum thickness of 33.4 mm, and takes 8 studs of 3/4 in on a 235.0 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F304 Class 300 flange rated for at 50 °C?",
+    "ASME B16.5 rates it 47.8 bar at 50 °C (material group 2.1), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Farwaniya, Kuwait",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.277,
+   47.959
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km north in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/khaitan": {
+  "h1": "Flange Supplier in Khaitan, Kuwait",
+  "mt": "Flange Supplier in Khaitan, Kuwait | Remax Forge",
+  "md": "Flanges for Khaitan's dense housing and building maintenance: Class 150 slip-on, weld neck and threaded flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for maintenance contractors and building owners in Khaitan, one of the most crowded areas of Farwaniya Governorate.",
+  "region": "Farwaniya Governorate",
+  "p": [
+   "Khaitan is an area of Farwaniya Governorate near Kuwait City with 191,415 residents in June 2024 on just 7.03 km², a density of about 27,200 people per km². It began as an agricultural village, was laid out in 1948 when the government built homes and distributed land, and is divided into 10 blocks; it is also home to Khaitan Sporting Club. Goods reach Khaitan via Shuwaikh Port on Kuwait Bay, roughly 5 km north-west in a straight line.",
+   "Packed neighbourhoods built over many decades mean a lot of ageing plumbing and pump equipment, and repair crews need replacements that fit what is already installed. Older buildings may carry flanges to other standards, so measure the outside diameter, bolt circle, hole count and thickness before ordering, or send the marking. New infill blocks need Class 150 slip-ons for water and drainage, threaded flanges on small branches and blinds on capped mains. A maintenance contractor covering many buildings can agree a recurring list, and the quote confirms how repeat orders are handled."
+  ],
+  "ind": [
+   "Building maintenance and repair",
+   "Infill residential construction",
+   "Sports club facilities"
+  ],
+  "faq": [
+   [
+    "How do I replace an old flange in a Khaitan building?",
+    "Measure the outside diameter, bolt circle, number and size of bolt holes and thickness, or send the stamped marking. We identify the matching standard and class and quote a flange that mates without changing the pipework."
+   ],
+   [
+    "What are the main dimensions of an NPS 1-1/4 Class 150 flange?",
+    "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 150 flange rated for at 250 °C?",
+    "ASME B16.5 rates it 12.1 bar at 250 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Khaitan",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.3,
+   47.967
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 5 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/adiliya": {
+  "h1": "Flange Supplier in Adiliya, Kuwait",
+  "mt": "Flange Supplier in Adiliya, Kuwait | Remax Forge",
+  "md": "Flanges for Adiliya's campus, stadium and residential plant: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a written quote.",
+  "intro": "Remax Forge supplies forged flanges for campus, sports venue and residential contractors in Adiliya, a suburb of Kuwait City.",
+  "region": "Capital Governorate (suburb of Kuwait City)",
+  "p": [
+   "Adailiya, also written Adiliya, is a Kuwait City suburb in the Capital Governorate: four blocks on 2.68 km² with 21,996 residents in 2022, bounded by the 3rd and 4th Ring Roads, Damascus Street and Route 50. It hosts a campus of the Public Authority for Applied Education and Training, Kazma Sport Club and its stadium of up to 16,000 seats, the Kuwait Football Association headquarters and a water towers park. Imports land at Shuwaikh Port on Kuwait Bay, only a few kilometres away.",
+   "Technical colleges teach on real plant, so a campus enquiry may mix workshop rigs (small socket weld and threaded flanges in several grades) with the central services that run the buildings. Stadium plant brings firewater ring mains, pitch irrigation and large chilled-water headers in Class 150 weld necks. For training rigs where students assemble and dismantle joints, ask for the flanges to be marked clearly with grade and class; the quote states the marking that applies. Residential blocks need the usual Class 150 water and drainage pieces."
+  ],
+  "ind": [
+   "Technical college workshops",
+   "Stadium and sports facilities",
+   "Residential services"
+  ],
+  "faq": [
+   [
+    "Can you supply mixed-grade flanges for a training workshop in Adiliya?",
+    "Yes. List each grade, size, class and type you need for the rigs; every flange carries its grade and heat marking and ships with a 3.1 certificate."
+   ],
+   [
+    "What are the main dimensions of an NPS 3/4 Class 300 flange?",
+    "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F304 Class 150 flange rated for at 200 °C?",
+    "ASME B16.5 rates it 13.2 bar at 200 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Adailiya",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.317,
+   47.967
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, only a few kilometres away (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/keifan": {
+  "h1": "Flange Supplier in Keifan, Kuwait",
+  "mt": "Flange Supplier in Keifan, Kuwait | Remax Forge",
+  "md": "Flanges for Keifan's villas, embassies and club facilities: Class 150 slip-on, weld neck and threaded flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for villa builders and facility managers in Keifan, one of Kuwait City's established residential areas.",
+  "region": "Capital Governorate (area of Kuwait City)",
+  "p": [
+   "Kaifan, or Keifan, is an area of Kuwait City in the Capital Governorate with 28,919 residents in 2022, at about 18 m elevation. It is home to Kuwait SC, held Kuwait's first cooperative society and is counted among the country's prestigious districts, with large residential plots of 750 to 1,250 m²; the embassies of Indonesia and Romania are here. Shipments come in via Shuwaikh Port on Kuwait Bay, only a few kilometres away.",
+   "Large plots carry large private plant: villa chillers, basement pump rooms, irrigation for gardens and standby generators. Owners rebuilding old houses commonly upgrade from screwed fittings to flanged pump sets, with Class 150 A105 or stainless F316L flanges sized 1 to 6 inch. Cooperative stores and club grounds add refrigeration and firewater lines. Architects and consultants can send a schedule of flanges per villa; we quote the whole schedule with matching weld neck, slip-on or threaded types for each connection."
+  ],
+  "ind": [
+   "Villa rebuilds and upgrades",
+   "Club and sports grounds",
+   "Embassy facilities"
+  ],
+  "faq": [
+   [
+    "Which flanges are used on villa chiller connections in Keifan?",
+    "Villa chillers and pump sets usually take Class 150 weld neck or slip-on flanges in A105 or F316L, raised face, 2 to 6 inch. Give the equipment nozzle sizes and ratings and we quote to match."
+   ],
+   [
+    "What are the main dimensions of an NPS 2 Class 150 flange?",
+    "Per ASME B16.5 it is 150 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 120.7 mm bolt circle; the ring-joint version takes ring R22. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an F316L Class 150 flange rated for at 200 °C?",
+    "ASME B16.5 rates it 11.2 bar at 200 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Kaifan",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.33861,
+   47.96167
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, only a few kilometres away (sea freight); Kuwait International Airport for air cargo"
+ },
+ "kuwait/failaka-island": {
+  "h1": "Flange Supplier in Failaka Island, Kuwait",
+  "mt": "Flange Supplier in Failaka Island, Kuwait | Remax Forge",
+  "md": "Flanges for Failaka Island's tourism, utilities and offshore-related work: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+  "intro": "Remax Forge supplies forged flanges for contractors restoring and developing Failaka Island, about 20 km off Kuwait City in the Persian Gulf.",
+  "region": "Capital Governorate (island in the Gulf)",
+  "p": [
+   "Failaka Island lies about 20 km off Kuwait City, some 14 km long and 6.5 km wide, and had just 147 residents in the 2011 census. It was inhabited from antiquity, with Dilmun-era and Hellenistic sites excavated by a Danish team in 1958 to 1963, until Iraqi forces expelled its people during the 1990 to 1991 war and mined its beaches; the mines were later cleared. Visitors now come for beaches, fishing and boating, and in July 2024 a sizeable light oil and gas discovery was announced offshore east of the island.",
+   "Island work has to arrive complete, because a missing flange means another boat crossing. Order utility, tourism and desalination packages with each line listed, spares included if your specification calls for them, and choose duplex F51 or F316L for anything near seawater; A105 suits sheltered fuel and freshwater lines. Restoration of heritage-area buildings may need small flanges matched to old pipework, so send measured dimensions. Offshore appraisal of the new discovery is a separate specialist field; for any such work, send the operator's material specification with the enquiry."
+  ],
+  "ind": [
+   "Tourism and resort utilities",
+   "Desalination and water",
+   "Heritage-site restoration"
+  ],
+  "faq": [
+   [
+    "How are flanges delivered to Failaka Island?",
+    "Sea freight lands at Shuwaikh Port on the mainland; the crossing to the island is arranged by the buyer or quoted as an option. State the final delivery point on the RFQ and the quote confirms the basis."
+   ],
+   [
+    "What are the main dimensions of an NPS 24 Class 150 flange?",
+    "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+    "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Failaka Island",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.43889,
+   48.33333
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on the mainland (sea freight), then a crossing to the island arranged with the buyer"
+ },
+ "kuwait/zahra": {
+  "h1": "Flange Supplier in Zahra, Kuwait",
+  "mt": "Flange Supplier in Zahra, Kuwait | Remax Forge",
+  "md": "Flanges for Zahra's malls, government buildings and homes: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a written quote.",
+  "intro": "Remax Forge forges flanges in Mumbai for building-services contractors and facility teams in Zahra, part of South Surra in Hawalli Governorate.",
+  "region": "Hawalli Governorate (South Surra)",
+  "p": [
+   "Zahra is an area of Hawalli Governorate with 32,064 residents, divided into eight blocks and forming part of the South Surra region together with Shuhada, Siddeeq, Salam and Hittin. The 360 Mall is its best-known attraction, many government agencies have offices here, and the embassies of Sierra Leone, Jamaica and Kenya stand in Block 8. Freight is routed through Shuwaikh Port on Kuwait Bay, roughly 10 km north-west in a straight line.",
+   "Government offices and a regional mall bring large central plants with long running hours: chilled-water loops, cooling towers, firewater rings and domestic water boosters. Those use Class 150 A105 weld necks and blinds from 4 to 20 inch, with F316L on treated-water and cooling-tower make-up lines. Public-sector buildings usually come with a consultant's specification; attach it, and the quote lists every flange item against its clause. Homes in the eight blocks add small slip-ons and threaded flanges for water and irrigation. Retail tenants fitting out shops inside a mall often need their own small loops tied into the landlord's chilled-water riser; quote those tenant packages separately from the base-build so invoices and certificates follow whoever pays. Agencies relocating archives or server rooms between buildings sometimes add precision-cooling skids whose nozzle flanges must match imported equipment, frequently Class 300 lap-joint or socket weld."
+  ],
+  "ind": [
+   "Mall central plant",
+   "Government office buildings",
+   "Residential services"
+  ],
+  "faq": [
+   [
+    "Can you quote flanges against a government building specification in Zahra?",
+    "Yes. Attach the specification and the flange schedule; the quote lists each item with its standard, class, facing and grade, and every flange ships with a 3.1 certificate."
+   ],
+   [
+    "What are the main dimensions of an NPS 18 Class 150 flange?",
+    "Per ASME B16.5 it is 635 mm across with a minimum thickness of 38.1 mm, and takes 16 studs of 1-1/8 in on a 577.9 mm bolt circle; the ring-joint version takes ring R68. Check these against the mating flange before you order."
+   ],
+   [
+    "What pressure is an A105 Class 150 flange rated for at 300 °C?",
+    "ASME B16.5 rates it 10.2 bar at 300 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+   ]
+  ],
+  "src": [
+   "Zahra (Kuwait)",
+   "Shuwaikh Port"
+  ],
+  "ll": [
+   29.278,
+   47.996
+  ],
+  "pk": null,
+  "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+ }
+}
