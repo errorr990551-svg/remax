@@ -16,6 +16,11 @@ PORTS = {
         ('Yanbu Commercial Port, Yanbu', 24.067, 38.05, 'Yanbu_Commercial_Port'),
         ('Port of Jazan, Jizan', 16.89, 42.56, 'Jizan'),
     ],
+    # Oman (verified 2026-12-12): Port Sultan Qaboos moved its cargo to Sohar in 2014, so it is not listed.
+    'oman': [
+        ('SOHAR Port and Freezone, Liwa', 24.50417, 56.61028, 'Port_of_Sohar'),
+        ('Port of Salalah, Raysut', 16.94806, 54.00889, 'Port_of_Salalah'),
+    ],
 }
 DIRS = ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west']
 
