@@ -15,6 +15,19 @@ const flangeTypes = [
   { type: 'Spectacle Blind', to: '/products/flanges/spectacle-blind-flange/', joint: 'Fitted between flanges', sizes: 'NPS ½–24', service: 'Positive isolation that is switched repeatedly' },
 ];
 
+// Flange abbreviations seen on drawings, line lists and MTOs (type + facing)
+const abbreviations = [
+  ['WNRF / WNFF / WNRTJ', 'Weld neck raised face / flat face / ring type joint', '/products/flanges/weld-neck-flange/', 'Weld neck flange'],
+  ['SORF / SOFF', 'Slip-on raised face / flat face', '/products/flanges/slip-on-flange/', 'Slip-on flange'],
+  ['BL / BLRF / BLFF / BLRTJ', 'Blind flange; blind raised face / flat face / ring type joint', '/products/flanges/blind-flange/', 'Blind flange'],
+  ['SWRF / SWFF / SWRTJ', 'Socket weld raised face / flat face / ring type joint', '/products/flanges/socket-weld-flange/', 'Socket weld flange'],
+  ['THRF / THFF', 'Threaded (screwed) raised face / flat face', '/products/flanges/threaded-flange/', 'Threaded flange'],
+  ['LJ / LJFF', 'Lap joint flange (lap joint flat face), used with a stub end', '/products/flanges/lap-joint-flange/', 'Lap joint flange'],
+  ['LWN', 'Long weld neck flange (vessel and heat exchanger nozzles)', '/products/flanges/long-weld-neck-flange/', 'Long weld neck flange'],
+  ['Fig-8 / spec blind', 'Spectacle blind (figure-8 blind), fitted between two flanges', '/products/flanges/spectacle-blind-flange/', 'Spectacle blind'],
+  ['RF / FF / RTJ', 'Facing on its own: raised face / flat face / ring type joint', '/blogs/flange-face-types/', 'Flange face types'],
+];
+
 const faqs = [
   { q: 'What are the main types of pipe flanges?', a: 'The main types are weld neck, slip-on, blind, socket weld, threaded and lap joint flanges, plus special types such as orifice flanges, long weld neck flanges and spectacle blinds. Weld neck flanges are used for high pressure and critical service, slip-on flanges for low pressure utilities, and blind flanges to close pipe ends.' },
   { q: 'Which standard covers pipe flanges?', a: 'ASME B16.5 covers pipe flanges from NPS ½ to 24 in Classes 150 to 2500. ASME B16.47 covers NPS 26 to 60 (Series A and B). In Europe, EN 1092-1 covers PN-rated flanges. Line blinds are covered by ASME B16.48 and orifice flanges by ASME B16.36.' },
@@ -53,6 +66,7 @@ const guideSupply = {
 const toc = [
   ['types', 'Flange types'],
   ['comparison', 'Quick comparison table'],
+  ['abbreviations', 'Flange abbreviations'],
   ['facings', 'Flange facing types'],
   ['classes', 'Pressure classes'],
   ['materials', 'Flange materials'],
@@ -67,8 +81,8 @@ const PipeFlangesGuide = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Pipe Flanges Guide: Types, Standards, Classes & Materials"
-        description="Complete guide to pipe flanges: weld neck, slip-on, blind, socket weld, threaded and lap joint types, RF/FF/RTJ faces, ASME B16.5 classes and materials."
+        title="Pipe Flange Types, Materials & Abbreviations (WNRF, SORF)"
+        description="Every pipe flange type with its drawing abbreviation (WNRF, SORF, BLRF, SWRF, LJFF), RF/FF/RTJ faces, ASME B16.5 classes and materials by service."
         keywords="Pipe Flanges, Weld Neck Flange, Slip-On Flange, Blind Flange, Flange Facing, ASME B16.5, Industrial Piping, Flange Materials, Remax Forge"
       />
       
@@ -262,6 +276,29 @@ const PipeFlangesGuide = () => {
             <p className="text-slate-600 leading-relaxed mb-10">
               For a head-to-head comparison of the two most common types, read <Link to="/blogs/weld-neck-vs-slip-on-flange/" className="text-[#D71920] font-semibold hover:underline">weld neck vs slip-on flange</Link>.
             </p>
+
+            <h2 id="abbreviations" className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2 scroll-mt-24">Flange Abbreviations and Full Forms (WNRF, SORF, BLRF, LJFF)</h2>
+            <p className="text-slate-600 leading-relaxed mb-4">
+              Drawings, line lists and material take-offs shorten a flange description to its type plus its facing. The full form is also the wording to use on an RFQ, together with size, class, bore or schedule and material.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-slate-200 mb-10 not-prose">
+              <table className="w-full text-sm text-left border-collapse">
+                <thead>
+                  <tr className="bg-[#0F172A] text-white">
+                    {['Abbreviation', 'Full form', 'Product page'].map((h) => <th key={h} className="px-4 py-3 font-bold border-r border-slate-700 last:border-0">{h}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {abbreviations.map(([abbr, full, to, label], idx) => (
+                    <tr key={abbr} className={`border-b border-slate-200 ${idx % 2 === 0 ? 'bg-slate-50' : 'bg-white'}`}>
+                      <td className="px-4 py-3 font-bold text-slate-900 border-r border-slate-200 whitespace-nowrap">{abbr}</td>
+                      <td className="px-4 py-3 text-slate-600 border-r border-slate-200">{full}</td>
+                      <td className="px-4 py-3"><Link to={to} className="text-[#D71920] font-semibold hover:underline">{label}</Link></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
 
             {/* Section: Flange Facing Types */}
             <div className="mb-8 mt-12 rounded-xl overflow-hidden shadow-sm">

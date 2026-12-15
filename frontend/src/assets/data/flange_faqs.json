@@ -35,6 +35,10 @@
     {
       "question": "Can slip-on flanges be used for corrosive, hydrogen or high-pressure service?",
       "answer": "Many refinery and plant piping specifications do not allow slip-ons in hydrogen, toxic, severe cyclic or high-pressure service and require weld neck flanges instead, because the fillet welds and the gap between pipe and bore are weaker points than a full-penetration butt weld. Check the piping class of the line; we quote the flange type it calls for."
+    },
+    {
+      "question": "What do SORF and SOFF mean?",
+      "answer": "SORF is a slip-on raised face flange, the usual type. SOFF is a slip-on flat face flange, used against flat-faced cast iron, FRP or rubber-lined flanges where a raised face could crack or damage the mating flange when the bolts are tightened."
     }
   ],
   "weld-neck-flange": [
@@ -47,8 +51,12 @@
       "answer": "ASME B16.5 covers NPS ½ to 24 in Classes 150 to 2500. ASME B16.47 covers large diameter flanges from NPS 26 to 60 in two series that are not interchangeable: Series A (formerly MSS SP-44, heavier) and Series B (formerly API 605, more compact)."
     },
     {
-      "question": "What does WNRF mean?",
+      "question": "What do WNRF, WNFF and WNRTJ mean?",
       "answer": "WNRF is a weld neck raised face flange, the most common type. WNFF is weld neck flat face, used against flat-faced flanges such as cast iron or FRP equipment, and WNRTJ is weld neck ring type joint, used with metal ring gaskets in Class 600 and above and in high temperature service."
+    },
+    {
+      "question": "Is a butt welding flange the same as a weld neck flange?",
+      "answer": "Yes. Some catalogues, particularly from Asian mills, call the weld neck a \"butt welding flange\" because its hub is butt welded to the pipe. In the same catalogues a \"flat welding flange\" is a slip-on or plate flange, which is fillet welded."
     },
     {
       "question": "Why do I need to give the pipe schedule when ordering a weld neck flange?",
@@ -85,6 +93,14 @@
       "answer": "A blind flange is a solid disc with bolt holes but no bore. It is bolted to a mating flange to close off the end of a pipe, a valve or a vessel nozzle. Because it carries the full line pressure across its face, it is one of the most highly stressed flange types."
     },
     {
+      "question": "What do BL, BLRF, BLFF and BLRTJ mean?",
+      "answer": "They are the abbreviations used on drawings and material take-offs for blind flanges by facing. BL is a blind flange, BLRF a blind raised face flange, BLFF a blind flat face flange (for mating with flat-faced cast iron or FRP flanges) and BLRTJ a blind ring type joint flange, grooved for a metal ring gasket."
+    },
+    {
+      "question": "Is a dead end flange the same as a blind flange?",
+      "answer": "Yes. Dead end flange, dead flange, blank flange and blanking flange are all names used for a blind flange that closes the end of a line. \"Blank\" can also mean a line blank (a paddle blank or spectacle blind) fitted between two flanges, so check which one a drawing means."
+    },
+    {
       "question": "What standard covers blind flange dimensions?",
       "answer": "ASME B16.5 covers blind flanges from NPS ½ to 24 in Classes 150 to 2500, and ASME B16.47 Series A and B cover NPS 26 to 60. European projects use EN 1092-1 Type 05 blind flanges in PN ratings."
     },
@@ -110,7 +126,7 @@
     },
     {
       "question": "Can a blind flange have a tapped hole?",
-      "answer": "Yes. Blind flanges can be supplied with a threaded (NPT) tapping for a vent, drain or pressure gauge, or with a reduced bore to drill out later. Specify the tapping size and position when ordering."
+      "answer": "Yes. A blind flange with a vent or drain tapping, often called a vented blind flange, is supplied with a threaded (NPT or BSPT) hole for a vent valve, drain valve or pressure gauge, or with a reduced bore to drill out later. Specify the tapping size, thread and position when ordering; the designer confirms the blind thickness with the opening."
     },
     {
       "question": "Which gasket goes with a blind flange?",
@@ -128,7 +144,7 @@
     },
     {
       "question": "What is the max size for socket weld flanges per ASME B16.5?",
-      "answer": "4\" NPS is the maximum standardized size."
+      "answer": "ASME B16.5 lists socket weld flanges only up to NPS 3, and most are used at NPS 2 and below. Above NPS 3 a weld neck flange is the standard choice."
     },
     {
       "question": "Is one fillet weld sufficient?",
@@ -137,12 +153,16 @@
     {
       "question": "Socket weld vs slip-on vs weld neck flange: which should I use?",
       "answer": "Socket weld flanges are for small-bore lines: one fillet weld, smooth bore, quick to fit. Slip-ons suit larger low-pressure lines. Weld neck flanges are used where strength, fatigue resistance or radiography is needed. Avoid socket welds where crevice corrosion or erosion can occur, because of the gap left at the bottom of the socket."
+    },
+    {
+      "question": "What does SWRF mean?",
+      "answer": "SWRF is a socket weld raised face flange, the standard socket weld flange. SWFF is the flat face version and SWRTJ the ring type joint version used in higher pressure classes."
     }
   ],
   "threaded-flange": [
     {
       "question": "What thread standard is used — NPT or BSPT?",
-      "answer": "We supply both NPT (ASME B1.20.1) and BSPT (BS 21) — specify at time of order."
+      "answer": "Both are supplied: NPT to ASME B1.20.1 and BSPT (R / Rc) to ISO 7-1 / EN 10226-1, which replaced BS 21. Specify the thread at the time of order. Parallel BSPP (G) threads do not seal on the thread, so they are not used for pressure-tight threaded flanges."
     },
     {
       "question": "Up to what pressure class can threaded flanges be safely used?",
@@ -163,12 +183,20 @@
       "answer": "The Stub End and Backing Flange are two separate items — you must order both. When ordering, specify: (1) Backing Flange — size, class, material (usually CS A105); (2) Stub End — size, material (must match pipe), short or long pattern. We can quote as a matched pair."
     },
     {
+      "question": "What do LJ and LJFF mean?",
+      "answer": "LJ is short for lap joint flange. LJFF (lap joint flat face) appears on some drawings and take-offs: the backing flange has no gasket face of its own, because the lap of the stub end forms the sealing face."
+    },
+    {
+      "question": "Is a Van Stone flange the same as a lap joint flange?",
+      "answer": "Yes. Van Stone is an older name for the lap joint (loose backing) flange, used with a stub end or with a pipe end flared into a lap. The term still appears on older drawings and in some North American catalogues."
+    },
+    {
       "question": "What material should I choose for the backing flange?",
       "answer": "Use Carbon Steel A105 for the backing flange in almost all cases — it saves significant cost because the backing flange never contacts the process fluid. Only use an exotic alloy backing flange if the external environment is also corrosive (e.g. seawater splash zone) or if the code requires it (e.g. NACE environments)."
     },
     {
       "question": "What is the difference between short pattern and long pattern stub ends?",
-      "answer": "Short Pattern (per ASME B16.9) has a shorter overall length — adequate for most applications. Long Pattern has a longer straight section, allowing the backing flange to be pulled further back for easier alignment and gasket replacement in tight spaces. Long pattern is used in larger sizes and when spacing is critical."
+      "answer": "Long pattern stub ends are dimensioned in ASME B16.9; short pattern (MSS-A) stub ends are in MSS SP-43 and are common on thin-wall stainless pipe. The long pattern has a longer straight section, which keeps the butt weld clear of thick backing flanges and leaves room to pull the flange back for gasket changes. With thick higher-class backing flanges, check the stub end length against the flange thickness."
     },
     {
       "question": "Can Lap Joint Flanges be used in high-pressure service?",
@@ -223,8 +251,16 @@
       "answer": "ASME B16.48 (Line Blanks) covers figure-8 blinds, paddle blanks and paddle spacers for Class 150, 300, 600, 900, 1500 and 2500, NPS 1/2 to 24, to fit ASME B16.5 flanges. It replaced the withdrawn API 590. Blank thickness for non-standard pressures can be calculated with ASME B31.3 para. 304.5.3."
     },
     {
+      "question": "Which edition of ASME B16.48 applies?",
+      "answer": "Use the edition your project specification names. The 2020 edition moved the US customary dimension tables from the old mandatory appendix into the main body, and a 2025 edition is now listed by ANSI. The blind thickness for each size and class is shown on the drawing sent with the quote."
+    },
+    {
       "question": "Are spectacle blinds available in RTJ (ring type joint) facing?",
       "answer": "Yes. ASME B16.48 covers raised face (RF) and ring joint (RTJ) line blanks; flat face (FF) is supplied for flat-faced flanges. RTJ spectacle blinds have a ring groove machined on both faces and are common in Class 600 and above."
+    },
+    {
+      "question": "Does a spectacle blind need two gaskets?",
+      "answer": "Yes. In both positions the spectacle blind sits between two flange faces, so every joint takes two gaskets, one on each side. An RTJ spectacle blind has a ring groove on each face and takes two ring gaskets. Spiral wound and ring joint gaskets are replaced each time the blind is swung."
     },
     {
       "question": "Is the spacer ring the same thickness as the blind disc?",
@@ -245,6 +281,10 @@
     {
       "question": "Is a spectacle blind the same as a figure 8 blind?",
       "answer": "Yes. Spectacle blind and figure 8 blind are two names for the same one-piece plate: a solid blind disc and an open spacer ring joined by a web, so it looks like the number 8."
+    },
+    {
+      "question": "Is a spectacle plate or spectacle disc the same as a spectacle blind?",
+      "answer": "Yes, in piping both are other names for the spectacle (figure-8) blind: a solid disc and an open spacer ring joined by a web. The term \"spectacle plate\" is also used for a wear plate in concrete pumps, which is a different product."
     }
   ],
   "mumbai": [

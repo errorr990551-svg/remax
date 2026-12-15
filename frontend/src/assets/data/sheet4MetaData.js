@@ -195,8 +195,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/long-weld-neck-flange/": {
-    "title": "Long Weld Neck Flange (LWN) Manufacturer | Remax Forge",
-    "description": "LWN long weld neck flanges for vessels & heat exchangers. Barrel/heavy-barrel types, A105/F316L/F11, up to Class 2500. Custom forging in Mumbai.",
+    "title": "Long Weld Neck (LWN) Flanges for Vessel & Exchanger Nozzles",
+    "description": "LWN long weld neck flanges for vessel and exchanger nozzles: barrel and heavy-barrel, A105, F316L, F11, to Class 2500, made to your neck length and bore.",
     "h1": "Long Weld Neck Flange Manufacturer (LWN)",
     "priority": "P1"
   },
@@ -306,10 +306,10 @@ export const sheet4MetaData = {
     "priority": "P2"
   },
   "/blogs/pipe-flanges-guide/": {
-    "title": "Pipe Flanges Guide: Types, Standards, Classes & Materials",
-    "description": "Complete guide to pipe flanges: weld neck, slip-on, blind, socket weld, threaded and lap joint types, RF/FF/RTJ faces, ASME B16.5 classes and materials.",
+    "title": "Pipe Flange Types, Materials & Abbreviations (WNRF, SORF)",
+    "description": "Every pipe flange type with its drawing abbreviation (WNRF, SORF, BLRF, SWRF, LJFF), RF/FF/RTJ faces, ASME B16.5 classes and materials by service.",
     "h1": "The Complete Guide to Pipe Flanges: Types, Standards, Materials, and Selection",
-    "article": { "datePublished": "2025-10-10", "dateModified": "2026-10-31" },
+    "article": { "datePublished": "2025-10-10", "dateModified": "2026-12-15" },
     "priority": "P1"
   },
   "/blogs/butt-weld-fittings-guide/": {
@@ -496,8 +496,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/stainless-steel-316-flanges/": {
-    "title": "SS 316 316L Flange Manufacturer India | ASTM A182 F316",
-    "description": "SS 316/316L flange manufacturer, Mumbai. ASTM A182 F316/F316L, chloride & marine grade. All flange types, Class 150-2500. EN 10204 3.1/3.2. Get a written quote.",
+    "title": "SS 316/316L Flanges: A182 F316 vs F316L, Class 150-2500",
+    "description": "ASTM A182 F316, F316L and dual-certified 316/316L flanges in every flange type, Class 150-2500, 3.1 MTC. Which grade to order, and when to move to duplex.",
     "h1": "Stainless Steel 316/316L Flanges — ASTM A182 F316/F316L",
     "priority": "P1"
   },
@@ -514,8 +514,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/super-duplex-2507-flanges/": {
-    "title": "Super Duplex 2507 Flange Manufacturer | ASTM A182 F53 India",
-    "description": "Super duplex 2507 flange manufacturer, Mumbai. ASTM A182 F53, S32750, PREN 40+, seawater & offshore grade. Class 150-2500. Get a written quote.",
+    "title": "F53 Super Duplex 2507 Flanges (UNS S32750), Class 150-2500",
+    "description": "ASTM A182 F53 (UNS S32750) super duplex flanges, PREN 40+, for sour gas, subsea tie-ins, firewater and warm seawater lines. Class 150-2500, 3.1 MTC.",
     "h1": "Super Duplex 2507 Flanges — ASTM A182 F53 (S32750)",
     "priority": "P1"
   },
@@ -526,8 +526,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/alloy-steel-f11-f22-flanges/": {
-    "title": "Alloy Steel F11 F22 Flange Manufacturer | High-Temp India",
-    "description": "Alloy steel F11/F22 flange manufacturer, Mumbai. Cr-Mo grade for high-temp power & refinery service, up to 593°C. Class 150-2500. Get a written quote.",
+    "title": "F11 & F22 Alloy Steel Flanges for Power Plant Steam Lines",
+    "description": "ASTM A182 F11 (1.25Cr-0.5Mo) and F22 (2.25Cr-1Mo) flanges for main steam lines, boiler nozzles and hydrocrackers up to 593°C. Class 150-2500, 3.1 MTC.",
     "h1": "Alloy Steel F11/F22 Flanges — Cr-Mo High-Temperature Grade",
     "priority": "P1"
   },
@@ -550,8 +550,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/monel-400-flanges/": {
-    "title": "Monel 400 Flange Manufacturer India | ASTM B564 N04400",
-    "description": "Monel 400 flange manufacturer, Mumbai. ASTM B564, N04400, hydrofluoric acid & seawater grade. All flange types. MTC 3.1/3.2. Get a written quote.",
+    "title": "Monel 400 Flanges (ASTM B564 N04400) for HF & Seawater",
+    "description": "Monel 400 (UNS N04400) flanges to ASTM B564 for HF alkylation, flowing seawater, desalination brine heaters and caustic. All flange types, 3.1/3.2 MTC.",
     "h1": "Monel 400 Flanges — ASTM B564 (UNS N04400)",
     "priority": "P1"
   },

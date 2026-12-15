@@ -72,7 +72,7 @@ const LongWeldNeck = () => {
 
   const TrustBar = () => (
     <div className="bg-[#0F172A] rounded-2xl px-6 py-4 mb-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-      {[{ icon: "🏆", text: "ISO 9001:2015 Certified" }, { icon: "✅", text: "20+ Years Experience" }, { icon: "🌍", text: "45+ Countries Exported" }, { icon: "📋", text: "EN 10204 3.1 MTC Standard" }, { icon: "🔬", text: "In-House Testing Lab" }, { icon: "🏭", text: "3–6 Week Lead Time (MTO)" }].map((badge, idx) => (
+      {[{ icon: "🏆", text: "ISO 9001:2015 Certified" }, { icon: "✅", text: "20+ Years Experience" }, { icon: "🌍", text: "Export Documents: CoO & Packing List" }, { icon: "📋", text: "EN 10204 3.1 MTC Standard" }, { icon: "🔬", text: "Hydro, UT & PMI Inspection" }, { icon: "🏭", text: "3–6 Week Lead Time (MTO)" }].map((badge, idx) => (
         <div key={idx} className="flex items-center gap-2 text-sm font-semibold text-white whitespace-nowrap">
           <span className="text-base">{badge.icon}</span><span>{badge.text}</span>
           {idx < 5 && <span className="hidden md:inline text-slate-600 ml-3">|</span>}

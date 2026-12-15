@@ -16,6 +16,7 @@ import {
   FlangeFAQs,
   RelatedFlanges
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
+import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
 
 const SlipOn = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -190,10 +191,10 @@ const SlipOn = () => {
           {[
             { icon: "🏆", text: "ISO 9001:2015 Certified" },
             { icon: "✅", text: "20+ Years Experience" },
-            { icon: "🌍", text: "45+ Countries Exported" },
+            { icon: "🌍", text: "Export Documents: CoO & Packing List" },
             { icon: "📋", text: "EN 10204 3.1 MTC Standard" },
-            { icon: "🔬", text: "In-House Testing Lab" },
-            { icon: "⚡", text: "7–14 Day Lead Time" },
+            { icon: "🔬", text: "Hydro, UT & PMI Inspection" },
+            { icon: "⚡", text: "Written Quote in 30 Minutes" },
           ].map((badge, idx) => (
             <div key={idx} className="flex items-center gap-2 text-sm font-semibold text-white whitespace-nowrap">
               <span className="text-base">{badge.icon}</span>
@@ -394,6 +395,9 @@ const SlipOn = () => {
             </div>
           </div>
         </div>
+
+        {/* Niche applications (flangeNicheUses.js) */}
+        <FlangeNicheUses slug="slip-on-flange" />
 
         {/* ── HIGH: Applications ── */}
         <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">

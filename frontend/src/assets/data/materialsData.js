@@ -348,8 +348,8 @@ export const materialsData = {
     "slug": "stainless-steel-316-flanges",
     "name": "Stainless Steel 316/316L Flanges",
     "h1": "Stainless Steel 316/316L Flanges — ASTM A182 F316/F316L",
-    "metaTitle": "SS 316 316L Flange Manufacturer India | ASTM A182 F316",
-    "metaDesc": "SS 316/316L flange manufacturer, Mumbai. ASTM A182 F316/F316L, chloride & marine grade. All flange types, Class 150-2500. EN 10204 3.1/3.2. Get a written quote.",
+    "metaTitle": "SS 316/316L Flanges: A182 F316 vs F316L, Class 150-2500",
+    "metaDesc": "ASTM A182 F316, F316L and dual-certified 316/316L flanges in every flange type, Class 150-2500, 3.1 MTC. Which grade to order, and when to move to duplex.",
     "unsNumber": "S31600 (316) / S31603 (316L)",
     "governingStandard": "ASTM A182 / ASME SA-182 Grade F316 / F316L",
     "chemicalComposition": [
@@ -427,7 +427,9 @@ export const materialsData = {
       {
         "q": "Which stainless steel flange types do you make?",
         "a": "The flange types in our range (weld neck, slip-on, blind, socket weld, threaded and lap joint among them) are supplied in 304/304L and 316/316L to ASME B16.5 and B16.47 sizes. State the type, size, class and facing on the enquiry."
-      }
+      },
+      {"q": "What is the difference between F316 and F316L flanges?", "a": "Carbon. ASTM A182 F316L is limited to 0.030% carbon against 0.08% for F316, which lowers the risk of chromium carbide precipitation (sensitisation) next to welds. F316 has slightly higher minimum strength (515 MPa tensile, 205 MPa yield against 485 and 170 MPa for F316L). Dual-certified F316/F316L meets both, so one flange can go where either grade is specified."},
+      {"q": "What is 316L UG (urea grade)?", "a": "A 316L made for urea plants: fully austenitic (ferrite about 0.5 to 0.6% maximum), with tighter chemistry and a Huey test (ASTM A262 Practice C) whose limits come from the urea licensor. Order it as A182 F316L to the licensor's specification, not as plain F316L."}
     ],
     "relatedLinks": [
       {
@@ -445,7 +447,9 @@ export const materialsData = {
       {
         "title": "Duplex 2205 Flanges",
         "url": "/materials/duplex-2205-flanges/"
-      }
+      },
+      {"title": "Sour Service (NACE MR0175) Flanges", "url": "/products/flanges/sour-service-nace-flange/"},
+      {"title": "High-Temperature & Cryogenic Flanges", "url": "/products/flanges/high-temperature-cryogenic-flange/"}
     ],
     "sections": [
       {
@@ -469,7 +473,8 @@ export const materialsData = {
         "paras": [
           "A 316 flange is often bolted with B8M Class 2 or B7 studs depending on the line specification, and with spiral-wound gaskets having a 316L winding. When bolting is carbon steel in a wet marine environment, galvanic attack falls on the bolts, so specify coated or stainless studs if the joint will stay wet. Tell us the gasket and bolt standard in the RFQ so the face finish is confirmed against it."
         ]
-      }
+      },
+      {"h2": "Niche 316L Flange Services: Urea Plants, Hydrogen and Sour Gas", "paras": ["Urea plants: parts of the high-pressure urea loop use a urea grade of 316L, written 316L UG or 316L Mod, not standard F316L. It is fully austenitic, with ferrite held below about 0.5 to 0.6%, and it must pass the Huey test (ASTM A262 Practice C, boiling nitric acid, five 48-hour periods) within the corrosion-rate and selective-attack limits set by the urea licensor, such as Stamicarbon, Snamprogetti or Casale. Send the licensor's material specification with the RFQ, because a flange bought to plain A182 F316L will not meet it.", "High-pressure hydrogen: for hydrogen compressor, storage and electrolyser piping, hydrogen specifications often ask for 316L with at least 12% nickel, the minimum in the Japanese SUS316L standard, against the 10% that ASTM allows. Higher nickel improves resistance to hydrogen embrittlement. Put the nickel minimum and the design code (often ASME B31.12) on the RFQ so the heat is chosen to meet it.", "Sour gas: NACE MR0175 / ISO 15156-3 has long limited annealed 316/316L to 60°C and 100 kPa (15 psi) H2S partial pressure. Above that window, line classes move to duplex, super duplex or nickel alloys. Give the H2S partial pressure, chloride level and temperature with the RFQ, and name the edition of the standard your specification uses."]}
     ]
   },
   "stainless-steel-321-347-flanges": {
@@ -720,8 +725,8 @@ export const materialsData = {
     "slug": "super-duplex-2507-flanges",
     "name": "Super Duplex 2507 Flanges",
     "h1": "Super Duplex 2507 Flanges — ASTM A182 Grade F53",
-    "metaTitle": "Super Duplex 2507 Flange Manufacturer India | ASTM A182 F53",
-    "metaDesc": "Super Duplex 2507 flange manufacturer, Mumbai. UNS S32750 F53, PREN >=42, high yield 550 MPa. Sour gas & deepwater subsea spec. Get a written quote.",
+    "metaTitle": "F53 Super Duplex 2507 Flanges (UNS S32750), Class 150-2500",
+    "metaDesc": "ASTM A182 F53 (UNS S32750) super duplex flanges, PREN 40+, for sour gas, subsea tie-ins, firewater and warm seawater lines. Class 150-2500, 3.1 MTC.",
     "unsNumber": "S32750 (F53)",
     "governingStandard": "ASTM A182 / ASME SA-182 Grade F53",
     "chemicalComposition": [
@@ -786,8 +791,8 @@ export const materialsData = {
     ],
     "faqs": [
       {
-        "q": "What does PREN ≥ 42 signify for Super Duplex 2507?",
-        "a": "PREN (Pitting Resistance Equivalent Number = %Cr + 3.3%Mo + 16%N) quantifies resistance to localized pitting. A score ≥ 42 guarantees immunity to pitting in high-temperature seawater and chloride-saturated environments."
+        "q": "What does a PREN of 40 or more mean for super duplex 2507?",
+        "a": "PREN (pitting resistance equivalent number = %Cr + 3.3 × %Mo + 16 × %N) ranks resistance to pitting and crevice corrosion in chlorides. 2507 is usually 40 or more, typically about 42, against about 35 for 2205 and the mid-20s for 316L. A higher PREN gives more margin, not immunity: crevices under gaskets in warm or chlorinated seawater still set a temperature limit, which your specification states."
       },
       {
         "q": "Can F53 replace F55 flanges?",
@@ -814,7 +819,9 @@ export const materialsData = {
       {
         "title": "Oil & Gas Industry",
         "url": "/industries/oil-and-gas/"
-      }
+      },
+      {"title": "Subsea & Offshore Flanges", "url": "/products/flanges/subsea-offshore-flange-manufacturer/"},
+      {"title": "Duplex vs Super Duplex Guide", "url": "/blogs/duplex-vs-super-duplex/"}
     ],
     "sections": [
       {
@@ -840,7 +847,8 @@ export const materialsData = {
           "State the UNS number, not just \"super duplex\", because F53 and F55 are not always accepted as substitutes for each other. List each test and its acceptance criteria. Super duplex forgings need fast quenching after solution annealing, so heavy sections are reviewed for section thickness before a quote is confirmed."
         ]
       },
-      {"h2": "Ordering Super Duplex 2507 Flanges: Tests That Change the Quote", "paras": ["Super duplex 2507 flanges are ordered as ASTM A182 F53, UNS S32750. Specifications for this grade often add ferrite content limits, ASTM G48 pitting corrosion tests and Charpy impact tests at a stated temperature. List every one of these on the enquiry, because each adds a test and a line on the certificate.", "Give the flange type, size, class and facing, and the minimum PREN (pitting resistance equivalent number) your specification requires, usually 40 or more for 2507. Orders ship with EN 10204 3.1 certificates; PMI can be added and EN 10204 3.2 is arranged with the inspector named on your purchase order."]}
+      {"h2": "Ordering Super Duplex 2507 Flanges: Tests That Change the Quote", "paras": ["Super duplex 2507 flanges are ordered as ASTM A182 F53, UNS S32750. Specifications for this grade often add ferrite content limits, ASTM G48 pitting corrosion tests and Charpy impact tests at a stated temperature. List every one of these on the enquiry, because each adds a test and a line on the certificate.", "Give the flange type, size, class and facing, and the minimum PREN (pitting resistance equivalent number) your specification requires, usually 40 or more for 2507. Orders ship with EN 10204 3.1 certificates; PMI can be added and EN 10204 3.2 is arranged with the inspector named on your purchase order."]},
+      {"h2": "Niche Uses for F53 Super Duplex Flanges: SWRO and Subsea Under CP", "paras": ["Seawater reverse osmosis (SWRO): super duplex is commonly specified on the high-pressure side of desalination plants, including high-pressure seawater feed, brine reject and energy-recovery pipework, where warm brine in the crevice under a gasket would pit 316L. Give the operating pressure and brine temperature, and say where 2205 is used on lower-pressure lines, so each flange is quoted in the right grade.", "Subsea flanges under cathodic protection: on subsea structures, cathodic protection charges hydrogen into duplex steel, and under sustained stress this can cause hydrogen-induced stress cracking (HISC). DNV-RP-F112 sets design limits for duplex parts exposed to cathodic protection and lowers them for material with a coarse austenite spacing, so the forging's microstructure matters as much as its chemistry. Tell us if DNV-RP-F112 applies, and list any microstructure or austenite-spacing check your specification asks for."]}
     ]
   },
   "super-duplex-zeron-100-flanges": {
@@ -987,8 +995,8 @@ export const materialsData = {
     "slug": "alloy-steel-f11-f22-flanges",
     "name": "Alloy Steel F11/F22 Flanges",
     "h1": "Alloy Steel F11/F22 Flanges — ASTM A182 Gr. F11 / F22",
-    "metaTitle": "Alloy Steel F11 F22 Flange Manufacturer India | ASTM A182",
-    "metaDesc": "Alloy steel F11/F22 flange manufacturer, Mumbai. Cr-Mo grades for high-temp steam lines up to 593°C. Class 150-2500, normalized & tempered. Get a written quote.",
+    "metaTitle": "F11 & F22 Alloy Steel Flanges for Power Plant Steam Lines",
+    "metaDesc": "ASTM A182 F11 (1.25Cr-0.5Mo) and F22 (2.25Cr-1Mo) flanges for main steam lines, boiler nozzles and hydrocrackers up to 593°C. Class 150-2500, 3.1 MTC.",
     "unsNumber": "K11572 (F11) / K21590 (F22)",
     "governingStandard": "ASTM A182 / ASME SA-182 Grade F11 / F22",
     "chemicalComposition": [
@@ -1057,7 +1065,8 @@ export const materialsData = {
       {
         "q": "Which bolting goes with F22 flanges?",
         "a": "B16 studs with 2H nuts are often used in high-temperature service, but bolting is set by your piping specification."
-      }
+      },
+      {"q": "What is the J-factor on an F22 flange order?", "a": "A screening number for temper embrittlement, J = (Mn + Si) × (P + Sn) × 10⁴ with the elements in weight %. Hydroprocessing specifications for 2¼Cr-1Mo forgings often cap it, commonly at 100 or lower, and may add a step-cooling test. The cap comes from your specification; state it on the RFQ."}
     ],
     "relatedLinks": [
       {
@@ -1067,7 +1076,10 @@ export const materialsData = {
       {
         "title": "Power Generation Industry",
         "url": "/industries/power-generation/"
-      }
+      },
+      {"title": "Alloy Steel for Power Plants: F11, F22, P91 Guide", "url": "/blogs/alloy-steel-power-gen-guide/"},
+      {"title": "IBR Approved Fittings Guide", "url": "/blogs/ibr-approved-fittings-guide/"},
+      {"title": "High-Temperature & Cryogenic Flanges", "url": "/products/flanges/high-temperature-cryogenic-flange/"}
     ],
     "sections": [
       {
@@ -1091,7 +1103,8 @@ export const materialsData = {
         "paras": [
           "F11 and F22 flanges are supplied normalised and tempered, or quenched and tempered, as A182 allows for the class ordered. In the field, welds are preheated and given post-weld heat treatment per the construction code. Hardness checks after PWHT are common in refinery specifications, so give the hardness limit in the RFQ if one applies."
         ]
-      }
+      },
+      {"h2": "Specialist F11 and F22 Flange Services: Hydroprocessing and Old C-½Mo Lines", "paras": ["Hydroprocessing in 2¼Cr-1Mo: F22 that runs for years in the temper embrittlement range (roughly 345 to 575°C) can lose toughness at low temperature, which matters at start-up. Hydrocracker and hydrotreater specifications often carry the reactor practice of API RP 934-A over to piping forgings: a limit on the J-factor of the heat, J = (Mn + Si) × (P + Sn) × 10⁴, commonly 100 or lower, and sometimes a step-cooling test. List these on the RFQ, because they decide which heats can be used.", "Replacing C-½Mo (F1) flanges in hot hydrogen: API RP 941 stopped giving C-½Mo its own Nelson curve after high-temperature hydrogen attack was found below it, and C-½Mo is now assessed against the carbon steel curve. When an older line with F1 flanges is repaired or re-rated, the replacement is usually F11 or F22 checked against the Cr-Mo curves. Give the hydrogen partial pressure and design temperature with the RFQ."]}
     ]
   },
   "alloy-steel-f91-flanges": {
@@ -1463,8 +1476,8 @@ export const materialsData = {
     "slug": "monel-400-flanges",
     "name": "Monel 400 Flanges",
     "h1": "Monel 400 Flanges — ASTM B564 UNS N04400",
-    "metaTitle": "Monel 400 Flange Manufacturer India | ASTM B564 UNS N04400",
-    "metaDesc": "Monel 400 flange manufacturer, Mumbai. UNS N04400 Ni-Cu alloy, immune to chloride stress corrosion cracking, hydrofluoric acid service spec. Get a written quote.",
+    "metaTitle": "Monel 400 Flanges (ASTM B564 N04400) for HF & Seawater",
+    "metaDesc": "Monel 400 (UNS N04400) flanges to ASTM B564 for HF alkylation, flowing seawater, desalination brine heaters and caustic. All flange types, 3.1/3.2 MTC.",
     "unsNumber": "N04400",
     "governingStandard": "ASTM B564 / ASME SB-564 UNS N04400",
     "chemicalComposition": [
@@ -1542,7 +1555,8 @@ export const materialsData = {
       {
         "q": "Which certificate is supplied with Monel 400 flanges?",
         "a": "EN 10204 3.1 with heat number, chemistry, mechanicals and anneal condition, plus PMI. 3.2 with third-party witness on request."
-      }
+      },
+      {"q": "Which bolts and nuts go with Monel 400 flanges?", "a": "Where the line class calls for matching alloy bolting, studs are ordered in nickel-copper alloy 400 or age-hardened K-500 to ASTM F468, with nuts to ASTM F467. K-500 gives the higher strength. Many specifications use other bolting, so state the bolt and nut standard with the RFQ."}
     ],
     "relatedLinks": [
       {
@@ -1552,7 +1566,8 @@ export const materialsData = {
       {
         "title": "Hastelloy C-276",
         "url": "/materials/hastelloy-c276-flanges/"
-      }
+      },
+      {"title": "Spectacle Blinds for HF Alkylation Isolation", "url": "/products/flanges/spectacle-blind-flange/"}
     ],
     "sections": [
       {
