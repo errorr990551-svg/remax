@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { MaterialGradesTable, StandardsTable, FlangeFaceTypes, TestingInspection, DocumentsCertificates, SurfaceFinish, ExportMarkets, IndustriesApplications, WhyChooseRemax, HowToOrder, FlangeDimensionsTable, FlangeFAQs, RelatedFlanges } from '../../../components/products/flanges/FlangeCommonContent.jsx';
+import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
 
 const Threaded = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -70,7 +71,7 @@ const Threaded = () => {
 
   const TrustBar = () => (
     <div className="bg-[#0F172A] rounded-2xl px-6 py-4 mb-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-      {[{ icon: "🏆", text: "ISO 9001:2015 Certified" }, { icon: "✅", text: "20+ Years Experience" }, { icon: "🌍", text: "45+ Countries Exported" }, { icon: "📋", text: "EN 10204 3.1 MTC Standard" }, { icon: "🔬", text: "In-House Testing Lab" }, { icon: "⚡", text: "7–14 Day Lead Time" }].map((badge, idx) => (
+      {[{ icon: "🏆", text: "ISO 9001:2015 Certified" }, { icon: "✅", text: "20+ Years Experience" }, { icon: "🌍", text: "Export Documents: CoO & Packing List" }, { icon: "📋", text: "EN 10204 3.1 MTC Standard" }, { icon: "🔬", text: "Hydro, UT & PMI Inspection" }, { icon: "⚡", text: "Written Quote in 30 Minutes" }].map((badge, idx) => (
         <div key={idx} className="flex items-center gap-2 text-sm font-semibold text-white whitespace-nowrap">
           <span className="text-base">{badge.icon}</span><span>{badge.text}</span>
           {idx < 5 && <span className="hidden md:inline text-slate-600 ml-3">|</span>}
@@ -282,6 +283,9 @@ const Threaded = () => {
             </div>
           </div>
         </div>
+
+        {/* Niche applications (flangeNicheUses.js) */}
+        <FlangeNicheUses slug="threaded-flange" />
 
         {/* Applications */}
         <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
