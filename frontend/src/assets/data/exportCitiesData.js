@@ -2381,7 +2381,7 @@ export const exportCitiesData = {
       "region": "Makkah Province (Rabigh Governorate)",
       "paragraphs": [
         "King Abdullah Economic City lies on the Red Sea coast in Rabigh Governorate, about 40 km south of Rabigh and 100 km north of Jeddah. It covers 173 km², was built by Emaar Properties, and has a station on the Haramain High Speed Railway, opened in 2018; KAUST at Thuwal is about 20 km south. Jeddah Islamic Port is roughly 100 km south in a straight line.",
-        "Coastal utilities, district cooling and light industry are the usual buyers. Name the grade for lines near seawater, give the schedule for each weld neck, and list blind flanges for tie-ins left for later phases."
+        "Coastal utilities, district cooling and light industry are the usual buyers. Name the grade for lines near seawater, give the schedule for each weld neck, and list blind flanges for tie-ins left for later phases. Warehousing tenants frequently install sprinkler grids, roof-mounted chillers and compressed-air reticulation in one fit-out, so splitting the bill of materials by tenant unit saves sorting at the gate. Seafront villas and resort amenities need lagoon circulation and irrigation flanges where salty humidity argues for stainless rather than plain carbon. Developers phasing plots over several years can freeze a flange schedule once and repeat it per phase, which keeps spare parts interchangeable; mention the phase numbers and expected call-off rhythm, and each release is quoted against that frozen list."
       ],
       "industries": [
         "District cooling and utilities",
@@ -2429,7 +2429,7 @@ export const exportCitiesData = {
       "region": "Asir Province",
       "paragraphs": [
         "Khamis Mushait is a city in Asir Province with 535,065 residents at the 2022 census, described as the fourth-largest trading centre in Saudi Arabia. It sits 2,066 m above sea level, 884 km from Riyadh, and King Khalid Air Base, with a 12,400 ft runway, is beside the city. Flanges land at the Port of Jazan, roughly 160 km south in a straight line, and climb into Asir by road.",
-        "Traders and contractors here buy a wide range: Class 150 and 300 slip-ons and weld necks, blind flanges and threaded flanges for small lines. A stock-style list with sizes, classes and quantities can be quoted line by line. Traders who restock regularly can send the same list format each time, grouped by type and class, which keeps quotes quick to compare. Stainless lines for food plants or hospitals should name F304 or F316L, and dairy or bottling buyers can ask for the certificate to show each heat in full."
+        "Traders and contractors here buy a wide range: Class 150 and 300 slip-ons and weld necks, blind flanges and threaded flanges for small lines. A stock-style list with sizes, classes and quantities can be quoted line by line. Traders who restock regularly can send the same list format each time, grouped by type and class, which keeps quotes quick to compare. Stainless lines for food plants or hospitals should name F304 or F316L, and dairy or bottling buyers can ask for the certificate to show each heat in full. Wholesalers restocking warehouses usually move fastest on 2, 3 and 4 inch slip-ons, so balancing an assortment toward those sizes reduces dead inventory. Day-night temperature swings cause thermal cycling that can loosen bolting over time, so torque checks after commissioning are worthwhile."
       ],
       "industries": [
         "Trading houses and stockists",
@@ -2573,7 +2573,7 @@ export const exportCitiesData = {
       "region": "Madinah Province",
       "paragraphs": [
         "Knowledge Economic City is a development of about 4.8 km² in Medina, launched by King Abdullah bin Abdulaziz in June 2006 as the third of six economic cities. The project was valued at 30 billion riyals and planned to create 20,000 jobs and homes for 150,000 people. Flanges for the site land at Yanbu Commercial Port on the Red Sea and travel inland to Medina by road.",
-        "Mixed-use districts like this need building services, chilled water and fire lines. Class 150 and 300 flanges in A105 or F316L cover most of them; give the pipe schedule for each weld neck and list blind flanges for future branches."
+        "Mixed-use districts like this need building services, chilled water and fire lines. Class 150 and 300 flanges in A105 or F316L cover most of them; give the pipe schedule for each weld neck and list blind flanges for future branches. Lecture halls, research laboratories and hostels each bring their own mechanical rooms; number every room on the requisition and we bundle accordingly. Laboratory fume-scrubber drains and deionised-water loops call for F316L, while heating hot-water and condenser circuits stay with forged carbon steel."
       ],
       "industries": [
         "Building services contractors",
@@ -3577,7 +3577,7 @@ export const exportCitiesData = {
       "region": "Makkah Province (Al Qunfudhah Governorate)",
       "paragraphs": [
         "Al Qunfudhah is a Red Sea city in Tihamah, Makkah Province, with 42,447 residents in the town and 205,188 in the governorate in 2022; the governorate covers about 5,195 km². It hosts branches of Umm Al-Qura University and Imam Muhammad ibn Saud Islamic University and a technical industrial institute, and a regional airport was started in 2018. The nearest port we ship to is the Port of Jazan, roughly 290 km south-east in a straight line; Jeddah is also an option.",
-        "Seawater, campus and municipal lines are the usual mix. Name the grade on every seawater line, give the schedule for each weld neck, and list the blind flanges for tests and tie-ins."
+        "Seawater, campus and municipal lines are the usual mix. Name the grade on every seawater line, give the schedule for each weld neck, and list the blind flanges for tests and tie-ins. Reverse-osmosis skids along this coast handle concentrated reject brine, so super-duplex or duplex flanges outlast austenitic grades on high-pressure membranes; low-pressure permeate can stay F316L. Campus chillers and dormitory plumbing add bulk Class 150 carbon pieces, ideally grouped under separate purchase-order lines."
       ],
       "industries": [
         "Water and desalination",
@@ -3930,7 +3930,7 @@ export const exportCitiesData = {
       "region": "Makkah Region (Ranyah Governorate)",
       "paragraphs": [
         "Ranyah is a governorate in the Makkah Region, lying in the valley of the same name, with 45,942 residents in 2010. Public detail on the town is limited, so we confirm the road route once you send the site address. Flanges for Ranyah come by sea to Jeddah Islamic Port, roughly 280 km west in a straight line, then go on by road. A full line list sent in one RFQ keeps the order in one consignment and avoids a second, separate road trip.",
-        "Valley towns usually order water supply, pumping and farm irrigation lines, with spares for maintenance. Class 150 A105 slip-ons cover most low-pressure water; give the pump discharge pressure where it is higher."
+        "Valley towns usually order water supply, pumping and farm irrigation lines, with spares for maintenance. Class 150 A105 slip-ons cover most low-pressure water; give the pump discharge pressure where it is higher. Wadi farms lift groundwater with diesel or solar-powered pumpsets whose discharge spools are short and easily misaligned; supplying matching companion pieces for both ends of each spool keeps alignment true. Municipal reservoirs and tanker filling stations need sturdy blind ends for future extensions."
       ],
       "industries": [
         "Water supply and pumping",
@@ -4543,7 +4543,7 @@ export const exportCitiesData = {
       "region": "Tabuk Province",
       "paragraphs": [
         "Tabuk is the capital of Tabuk Province, with 594,350 residents at the 2022 census. It is home to the University of Tabuk, founded in 2006 with branches in Umluj, Haql, Tayma and Duba, the private Fahd bin Sultan University and technical colleges, and Prince Sultan International Airport serves it. The 16th-century Tabuk Castle on the old Hajj route is open to visitors. Flanges for Tabuk land at Yanbu Commercial Port, roughly 500 km south in a straight line.",
-        "Water, power, campus and hospital services are the main buyers, plus contractors working on the north-west coast. List each line with class, facing and grade; one consignment can carry lines for Tabuk and for coastal sites, each marked with its delivery point. Hospital and campus plant rooms often mix carbon steel and stainless on one list, so name the grade line by line rather than once for the whole order."
+        "Water, power, campus and hospital services are the main buyers, plus contractors working on the north-west coast. List each line with class, facing and grade; one consignment can carry lines for Tabuk and for coastal sites, each marked with its delivery point. Hospital and campus plant rooms often mix carbon steel and stainless on one list, so name the grade line by line rather than once for the whole order. Hospital sterilisation, laundry and kitchen steam lines need Class 300 forged pieces with confirmed temperature ratings, whereas campus irrigation reticulation runs comfortably at Class 150. Where pipework sits outdoors, give the coldest design temperature as well as the hottest."
       ],
       "industries": [
         "Utilities and water",
@@ -14367,7 +14367,7 @@ export const exportCitiesData = {
       "region": "Al Batinah North Governorate (Wilayat of Suwayq)",
       "paragraphs": [
         "Suwayq is a wilayat of Al Batinah North about 135 km from Muscat, roughly 48 km wide and 80 km long, with about 140,577 people in 2021 across 32 villages. It has some 31 aflaj and four natural springs, and Al Suwaiq fort was restored in 1992. Flanges come in through SOHAR Port and Freezone, Liwa, roughly 110 km north-west in a straight line, south down the coast road.",
-        "Thirty-two villages make for many small water schemes; Class 150 A105 slip-ons and blinds are the core of most lists. Name the facing for every valve and pump joint, and give F316L where treated water is stored. Fishing harbours along the coast need seawater grades; farm and village orders can travel together. The restored fort and village schools need fire and water services in Class 150 carbon steel."
+        "Thirty-two villages make for many small water schemes; Class 150 A105 slip-ons and blinds are the core of most lists. Name the facing for every valve and pump joint, and give F316L where treated water is stored. Fishing harbours along the coast need seawater grades; farm and village orders can travel together. The restored fort and village schools need fire and water services in Class 150 carbon steel. Village water schemes connect wells, elevated tanks and distribution rings, so standardising on one flange rating across a scheme simplifies spares for municipal crews. Fruit and fodder growers renewing drip-irrigation headers often prefer lightweight slip-ons that local welders can fit without specialised equipment."
       ],
       "industries": [
         "Village water schemes",
@@ -14961,7 +14961,7 @@ export const exportCitiesData = {
       "region": "Ad Dakhiliyah Governorate (Wilayat of Manah)",
       "paragraphs": [
         "Manah borders Adam to the south, Izki to the east and Nizwa to the west, and had 7,749 people at the 2010 census. It has about 13 aflaj and the springs of Ain Al-Bilad and Ain Al-Ma'ia, Al-Fiqain Fort reopened in 1994 after restoration, and the Sultan Qaboos College for Teaching Arabic to Non-Native Speakers is based there. Cargo lands at SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line.",
-        "Water and campus buildings make up most orders: pumps, tanks and mains in Class 150, with F316L where treated water is stored. Give the building or site for each line so delivery can be split. Springs feed farm tanks; tank outlets need blind flanges and slip-ons in the tank's material."
+        "Water and campus buildings make up most orders: pumps, tanks and mains in Class 150, with F316L where treated water is stored. Give the building or site for each line so delivery can be split. Springs feed farm tanks; tank outlets need blind flanges and slip-ons in the tank's material. Falaj channels and spring-fed cisterns rarely need pressure ratings above Class 150, but submersible borehole pumps feeding header tanks can surge on start-up; ask for weld necks on those risers. College workshops and laboratories sometimes want a handful of threaded stainless pieces for demonstration rigs, which can ride along with a larger civil order. Mosque ablution blocks, clinics and government offices in the wilayat use modest domestic-water boosters; an enquiry naming each building keeps the packing list readable for whoever receives the crates. Long gravity mains with pressure-reducing stations are another place where blinds and reducing flanges earn their keep."
       ],
       "industries": [
         "Water supply",
@@ -15439,7 +15439,7 @@ export const exportCitiesData = {
       "region": "Al Batinah North Governorate",
       "paragraphs": [
         "Saham lies on the Batinah coast between Al Khaboura and Sohar in Al Batinah North, with a population of about 140,000 in 2017. Fishing and farming are its main industries, a livestock market runs before Eid Al Adha, and khors line the shore, among them Khor Al Milh, long a source of salt. Flanges reach Saham from SOHAR Port and Freezone, Liwa, roughly 50 km north-west in a straight line.",
-        "Fish landing sites need seawater grades for pumps and ice plants, while farms need Class 150 carbon steel with flat faces for cast iron pumps. Saham is close enough to Sohar that its lines can share a consignment. Salt workings in the khors and fish markets need corrosion-resistant grades. The livestock market and slaughter facilities need stainless wash water lines. Farms use Class 150 carbon steel from wells to storage. Ice plants at the landing sites run brine and seawater circuits that need duplex or stainless throughout."
+        "Fish landing sites need seawater grades for pumps and ice plants, while farms need Class 150 carbon steel with flat faces for cast iron pumps. Saham is close enough to Sohar that its lines can share a consignment. Salt workings in the khors and fish markets need corrosion-resistant grades. The livestock market and slaughter facilities need stainless wash water lines. Farms use Class 150 carbon steel from wells to storage. Ice plants at the landing sites run brine and seawater circuits that need duplex or stainless throughout. Ice plants and cold stores use brine and glycol loops where stainless avoids pitting, while fishing-harbour fuel bowsers want carbon weld necks with gaskets chosen for diesel. Date-palm plantations typically replace corroded irrigation manifolds after each harvest season, an easy window for planned orders."
       ],
       "industries": [
         "Fishing and ice plants",
@@ -15872,7 +15872,7 @@ export const exportCitiesData = {
       "region": "Capital and Southern Governorates (Sitra island)",
       "paragraphs": [
         "Sitra is an island off the east coast of Bahrain Island, split between the Capital and Southern governorates, with about 72,600 people in 2012. The northern part of the island has been turned into an industrial area, oil storage tanks stand in the south, and the island was built up as the end point of the 42 km gas pipeline from Dhahran in Saudi Arabia. Shipments come in through Khalifa Bin Salman Port at Hidd, roughly 10 km north-east in a straight line.",
-        "Tank farms and terminals run large-bore Class 150 and 300 lines with weld necks, blinds for isolation and ring-joint faces on higher-pressure hydrocarbon service. State the pipe schedule with every weld neck so the bore matches, and give the gasket type for each joint so the facing finish suits it."
+        "Tank farms and terminals run large-bore Class 150 and 300 lines with weld necks, blinds for isolation and ring-joint faces on higher-pressure hydrocarbon service. State the pipe schedule with every weld neck so the bore matches, and give the gasket type for each joint so the facing finish suits it. Tank farms rotate inspections on a fixed cycle, so maintenance planners can forecast blinds, drain spades and nozzle replacements months ahead. Jetty loading arms, vapour recovery headers and foam-deluge firefighting rings each carry distinct ratings; listing them separately avoids mixing incompatible facings in one crate."
       ],
       "industries": [
         "Oil storage and terminals",
