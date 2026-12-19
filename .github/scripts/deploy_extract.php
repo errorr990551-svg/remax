@@ -16,6 +16,15 @@ if (empty($token) || $token !== $secret) {
 $targetDir = __DIR__;
 $zipFile = $targetDir . '/deploy.zip';
 
+// Unzip only on remaxforge.com: if FTP put these files on another site, remove them instead
+$host = strtolower(preg_replace('/:\d+$/', '', isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : ''));
+if (!in_array($host, ['remaxforge.com', 'www.remaxforge.com'], true)) {
+    @unlink($zipFile);
+    @unlink(__FILE__);
+    http_response_code(403);
+    die('ERROR: Wrong site (' . htmlspecialchars($host) . '). This deploy is for remaxforge.com only; deploy files removed.');
+}
+
 if (!file_exists($zipFile)) {
     http_response_code(404);
     die('ERROR: deploy.zip not found in ' . $targetDir);
