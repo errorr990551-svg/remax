@@ -1324,14 +1324,14 @@ export const sheet4MetaData = {
     "h1": "Accreditations & Certificates"
   },
   "/export/uae/": {
-    "title": "Flange Supplier UAE & Middle East | ASME B16.5 | Remax",
-    "description": "Leading manufacturer exporting ASME B16.5 flanges & forged fittings to UAE (Dubai, Abu Dhabi, Sharjah). ADNOC compliant, EN 10204 3.1 MTC. Rapid sea freight.",
-    "h1": "Flange Supplier & Exporter to United Arab Emirates"
+    "title": "Import Flanges from India to the UAE | Remax Forge",
+    "description": "Buying forged flanges from India for UAE delivery: CEPA origin check, HS 7307, documents, inspection, free zone or mainland. Get a written quote.",
+    "h1": "Import Forged Flanges from India to the UAE"
   },
   "/export/uae": {
-    "title": "Flange Supplier UAE & Middle East | ASME B16.5 | Remax",
-    "description": "Leading manufacturer exporting ASME B16.5 flanges & forged fittings to UAE (Dubai, Abu Dhabi, Sharjah). ADNOC compliant, EN 10204 3.1 MTC. Rapid sea freight.",
-    "h1": "Flange Supplier & Exporter to United Arab Emirates"
+    "title": "Import Flanges from India to the UAE | Remax Forge",
+    "description": "Buying forged flanges from India for UAE delivery: CEPA origin check, HS 7307, documents, inspection, free zone or mainland. Get a written quote.",
+    "h1": "Import Forged Flanges from India to the UAE"
   },
   "/export/usa/": {
     "title": "Import Flanges from India to the USA | Remax Forge",
