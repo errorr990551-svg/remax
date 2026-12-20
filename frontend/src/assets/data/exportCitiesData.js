@@ -2404,7 +2404,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 650 mm across with a minimum thickness of 55.6 mm, and takes 20 studs of 1-1/4 in on a 571.5 mm bolt circle; the ring-joint version takes ring R65. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 200 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 200 °C?",
         "a": "ASME B16.5 rates it 42.7 bar at 200 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -3840,7 +3840,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 345 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 298.5 mm bolt circle; the ring-joint version takes ring R48. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -7018,7 +7018,7 @@ export const exportCitiesData = {
       "region": "Zone 56, Al Rayyan Municipality",
       "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)",
       "paragraphs": [
-        "Abu Hamour is a 7.2 square kilometre district in Zone 56 of Al Rayyan. It has a refined petroleum products depot that was run by NODCO, a QatarEnergy subsidiary, and has been operated by Qatar Fuel since 2002. The wholesale market that used to be here moved to Umm Salal Ali in 2017. A 2010 account described 900 to 1,000 houses, many of them without sewage or running water at the time, and an Abu Hamour station is on the Doha Metro Green Line route.",
+        "Abu Hamour is a 7.2 square kilometre district in Zone 56 of Al Rayyan. It has a refined petroleum products depot. The wholesale market that used to be here moved to Umm Salal Ali in 2017. A 2010 account described 900 to 1,000 houses, many of them without sewage or running water at the time, and an Abu Hamour station is on the Doha Metro Green Line route.",
         "Fuel depots use carbon steel flanges on product transfer, loading and fire-water systems, often in Class 150 and 300 with raised face. Sewage and water network extensions in the residential parts of the district need flanged valves and fittings too."
       ],
       "industries": [
@@ -14269,7 +14269,7 @@ export const exportCitiesData = {
     "local": {
       "region": "Ahmadi Governorate (governorate capital, oil town founded 1946)",
       "paragraphs": [
-        "Al Ahmadi is the capital of the Ahmadi Governorate, covering 60 km² with about 23,913 residents. It was founded in 1946 with the discovery of oil and named after Sheikh Ahmad Al Jaber Al Sabah. The town is the headquarters of the Kuwait National Petroleum Company (KNPC) and the Kuwait Oil Company (KOC), and many of the country's refineries are located there.",
+        "Al Ahmadi is the capital of the Ahmadi Governorate, covering 60 km² with about 23,913 residents. It was founded in 1946 with the discovery of oil and named after Sheikh Ahmad Al Jaber Al Sabah. The town hosts the head offices of Kuwait's state oil companies, and many of the country's refineries are located there.",
         "Refinery and oilfield maintenance in Al Ahmadi needs flanges matched exactly to what is installed: weld neck flanges with the bore matched to the pipe schedule, RTJ flanges in Class 900 to 2500 for high-pressure hydrocarbon and gas lines, A350 LF2 where low-temperature impact testing is required, and duplex F51 for produced water. Send the end-user specification and data sheets; we quote what we can supply against them and say clearly what we cannot."
       ],
       "industries": [
@@ -14582,7 +14582,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 3/4 in on a 215.9 mm bolt circle; the ring-joint version takes ring R40. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -15207,7 +15207,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 535 mm across with a minimum thickness of 33.4 mm, and takes 12 studs of 1 in on a 476.3 mm bolt circle; the ring-joint version takes ring R59. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 51.7 bar at 50 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -15255,7 +15255,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -15878,7 +15878,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 485 mm across with a minimum thickness of 30.2 mm, and takes 12 studs of 7/8 in on a 431.8 mm bolt circle; the ring-joint version takes ring R56. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 50.7 bar at 100 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -16308,7 +16308,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 150 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 150 °C?",
         "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -16739,7 +16739,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 30.2 mm, and takes 8 studs of 3/4 in on a 200.2 mm bolt circle; the ring-joint version takes ring R37. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -16883,7 +16883,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 100 mm across with a minimum thickness of 11.2 mm, and takes 4 studs of 1/2 in on a 69.9 mm bolt circle. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -17124,7 +17124,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 585 mm across with a minimum thickness of 52.4 mm, and takes 20 studs of 1-1/8 in on a 514.4 mm bolt circle; the ring-joint version takes ring R61. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 200 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 200 °C?",
         "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -17844,7 +17844,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -18132,7 +18132,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 355 mm across with a minimum thickness of 47.7 mm, and takes 12 studs of 1 in on a 292.1 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 51.7 bar at 50 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -18156,7 +18156,7 @@ export const exportCitiesData = {
     "local": {
       "region": "Muharraq Governorate (Hidd Industrial Area)",
       "paragraphs": [
-        "Al Hidd sits on a sand spit at the south-east tip of Muharraq Island, with the Hidd Industrial Area built on newly reclaimed land to its south. The industrial area holds a large power plant, a desalination plant that supplies about three quarters of Bahrain's clean water, and the dry dock of the Arab Shipbuilding and Repair Yard. The Shaikh Khalifa Causeway links Hidd to Juffair, and cargo lands at Khalifa Bin Salman Port in the same industrial area.",
+        "Al Hidd sits on a sand spit at the south-east tip of Muharraq Island, with the Hidd Industrial Area built on newly reclaimed land to its south. The industrial area holds a large power plant, a desalination plant that supplies about three quarters of Bahrain's clean water, and a ship repair dry dock. The Shaikh Khalifa Causeway links Hidd to Juffair, and cargo lands at Khalifa Bin Salman Port in the same industrial area.",
         "Desalination and cooling water lines run seawater and brine, so duplex F51 or F316L is the usual call; carbon steel A105 suits steam, fuel and firewater. Ship repair orders are often urgent and mixed: list every size, class and facing on one RFQ and mark which items are for which vessel or plant."
       ],
       "industries": [
@@ -18180,7 +18180,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 405 mm across with a minimum thickness of 28.6 mm, and takes 12 studs of 7/8 in on a 362.0 mm bolt circle; the ring-joint version takes ring R52. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -19237,7 +19237,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 520 mm across with a minimum thickness of 49.3 mm, and takes 16 studs of 1-1/8 in on a 450.9 mm bolt circle; the ring-joint version takes ring R57. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 150 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 150 °C?",
         "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -19357,7 +19357,7 @@ export const exportCitiesData = {
       "region": "North Rhine-Westphalia (Ruhr area)",
       "paragraphs": [
         "Duisburg is an independent city in North Rhine-Westphalia with 500,810 residents at the end of 2025, sitting where the Ruhr flows into the Rhine. Its port is called Europe's largest inland port and is officially treated as a seaport because seagoing vessels call there: 21 docks, 40 km of wharf, more than 20,000 ship calls and over 40 million tonnes of goods a year. The city is a hub for steel, chemicals and logistics, and it is the western terminus of a freight railway that runs from Chongqing in China. It was first mentioned in 883 as Diusburh.",
-        "Steelworks maintenance means blast-furnace cooling water, oxygen, nitrogen and fuel-gas lines, so buyers ask for Class 150 to 600 weld necks in A105, F304L and F316L, often in large diameters. Oxygen service needs cleaning and handling agreed before forging; say so on the enquiry. Chemical customers in the Ruhr add duplex grades for chloride duty. Distributors at the inland port prefer mixed pallets of standard sizes to replenish shelves, with each heat number printed on the packing list. Ask for each plant's lots to be labelled separately if you resell, and the quote confirms the marking."
+        "Steelworks maintenance means blast-furnace cooling water, oxygen, nitrogen and fuel-gas lines, so buyers ask for Class 150 to 600 weld necks in A105, F304L and F316L, often in large diameters. Oxygen service needs cleaning and handling agreed before forging; say so on the enquiry. Chemical customers in the Ruhr add duplex grades for chloride duty. Distributors at the inland port can order mixed lots of standard sizes to restock; state on the RFQ how lots should be packed and labelled, and the quote confirms what we can offer."
       ],
       "industries": [
         "Steel production",
@@ -19473,7 +19473,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 210 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 168.1 mm bolt circle; the ring-joint version takes ring R31. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 50.7 bar at 100 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -19936,7 +19936,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "Do you supply stock orders for Istanbul traders?",
-        "a": "Yes. Send the size and class list; each pallet's contents and heat numbers are listed on the packing list."
+        "a": "Yes. Send the size, class and material list with quantities; the quote prices each line, and the packing list travels with the other export documents."
       },
       {
         "q": "What are the main dimensions of an NPS 1 Class 300 flange?",
@@ -20743,7 +20743,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 155 mm across with a minimum thickness of 19.1 mm, and takes 4 studs of 3/4 in on a 114.3 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -20837,7 +20837,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 155 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 3/4 in on a 114.3 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 200 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 200 °C?",
         "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -21213,7 +21213,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 280 mm across with a minimum thickness of 33.4 mm, and takes 8 studs of 3/4 in on a 235.0 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 600 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 600 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 101.3 bar at 100 °C (material group 2.8), against 103.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -21419,7 +21419,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 310 mm across with a minimum thickness of 54 mm, and takes 8 studs of 1-1/4 in on a 241.3 mm bolt circle; the ring-joint version takes ring R39. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 150 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 150 °C?",
         "a": "ASME B16.5 rates it 45.9 bar at 150 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]

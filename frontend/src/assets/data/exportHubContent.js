@@ -688,7 +688,7 @@ export const exportHubContent = {
       {
         h2: 'Refineries and upstream',
         paras: [
-          'Kuwait refines at Mina Al-Ahmadi and Mina Abdullah, operated by KNPC, and at Al-Zour, operated by KIPIC, which reached its full 615,000 barrels per day in late 2023. Together they lifted national refining capacity to about 1.4 million barrels per day. Upstream, the Burgan field and the other onshore fields in the north and west use high-class flanges on wellhead, gathering and injection lines.',
+          'Kuwait refines at Mina Al-Ahmadi, Mina Abdullah and Al-Zour; Al-Zour reached its full 615,000 barrels per day in late 2023. Together they lifted national refining capacity to about 1.4 million barrels per day. Upstream, the Burgan field and the other onshore fields in the north and west use high-class flanges on wellhead, gathering and injection lines.',
           'Most Kuwait cargo enters through Shuwaikh port (Kuwait City) or Shuaiba port, which serves the southern industrial area near the refineries.',
         ],
       },
@@ -702,17 +702,17 @@ export const exportHubContent = {
             ['Wellhead and gathering (ASME scope)', 'A105, A350 LF2, RTJ at Class 900 and above'],
             ['Sour service', 'NACE MR0175 / ISO 15156 when specified'],
             ['Seawater and firewater', 'Duplex F51, super duplex F53'],
-            ['Isolation during shutdowns', 'Spectacle blinds and spacers'],
+            ['Isolation during shutdowns', 'Spectacle blinds'],
           ],
         },
       },
     ],
     faqs: [
-      { q: 'Can you quote to a KOC or KNPC material specification?', a: 'Yes, we quote against the specification you send and list any deviations in the quotation. We do not claim KOC or KNPC vendor registration, so if the end user accepts only registered vendors, check with your contractor how the order must be routed before you place it.' },
-      { q: 'Are you on the KOC or KNPC approved vendor list?', a: 'We do not claim any Kuwaiti end-user approval. If your project has a vendor list, tell us at the RFQ stage and the quotation states whether we can supply against it.' },
+      { q: 'Can you quote to a Kuwaiti end-user material specification?', a: 'Yes, we quote against the specification you send and list any deviations in the quotation. We do not claim vendor registration with any Kuwaiti end user, so if the end user accepts only registered vendors, check with your contractor how the order must be routed before you place it.' },
+      { q: 'Are you on a Kuwaiti end-user approved vendor list?', a: 'We do not claim any Kuwaiti end-user approval. If your project has a vendor list, tell us at the RFQ stage and the quotation states whether we can supply against it.' },
       { q: 'Which port should I name for Kuwait delivery?', a: 'Shuwaikh port for Kuwait City and Shuaiba port for the southern industrial area, or your site address. Name the port and Incoterm in the RFQ.' },
       { q: 'Do you supply RTJ flanges for upstream lines?', a: 'Yes, ring type joint flanges to ASME B16.5 groove dimensions, in A105, A350 LF2 or the grade your specification gives.' },
-      { q: 'Can you supply spectacle blinds for a refinery turnaround?', a: 'Yes, spectacle blinds and spacers to ASME B16.48 or your drawing. Give the shutdown date in the RFQ.' },
+      { q: 'Can you supply spectacle blinds for a refinery turnaround?', a: 'Yes, spectacle blinds to ASME B16.48 or your drawing. Give the shutdown date in the RFQ.' },
     ],
     related: [['/products/flanges/spectacle-blind-flange/', 'Spectacle blind flanges'], ['/products/flanges/rtj-face-flange-manufacturer/', 'Ring type joint (RTJ) flanges']],
     sources: [

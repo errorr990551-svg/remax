@@ -1309,18 +1309,18 @@ export const sheet4MetaData = {
     "h1": "Careers at Remax Forge & Fittings"
   },
   "/certification": {
-    "title": "Certifications & Approvals | ISO 9001:2015 | Remax Forge",
-    "description": "Remax Forge quality accreditations: ISO 9001:2015, IBR approval, PED 2014/68/EU compliance, and third-party inspection certifications from TUV, SGS & DNV.",
+    "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
+    "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
   },
   "/certificates/": {
-    "title": "Certifications & Approvals | ISO 9001:2015 | Remax Forge",
-    "description": "Remax Forge quality accreditations: ISO 9001:2015, IBR approval, PED 2014/68/EU compliance, and third-party inspection certifications from TUV, SGS & DNV.",
+    "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
+    "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
   },
   "/certificates": {
-    "title": "Certifications & Approvals | ISO 9001:2015 | Remax Forge",
-    "description": "Remax Forge quality accreditations: ISO 9001:2015, IBR approval, PED 2014/68/EU compliance, and third-party inspection certifications from TUV, SGS & DNV.",
+    "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
+    "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
   },
   "/export/uae/": {
