@@ -159,7 +159,6 @@ ErrorDocument 410 /404.html
   # 3e. Parent Directory / Category Hub 301 Redirects (Fixes H1 403 Forbidden)
   RewriteRule ^sitemap/?$ https://remaxforge.com/sitemap.xml [R=301,L]
   RewriteRule ^products/?$ https://remaxforge.com/products/flanges/ [R=301,L]
-  RewriteRule ^products/buttweld-fittings/?$ https://remaxforge.com/products/buttweld-fittings/butt-weld-elbow-fittings/ [R=301,L]
   RewriteRule ^materials/?$ https://remaxforge.com/materials/carbon-steel-flanges/ [R=301,L]
   RewriteRule ^industries/?$ https://remaxforge.com/industries/oil-and-gas/ [R=301,L]
   RewriteRule ^product-details/?$ https://remaxforge.com/product-details/boiler-quality-plate/ [R=301,L]

@@ -10,7 +10,7 @@ import {
 
 const productRange = [
   { name: 'Forged Flanges', url: '/products/flanges/', spec: 'Weld neck, slip-on, blind, socket weld, threaded, lap joint, spectacle blind. 1/2" to 48", Class 150 to 2500 (ASME B16.5 / B16.47).' },
-  { name: 'Butt Weld Fittings', url: '/products/buttweld-fittings/butt-weld-elbow-fittings/', spec: '90°/45°/180° elbows, equal and reducing tees, concentric and eccentric reducers, caps, stub ends. Seamless and welded, ASME B16.9 / MSS SP-75.' },
+  { name: 'Butt Weld Fittings', url: '/products/buttweld-fittings/', spec: '90°/45°/180° elbows, equal and reducing tees, concentric and eccentric reducers, caps, stub ends. Seamless and welded, ASME B16.9 / MSS SP-75.' },
   { name: 'Forged Fittings (SW & Threaded)', url: '/products/forged-fittings/', spec: 'Elbows, tees, couplings, unions, bushings, plugs. 1/8" to 4", 2000#, 3000#, 6000# and 9000# to ASME B16.11.' },
   { name: 'Socket Weld Fittings', url: '/products/socket-weld-fittings/', spec: 'Socket weld elbows, tees, couplings and bushings in carbon, stainless and alloy steel for small-bore, high-pressure lines.' },
   { name: 'Alloy Steel Pipes', url: '/products/pipes/alloy-steel-pipes/', spec: 'ASTM A335 P11 / P22 / P91 seamless pipe for high-temperature steam and refinery service, supplied with the matching fittings.' },
@@ -42,7 +42,7 @@ const PipeFittingsManufacturerinIndia = () => {
     { label: "Pressure Classes", value: "Up to Class 2500 for flanges; 2000#, 3000#, 6000# and 9000# for forged fittings" },
     { label: "Certification & Testing", value: "ISO 9001:2015 quality system; EN 10204 3.1 MTC with every lot; 100% PMI on alloy and stainless lots; hydrostatic, UT, RT and MPI on request; NACE MR0175 hardness-controlled material on request; third-party inspection (SGS, BV, TUV) witnessed on request" },
     { label: "Lead Time", value: "Ex-stock sizes dispatched in 24–48 hours; made-to-order and special grades typically 7–14 days" },
-    { label: "Export Markets", value: "45+ countries including UAE, Saudi Arabia, Qatar, USA, UK, Germany, Singapore and Australia" },
+    { label: "Export Markets", value: "UAE, Saudi Arabia, Qatar, USA, UK, Germany, Singapore, Australia and more" },
   ];
 
   return (
@@ -61,7 +61,7 @@ const PipeFittingsManufacturerinIndia = () => {
             Pipe Fittings Manufacturer in India
           </h1>
           <p className="mt-4 text-slate-300 max-w-3xl text-sm md:text-base leading-relaxed">
-            Remax Forge & Fittings manufactures forged flanges, butt weld fittings and forged socket weld / threaded fittings at its Mumbai works and supplies them across India and to 45+ countries. Send your BOQ and get a written, line-by-line quote.
+            Remax Forge & Fittings manufactures forged flanges, butt weld fittings and forged socket weld / threaded fittings at its Mumbai works and supplies them across India and for export. Send your BOQ and get a written, line-by-line quote.
           </p>
         </div>
       </div>

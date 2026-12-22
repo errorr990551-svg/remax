@@ -48,7 +48,6 @@ function generateSitemap() {
       // Filter out dynamic routes, wildcard, sitemap, redirected parent paths, and non-canonical pages
       const excludedRoutes = [
         '/products', '/products/',
-        '/products/buttweld-fittings', '/products/buttweld-fittings/',
         '/materials', '/materials/',
         '/industries', '/industries/',
         '/product-details', '/product-details/',

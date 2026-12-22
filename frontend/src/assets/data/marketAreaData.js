@@ -16864,22 +16864,22 @@ export const marketAreaData = {
     "primaryKeyword": "flange manufacturer in mumbai",
     "secondaryKeywords": "flange manufacturer in Mumbai; forged fittings supplier Mumbai; ASME B16.5 flanges Mumbai; pipe fittings Mumbai; RTJ flanges Mumbai",
     "meta": {
-      "title": "Flange Manufacturer & Supplier for Mumbai | Remax Forge",
-      "description": "Flanges & forged fittings for Mumbai's refinery and fertilizer units. ASME B16.5/B16.11, EN 10204 3.1 MTC.",
-      "keywords": "flange manufacturer in Mumbai; forged fittings supplier Mumbai; ASME B16.5 flanges Mumbai; pipe fittings Mumbai; RTJ flanges Mumbai"
+      "title": "Flanges Manufacturer in Mumbai | Forged SS, CS & Alloy",
+      "description": "Forged flanges made at our ISO 9001:2015 works in Mumbai: SS 316L, A105, LF2, F11/F22, duplex; ASME B16.5 & B16.47, 3.1 MTC. Quote in 30 min.",
+      "keywords": "flanges manufacturer in Mumbai; flange manufacturer in Mumbai; forged fittings supplier Mumbai; ASME B16.5 flanges Mumbai; pipe fittings Mumbai; RTJ flanges Mumbai"
     },
     "banner": {
-      "h1": "Flange Manufacturer & Supplier for Mumbai",
-      "subheadline": "Flanges, butt-weld and forged fittings for Mumbai's refinery, fertilizer and port & marine units, made at our ISO 9001:2015 works in Mumbai, dispatched from stock in 24–48 h and delivered in about 1 day, with EN 10204 3.1 certificates.",
-      "imageAlt": "Remax Forge Mumbai facility — flanges supplied to Mumbai",
+      "h1": "Flanges Manufacturer in Mumbai",
+      "subheadline": "Weld neck, blind, slip-on, socket weld, RTJ and spectacle blind flanges, plus butt weld and forged fittings, made at our ISO 9001:2015 works in Mumbai for the city's refineries, fertilizer plants, shipyards and port terminals. EN 10204 3.1 certificate on every lot, and a written quote within 30 minutes.",
+      "imageAlt": "Remax Forge flange manufacturing works in Mumbai",
       "highlights": [
         {
           "feature": "Oil & Gas (Refining)",
           "reason": "Hydrocarbon processing, thermal cracking & high-temp lines: Alloy Steel Flanges, RTJ Joints, High-Pressure Fittings."
         },
         {
-          "feature": "Local road dispatch from Mumbai",
-          "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Mumbai."
+          "feature": "Made in Mumbai",
+          "reason": "Forged and machined at our Mumbai works, so your inspector or a third-party agency can witness tests before dispatch."
         },
         {
           "feature": "EN 10204 3.1 MTC",
@@ -16887,17 +16887,17 @@ export const marketAreaData = {
         },
         {
           "feature": "Grades: A105, F11/F22, SS 316L, Duplex 2205",
-          "reason": "Carbon, alloy, stainless and duplex grades held in stock."
+          "reason": "Carbon, alloy, stainless and duplex grades, made to your line class."
         }
       ]
     },
-    "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Mumbai",
-    "introParagraph": "Supplying Mumbai means understanding HQ city: HPCL & BPCL refineries, RCF Chembur, Mazagon Dock, BARC, JNPT belt. Remax Forge ships <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/flanges/spectacle-blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">spectacle blind flanges</a> and <a href=\"/products/buttweld-fittings/butt-weld-elbow-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld elbows</a> from Mumbai into MIDC Andheri, Taloja & Rabale (TTC), port zone — A105, F11/F22, SS 316L, Duplex 2205, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "warehouseImageAlt": "Flanges at the Remax Forge works in Mumbai",
+    "introParagraph": "Remax Forge & Fittings manufactures flanges at its ISO 9001:2015 works in Mumbai and supplies the city's refineries, fertilizer plants, shipyards and port terminals: <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/materials/stainless-steel-316-flanges/\" class=\"text-[#D71920] hover:underline font-semibold\">SS 316/316L flanges</a>, <a href=\"/products/flanges/spectacle-blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">spectacle blind flanges</a> and <a href=\"/products/buttweld-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld fittings</a>, delivered to MIDC Andheri, Taloja, Rabale (TTC) and the port zone. Grades include A105, F11/F22, SS 316L and Duplex 2205, made to ASME B16.5/B16.11 dimensions with an EN 10204 3.1 MTC on every lot.",
     "localGuide": {
-      "heading": "Flange Supply for Mumbai's Refinery, Fertilizer and Marine Units",
+      "heading": "Flanges Made in Mumbai for the City's Refinery, Fertilizer and Marine Units",
       "paragraphs": [
-        "Mumbai's demand for flanges and fittings comes mainly from HQ city: HPCL & BPCL refineries, RCF Chembur, Mazagon Dock, BARC, JNPT belt. Refinery and terminal piping runs mostly on A105 and A350 LF2 weld neck flanges in Class 150–600, with RTJ faces from Class 900 up and F11/F22 alloy flanges on heater and hot-oil service. Ammonia-urea plants need low-temperature LF2 forgings, stainless and super duplex flanges and forged tees for high-pressure synthesis loops. Ports, shipyards and terminals order copper-nickel and duplex flanges, blind flanges and socket-weld fittings for seawater, ballast and fuel lines.",
-        "Orders for Mumbai leave our Mumbai stock within 24–48 hours and travel by road by local road dispatch, so material is usually on site in about 1 day. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
+        "Mumbai's demand for flanges and fittings comes mainly from the Mahul refineries, the Chembur fertilizer complex, the shipyards and the JNPT port belt. Refinery and terminal piping runs mostly on A105 and A350 LF2 weld neck flanges in Class 150–600, with RTJ faces from Class 900 up and F11/F22 alloy flanges on heater and hot-oil service. Ammonia-urea plants need low-temperature LF2 forgings, stainless and super duplex flanges and forged tees for high-pressure synthesis loops. Ports, shipyards and terminals order copper-nickel and duplex flanges, blind flanges and socket-weld fittings for seawater, ballast and fuel lines.",
+        "Because the works are in Mumbai, orders for the city go by local road transport and usually arrive the day after dispatch; the written quote states the dispatch date for each line. Custom forgings take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. We use the same route to serve Nagpur, Nashik, Pune and Thane, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
@@ -16949,7 +16949,7 @@ export const marketAreaData = {
         }
       ]
     },
-    "logistics": "Route: local road dispatch. Ex-stock dispatch 24–48 h from Mumbai; road freight ≈ 1 day to Mumbai. Custom forgings: 7–15 working days. Packing: seaworthy crates/pallets with rust-preventive coating. Docs: invoice, packing list, 3.1 MTC, test reports.",
+    "logistics": "Route: local road dispatch. Road freight ≈ 1 day within Mumbai; the dispatch date for each line is on the written quote. Custom forgings: 7–15 working days. Packing: seaworthy crates/pallets with rust-preventive coating. Docs: invoice, packing list, 3.1 MTC, test reports.",
     "sectors": [
       {
         "sector": "Oil & Gas (Refining)",
@@ -17024,19 +17024,19 @@ export const marketAreaData = {
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Mumbai projects?",
-        "a": "Yes. For refinery and hydrocarbon service near HQ city: HPCL & BPCL refineries we supply weld neck and RTJ-faced flanges plus spectacle blinds in A105, F11/F22, SS 316L and Duplex 2205, compliant with NACE MR0175 where specified. Third-party (3.2) inspection can be arranged on request."
+        "a": "Yes. For refinery and hydrocarbon service in Mumbai we supply weld neck and RTJ-faced flanges plus spectacle blinds in A105, F11/F22, SS 316L and Duplex 2205, with hardness control to NACE MR0103 (refinery) or MR0175 where specified. Third-party (3.2) inspection can be arranged on request."
       },
       {
         "q": "How long does delivery to Mumbai actually take?",
-        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Mumbai in roughly 1 days by road. Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+        "a": "Our works are in Mumbai, so local road delivery usually takes about a day after dispatch. The written quote gives a dispatch date for each line, and custom forgings add 7–15 working days of production."
       },
       {
         "q": "Which industrial areas in and around Mumbai do you deliver to?",
-        "a": "We deliver door-to-site across Mumbai, including MIDC Andheri, Taloja, Rabale (TTC) and port zone, and to nearby Nagpur, Nashik, Pune and Thane. Goods leave our Mumbai stock within 24–48 hours and travel by road by local road dispatch, normally arriving in about 1 day."
+        "a": "We deliver door-to-site across Mumbai, including MIDC Andheri, Taloja, Rabale (TTC) and port zone, and to nearby Nagpur, Nashik, Pune and Thane. Deliveries go by local road transport and normally arrive about a day after dispatch."
       },
       {
         "q": "Is your facility located in Mumbai?",
-        "a": "No — and we say so plainly. Manufacturing, stock and testing are at our ISO 9001:2015 facility in Mumbai; Mumbai is served through scheduled road dispatches with full documentation. Buyers are welcome to audit the Mumbai works in person or by video inspection before ordering."
+        "a": "Yes. Our ISO 9001:2015 works, where the flanges and fittings are made and tested, are in Mumbai. Buyers are welcome to audit the works in person or by video, and to witness inspection before dispatch."
       },
       {
         "q": "Which documents do you provide with supply to Mumbai?",
@@ -17044,7 +17044,7 @@ export const marketAreaData = {
       },
       {
         "q": "Do you accept small orders from Mumbai?",
-        "a": "We keep MOQs low for the Mumbai corridor — small lots are clubbed with our scheduled dispatches on this route, so a single-item trial order is workable. Project-quantity rates apply from roughly 100 pieces or 500 kg per grade."
+        "a": "Yes. Send the quantity you need, even a single item, with the size, class, facing and grade, and it is quoted line by line within 30 minutes."
       }
     ],
     "schema": [
@@ -17115,7 +17115,7 @@ export const marketAreaData = {
             "name": "Do you handle sour-service and RTJ requirements for Mumbai projects?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For refinery and hydrocarbon service near HQ city: HPCL & BPCL refineries we supply weld neck and RTJ-faced flanges plus spectacle blinds in A105, F11/F22, SS 316L and Duplex 2205, compliant with NACE MR0175 where specified. Third-party (3.2) inspection can be arranged on request."
+              "text": "Yes. For refinery and hydrocarbon service in Mumbai we supply weld neck and RTJ-faced flanges plus spectacle blinds in A105, F11/F22, SS 316L and Duplex 2205, with hardness control to NACE MR0103 (refinery) or MR0175 where specified. Third-party (3.2) inspection can be arranged on request."
             }
           },
           {
@@ -17123,7 +17123,7 @@ export const marketAreaData = {
             "name": "How long does delivery to Mumbai actually take?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Mumbai in roughly 1 days by road. Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+              "text": "Our works are in Mumbai, so local road delivery usually takes about a day after dispatch. The written quote gives a dispatch date for each line, and custom forgings add 7–15 working days of production."
             }
           },
           {
@@ -17131,7 +17131,7 @@ export const marketAreaData = {
             "name": "Which industrial areas in and around Mumbai do you deliver to?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver door-to-site across Mumbai, including MIDC Andheri, Taloja, Rabale (TTC) and port zone, and to nearby Nagpur, Nashik, Pune and Thane. Goods leave our Mumbai stock within 24–48 hours and travel by road by local road dispatch, normally arriving in about 1 day."
+              "text": "We deliver door-to-site across Mumbai, including MIDC Andheri, Taloja, Rabale (TTC) and port zone, and to nearby Nagpur, Nashik, Pune and Thane. Deliveries go by local road transport and normally arrive about a day after dispatch."
             }
           },
           {
@@ -17139,7 +17139,7 @@ export const marketAreaData = {
             "name": "Is your facility located in Mumbai?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No — and we say so plainly. Manufacturing, stock and testing are at our ISO 9001:2015 facility in Mumbai; Mumbai is served through scheduled road dispatches with full documentation. Buyers are welcome to audit the Mumbai works in person or by video inspection before ordering."
+              "text": "Yes. Our ISO 9001:2015 works, where the flanges and fittings are made and tested, are in Mumbai. Buyers are welcome to audit the works in person or by video, and to witness inspection before dispatch."
             }
           },
           {
@@ -17155,7 +17155,7 @@ export const marketAreaData = {
             "name": "Do you accept small orders from Mumbai?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We keep MOQs low for the Mumbai corridor — small lots are clubbed with our scheduled dispatches on this route, so a single-item trial order is workable. Project-quantity rates apply from roughly 100 pieces or 500 kg per grade."
+              "text": "Yes. Send the quantity you need, even a single item, with the size, class, facing and grade, and it is quoted line by line within 30 minutes."
             }
           }
         ]

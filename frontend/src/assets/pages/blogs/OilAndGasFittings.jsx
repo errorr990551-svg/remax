@@ -2,8 +2,10 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { useQuotePopup } from '../../context/QuotePopupContext';
 
 const OilAndGasFittings = () => {
+  const { openQuotePopup } = useQuotePopup();
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
@@ -60,9 +62,24 @@ const OilAndGasFittings = () => {
             <ul className="list-disc pl-6 text-slate-600 mb-6 space-y-2">
               <li><strong>Alloy Steel WP11, WP22 & WP91 Fittings:</strong> Engineered for high-temperature catalytic cracking and steam reformer units where high-temperature creep strength is mandatory.</li>
               <li><strong>ASTM A105 / A234 WPB Carbon Steel Fittings:</strong> Standard workhorses for atmospheric transfer lines, cooling loops, and high-pressure steam utility piping.</li>
-              <li><strong>NACE MR0175 / ISO 15156 Sour Service Fittings:</strong> Specially heat-treated forged and butt-weld fittings resistant to sulfide stress cracking (SSC) in sour crude and amine treating units.</li>
+              <li><strong>Sour Service Fittings (NACE MR0175 / ISO 15156 in production, MR0103 / ISO 17945 in refineries):</strong> Forged and butt weld fittings with controlled hardness to resist sulfide stress cracking (SSC) in sour crude, sour water and amine units.</li>
               <li><strong>ASME B16.48 Spectacle Blinds & Spades:</strong> Positive mechanical isolation devices code-mandated during unit turnarounds and maintenance operations.</li>
             </ul>
+
+            <div className="my-10 rounded-xl border border-slate-200 border-l-4 border-l-[#D71920] bg-slate-50 p-5 md:p-6">
+              <p className="font-bold text-[#0F172A] text-lg mb-1">Buying fittings or flanges for an oil &amp; gas or refinery job?</p>
+              <p className="text-slate-600 text-sm leading-relaxed mb-4">
+                Our <Link to="/oil-gas-pipe-fittings/" className="text-[#D71920] font-semibold hover:underline">oil &amp; gas and refinery pipe fittings and flanges</Link> page lists what to order for each service: wellheads, sour gas lines, pipelines, and refinery units from the crude unit to HF alkylation, with grades, NACE MR0175 or MR0103 requirements and an RFQ checklist.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link to="/oil-gas-pipe-fittings/" className="inline-flex items-center gap-1 rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-bold uppercase tracking-wider text-white hover:bg-slate-800">
+                  What to order per service <ChevronRight size={14} />
+                </Link>
+                <button onClick={() => openQuotePopup('Oil & Gas Pipe Fittings & Flanges')} className="rounded-lg bg-[#D71920] px-4 py-2 text-xs font-bold uppercase tracking-wider text-white hover:bg-red-700">
+                  Get a written quote in 30 minutes
+                </button>
+              </div>
+            </div>
 
             <h2 className="text-2xl font-bold text-[#0F172A] mb-4">Where the Stakes Are Highest</h2>
             <p className="text-slate-600 leading-relaxed mb-4">
@@ -121,6 +138,9 @@ const OilAndGasFittings = () => {
               <li><strong>Heat Treatment:</strong> Specific cycles like Quench and Temper are often required.</li>
               <li><strong>Chemistry:</strong> Restrictions on Carbon Equivalent (CE), sulfur, and phosphorus.</li>
             </ul>
+            <p className="text-slate-600 leading-relaxed -mt-6 mb-10">
+              Inside a refinery the governing document is usually <strong>NACE MR0103 / ISO 17945</strong>, not MR0175. It covers refinery equipment and piping, puts more weight on welding, and decides whether a stream is sour by different rules, so a fitting certified to MR0175 is not automatically compliant with MR0103. See <Link to="/oil-gas-pipe-fittings/#refinery" className="text-[#D71920] font-semibold hover:underline">what each refinery unit needs</Link>.
+            </p>
 
 
             <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Specification Requirements for Oil & Gas Fittings</h2>

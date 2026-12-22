@@ -92,6 +92,7 @@ const FittingBuyerGuide = ({ slug }) => {
       <section className="bg-white rounded-xl border border-slate-200 p-8">
         <h2 className="text-xl font-bold text-[#0F172A] mb-4">Other {fam.label}</h2>
         <div className="flex flex-wrap gap-3">
+          <a href={fam.base} className="px-4 py-2 rounded border border-[#D71920] text-sm font-semibold text-[#D71920] hover:bg-red-50 transition-colors">All {fam.label}</a>
           {fam.list.filter((s) => s.slug !== slug).map((s) => (
             <a key={s.slug} href={`${fam.base}${s.slug}/`} className="px-4 py-2 rounded border border-slate-200 text-sm text-slate-700 hover:border-[#D71920] hover:text-[#D71920] transition-colors">{s.title}</a>
           ))}

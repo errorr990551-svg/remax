@@ -7,9 +7,28 @@ import { useQuotePopup } from '../context/QuotePopupContext';
 const serviceTable = [
   { service: 'Wellhead, flowlines and manifolds', parts: 'Weld neck and blind flanges Class 900–2500, RTJ facing; 3000# / 6000# / 9000# forged fittings', material: 'A105N, A350 LF2 (low temp), A182 F51 / F53 duplex for sour or CO2 service', url: '/products/flanges/high-pressure-flange-manufacturer/' },
   { service: 'Sour gas (H2S) lines', parts: 'Flanges and fittings supplied to NACE MR0175 / ISO 15156 hardness limits (A105 forgings 187 HBW max, 22 HRC general limit for carbon steel)', material: 'A105N (HIC-tested on request), A182 F316L, duplex F51', url: '/products/flanges/sour-service-nace-flange/' },
-  { service: 'Cross-country pipelines', parts: 'High-yield butt weld elbows, tees and reducers; matching weld neck flanges', material: 'MSS SP-75 WPHY 42 / 52 / 60 / 65, A234 WPB', url: '/products/buttweld-fittings/butt-weld-elbow-fittings/' },
+  { service: 'Cross-country pipelines', parts: 'High-yield butt weld elbows, tees and reducers; matching weld neck flanges', material: 'MSS SP-75 WPHY 42 / 52 / 60 / 65, A234 WPB', url: '/products/buttweld-fittings/' },
   { service: 'Refinery and petrochemical units', parts: 'Flanges, butt weld fittings and seamless pipe for high-temperature hydrogen and steam service', material: 'A182 F11 / F22 / F91, A234 WP11 / WP22 / WP91, A335 P11 / P22 / P91', url: '/products/pipes/alloy-steel-pipes/' },
   { service: 'Offshore platforms and FPSO', parts: 'Spectacle blinds, spades and spacers, weld neck flanges, socket weld fittings for utility lines', material: 'A350 LF2, A182 F316L, duplex and super duplex', url: '/products/flanges/spectacle-blind-flange/' },
+];
+
+// Refinery units. Sources:
+// Sulfidation onset ~260°C (500°F): https://inspectioneering.com/feature/mipi/dm/6
+// Low-silicon carbon steel (<0.10 wt% Si) and the CSB call for a 0.10% Si minimum:
+//   https://www.csb.gov/assets/1/17/Chevron_Final_Investigation_Report_2015-01-28.pdf
+//   https://www.csb.gov/assets/recommendation/Status_Change_Summary__API_(Chevron_R26)__C-AAA.pdf
+// A105 silicon 0.10-0.35%: https://www.wermac.org/flanges/astm_a105.html
+// API RP 941 (C-½Mo assessed on the carbon steel curve) and J-factor: see materialsData.js, alloy-steel-f11-f22-flanges
+// API RP 945, Avoiding Environmental Cracking in Amine Units: https://standards.globalspec.com/std/14563443/rp-945
+// MR0103 / ISO 17945 vs MR0175 / ISO 15156: https://www.valvemagazine.com/articles/nace-mr0103-material-compliance
+//   https://fluidhandlingpro.com/news/difference-between-nace-mr0175-and-mr0103/
+// HF alkylation and Monel 400: see materialsData.js, monel-400-flanges
+const refineryRows = [
+  { unit: 'Crude and vacuum units (hot sections)', attack: 'Sulfidation by the sulfur in the crude, from about 260°C (500°F) upward.', spec: '5Cr-½Mo (A182 F5 / A234 WP5) or 9Cr-1Mo (F9 / WP9) where carbon steel would thin too fast. Where carbon steel stays, ask for silicon-killed material with the silicon shown on the MTC: the 2012 Richmond refinery fire started in a crude unit pipe with 0.01% silicon, and A105 forgings are specified at 0.10-0.35% Si.', url: '/materials/alloy-steel-f11-f22-flanges/', link: 'Cr-Mo flanges' },
+  { unit: 'Hydrotreaters and hydrocrackers', attack: 'High-temperature hydrogen attack (HTHA) in hot, high-pressure hydrogen.', spec: 'A Cr-Mo grade chosen from the API RP 941 Nelson curves for the hydrogen partial pressure and temperature: 1¼Cr-½Mo (F11 / WP11) or 2¼Cr-1Mo (F22 / WP22). C-½Mo is now assessed on the carbon steel curve. Hot F22 lines often add a J-factor limit on the heat.', url: '/materials/alloy-steel-f11-f22-flanges/', link: 'F11 and F22 flanges' },
+  { unit: 'Amine treating and sour water', attack: 'Amine stress corrosion cracking and wet H2S cracking, mostly next to welds.', spec: 'Carbon steel (A105, A234 WPB) with post-weld heat treatment per API RP 945, and hardness limits per NACE MR0103 / ISO 17945, the refinery sour service standard.', url: '/products/flanges/sour-service-nace-flange/', link: 'Sour service flanges' },
+  { unit: 'HF alkylation', attack: 'Hydrofluoric acid corrosion.', spec: 'Carbon steel with the composition and hardness controls of API RP 751, and Monel 400 (ASTM B564, UNS N04400) flanges where the licensor specification calls for alloy 400.', url: '/materials/monel-400-flanges/', link: 'Monel 400 flanges' },
+  { unit: 'Isolation points in every unit', attack: 'Positive isolation needed for vessel entry and turnaround work.', spec: 'Spectacle blinds, spades and spacers to ASME B16.48, in the same material and pressure class as the line.', url: '/products/flanges/spectacle-blind-flange/', link: 'Spectacle blinds' },
 ];
 
 const rfqList = [
@@ -45,7 +64,7 @@ const OilGasLanding = () => {
               Sour Service to NACE MR0175 / ISO 15156 on Request
             </span>
             <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
-              Pipe Fittings & Flanges for Oil & Gas Industry
+              Oil & Gas and Refinery Pipe Fittings & Flanges
             </h1>
             <p className="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
               ISO 9001:2015 certified manufacturer of high-pressure forged flanges, butt weld fittings, and heavy-wall alloy pipe fittings engineered for upstream, midstream, and downstream refinery operations.
@@ -67,15 +86,15 @@ const OilGasLanding = () => {
           </div>
 
           <div className="bg-slate-800/80 p-6 rounded-2xl border border-slate-700 shadow-xl">
-            <h3 className="text-xl font-bold mb-3 text-white">Specifications We Supply To</h3>
+            <h3 className="text-xl font-bold mb-3 text-white">Made to Your Line Class</h3>
             <p className="text-xs text-slate-300 mb-4">
-              We quote and manufacture to the piping specifications used by Indian and Gulf oil & gas owners and their EPC contractors, with full heat traceability.
+              Send the owner's or EPC contractor's piping specification and line class. Every item is quoted and made to that document, with full heat traceability.
             </p>
             <div className="grid grid-cols-2 gap-3 text-xs font-semibold text-slate-200">
-              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">ONGC & OIL specs</div>
-              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">IOCL, HPCL, BPCL specs</div>
-              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">EIL standard specs</div>
-              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">ADNOC & Aramco grades</div>
+              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">ASME B16.5 / B16.47 flanges</div>
+              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">ASME B16.9 / B16.11 fittings</div>
+              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">NACE MR0175 or MR0103</div>
+              <div className="bg-slate-900 p-3 rounded-lg border border-slate-700 text-center">EN 10204 3.1 / 3.2 MTC</div>
             </div>
           </div>
         </div>
@@ -107,8 +126,8 @@ const OilGasLanding = () => {
               <p className="text-xs text-slate-600 mb-4">
                 Seamless MSS SP-75 high-yield butt weld elbows, tees, and concentric/eccentric reducers engineered for long-distance oil and natural gas cross-country pipelines.
               </p>
-              <Link to="/products/buttweld-fittings/butt-weld-elbow-fittings/" className="text-xs font-bold text-[#D71920] flex items-center gap-1 hover:underline">
-                Explore Pipeline Fittings <ChevronRight className="w-4 h-4" />
+              <Link to="/products/buttweld-fittings/" className="text-xs font-bold text-[#D71920] flex items-center gap-1 hover:underline">
+                Explore Butt Weld Fittings <ChevronRight className="w-4 h-4" />
               </Link>
             </div>
 
@@ -155,6 +174,47 @@ const OilGasLanding = () => {
           </div>
         </div>
 
+        {/* Refinery units */}
+        <div className="mb-16" id="refinery">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3 text-center">
+            Refinery Pipe Fittings and Flanges: What Each Unit Needs
+          </h2>
+          <p className="text-slate-600 text-sm md:text-base text-center max-w-3xl mx-auto mb-8">
+            Refinery piping fails in a few well-known ways, and each one changes what goes on the flange and fitting order. Use this as a checklist for the RFQ; the refinery's own line class always governs.
+          </p>
+          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+            <table className="w-full text-xs md:text-sm text-left border-collapse">
+              <thead>
+                <tr className="bg-[#0F172A] text-white">
+                  <th className="px-5 py-4 font-bold uppercase tracking-wider">Unit</th>
+                  <th className="px-5 py-4 font-bold uppercase tracking-wider">What attacks the steel</th>
+                  <th className="px-5 py-4 font-bold uppercase tracking-wider">What to put on the order</th>
+                </tr>
+              </thead>
+              <tbody>
+                {refineryRows.map((r, i) => (
+                  <tr key={r.unit} className={`border-b border-slate-200 ${i % 2 === 0 ? 'bg-slate-50' : 'bg-white'}`}>
+                    <td className="px-5 py-4 font-bold text-[#0F172A] align-top">{r.unit}</td>
+                    <td className="px-5 py-4 text-slate-600 align-top leading-relaxed">{r.attack}</td>
+                    <td className="px-5 py-4 text-slate-600 align-top leading-relaxed">{r.spec} <Link to={r.url} className="text-[#D71920] font-semibold hover:underline whitespace-nowrap">{r.link} <ChevronRight className="inline w-3 h-3" /></Link></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="mt-6 bg-amber-50 border-l-4 border-amber-500 p-5 rounded-r-xl">
+            <h3 className="font-bold text-slate-900 mb-1">Refinery sour service is NACE MR0103, not MR0175</h3>
+            <p className="text-sm text-slate-700 leading-relaxed">
+              NACE MR0175 / ISO 15156 covers oil and gas production equipment. NACE MR0103 / ISO 17945 covers refinery equipment and piping, puts more weight on welding, and decides whether a stream is sour by different rules. A flange certified to MR0175 is not automatically compliant with MR0103, so name the standard your line class uses on the RFQ; the hardness results are then reported against it on the 3.1 certificate.
+            </p>
+          </div>
+          <div className="mt-6 text-center">
+            <button onClick={() => openQuotePopup('Refinery Pipe Fittings & Flanges')} className="bg-[#D71920] hover:bg-red-700 text-white font-bold py-3 px-6 rounded-xl text-xs uppercase tracking-wider">
+              Quote for Refinery Fittings & Flanges
+            </button>
+          </div>
+        </div>
+
         {/* RFQ checklist + commercial terms */}
         <div className="grid md:grid-cols-2 gap-8 mb-16">
           <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
@@ -169,7 +229,7 @@ const OilGasLanding = () => {
           <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
             <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 mb-4">Lead Time, Pricing and Delivery</h2>
             <ul className="space-y-3 text-sm text-slate-700">
-              <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-[#D71920] shrink-0 mt-0.5" /> Ex-stock carbon and stainless sizes dispatch from Mumbai in 24–48 hours; alloy, duplex and NACE-tested lots are quoted with a lead time per lot.</li>
+              <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-[#D71920] shrink-0 mt-0.5" /> A written quote within 30 minutes of your RFQ, with the dispatch date for each line; alloy, duplex and NACE-tested lots carry a lead time per lot.</li>
               <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-[#D71920] shrink-0 mt-0.5" /> Prices quoted ex-works Mumbai, delivered to site in India, or FOB Nhava Sheva / CIF for export.</li>
               <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-[#D71920] shrink-0 mt-0.5" /> Every lot ships with EN 10204 3.1 MTC; 3.2 certificates with SGS, BV, TUV or DNV witness when specified.</li>
               <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-[#D71920] shrink-0 mt-0.5" /> Works audit in person or by video call before you place a first order.</li>
@@ -188,7 +248,7 @@ const OilGasLanding = () => {
                 Strict Quality & Material Traceability
               </h2>
               <p className="text-xs md:text-sm text-slate-300 leading-relaxed mb-6">
-                Every refinery shipment is supplied with EN 10204 3.1 or 3.2 Mill Test Certificates (MTC), NACE MR0175 / ISO 15156 sour service compliance, 100% PMI testing, and Hydrostatic test reports.
+                Every shipment carries an EN 10204 3.1 mill test certificate, or 3.2 when your specification names a third-party inspector. NACE MR0175 or MR0103 hardness compliance, PMI on alloy and stainless lots, and hydrostatic or UT reports are supplied when the order calls for them.
               </p>
               <div className="grid grid-cols-2 gap-2 text-xs">
                 <div className="flex items-center gap-2 text-slate-200"><CheckCircle2 className="w-4 h-4 text-[#D71920]" /> ASTM A105 / A105N</div>
@@ -253,7 +313,7 @@ const OilGasLanding = () => {
             </div>
             <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
               <h3 className="font-bold text-slate-900 mb-1">What is the lead time for sour-service flanges and fittings?</h3>
-              <p className="text-slate-600">Standard A105N and 316L items in common sizes ship from stock in 24–48 hours. Lots that need NACE hardness testing, HIC testing or impact testing at low temperature take longer, because the tests are done on the actual heat supplied; the lead time is stated on the written quote.</p>
+              <p className="text-slate-600">The dispatch date for each line is stated on the written quote. Lots that need NACE hardness testing, HIC testing or impact testing at low temperature take longer, because the tests are done on the actual heat supplied; the lead time is stated on the written quote.</p>
             </div>
             <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
               <h3 className="font-bold text-slate-900 mb-1">Can one order combine flanges, fittings and pipe in the same grade?</h3>

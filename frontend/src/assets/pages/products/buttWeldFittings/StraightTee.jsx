@@ -22,7 +22,7 @@ const StraightTee = () => {
             <ChevronRight size={14} />
             <a href="/products/flanges/" className="hover:text-[#D71920] transition-colors">Products</a>
             <ChevronRight size={14} />
-            <span className="text-slate-400">Butt Weld Fittings</span>
+            <a href="/products/buttweld-fittings/" className="hover:text-[#D71920] transition-colors">Butt Weld Fittings</a>
             <ChevronRight size={14} />
             <span className="text-[#D71920] font-medium">Straight Tee</span>
           </div>

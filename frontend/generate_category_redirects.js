@@ -5,7 +5,6 @@ const distPath = path.resolve('dist');
 
 const categoryRedirects = [
   { dir: 'products', target: '/products/flanges/' },
-  { dir: 'products/buttweld-fittings', target: '/products/buttweld-fittings/butt-weld-elbow-fittings/' },
   { dir: 'materials', target: '/materials/carbon-steel-flanges/' },
   { dir: 'industries', target: '/industries/oil-and-gas/' },
   { dir: 'product-details', target: '/product-details/boiler-quality-plate/' },

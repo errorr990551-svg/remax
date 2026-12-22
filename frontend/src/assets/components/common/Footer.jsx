@@ -103,9 +103,9 @@ const Footer = () => {
             <ul className="space-y-1">
               {productData.map((item, index) => {
                 const getCategoryLink = (category) => {
-                  if (category === "Flanges") return "/products/flanges/slip-on-flange/";
-                  if (category === "Buttweld Fittings") return "/products/buttweld-fittings/butt-weld-elbow-fittings/";
-                  if (category === "Socket Weld Fittings") return "/products/socket-weld-fittings/socket-weld-coupling-fittings/";
+                  if (category === "Flanges") return "/products/flanges/";
+                  if (category === "Buttweld Fittings") return "/products/buttweld-fittings/";
+                  if (category === "Socket Weld Fittings") return "/products/socket-weld-fittings/";
                   if (category === "Forged Fittings") return "/products/forged-fittings/";
                   if (category === "Pipes & Plates") return "/products/pipes/alloy-steel-pipes/";
                   return "/";
@@ -184,7 +184,9 @@ const Footer = () => {
             <span className="text-slate-700">•</span>
             <Link to="/blogs/pipe-flanges-guide/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Pipe Flanges Guide</Link>
             <span className="text-slate-700">•</span>
-            <Link to="/blogs/oil-and-gas-pipe-fittings-guide/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Oil & Gas Pipe Fittings</Link>
+            <Link to="/oil-gas-pipe-fittings/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Oil & Gas Pipe Fittings & Flanges</Link>
+            <span className="text-slate-700">•</span>
+            <Link to="/blogs/oil-and-gas-pipe-fittings-guide/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Oil & Gas Fittings Guide</Link>
             <span className="text-slate-700">•</span>
             <Link to="/about/iso-9001-certified-flange-manufacturer/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">ISO 9001 Certified Flanges</Link>
             <span className="text-slate-700">•</span>

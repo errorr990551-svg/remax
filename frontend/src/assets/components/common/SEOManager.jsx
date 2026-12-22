@@ -4,6 +4,7 @@ import { sheet4MetaData } from '../../data/sheet4MetaData.js';
 import { newFlangePagesData } from '../../data/newFlangePagesData.js';
 import { getCommercialFlangeFaqs } from '../../data/flangeApplicationContent.js';
 import { marketAreaMeta } from '../../data/marketAreaMeta.js';
+import { INDIA_STATES } from '../../data/indiaStates.js';
 import flangeFaqs from '../../data/flange_faqs.json';
 
 const SEOManager = () => {
@@ -62,6 +63,13 @@ const SEOManager = () => {
 
     const breadcrumbsHome = { name: 'Home', path: '/' };
 
+    // City pages: Market Area > state hub (where one exists), matching the visible breadcrumb
+    const cityStateCrumbs = (path) => {
+      const st = INDIA_STATES.find((s) => s.cities.some((c) => c.path === path));
+      if (!st) return null;
+      return [{ name: 'Market Area', path: '/market-area/' }, ...(st.hubUrl ? [{ name: st.name, path: st.hubUrl }] : [])];
+    };
+
     // Intermediate levels that are real, indexable hub pages (/products/, /materials/ etc. are 301s)
     const hubNames = {
       '/blogs/': 'Blogs',
@@ -69,6 +77,7 @@ const SEOManager = () => {
       '/market-area/': 'Market Area',
       '/products/flanges/': 'Flanges',
       '/products/socket-weld-fittings/': 'Socket Weld Fittings',
+      '/products/buttweld-fittings/': 'Butt Weld Fittings',
       '/products/forged-fittings/': 'Forged Fittings'
     };
     const hubCrumbs = (path) => {
@@ -169,7 +178,7 @@ const SEOManager = () => {
 
     } else if (canonicalPath === '/contact/' || canonicalPath === '/mumbai/') {
       schemas.push(localBusinessSchema);
-      schemas.push(makeBreadcrumbs([breadcrumbsHome, { name: formatName(parts[0]), path: canonicalPath }]));
+      schemas.push(makeBreadcrumbs([breadcrumbsHome, ...(cityStateCrumbs(canonicalPath) || []), { name: formatName(parts[0]), path: canonicalPath }]));
 
     } else if ((canonicalPath.startsWith('/product-details/') || canonicalPath.startsWith('/products/')) && !hubNames[canonicalPath]) {
       const productSlug = parts[parts.length - 1] || '';
@@ -247,7 +256,7 @@ const SEOManager = () => {
 
       schemas.push(makeBreadcrumbs([
         breadcrumbsHome,
-        ...hubCrumbs(canonicalPath),
+        ...(cityStateCrumbs(canonicalPath) || hubCrumbs(canonicalPath)),
         { name: pageMeta.h1 || formatName(parts[parts.length - 1] || 'Page'), path: canonicalPath }
       ]));
     }

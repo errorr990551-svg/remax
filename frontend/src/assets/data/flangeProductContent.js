@@ -221,6 +221,7 @@ export const flangeProductContent = {
       { q: 'What paperwork comes with a Mumbai order?', a: 'A tax invoice under the company\'s GST registration and an EN 10204 3.1 MTC for every heat. Export orders also get a certificate of origin, packing list and bill of lading.' },
     ],
     related: [
+      ['/mumbai/', 'Flanges manufacturer in Mumbai: works and local supply'],
       ['/products/flanges/flanges-manufacturer-mumbai/', 'Our Mumbai flange works'],
       ['/products/flanges/weld-neck-flange-manufacturer-mumbai/', 'Weld neck flanges made in Mumbai'],
       ['/products/flanges/blind-flange/', 'Blind flanges in every material grade'],
@@ -687,6 +688,7 @@ export const flangeProductContent = {
       { q: 'Is the company ISO certified?', a: 'Yes. Remax Forge & Fittings is ISO 9001:2015 certified, and its certificates are shown on the certification page.' },
     ],
     related: [
+      ['/mumbai/', 'Flanges manufacturer in Mumbai: local supply and grades'],
       ['/products/flanges/weld-neck-flange-manufacturer-mumbai/', 'Mumbai weld neck flange range'],
       ['/products/flanges/blind-flange-manufacturer-mumbai/', 'Blind flanges, Mumbai'],
       ['/products/flanges/flanges-manufacturer-rajkot/', 'Flange supply to Rajkot'],
@@ -782,6 +784,7 @@ export const flangeProductContent = {
       ['/products/flanges/weld-neck-flange/', 'Weld neck flange product overview'],
       ['/products/flanges/long-weld-neck-flange/', 'LWN flanges with extended barrel'],
       ['/products/flanges/flanges-manufacturer-mumbai/', 'Mumbai flange manufacturer overview'],
+      ['/mumbai/', 'Flanges manufacturer in Mumbai: works and local supply'],
       ['/products/flanges/alloy-weld-neck-flange-manufacturer/', 'Chrome-moly weld neck flanges'],
     ],
   },

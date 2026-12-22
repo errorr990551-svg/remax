@@ -52,7 +52,7 @@ const Home = () => {
       title: "Buttweld Fittings",
       description: "High-durability seamless and welded fittings, including reducers and caps, engineered for smooth flow and maximum structural integrity.",
       image: "/images/but-weld-fittings.jpeg",
-      link: "/products/buttweld-fittings/butt-weld-elbow-fittings/"
+      link: "/products/buttweld-fittings/"
     },
     {
       title: "Socket Weld Fittings",

@@ -67,6 +67,7 @@ const FlangePTRating = lazyPage(() => import('./assets/pages/tech-info/FlangePTR
 const FlangeBoltGasketChart = lazyPage(() => import('./assets/pages/tech-info/FlangeBoltGasketChart.jsx'));
 const FlangeCompatibilityChecker = lazyPage(() => import('./assets/pages/tech-info/FlangeCompatibilityChecker.jsx'));
 const FlangeMaterialSelector = lazyPage(() => import('./assets/pages/tech-info/FlangeMaterialSelector.jsx'));
+const ButtWeldFittingsCategory = lazyPage(() => import('./assets/pages/products/buttWeldFittings/ButtWeldFittingsCategory.jsx'));
 const ButtWeldElbowFittings = lazyPage(() => import('./assets/pages/products/buttWeldFittings/ButtWeldElbowFittings.jsx'));
 const Elbow180 = lazyPage(() => import('./assets/pages/products/buttWeldFittings/Elbow180.jsx'));
 const Elbow90 = lazyPage(() => import('./assets/pages/products/buttWeldFittings/Elbow90.jsx'));
@@ -140,8 +141,6 @@ export const legacyProductRedirects = {
   // General products category redirect
   '/products': '/products/flanges/',
   '/products/': '/products/flanges/',
-  '/products/buttweld-fittings': '/products/buttweld-fittings/butt-weld-elbow-fittings/',
-  '/products/buttweld-fittings/': '/products/buttweld-fittings/butt-weld-elbow-fittings/',
   '/materials': '/materials/carbon-steel-flanges/',
   '/materials/': '/materials/carbon-steel-flanges/',
   '/industries': '/industries/oil-and-gas/',
@@ -395,6 +394,8 @@ export const appRoutes = (
     })}
 
     {/* Buttweld Fittings */}
+    <Route path='/products/buttweld-fittings' element={<ButtWeldFittingsCategory />} />
+    <Route path='/products/buttweld-fittings/' element={<ButtWeldFittingsCategory />} />
     <Route path='/products/buttweld-fittings/butt-weld-elbow-fittings' element={<ButtWeldElbowFittings />} />
     <Route path='/products/buttweld-fittings/butt-weld-elbow-fittings/' element={<ButtWeldElbowFittings />} />
     <Route path='/products/buttweld-fittings/180-elbow' element={<Elbow180 />} />

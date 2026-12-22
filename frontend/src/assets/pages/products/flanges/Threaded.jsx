@@ -90,7 +90,7 @@ const Threaded = () => {
             <ChevronRight size={14} /><span className="text-slate-400">Flanges</span>
             <ChevronRight size={14} /><span className="text-[#D71920] font-medium">Threaded Flange</span>
           </div>
-          <h1 className="text-xl md:text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">Threaded Flange Manufacturer in India</h1>
+          <h1 className="text-xl md:text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">Threaded (Screwed) Flange Manufacturer in India: NPT &amp; BSPT</h1>
         </div>
       </div>
 

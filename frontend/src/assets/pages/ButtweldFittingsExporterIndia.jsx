@@ -37,7 +37,7 @@ const ButtweldFittingsExporterinIndia = () => {
   const specsRows = [
     { label: "Size Range", value: '1/2" to 48" NB, Schedule 10 to XXS; seamless up to 24", welded above' },
     { label: "Export Standards", value: "ASME B16.9, MSS SP-75, MSS SP-43, EN 10253, DIN 2605 / 2615 / 2616" },
-    { label: "Key Markets", value: "UAE, Saudi Arabia, Qatar, Oman, Kuwait, USA, UK, Germany, Netherlands, Singapore, Australia; 45+ countries in total" },
+    { label: "Key Markets", value: "UAE, Saudi Arabia, Qatar, Oman, Kuwait, USA, UK, Germany, Netherlands, Singapore, Australia" },
     { label: "Payment Terms", value: "Letter of credit at sight, or advance with balance against bill of lading copy; T/T for repeat customers" },
     { label: "Incoterms", value: "EXW Mumbai, FOB / FCA Nhava Sheva, CFR or CIF destination port" },
     { label: "Testing", value: "100% PMI on alloy and stainless lots, dimensional and visual inspection on every lot; hydrostatic, UT, RT, MPI, hardness and impact tests when the order specifies them" },
@@ -51,7 +51,7 @@ const ButtweldFittingsExporterinIndia = () => {
           <div className="flex items-center gap-2 text-sm text-slate-400 mb-4">
             <a href="/" aria-label="Home" className="hover:text-[#D71920] transition-colors"><Home size={14} aria-hidden="true" /></a>
             <ChevronRight size={14} />
-            <Link to="/products/buttweld-fittings/butt-weld-elbow-fittings/" className="hover:text-[#D71920] transition-colors">Butt Weld Fittings</Link>
+            <Link to="/products/buttweld-fittings/" className="hover:text-[#D71920] transition-colors">Butt Weld Fittings</Link>
             <ChevronRight size={14} />
             <span className="text-[#D71920] font-medium">Buttweld Fittings Exporter in India</span>
           </div>
@@ -59,7 +59,7 @@ const ButtweldFittingsExporterinIndia = () => {
             Buttweld Fittings Exporter in India
           </h1>
           <p className="mt-4 text-slate-300 max-w-3xl text-sm md:text-base leading-relaxed">
-            ASME B16.9 elbows, tees, reducers and caps manufactured in Mumbai and exported to 45+ countries with EN 10204 3.1 certificates. Send your MTO for an FOB or CIF quote.
+            ASME B16.9 elbows, tees, reducers and caps manufactured in Mumbai and exported with EN 10204 3.1 certificates and full export documents. Send your MTO for an FOB or CIF quote.
           </p>
         </div>
       </div>

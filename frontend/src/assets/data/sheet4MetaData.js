@@ -133,8 +133,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/blind-flange/": {
-    "title": "Blind Flange Manufacturer | ASME B16.5 Dimensions & Weight",
-    "description": "ASME B16.5 blind flange dimensions & weight (kg) chart, NPS 1/2\"-24\", Class 150-2500, RF/FF/RTJ, in A105, SS 316L & duplex. 3.1 MTC. Get a written quote.",
+    "title": "Blind Flange (BL/BLRF) Thickness & Weight Chart | ASME B16.5",
+    "description": "BL, BLRF, BLFF, BLRTJ blind flanges: thickness and weight (kg) charts for Class 150 and 300, NPS ½\"-24\" to Class 2500, A105, 316L, duplex. Quote in 30 min.",
     "h1": "Blind Flange Manufacturer in India (ASME B16.5 / B16.47)",
     "product": {
       "name": "Blind Flange (ASME B16.5 / B16.47)",
@@ -183,14 +183,14 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/threaded-flange/": {
-    "title": "Threaded Flange (NPT/BSP) | ASME B16.5 Dimensions & Grades",
-    "description": "Threaded (screwed) flanges to ASME B16.5, NPT or BSP, Class 150-1500, in A105 and SS 316L: dimensions table, uses and limits. Written quote in 30 minutes.",
+    "title": "Threaded (Screwed) Flange NPT & BSPT | ASME B16.5 Dimensions",
+    "description": "Screwed flanges to ASME B16.5, NPT (ASME B1.20.1) or BSPT (ISO 7-1) threads, Class 150-1500, A105 and SS 316L: dimensions, uses, limits. Quote in 30 min.",
     "h1": "Threaded Flange Manufacturer (NPT / BSP)",
     "priority": "P1"
   },
   "/products/flanges/lap-joint-flange/": {
-    "title": "LJ Flange (Lap Joint Flange) Manufacturer | Remax Forge",
-    "description": "LJ flanges with stub ends: ASME B16.5 Class 150-2500, A105 backing flange with stainless, duplex or alloy stub end. EN 10204 3.1 MTC. Get a quote.",
+    "title": "LJ / LJFF Flange: Lap Joint Flange & Stub End | ASME B16.5",
+    "description": "LJ = lap joint flange, LJFF = lap joint flat face. How it works with a stub end, B16.5 Class 150-2500, A105 backing flange, SS or duplex stub end. 3.1 MTC.",
     "h1": "Lap Joint Flange (LJ / LJFF) Manufacturer",
     "priority": "P1"
   },
@@ -199,6 +199,11 @@ export const sheet4MetaData = {
     "description": "LWN long weld neck flanges for vessel and exchanger nozzles: barrel and heavy-barrel, A105, F316L, F11, to Class 2500, made to your neck length and bore.",
     "h1": "Long Weld Neck Flange Manufacturer (LWN)",
     "priority": "P1"
+  },
+  "/products/buttweld-fittings/": {
+    "title": "Butt Weld Fittings: ASME B16.9 Elbows, Tees, Reducers, Caps",
+    "description": "Seamless and welded butt weld pipe fittings, NPS 1/2\" to 48\", Sch 5S to XXS: WPB, WPL6, WP11/22/91, 304/316L, duplex. 3.1 MTC, quote in 30 min.",
+    "h1": "Butt Weld Pipe Fittings: ASME B16.9 Elbows, Tees, Reducers & Caps"
   },
   "/products/buttweld-fittings/butt-weld-elbow-fittings/": {
     "title": "Butt Weld Elbow Manufacturer | 45/90/180 LR SR | Remax Forge",
@@ -355,18 +360,18 @@ export const sheet4MetaData = {
   },
   "/buttweld-fittings-exporter-india/": {
     "title": "Buttweld Fittings Exporter India | ASME B16.9 | Remax",
-    "description": "ASME B16.9 elbows, tees, reducers and caps exported from Mumbai to 45+ countries with EN 10204 3.1 MTC. Send your MTO for a written quote.",
+    "description": "ASME B16.9 elbows, tees, reducers and caps made in Mumbai and exported with EN 10204 3.1 MTC and full export documents. Send your MTO for a written quote.",
     "h1": "Buttweld Fittings Exporter India"
   },
   "/pipe-fittings-manufacturer-india/": {
     "title": "Pipe Fittings Manufacturer in India | Remax Forge",
-    "description": "Buy flanges, buttweld and forged fittings direct from an ISO 9001 manufacturer in Mumbai. A105, SS 316L, duplex, F91; ex-stock in 24–48 h. Get a written quote.",
+    "description": "Buy flanges, buttweld and forged fittings direct from an ISO 9001 manufacturer in Mumbai. A105, SS 316L, duplex, F91. Written quote in 30 minutes.",
     "h1": "Pipe Fittings Manufacturer in India"
   },
   "/mumbai/": {
-    "title": "Pipe Fittings & Flanges Supplier in Mumbai | Remax Forge",
-    "description": "Flanges, buttweld & forged fittings delivered to Mumbai in 3-7 days. ISO 9001 Mumbai manufacturer, MTC 3.1, factory-direct pricing. Get a written quote.",
-    "h1": "Pipe Fittings & Flanges Supplier in Mumbai",
+    "title": "Flanges Manufacturer in Mumbai | Forged SS, CS & Alloy",
+    "description": "Forged flanges made at our ISO 9001:2015 works in Mumbai: SS 316L, A105, LF2, F11/F22, duplex; ASME B16.5 & B16.47, 3.1 MTC. Quote in 30 min.",
+    "h1": "Flanges Manufacturer in Mumbai",
     "priority": "P2"
   },
   "/visakhapatnam/": {
@@ -1344,14 +1349,14 @@ export const sheet4MetaData = {
     "h1": "Import Forged Flanges from India to the USA"
   },
   "/oil-gas-pipe-fittings/": {
-    "title": "Oil & Gas Flanges & Fittings: NACE, Class 150-2500 | Remax",
-    "description": "Sour-service flanges and fittings to NACE MR0175, Class 150-2500, duplex and F91, with EN 10204 3.1/3.2 MTC. Send your MTO, get a written quote in 30 minutes.",
-    "h1": "Oil & Gas Pipe Fittings & Flanges"
+    "title": "Oil & Gas and Refinery Pipe Fittings & Flanges | NACE",
+    "description": "Pipe fittings and flanges for oil & gas fields, pipelines and refineries: what to order per unit, NACE MR0175 vs MR0103, Class 150-2500. Quote in 30 min.",
+    "h1": "Oil & Gas and Refinery Pipe Fittings & Flanges"
   },
   "/oil-gas-pipe-fittings": {
-    "title": "Oil & Gas Flanges & Fittings: NACE, Class 150-2500 | Remax",
-    "description": "Sour-service flanges and fittings to NACE MR0175, Class 150-2500, duplex and F91, with EN 10204 3.1/3.2 MTC. Send your MTO, get a written quote in 30 minutes.",
-    "h1": "Oil & Gas Pipe Fittings & Flanges"
+    "title": "Oil & Gas and Refinery Pipe Fittings & Flanges | NACE",
+    "description": "Pipe fittings and flanges for oil & gas fields, pipelines and refineries: what to order per unit, NACE MR0175 vs MR0103, Class 150-2500. Quote in 30 min.",
+    "h1": "Oil & Gas and Refinery Pipe Fittings & Flanges"
   },
   "/tech-info/pipe-dimensions/": {
     "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",
@@ -1375,12 +1380,12 @@ export const sheet4MetaData = {
   },
   "/pipe-fittings-manufacturer-india": {
     "title": "Pipe Fittings Manufacturer in India | Remax Forge",
-    "description": "Buy flanges, buttweld and forged fittings direct from an ISO 9001 manufacturer in Mumbai. A105, SS 316L, duplex, F91; ex-stock in 24–48 h. Get a written quote.",
+    "description": "Buy flanges, buttweld and forged fittings direct from an ISO 9001 manufacturer in Mumbai. A105, SS 316L, duplex, F91. Written quote in 30 minutes.",
     "h1": "Pipe Fittings Manufacturer in India"
   },
   "/buttweld-fittings-exporter-india": {
     "title": "Buttweld Fittings Exporter India | ASME B16.9 | Remax",
-    "description": "ASME B16.9 elbows, tees, reducers and caps exported from Mumbai to 45+ countries with EN 10204 3.1 MTC. Send your MTO for a written quote.",
+    "description": "ASME B16.9 elbows, tees, reducers and caps made in Mumbai and exported with EN 10204 3.1 MTC and full export documents. Send your MTO for a written quote.",
     "h1": "Buttweld Fittings Exporter India"
   },
   "/blogs/a105-vs-a350-lf2/": {

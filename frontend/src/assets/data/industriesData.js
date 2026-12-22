@@ -34,9 +34,8 @@ export const industriesData = {
     ],
     "certifications": [
       "ISO 9001:2015",
-      "PED 2014/68/EU",
       "EN 10204 3.1 / 3.2 MTC",
-      "NACE MR0175 / ISO 15156 Compliance"
+      "NACE MR0175 / ISO 15156 or MR0103 / ISO 17945 on request"
     ],
     "faqs": [
       {
@@ -57,6 +56,10 @@ export const industriesData = {
       }
     ],
     "relatedLinks": [
+      {
+        "title": "Oil & Gas and Refinery Pipe Fittings & Flanges",
+        "url": "/oil-gas-pipe-fittings/"
+      },
       {
         "title": "Carbon Steel A105 / LF2",
         "url": "/materials/carbon-steel-flanges/"

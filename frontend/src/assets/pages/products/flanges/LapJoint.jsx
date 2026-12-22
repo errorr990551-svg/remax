@@ -82,7 +82,7 @@ const LapJoint = () => {
             <ChevronRight size={14} /><span className="text-[#D71920] font-medium">Lap Joint Flange</span>
           </div>
           <h1 className="text-xl md:text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">
-            Lap Joint Flange & Stub End Manufacturer in India | LJ / LJF / LJFF | ASME B16.5 | Remax Forge
+            Lap Joint Flange (LJ / LJFF) & Stub End Manufacturer in India
           </h1>
         </div>
       </div>

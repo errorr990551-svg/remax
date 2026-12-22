@@ -538,11 +538,11 @@
     },
     {
       "question": "Do you export pipe fittings?",
-      "answer": "Yes — we export to 40+ countries including UAE, Saudi Arabia, USA, UK, Germany, Singapore, and Australia."
+      "answer": "Yes, including to the UAE, Saudi Arabia, USA, UK, Germany, Singapore and Australia, with a certificate of origin, packing list, mill test certificate and bill of lading."
     },
     {
-      "question": "What is your minimum order quantity?",
-      "answer": "No MOQ for standard items; custom/special items may have minimum batch requirements."
+      "question": "Can I order small quantities?",
+      "answer": "Yes. Send the quantity you need for each line; small and large lines are quoted the same way, and the quote states what applies to custom or special items."
     },
     {
       "question": "What third-party inspections do you accept?",
@@ -552,19 +552,19 @@
   "buttweld-fittings-exporter-india": [
     {
       "question": "What countries do you export buttweld fittings to?",
-      "answer": "UAE, Saudi Arabia, USA, UK, Germany, Australia, Singapore, Qatar, Kuwait, Bahrain, and 30+ more — full list on request."
+      "answer": "Regular destinations include the UAE, Saudi Arabia, USA, UK, Germany, Australia, Singapore, Qatar, Kuwait and Bahrain. Name the destination port on your RFQ and the quote covers the documents that country needs."
     },
     {
       "question": "What export documents do you provide with each shipment?",
-      "answer": "Commercial Invoice, Packing List, COO, MTR (EN 10204 3.1), Inspection Certificate, EOEC/Form-I, and any special certifications required (IBR, NACE, PED)."
+      "answer": "Commercial Invoice, Packing List, COO, MTR (EN 10204 3.1), Inspection Certificate, EOEC/Form-I, and any test reports the order calls for, such as NACE hardness reports."
     },
     {
-      "question": "Can you meet ARAMCO or ADNOC approved material specifications?",
-      "answer": "Yes — we manufacture to ARAMCO SAES and ADNOC specifications; please provide your MR/PR for review."
+      "question": "Can you supply to a company material specification?",
+      "answer": "Yes. Send the specification with your material requisition; the quote confirms each requirement line by line, and the 3.1 or 3.2 certificate reports the results against it."
     },
     {
       "question": "What is the lead time for export orders?",
-      "answer": "3–4 weeks for standard sizes in stock materials; 6–8 weeks for special grades or large quantities."
+      "answer": "The written quote gives a dispatch date for each line, based on size, grade and quantity. Special grades and large quantities take longer than standard sizes."
     },
     {
       "question": "What payment terms do you accept for export?",

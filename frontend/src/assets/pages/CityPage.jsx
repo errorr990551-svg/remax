@@ -6,6 +6,7 @@ import { useProductMenu } from '../context/ProductMenuContext.jsx';
 import MetaTags from '../components/common/MetaTags.jsx';
 import NotFound from './NotFound.jsx';
 import { marketAreaData } from '../data/marketAreaData.js';
+import { INDIA_STATES } from '../data/indiaStates.js';
 import usePageSchema, { faqSchema } from '../components/common/usePageSchema.js';
 import FlangeRfqBlock from '../components/common/FlangeRfqBlock.jsx';
 
@@ -35,6 +36,9 @@ const CityPage = () => {
   if (!lowercaseCity || !data) {
     return <NotFound />;
   }
+
+  // State of this city, for the breadcrumb (links to the state hub where one exists)
+  const cityState = INDIA_STATES.find((st) => st.cities.some((c) => c.path === `/${lowercaseCity}/`));
 
   // Route and road transit time come from the city's logistics note
   const route = data.logistics?.match(/Route:\s*([^.]+?)\.\s/)?.[1];
@@ -104,11 +108,21 @@ const CityPage = () => {
           <div className="max-w-5xl">
             {/* Breadcrumbs */}
             <nav aria-label="Breadcrumb" className="mb-6">
-              <ol className="flex items-center gap-2 text-sm text-slate-300 font-medium">
+              <ol className="flex flex-wrap items-center gap-2 text-sm text-slate-300 font-medium">
                 <li><Link to="/" aria-label="Home" className="hover:text-[#D71920] transition-colors"><Home size={14} /></Link></li>
                 <li aria-hidden="true"><ChevronRight size={14} className="text-slate-400" /></li>
                 <li><Link to="/market-area/" className="hover:text-[#D71920] transition-colors">Market Area</Link></li>
                 <li aria-hidden="true"><ChevronRight size={14} className="text-slate-400" /></li>
+                {cityState && (
+                  <>
+                    <li>
+                      {cityState.hubUrl
+                        ? <Link to={cityState.hubUrl} className="hover:text-[#D71920] transition-colors">{cityState.name}</Link>
+                        : <span>{cityState.name}</span>}
+                    </li>
+                    <li aria-hidden="true"><ChevronRight size={14} className="text-slate-400" /></li>
+                  </>
+                )}
                 <li aria-current="page" className="text-[#f87171] font-bold">{data.city}</li>
               </ol>
             </nav>
@@ -358,7 +372,7 @@ const CityPage = () => {
             {[
               { title: "ISO 9001:2015 Certified", desc: "Flanges and forged fittings are made under an ISO 9001:2015 quality system at our Mumbai works. Alloy and stainless lots get 100% PMI, and hydrostatic, ultrasonic, radiography and magnetic particle testing are available on request. Every dispatch ships with an EN 10204 3.1 MTC." },
               { title: "CNC Machining & Custom Parts", desc: "CNC machining and in-house forging cover standard and drawing-based parts: forged fittings in 2000#, 3000#, 6000# and 9000#, and flange faces in RF, FF, RTJ, tongue & groove and male-female." },
-              { title: "Global Export Footprint", desc: "We export to 45+ countries, including the UAE, USA and Saudi Arabia. Common sizes and grades are held in stock, so ex-stock orders are dispatched within 24–48 hours." },
+              { title: "Export Documentation", desc: "Export orders ship with the commercial invoice, packing list, certificate of origin, EN 10204 3.1 MTC and bill of lading. Every RFQ gets a written quote within 30 minutes, with the dispatch date for each line." },
               { title: "Technical Consultancy", desc: "Our team helps you pick the pressure class, material grade and face type for your service conditions. You are welcome to audit the Mumbai works in person or by video before ordering." }
             ].map((item, index) => {
               const icons = [<Award size={40} />, <Factory size={40} />, <Globe size={40} />, <PenTool size={40} />];
@@ -463,8 +477,8 @@ const CityPage = () => {
                   <span className="text-[#0F172A] font-bold text-right">{transitDays ? `~${transitDays} Working Day${transitDays === 1 ? '' : 's'}` : 'Confirmed with quote'}</span>
                 </div>
                 <div className="flex justify-between border-b border-slate-100 pb-3 text-sm">
-                  <span className="text-slate-500 font-medium">Dispatch Schedule</span>
-                  <span className="text-[#0F172A] font-bold text-right">24–48 Hours (Ex-Stock Items)</span>
+                  <span className="text-slate-500 font-medium">Written Quote</span>
+                  <span className="text-[#0F172A] font-bold text-right">Within 30 Minutes</span>
                 </div>
                 <div className="flex justify-between border-b border-slate-100 pb-3 text-sm">
                   <span className="text-slate-500 font-medium">Custom Forgings Lead Time</span>
