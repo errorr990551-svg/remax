@@ -4,6 +4,7 @@ import { marketAreaData } from './src/assets/data/marketAreaData.js';
 import { newFlangePagesData } from './src/assets/data/newFlangePagesData.js';
 import { exportHubsData } from './src/assets/data/exportHubsData.js';
 import { exportCitiesData } from './src/assets/data/exportCitiesData.js';
+import { readDates, changeDate } from './sitemap_dates.js';
 
 // Kept industrial cities
 const keptCities = Object.keys(marketAreaData);
@@ -84,8 +85,10 @@ function generateSitemap() {
       return a.localeCompare(b);
     });
 
-    // Get current date for lastmod (YYYY-MM-DD format)
-    const lastmod = new Date().toISOString().split('T')[0];
+    // lastmod is the date the page last changed. After prerendering, sitemap_dates.js
+    // gives a new date to the pages this build changed.
+    const dates = readDates();
+    const today = changeDate();
 
     // Generate XML content
     let xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -96,7 +99,7 @@ function generateSitemap() {
       const loc = `${baseUrl}${url === '/' ? '/' : url}`;
       xml += `  <url>
     <loc>${loc}</loc>
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${dates[url]?.[0] ?? today}</lastmod>
     <priority>${getPriority(url)}</priority>
   </url>\n`;
     });

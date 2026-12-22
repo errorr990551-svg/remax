@@ -107,6 +107,7 @@ checks and deploy moved to Day 17. The 8 socket weld fittings pages are also thi
 4. Run `python3 ../content-plan/thin_scan.py /tmp/scan.json` from `frontend/`, and check
    that every page in today's batch meets its unique-word target. Fix any that miss.
 5. Spot-check 2 built pages for factual claims against `FACTS.md` and the sources.
-6. `git checkout -- frontend/public/sitemap.xml` (only Day 17 commits the sitemap). Commit,
-   push the branch, and log the day in `PROGRESS.md` (pages done, scores, open questions).
+6. Commit the pages together with `frontend/public/sitemap.xml` and `frontend/sitemap_dates.json`
+   (the build gives a new date only to pages that changed). Push the branch, and log the day in
+   `PROGRESS.md` (pages done, scores, open questions).
 7. If you hit a usage limit mid-day, commit what passed. The next run continues from PROGRESS.md.
