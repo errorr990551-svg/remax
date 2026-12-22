@@ -1,0 +1,43 @@
+Make a 70-second animated explainer video for my website, remaxforge.com. We are Remax Forge & Fittings, a flange and pipe fitting manufacturer in Mumbai.
+
+TOPIC: How to swing a spectacle blind from open to closed before maintenance.
+VIEWERS: Maintenance engineers and buyers in refineries, chemical plants and power plants.
+PLACE: My spectacle blind page. It plays without sound, so the drawings and on-screen text must explain everything.
+
+WHAT TO GIVE ME
+- One real MP4 file: H.264, 1920 x 1080, 30 frames per second, no sound, under 10 MB.
+- One thumbnail image, 1280 x 720.
+Build it as a 2D animation with code, then export it.
+
+LOOK
+- Clean technical drawing on a light background. Navy #0F172A for lines and text, red #D71920 for the solid disc and key words only, grey for steel, blue for flow.
+- My logo, small, in one corner.
+- One idea per scene and about 12 words on screen, large enough to read on a phone.
+
+DRAW IT CORRECTLY
+- A spectacle blind is one flat steel plate shaped like an 8: a solid disc and an open ring of the same outside size, joined by a short web with a hole in it.
+- It sits between two pipe flanges, with a gasket on each side. One flange stud goes through the hole in the web, and the plate turns on that stud.
+- Use the proportions of a 6 inch Class 150 joint: flange 279 mm, bolt circle 241 mm, 8 studs, disc and ring 219 mm, disc centre to ring centre 241 mm, pipe 168 mm. Do not show these numbers.
+- The pivot stud is 22.5 degrees off the top, so the outside half stands up at an angle.
+- Use two views: a side view cut through the pipe (flow, gaskets, gap), and an end view along the pipe with the front flange left out (studs, swing).
+
+SCENES
+1. Title, 4 s: "How to swing a spectacle blind".
+2. The plate alone, 8 s. Labels appear one by one: "Open ring: lets flow through", "Solid disc: blocks flow", "Pivot hole".
+3. Side view, 6 s: arrows flow through the ring. "Open: the ring is in the line".
+4. Step 1, 6 s: "Close valves, lock and tag, release pressure, drain, purge". The arrows stop and the pipe empties.
+5. Step 2, 5 s: "Loosen every stud, far side first". No stud comes out yet.
+6. Step 3, 5 s: "Spread the flanges. Check nothing is trapped inside".
+7. Step 4, 10 s: "Keep the pivot stud, remove the rest, swing half a turn". The old gaskets come out too.
+8. Step 5, 5 s: "Fit new gaskets on both sides".
+9. Step 6, 7 s: "Refit studs, tighten crosswise, leak test, update the tag".
+10. Side view, 8 s: arrows stop at the disc. "Closed: the solid disc is in the line". Then: "Ring outside means closed. Disc outside means open".
+11. End card, 6 s: "Need a spectacle blind? Send size, class, material and facing. Get a written quote at remaxforge.com".
+During steps 1 to 6, keep this line at the bottom: "Always follow your site's work permit and isolation procedure."
+
+DO NOT INCLUDE
+- Phone numbers, emails, WhatsApp, prices, stock, delivery times, offers, reviews, customer names or approvals.
+- Technical facts that are not in this prompt.
+
+BEFORE YOU SEND IT
+Look at a still from every scene and three from the swing. Fix anything misspelled, cut off, overlapping or too small to read on a phone. Check that the whole plate stays on screen while it swings, that no stud comes out before the flanges are spread, and that the ring is outside when the line is closed.
