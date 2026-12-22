@@ -71,6 +71,38 @@ export const industriesData = {
       {
         "title": "ASME B16.5 Standard",
         "url": "/standards/asme-b16-5/"
+      },
+      {
+        "title": "Weld Neck Flanges for Oil & Gas",
+        "url": "/products/flanges/weld-neck-flange-for-oil-and-gas/"
+      },
+      {
+        "title": "Blind Flanges for Oil & Gas",
+        "url": "/products/flanges/blind-flange-for-oil-and-gas/"
+      },
+      {
+        "title": "Slip-On Flanges for Oil & Gas Utility Lines",
+        "url": "/products/flanges/slip-on-flange-for-oil-and-gas/"
+      },
+      {
+        "title": "Socket Weld Flanges for Oil & Gas",
+        "url": "/products/flanges/socket-weld-flange-for-oil-and-gas/"
+      },
+      {
+        "title": "Lap Joint Flanges for Oil & Gas",
+        "url": "/products/flanges/lap-joint-flange-for-oil-and-gas/"
+      },
+      {
+        "title": "Spectacle Blinds for Oil & Gas",
+        "url": "/products/flanges/spectacle-blind-flange-for-oil-and-gas/"
+      },
+      {
+        "title": "RTJ Flanges for Oil & Gas",
+        "url": "/products/flanges/rtj-flange-ring-type-joint-for-oil-and-gas/"
+      },
+      {
+        "title": "Offshore & Subsea Flanges",
+        "url": "/products/flanges/subsea-offshore-flange-manufacturer/"
       }
     ],
     "sections": [
@@ -176,6 +208,10 @@ export const industriesData = {
       {
         "title": "Hastelloy C-276",
         "url": "/materials/hastelloy-c276-flanges/"
+      },
+      {
+        "title": "Blind Flanges for Pharmaceutical Plants",
+        "url": "/products/flanges/blind-flange-for-pharmaceutical/"
       }
     ]
   },
@@ -246,6 +282,22 @@ export const industriesData = {
       {
         "title": "ASME B16.5 Standard",
         "url": "/standards/asme-b16-5/"
+      },
+      {
+        "title": "Weld Neck Flanges for Power Plants",
+        "url": "/products/flanges/weld-neck-flange-for-power-generation/"
+      },
+      {
+        "title": "Slip-On Flanges for Power Plants",
+        "url": "/products/flanges/slip-on-flange-for-power-generation/"
+      },
+      {
+        "title": "Socket Weld Flanges for Power Plants",
+        "url": "/products/flanges/socket-weld-flange-for-power-generation/"
+      },
+      {
+        "title": "Spectacle Blinds for Power Plants",
+        "url": "/products/flanges/spectacle-blind-flange-for-power-generation/"
       }
     ],
     "sections": [
@@ -334,6 +386,22 @@ export const industriesData = {
       {
         "title": "ASME B16.47 Standard",
         "url": "/standards/asme-b16-47/"
+      },
+      {
+        "title": "Slip-On Flanges for Water Projects",
+        "url": "/products/flanges/slip-on-flange-for-water-infrastructure/"
+      },
+      {
+        "title": "Blind Flanges for Water Projects",
+        "url": "/products/flanges/blind-flange-for-water-infrastructure/"
+      },
+      {
+        "title": "Lap Joint Flanges for Water Projects",
+        "url": "/products/flanges/lap-joint-flange-for-water-infrastructure/"
+      },
+      {
+        "title": "Threaded Flanges for Water Lines",
+        "url": "/products/flanges/threaded-flange-for-water-infrastructure/"
       }
     ],
     "sections": [
@@ -444,6 +512,22 @@ export const industriesData = {
       {
         "title": "JIS B2220 Standard",
         "url": "/standards/jis-b2220/"
+      },
+      {
+        "title": "Weld Neck Flanges for Marine Piping",
+        "url": "/products/flanges/weld-neck-flange-for-marine/"
+      },
+      {
+        "title": "Blind Flanges for Marine Piping",
+        "url": "/products/flanges/blind-flange-for-marine/"
+      },
+      {
+        "title": "Threaded Flanges for Marine Piping",
+        "url": "/products/flanges/threaded-flange-for-marine/"
+      },
+      {
+        "title": "Offshore & Subsea Flanges",
+        "url": "/products/flanges/subsea-offshore-flange-manufacturer/"
       }
     ]
   },
@@ -514,6 +598,30 @@ export const industriesData = {
       {
         "title": "SS 316/316L Material",
         "url": "/materials/stainless-steel-316-flanges/"
+      },
+      {
+        "title": "Socket Weld Flanges for Chemical Plants",
+        "url": "/products/flanges/socket-weld-flange-for-chemical-processing/"
+      },
+      {
+        "title": "Non-Porous & Lined Blind Flanges",
+        "url": "/products/flanges/non-porous-lined-blind-flange/"
+      },
+      {
+        "title": "Weld Neck Flanges for Petrochemical Plants",
+        "url": "/products/flanges/weld-neck-flange-for-petrochemical/"
+      },
+      {
+        "title": "Lap Joint Flanges for Petrochemical Plants",
+        "url": "/products/flanges/lap-joint-flange-for-petrochemical/"
+      },
+      {
+        "title": "Spectacle Blinds for Petrochemical Plants",
+        "url": "/products/flanges/spectacle-blind-flange-for-petrochemical/"
+      },
+      {
+        "title": "RTJ Flanges for Petrochemical Plants",
+        "url": "/products/flanges/rtj-flange-ring-type-joint-for-petrochemical/"
       }
     ],
     "sections": [

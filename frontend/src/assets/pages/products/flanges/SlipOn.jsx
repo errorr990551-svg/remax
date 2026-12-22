@@ -17,6 +17,7 @@ import {
   RelatedFlanges
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
+import FlangeVariantLinks from '../../../components/products/flanges/FlangeVariantLinks.jsx';
 
 const SlipOn = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -443,6 +444,7 @@ const SlipOn = () => {
               </div>
             </div>
           </div>
+          <FlangeVariantLinks slug="slip-on-flange" />
           {/* Shared industries grid */}
           <IndustriesApplications />
         </div>

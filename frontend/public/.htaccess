@@ -109,12 +109,14 @@ ErrorDocument 410 /404.html
 
   # 3c. Legacy Category & Service URLs (from GSC Coverage Audit)
   RewriteRule ^category/socket-weld-fittings/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-coupling-fittings/ [R=301,L]
-  RewriteRule ^category/butt-weld-fittings/?$ https://remaxforge.com/products/buttweld-fittings/butt-weld-elbow-fittings/ [R=301,L]
+  RewriteRule ^category/butt-weld-fittings/?$ https://remaxforge.com/products/buttweld-fittings/ [R=301,L]
+  RewriteRule ^category/threaded-fitting/?$ https://remaxforge.com/products/forged-fittings/ [R=301,L]
   RewriteRule ^category/plate/?$ https://remaxforge.com/product-details/boiler-quality-plate/ [R=301,L]
   RewriteRule ^category/pipe/?$ https://remaxforge.com/products/pipes/alloy-steel-pipes/ [R=301,L]
   RewriteRule ^category/tubes/?$ https://remaxforge.com/products/pipes/alloy-steel-pipes/ [R=301,L]
   RewriteRule ^service/dimension-chart/?$ https://remaxforge.com/tech-info/dimension-chart/ [R=301,L]
   RewriteRule ^service/weight-chart/?$ https://remaxforge.com/tech-info/weight-chart/ [R=301,L]
+  RewriteRule ^service/(mechanical-properties|chemical-composition)/?$ https://remaxforge.com/tech-info/$1/ [R=301,L]
   RewriteRule ^jharkhand/dhanbad/?$ https://remaxforge.com/dhanbad/ [R=301,L]
 
   # 3d. Obsolete Product Lines (Round Bar, Plate types, Pipe types)
@@ -132,7 +134,10 @@ ErrorDocument 410 /404.html
   RewriteRule ^product-details/threaded-nipple-fitting/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-nipple-fittings/ [R=301,L]
   RewriteRule ^product-details/threaded-elbow/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-elbow-fittings/ [R=301,L]
   RewriteRule ^product-details/threaded-flange/?$ https://remaxforge.com/products/flanges/threaded-flange/ [R=301,L]
-  RewriteRule ^product-details/quend-plates/?$ https://remaxforge.com/product-details/hardox-plate/ [R=301,L]
+  RewriteRule ^product-details/threaded-plug/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-plug-fittings/ [R=301,L]
+  RewriteRule ^product-details/threaded-tee-?/?$ https://remaxforge.com/products/forged-fittings/ [R=301,L]
+  RewriteRule ^product-details/butt-weld-elbow-fittings/?$ https://remaxforge.com/products/buttweld-fittings/butt-weld-elbow-fittings/ [R=301,L]
+  RewriteRule ^product-details/(quend|quard)-plates/?$ https://remaxforge.com/product-details/hardox-plate/ [R=301,L]
   RewriteRule ^product-details/offshore-steel-plate/?$ https://remaxforge.com/product-details/boiler-quality-plate/ [R=301,L]
   RewriteRule ^product-details/brass-pipes/?$ https://remaxforge.com/products/pipes/alloy-steel-pipes/ [R=301,L]
   RewriteRule ^product-details/tantalum-pipe/?$ https://remaxforge.com/products/pipes/alloy-steel-pipes/ [R=301,L]
@@ -144,11 +149,12 @@ ErrorDocument 410 /404.html
   RewriteRule ^product-details/stub-end-flange/?$ https://remaxforge.com/products/flanges/lap-joint-flange/ [R=301,L]
   RewriteRule ^product-details/(socket-weld-(?:coupling|union|elbow|tee|lateral-tee|cross|cap|reducer-insert|nipple|bushing|plug)-fittings)/?$ https://remaxforge.com/products/socket-weld-fittings/$1/ [R=301,L]
   RewriteRule ^product-details/(carbon-steel-plate|nickel-alloy-plate)/?$ https://remaxforge.com/product-details/boiler-quality-plate/ [R=301,L]
-  RewriteRule ^product-details/titanium-pipe/?$ https://remaxforge.com/products/pipes/alloy-steel-pipes/ [R=301,L]
+  RewriteRule ^product-details/(titanium|incoloy)-pipe/?$ https://remaxforge.com/products/pipes/alloy-steel-pipes/ [R=301,L]
   RewriteRule ^products/forged-fittings/union/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-union-fittings/ [R=301,L]
   RewriteRule ^products/forged-fittings/bush/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-bushing-fittings/ [R=301,L]
   RewriteRule ^products/forged-fittings/socket-weld-(elbow|tee)/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-$1-fittings/ [R=301,L]
   RewriteRule ^products/forged-fittings/.+$ https://remaxforge.com/products/forged-fittings/ [R=301,L]
+  RewriteRule ^blogs/forged-v-s-cast-fittings/?$ https://remaxforge.com/blogs/forged-vs-cast-fittings/ [R=301,L]
   RewriteRule ^Remax(\s|%20)Brochure\.pdf$ https://remaxforge.com/brochure/ [R=301,L]
   RewriteRule ^Remax(\s|%20)GST(\s|%20)Certificate\.pdf$ https://remaxforge.com/remax-gst-certificate.pdf [R=301,L]
   RewriteRule ^Udyam\.pdf$ https://remaxforge.com/udyam-registration-certificate.pdf [R=301,L]
@@ -164,7 +170,7 @@ ErrorDocument 410 /404.html
   RewriteRule ^product-details/?$ https://remaxforge.com/product-details/boiler-quality-plate/ [R=301,L]
   RewriteRule ^tech-info/?$ https://remaxforge.com/tech-info/dimension-chart/ [R=301,L]
   RewriteRule ^about/?$ https://remaxforge.com/about-us/ [R=301,L]
-  RewriteRule ^certificates/?$ https://remaxforge.com/certification/ [R=301,L]
+  RewriteRule ^certificates?/?$ https://remaxforge.com/certification/ [R=301,L]
 
   # 3f. Non-Self-Canonical City Redirects (Fixes H3)
   RewriteRule ^naharlagun/?$ https://remaxforge.com/itanagar/ [R=301,L]

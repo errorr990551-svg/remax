@@ -692,6 +692,10 @@ export const materialsData = {
       {
         "title": "Marine Industry",
         "url": "/industries/marine/"
+      },
+      {
+        "title": "Duplex & Super Duplex Blind Flanges",
+        "url": "/products/flanges/duplex-blind-flange-manufacturer/"
       }
     ],
     "sections": [
@@ -821,7 +825,11 @@ export const materialsData = {
         "url": "/industries/oil-and-gas/"
       },
       {"title": "Subsea & Offshore Flanges", "url": "/products/flanges/subsea-offshore-flange-manufacturer/"},
-      {"title": "Duplex vs Super Duplex Guide", "url": "/blogs/duplex-vs-super-duplex/"}
+      {"title": "Duplex vs Super Duplex Guide", "url": "/blogs/duplex-vs-super-duplex/"},
+      {
+        "title": "Duplex & Super Duplex Blind Flanges",
+        "url": "/products/flanges/duplex-blind-flange-manufacturer/"
+      }
     ],
     "sections": [
       {
@@ -1325,6 +1333,10 @@ export const materialsData = {
       {
         "title": "Chemical Processing",
         "url": "/industries/chemical-processing/"
+      },
+      {
+        "title": "Nickel Alloy Blind Flanges",
+        "url": "/products/flanges/nickel-blind-flange-manufacturer/"
       }
     ],
     "sections": [
@@ -1443,6 +1455,10 @@ export const materialsData = {
       {
         "title": "Monel 400 Flanges",
         "url": "/materials/monel-400-flanges/"
+      },
+      {
+        "title": "Nickel Alloy Blind Flanges",
+        "url": "/products/flanges/nickel-blind-flange-manufacturer/"
       }
     ],
     "sections": [
@@ -1567,7 +1583,11 @@ export const materialsData = {
         "title": "Hastelloy C-276",
         "url": "/materials/hastelloy-c276-flanges/"
       },
-      {"title": "Spectacle Blinds for HF Alkylation Isolation", "url": "/products/flanges/spectacle-blind-flange/"}
+      {"title": "Spectacle Blinds for HF Alkylation Isolation", "url": "/products/flanges/spectacle-blind-flange/"},
+      {
+        "title": "Nickel Alloy Blind Flanges",
+        "url": "/products/flanges/nickel-blind-flange-manufacturer/"
+      }
     ],
     "sections": [
       {

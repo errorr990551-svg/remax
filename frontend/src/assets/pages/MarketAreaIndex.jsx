@@ -192,11 +192,12 @@ const MarketAreaIndex = () => {
                   <div className="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">
                     Cities & Industrial Zones:
                   </div>
+                  {/* Towns without their own page link to the state page */}
                   <div className="flex flex-wrap gap-2">
                     {st.cities.map((ct, cIdx) => (
                       <Link
                         key={cIdx}
-                        to={ct.path}
+                        to={ct.path ?? st.hubUrl}
                         className="text-xs bg-white border border-slate-200 hover:border-[#D71920] hover:text-[#D71920] px-3 py-1.5 rounded-lg transition font-medium text-slate-700"
                       >
                         {ct.name}

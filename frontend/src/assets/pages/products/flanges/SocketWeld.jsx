@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle }
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { MaterialGradesTable, StandardsTable, FlangeFaceTypes, TestingInspection, DocumentsCertificates, SurfaceFinish, ExportMarkets, IndustriesApplications, WhyChooseRemax, HowToOrder, FlangeDimensionsTable, FlangeFAQs, RelatedFlanges } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
+import FlangeVariantLinks from '../../../components/products/flanges/FlangeVariantLinks.jsx';
 
 const SocketWeld = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -283,6 +284,7 @@ const SocketWeld = () => {
               ))}
             </div>
           </div>
+          <FlangeVariantLinks slug="socket-weld-flange" />
           <IndustriesApplications />
         </div>
 

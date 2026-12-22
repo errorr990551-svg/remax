@@ -18,6 +18,7 @@ import {
   RelatedFlanges
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
+import FlangeVariantLinks from '../../../components/products/flanges/FlangeVariantLinks.jsx';
 
 const Blind = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -391,6 +392,7 @@ const Blind = () => {
               ))}
             </div>
           </div>
+          <FlangeVariantLinks slug="blind-flange" />
           <IndustriesApplications />
         </div>
 

@@ -18,6 +18,7 @@ import {
   RelatedFlanges
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
+import FlangeVariantLinks from '../../../components/products/flanges/FlangeVariantLinks.jsx';
 
 const WeldNeck = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -420,6 +421,7 @@ const WeldNeck = () => {
               </p>
             </div>
           </div>
+          <FlangeVariantLinks slug="weld-neck-flange" />
           <IndustriesApplications />
         </div>
 

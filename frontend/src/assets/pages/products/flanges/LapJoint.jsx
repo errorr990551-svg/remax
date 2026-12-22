@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle }
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { MaterialGradesTable, StandardsTable, FlangeFaceTypes, TestingInspection, DocumentsCertificates, SurfaceFinish, ExportMarkets, IndustriesApplications, WhyChooseRemax, HowToOrder, FlangeDimensionsTable, FlangeFAQs, RelatedFlanges } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
+import FlangeVariantLinks from '../../../components/products/flanges/FlangeVariantLinks.jsx';
 
 const LapJoint = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -269,6 +270,7 @@ const LapJoint = () => {
               ))}
             </div>
           </div>
+          <FlangeVariantLinks slug="lap-joint-flange" />
           <IndustriesApplications />
         </div>
 

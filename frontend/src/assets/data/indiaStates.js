@@ -34,20 +34,13 @@ export const INDIA_STATES = [
         "path": "/itanagar/"
       },
       {
-        "name": "Naharlagun",
-        "path": "/naharlagun/"
+        "name": "Pasighat"
       },
       {
-        "name": "Pasighat",
-        "path": "/pasighat/"
+        "name": "Tawang"
       },
       {
-        "name": "Tawang",
-        "path": "/tawang/"
-      },
-      {
-        "name": "Ziro",
-        "path": "/ziro/"
+        "name": "Ziro"
       }
     ],
     "hubUrl": "/market-area/arunachal-pradesh/"

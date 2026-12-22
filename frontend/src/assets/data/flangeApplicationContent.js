@@ -659,6 +659,14 @@ export const flangeApplicationContent = {
       [
         "/blogs/blind-flange-vs-blank-flange/",
         "Blind vs blank flange"
+      ],
+      [
+        "/products/flanges/spectacle-blind-flange-for-oil-and-gas/",
+        "Spectacle blinds for oil and gas"
+      ],
+      [
+        "/products/flanges/spectacle-blind-flange-for-petrochemical/",
+        "Spectacle blinds for petrochemical plants"
       ]
     ]
   },
