@@ -1,7 +1,7 @@
 """Apply researched town content to exportCitiesData.js.
 Usage (from repo root): python3 content-plan/apply_towns.py <batch.json>
 batch.json: {"country/slug": {"h1","mt","md","intro","region","p":[..],"ind":[..],
-             "faq":[[q,a],..],"src":[wikipedia titles],"ll":[lat,lon] or null,"port": optional override}}
+             "faq":[[q,a],..],"src":[wikipedia titles or full URLs],"ll":[lat,lon] or null,"port": optional override}}
 """
 import json, math, sys
 
@@ -70,7 +70,8 @@ def main(path):
                         f'flange price {city.lower()}; flange exporter to {e["country"].lower()}',
             'standards': 'ASME B16.5 / B16.47', 'intro': b['intro'],
         })
-        srcs = [W + t.replace(' ', '_') for t in b['src']] + ([psrc] if psrc and W + psrc[len(W):] not in [W + t.replace(' ', '_') for t in b['src']] else [])
+        srcs = [t if t.startswith('http') else W + t.replace(' ', '_') for t in b['src']]  # full URLs for non-Wikipedia sources
+        srcs += [psrc] if psrc and psrc not in srcs else []
         local = {'region': b['region'], 'paragraphs': b['p'], 'industries': b['ind'], 'sources': srcs}
         if port:
             local['port'] = port

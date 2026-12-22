@@ -61,16 +61,45 @@ export const exportCitiesData = {
     "countrySlug": "united-states",
     "citySlug": "corpus-christi",
     "url": "/export/united-states/corpus-christi/",
-    "whyThisCity": "Refining + export port, fast-growing LNG hub.",
-    "h1": "Flange Supplier in Corpus Christi, TX | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Corpus Christi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Corpus Christi, TX, United States. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving corpus christi; flange supplier corpus christi; flange wholesaler corpus christi; flange exporter to corpus christi",
-    "standards": "ASME B16.5 / B16.47, ASTM A105/A182",
-    "faqQ1": "Which flange materials and grades are most common for United States buyers?",
+    "h1": "Flange Supplier in Corpus Christi, Texas",
+    "metaTitle": "Flange Supplier in Corpus Christi, Texas | Remax Forge",
+    "metaDescription": "Flanges for Corpus Christi oil, petrochemical and port terminal work: ASME B16.5 weld neck, RTJ and blind flanges, A105 to duplex, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier corpus christi, tx; flange manufacturer for corpus christi, tx; flange price corpus christi, tx; flange exporter to united states",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Corpus Christi?",
     "faqQ3": "Are your flanges third-party inspected for United States projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for refinery contractors, terminal operators and distributors in Corpus Christi, the Gulf Coast city on Corpus Christi Bay.",
+    "local": {
+      "region": "Nueces County, Texas (Corpus Christi Bay)",
+      "paragraphs": [
+        "Corpus Christi is the eighth-most populous city in Texas, with 317,247 residents in a July 2025 estimate, and the seat of Nueces County. It lies where Nueces Bay meets Corpus Christi Bay, at the centre of a metropolitan area of about 442,600 people. The Port of Corpus Christi is one of the largest ports in the United States by total waterborne tonnage and one of the leading export points for American energy, along with agricultural products and general cargo. The local economy rests on energy, oil and petrochemicals, manufacturing, healthcare, tourism and maritime commerce, and the city is home to Naval Air Station Corpus Christi.",
+        "Refining, petrochemical and export terminal work asks for heavier flanges than building trades: Class 300 to 1500 weld necks and ring-joint flanges in A105 for hydrocarbon lines, A350 LF2 where liquefied gas runs cold, and duplex F51 or F316L on seawater cooling and chemical duty. Sour service lines can be supplied to NACE MR0175 on request. Blinds and long weld necks complete most turnaround lists. Send the line class, grade, facing and bore schedule for each item, and say whether you need PMI or third-party inspection; each flange carries its heat number on the EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Gulf Coast refinery turnarounds",
+        "Energy export terminal piping",
+        "Corpus Christi Bay petrochemical plants"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Corpus_Christi,_Texas"
+      ],
+      "port": "Port of Corpus Christi (sea freight); Corpus Christi International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply ring-joint flanges for Corpus Christi plant work?",
+        "a": "Yes. RTJ weld neck and blind flanges are made to ASME B16.5 with the groove machined for the ring number your class and size require. Give the ring number or the class and size, the grade and the bore schedule, and the quote confirms each item with its certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1/2 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 120 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 3/4 in on a 82.6 mm bolt circle; the ring-joint version takes ring R12. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 1500 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 250.6 bar at 50 °C (material group 1.1), against 255.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "united-states/new-orleans": {
     "tier": "1",
@@ -79,16 +108,45 @@ export const exportCitiesData = {
     "countrySlug": "united-states",
     "citySlug": "new-orleans",
     "url": "/export/united-states/new-orleans/",
-    "whyThisCity": "Gulf Coast port and petrochemical distribution.",
-    "h1": "Flange Supplier in New Orleans, LA | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier New Orleans | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to New Orleans, LA, United States. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving new orleans; flange supplier new orleans; flange wholesaler new orleans; flange exporter to new orleans",
-    "standards": "ASME B16.5 / B16.47, ASTM A105/A182",
-    "faqQ1": "Is there a minimum order quantity for export orders to New Orleans?",
+    "h1": "Flange Supplier in New Orleans, Louisiana",
+    "metaTitle": "Flange Supplier in New Orleans, Louisiana | Remax Forge",
+    "metaDescription": "Flanges for New Orleans refining, petrochemical and offshore service work: ASME B16.5 weld neck, blind and RTJ, A105 to duplex, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier new orleans, la; flange manufacturer for new orleans, la; flange price new orleans, la; flange exporter to united states",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for United States projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in New Orleans?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for river terminal operators, fabrication yards and distributors in New Orleans and along the lower Mississippi River in Louisiana.",
+    "local": {
+      "region": "Orleans Parish, Louisiana (Mississippi River)",
+      "paragraphs": [
+        "New Orleans had 383,997 residents at the 2020 census and is coextensive with Orleans Parish, set on the Mississippi River in Louisiana. The Port of New Orleans is the fifth-largest port in the United States by volume, and the neighbouring Port of South Louisiana is the world's busiest by bulk tonnage; together they form the fourth-largest port system in the country. The region holds a significant share of the nation's oil refining and petrochemical capacity, and the city serves as a base for onshore and offshore oil and gas activity.",
+        "Offshore service bases and river terminals need flanges that stand up to salt water and frequent handling: duplex F51 and F316L for seawater and firewater, Class 600 to 2500 weld necks and ring-joint flanges for high-pressure gas and process lines, and A105 blinds for isolation. Refineries and petrochemical plants upriver order Class 300 weld necks in A105 and alloy grades such as F11 and F22 for hot service, with NACE MR0175 compliance where hydrogen sulphide is present. List each item with class, facing, grade and schedule; the quote states the certificate, PMI and inspection supplied for every line."
+      ],
+      "industries": [
+        "Offshore service bases and fabrication yards",
+        "Mississippi River bulk terminals",
+        "Upriver refining and petrochemicals"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Orleans"
+      ],
+      "port": "Port of New Orleans on the Mississippi River (sea freight); New Orleans International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which port do flanges for New Orleans arrive at?",
+        "a": "Usually the Port of New Orleans itself, on the Mississippi, the fifth-largest US port by volume. For sites upriver, delivery can be routed through the Port of South Louisiana or by road from New Orleans; name the site and the Incoterm, and the quote confirms the routing."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3/4 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 130 mm across with a minimum thickness of 25.4 mm, and takes 4 studs of 3/4 in on a 88.9 mm bolt circle; the ring-joint version takes ring R14. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 40.5 bar at 250 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "united-states/tulsa": {
     "tier": "1",
@@ -97,16 +155,45 @@ export const exportCitiesData = {
     "countrySlug": "united-states",
     "citySlug": "tulsa",
     "url": "/export/united-states/tulsa/",
-    "whyThisCity": "Oil & gas equipment manufacturing and distribution hub.",
-    "h1": "Flange Supplier in Tulsa, OK | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Tulsa | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Tulsa, OK, United States. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving tulsa; flange supplier tulsa; flange wholesaler tulsa; flange exporter to tulsa",
-    "standards": "ASME B16.5 / B16.47, ASTM A105/A182",
-    "faqQ1": "Are your flanges third-party inspected for United States projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Tulsa, Oklahoma",
+    "metaTitle": "Flange Supplier in Tulsa, Oklahoma | Remax Forge",
+    "metaDescription": "Flanges for Tulsa oil and gas, refining and equipment makers: ASME B16.5 weld neck, RTJ, blind and slip-on flanges, A105 to duplex, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier tulsa, ok; flange manufacturer for tulsa, ok; flange price tulsa, ok; flange exporter to united states",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Tulsa?",
     "faqQ3": "What quality testing is performed before export to United States?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for manufacturers, oilfield equipment builders and distributors in Tulsa, the former Oil Capital of the World in north-east Oklahoma.",
+    "local": {
+      "region": "Tulsa County, Oklahoma (county seat)",
+      "paragraphs": [
+        "Tulsa is Oklahoma's second-largest city, with 413,066 residents at the 2020 census, and the seat of Tulsa County, at the heart of a metropolitan area of about 1.06 million. For most of the 20th century it held the nickname Oil Capital of the World, and the US Oil and Gas Association was founded there in 1917. Its manufacturers account for about 60% of Oklahoma's exports. The Tulsa Port of Catoosa sits at the head of the McClellan-Kerr Arkansas River Navigation System, which links the city by the Verdigris and Arkansas rivers to the Mississippi and the Gulf.",
+        "Equipment makers that build skids and process packages for oil and gas need mixed orders: Class 150 to 600 weld neck and slip-on flanges in A105, Class 900 to 2500 weld necks and ring-joint flanges for gas and high-pressure skids, and duplex F51 or F316L where the end user specifies it. Refinery maintenance asks for alloy F11, F22 or F91 on hot service. Send the drawing or line list with class, facing, grade and bore schedule; each flange comes with an EN 10204 3.1 certificate traced to its heat, and PMI or third-party inspection can be added."
+      ],
+      "industries": [
+        "Oil and gas equipment makers",
+        "Skid and process package fabricators",
+        "Arkansas River navigation terminals"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tulsa,_Oklahoma"
+      ],
+      "port": "A US Gulf Coast seaport, then road or rail to Tulsa (sea freight); Tulsa International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges for Tulsa come by barge to the Port of Catoosa?",
+        "a": "It is possible: cargo can move up the McClellan-Kerr Arkansas River Navigation System to the Tulsa Port of Catoosa. Road or rail from a Gulf Coast port is the other route. Tell us the delivery address and the Incoterm, and the quote confirms which route applies."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1/2 Class 2500 flange?",
+        "a": "Per ASME B16.5 it is 135 mm across with a minimum thickness of 30.2 mm, and takes 4 studs of 3/4 in on a 88.9 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 1500 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 209.7 bar at 250 °C (material group 1.1), against 255.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "united-states/chicago": {
     "tier": "1",
@@ -115,16 +202,45 @@ export const exportCitiesData = {
     "countrySlug": "united-states",
     "citySlug": "chicago",
     "url": "/export/united-states/chicago/",
-    "whyThisCity": "Midwest industrial distribution hub.",
-    "h1": "Flange Supplier in Chicago, IL | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Chicago | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Chicago, IL, United States. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving chicago; flange supplier chicago; flange wholesaler chicago; flange exporter to chicago",
-    "standards": "ASME B16.5 / B16.47, ASTM A105/A182",
-    "faqQ1": "How can I get a flange price quote for a project in Chicago?",
+    "h1": "Flange Supplier in Chicago, Illinois",
+    "metaTitle": "Flange Supplier in Chicago, Illinois | Remax Forge",
+    "metaDescription": "Flanges for Chicago plants, utilities and building services: ASME B16.5 weld neck, slip-on, blind and socket weld, A105 to F316L, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier chicago, il; flange manufacturer for chicago, il; flange price chicago, il; flange exporter to united states",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to United States?",
     "faqQ3": "What flange standards do you certify to for United States projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for distributors, mechanical contractors and plant engineers in Chicago and across its metropolitan area on Lake Michigan.",
+    "local": {
+      "region": "Cook County, Illinois (Chicago metropolitan area)",
+      "paragraphs": [
+        "Chicago, the seat of Cook County, is the third-most populous city in the United States, with 2.74 million residents at the 2020 census, on the western shore of Lake Michigan; its metropolitan area has about 9.62 million. Its economy is diverse, with no single industry employing more than 14% of the workforce, and the metro area has the third-largest science and engineering workforce in the nation. The Port of Chicago is run by the Illinois International Port District, whose facilities centre on Calumet Harbor and include Iroquois Landing at the mouth of the Calumet River, grain and bulk liquid storage along Lake Calumet, and Foreign Trade Zone No. 22.",
+        "A diversified economy means mixed orders: Class 150 slip-on and weld neck flanges for HVAC, fire protection and process cooling in commercial buildings, Class 300 and 600 weld necks for steam and industrial plant, socket weld and threaded flanges on small-bore utility lines, and F304L or F316L stainless for food, pharmaceutical and laboratory systems. Distributors stocking for the region can combine sizes from NPS 1/2 to 24 in one container. State the ASME B16.5 class, facing, bore schedule and grade on each line; every flange is supplied with an EN 10204 3.1 certificate traced to its heat."
+      ],
+      "industries": [
+        "Lake Michigan industrial plants",
+        "Commercial HVAC and fire protection",
+        "Midwest pipe and valve distributors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chicago"
+      ],
+      "port": "Port of Chicago, or a US East or Gulf Coast seaport and then rail (sea freight); O'Hare International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges for Chicago come in through the Port of Chicago?",
+        "a": "They can come by ship or barge into the Port of Chicago, or by sea to a US East or Gulf Coast port and then by rail. Name the port of entry, your customs broker if you use one, and the Incoterm; the quote confirms the routing and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/4 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 135 mm across with a minimum thickness of 20.7 mm, and takes 4 studs of 5/8 in on a 98.6 mm bolt circle; the ring-joint version takes ring R18. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 300 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 30.9 bar at 300 °C (material group 2.1), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "united-states/pittsburgh": {
     "tier": "1",
@@ -133,16 +249,45 @@ export const exportCitiesData = {
     "countrySlug": "united-states",
     "citySlug": "pittsburgh",
     "url": "/export/united-states/pittsburgh/",
-    "whyThisCity": "Steel/industrial legacy hub, power generation.",
-    "h1": "Flange Supplier in Pittsburgh, PA | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Pittsburgh | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Pittsburgh, PA, United States. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving pittsburgh; flange supplier pittsburgh; flange wholesaler pittsburgh; flange exporter to pittsburgh",
-    "standards": "ASME B16.5 / B16.47, ASTM A105/A182",
-    "faqQ1": "What quality testing is performed before export to United States?",
+    "h1": "Flange Supplier in Pittsburgh, Pennsylvania",
+    "metaTitle": "Flange Supplier in Pittsburgh, Pennsylvania | Remax Forge",
+    "metaDescription": "Flanges for Pittsburgh steel, energy, hospital and campus work: ASME B16.5 weld neck, slip-on and blind flanges, A105 to F316L, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier pittsburgh, pa; flange manufacturer for pittsburgh, pa; flange price pittsburgh, pa; flange exporter to united states",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for United States projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Pittsburgh?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for engineering firms, mill maintenance crews and distributors in Pittsburgh, where the Allegheny and Monongahela rivers join to form the Ohio.",
+    "local": {
+      "region": "Allegheny County, Pennsylvania (county seat)",
+      "paragraphs": [
+        "Pittsburgh is the county seat of Allegheny County in south-western Pennsylvania, a city of 302,971 people at the 2020 census within a metropolitan area of more than 2.43 million. It stands where the Allegheny and Monongahela rivers meet to form the Ohio. Long known as the Steel City, it has since built an economy around robotics, healthcare, nuclear engineering, biomedical research, finance and education. Its rivers still carry freight: the Port of Pittsburgh was the 20th-largest port in the United States, moving about 34 million short tons of river cargo in 2011, and ranked ninth by domestic trade.",
+        "Steel mills and metal processors still run hot gas, cooling water and hydraulic lines that use Class 300 and 600 weld neck flanges in A105, or F11 and F22 alloy where temperatures climb. Hospitals and university campuses order Class 150 slip-on and weld neck flanges for steam, chilled water and fire protection, and laboratories want F316L. Engineering firms working on power projects often ask for full traceability: each flange carries its heat number on an EN 10204 3.1 certificate, with 3.2 and third-party inspection on request. Send the specification sheet and we quote each line against it."
+      ],
+      "industries": [
+        "Steel mill and metals maintenance",
+        "Hospital and campus steam plants",
+        "Three Rivers engineering firms"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pittsburgh"
+      ],
+      "port": "A US East Coast or Gulf Coast seaport, then rail or road to Pittsburgh (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "How do flanges reach Pittsburgh from India?",
+        "a": "Pittsburgh is inland, so flanges come by sea to a US East Coast or Gulf Coast port and then by rail or road. River barges on the Ohio are another option for heavy lots. Name the port of entry you prefer and the Incoterm; the quote confirms the routing."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2-1/2 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 190 mm across with a minimum thickness of 28.6 mm, and takes 8 studs of 3/4 in on a 149.4 mm bolt circle; the ring-joint version takes ring R26. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 1500 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 225.4 bar at 150 °C (material group 1.1), against 255.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/riyadh": {
     "tier": "1",
@@ -1162,16 +1307,48 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "dumat-al-jandal",
     "url": "/export/saudi-arabia/dumat-al-jandal/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Dumat Al-Jandal | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Dumat Al-Jandal | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Dumat Al-Jandal, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving dumat al-jandal; flange supplier dumat al-jandal; flange wholesaler dumat al-jandal; flange exporter to dumat al-jandal",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "How can I get a flange price quote for a project in Dumat Al-Jandal?",
+    "h1": "Flange Supplier in Dumat Al-Jandal, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Dumat Al-Jandal, Saudi Arabia",
+    "metaDescription": "Flanges for Dumat Al-Jandal oasis farms, wind farm site services and building work in Al-Jouf: ASME B16.5 weld neck, slip-on and blind, 3.1 MTC.",
+    "keywords": "flange supplier dumat al-jandal; flange manufacturer for dumat al-jandal; flange price dumat al-jandal; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Saudi Arabia?",
     "faqQ3": "What flange standards do you certify to for Saudi Arabia projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for farm owners, site-service contractors and builders in Dumat Al-Jandal, the historical capital of the Al-Jouf region.",
+    "local": {
+      "region": "Al-Jouf Province (37 km from Sakaka)",
+      "paragraphs": [
+        "Dumat al-Jandal is an ancient city of ruins and the historical capital of what is now Al-Jouf Province, 37 km from Sakaka. It lies north of the Nafud desert at one end of Wadi Sirhan, was an oasis on the incense route, and its name is usually translated as Dumah of the Stone; the old city is surrounded by the historical Dumat al-Jandal Wall and stands within an oasis. The climate is dry, with about 59 mm of rain a year, a mean temperature of 22.2 °C, January lows of 3.8 °C and August highs of 38.9 °C. Near the town stands Saudi Arabia's first wind farm, 400 MW from 99 turbines, which began producing electricity in 2021.",
+        "Oasis farms, the wind farm and the town each use flanged pipework in their own way. Irrigation mains and well pumps take Class 150 slip-on and weld neck flanges in A105; site services at a wind farm, such as fire water, drainage and the water supply for site buildings, use weld neck flanges with blinds on spare branches; drinking water calls for F316L. Site-service work is usually ordered by package, so a list grouped by system keeps the quote and the certificates easy to check. Send the size, class, facing and pipe schedule for each line, and the quote confirms each item to ASME B16.5 with its EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Al-Jouf oasis farm water",
+        "Wind farm site services",
+        "Wadi Sirhan town building work"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dumat_al-Jandal",
+        "https://www.vision2030.gov.sa/en/explore-more/dumat-aljandal/",
+        "https://www.aljazeera.com/news/2021/8/8/saudi-arabias-first-wind-farm-begins-electricity-production",
+        "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, roughly 660 km south in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges for site services at the Dumat Al-Jandal wind farm?",
+        "a": "Yes, for the water, fire and drainage pipework that site buildings and services use: weld neck, slip-on and blind flanges to ASME B16.5 in carbon or stainless steel. Send the line list with size, class and grade, and the quote confirms each item with its EN 10204 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 280 mm across with a minimum thickness of 38.1 mm, and takes 8 studs of 7/8 in on a 235.0 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 400 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 55.9 bar at 250 °C (material group 1.1), against 68.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/dawadmi": {
     "tier": "1",
@@ -1421,16 +1598,47 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-gwei-iyyah",
     "url": "/export/saudi-arabia/al-gwei-iyyah/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al-Gwei'iyyah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al-Gwei'iyyah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al-Gwei'iyyah, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al-gwei'iyyah; flange supplier al-gwei'iyyah; flange wholesaler al-gwei'iyyah; flange exporter to al-gwei'iyyah",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Al-Gwei'iyyah?",
+    "h1": "Flange Supplier in Al-Gwei'iyyah, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al-Gwei'iyyah, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Al-Gwei'iyyah farms, mineral workings and highway workshops south-west of Riyadh: ASME B16.5 weld neck, slip-on and blind, 3.1 MTC.",
+    "keywords": "flange supplier al-gwei'iyyah; flange manufacturer for al-gwei'iyyah; flange price al-gwei'iyyah; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Al-Gwei'iyyah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for farm owners, mining contractors and workshops in Al-Gwei'iyyah (Al-Quway'iyah), the Riyadh Province governorate on the Riyadh–Taif road.",
+    "local": {
+      "region": "Riyadh Province (Al-Quway'iyah Governorate)",
+      "paragraphs": [
+        "Al-Quway'iyah, also written Al-Gwei'iyyah, is a governorate of Riyadh Province in the centre of the kingdom, 182 km south-west of the capital. It covers 52,000 km² of flat, mountainous plain on the edge of the Arabian Shield, and the 2022 census counted 71,410 people in more than 600 villages and Bedouin settlements. Dawadmi and Marat lie to the north, Al-Muzahmiyya and Dharma to the east, Al-Rain and Wadi ad-Dawasir to the south and Afif to the west. Route No. 40 between Riyadh and Taif crosses the governorate. People here work in trade, agriculture and mining, and a date festival is held every year. The western ranges of the Al-Arid mountains hold granite, gold, zinc, kyanite and feldspar, and the Khnaiguiyah deposit, spread over 353 km², is estimated at 25 million tons of minerals including zinc, copper, iron and manganese.",
+        "Exploration camps, farm boreholes and roadside workshops all need tough carbon steel joints that can be fitted far from a city store. Borehole pumps and date-palm irrigation mains take Class 150 and 300 slip-on and weld neck flanges in A105; process-water and compressed-air lines at mine and quarry sites use weld neck flanges, with blinds on test points and future tie-ins; F316L suits drinking water for villages and camps. Send the pipe size, schedule and material for each line, or the outside diameter, bolt circle and hole count of a flange you are replacing, and the quote confirms the ASME B16.5 part with its EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Al-Arid range mineral workings",
+        "Date palm borehole irrigation",
+        "Riyadh–Taif highway workshops"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Quway'iyah",
+        "https://saudipedia.com/en/article/1214/geography/provinces-and-cities/quwaiyah-governorate",
+        "https://en.wikipedia.org/wiki/Jubail"
+      ],
+      "port": "Jubail Commercial Port, Jubail, roughly 550 km north-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can you deliver flanges to a village in Al-Gwei'iyyah governorate?",
+        "a": "Yes. Sea freight can land at Jubail Commercial Port, King Abdulaziz Port in Dammam or Jeddah Islamic Port, and the quote states the port and the Incoterm, so you or your forwarder know where the goods hand over. Give the village or site name with the enquiry; the flanges ship with EN 10204 3.1 certificates, the Certificate of Origin and the commercial invoice."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3-1/2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 230 mm across with a minimum thickness of 28.6 mm, and takes 8 studs of 3/4 in on a 184.2 mm bolt circle; the ring-joint version takes ring R34. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 400 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 66.8 bar at 50 °C (material group 1.1), against 68.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/hautat-sudair": {
     "tier": "1",
@@ -1968,16 +2176,48 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "jabal-umm-al-ru-us",
     "url": "/export/saudi-arabia/jabal-umm-al-ru-us/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Jabal Umm al Ru'us | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jabal Umm al Ru'us | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jabal Umm al Ru'us, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jabal umm al ru'us; flange supplier jabal umm al ru'us; flange wholesaler jabal umm al ru'us; flange exporter to jabal umm al ru'us",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "What flange standards do you certify to for Saudi Arabia projects?",
+    "h1": "Flange Supplier in Jabal Umm al Ru'us, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Jabal Umm al Ru'us, Saudi Arabia",
+    "metaDescription": "Flanges for contractors and fabrication shops around Jabal Umm al Ru'us, near Dhahran: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC.",
+    "keywords": "flange supplier jabal umm al ru'us; flange manufacturer for jabal umm al ru'us; flange price jabal umm al ru'us; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Jabal Umm al Ru'us?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for oilfield contractors, fabrication shops and building firms working around Jabal Umm al Ru'us, a hill near Dhahran in Saudi Arabia's Eastern Province.",
+    "local": {
+      "region": "Eastern Province (hill near Dhahran)",
+      "paragraphs": [
+        "Jabal Umm al Ru'us is not a town but a hill, about 114 m high according to the GeoNames gazetteer, in the Eastern Province close to Dhahran and Dammam, with the Al-Thuqbah district of Al-Khobar nearby. Dhahran, about 15 km south of Dammam, had 143,936 residents in 2022 and is the headquarters city of the national oil company: the oil concession was granted in 1933, Dammam Well No. 7 became the first commercially viable well, and commercial production began in 1938. King Fahd International Airport is about 40 km from Dhahran. Al-Thuqbah, built in the early 1950s and named after a water source, had 248,888 residents in 2022 and includes the Industrial Thuqbah area.",
+        "Work around the hill comes from three directions: oilfield contractors based in Dhahran, the fabrication and machine shops of Industrial Thuqbah, and road, housing and utility projects across Dammam, Dhahran and Al-Khobar. Process and utility lines at contractor yards use weld neck flanges in Class 300 and 600, in A105 for carbon steel and F316 or F316L where the specification calls for stainless; fabrication shops order slip-on, socket weld and blind flanges by the batch for skids and spools; housing and road works take Class 150 flanges for water and drainage. Send the line list or drawing with size, class, facing, bore and grade, and the quote confirms each item to ASME B16.5 with an EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Dhahran oilfield contractors",
+        "Industrial Thuqbah fabrication shops",
+        "Dammam-area road and housing works"
+      ],
+      "sources": [
+        "https://www.geonames.org/101051",
+        "https://en.wikipedia.org/wiki/Dhahran",
+        "https://en.wikipedia.org/wiki/Al-Thuqbah",
+        "https://en.wikipedia.org/wiki/King_Abdulaziz_Port"
+      ],
+      "port": "King Abdulaziz Port, Dammam, roughly 20 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Is Jabal Umm al Ru'us a town?",
+        "a": "No. It is a hill near Dhahran, listed in the GeoNames gazetteer at about 114 m. We keep this page because buyers search for the name; orders for sites around it ship by sea to King Abdulaziz Port in Dammam, about 20 km away, and the quote states the port and the Incoterm."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 320 mm across with a minimum thickness of 41.3 mm, and takes 12 studs of 7/8 in on a 269.7 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 400 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 53.1 bar at 300 °C (material group 1.1), against 68.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/jalajil": {
     "tier": "1",
@@ -2164,7 +2404,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 650 mm across with a minimum thickness of 55.6 mm, and takes 20 studs of 1-1/4 in on a 571.5 mm bolt circle; the ring-joint version takes ring R65. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 200 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 200 °C?",
         "a": "ASME B16.5 rates it 42.7 bar at 200 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -2381,7 +2621,7 @@ export const exportCitiesData = {
       "region": "Makkah Province (Rabigh Governorate)",
       "paragraphs": [
         "King Abdullah Economic City lies on the Red Sea coast in Rabigh Governorate, about 40 km south of Rabigh and 100 km north of Jeddah. It covers 173 km², was built by Emaar Properties, and has a station on the Haramain High Speed Railway, opened in 2018; KAUST at Thuwal is about 20 km south. Jeddah Islamic Port is roughly 100 km south in a straight line.",
-        "Coastal utilities, district cooling and light industry are the usual buyers. Name the grade for lines near seawater, give the schedule for each weld neck, and list blind flanges for tie-ins left for later phases."
+        "Coastal utilities, district cooling and light industry are the usual buyers. Name the grade for lines near seawater, give the schedule for each weld neck, and list blind flanges for tie-ins left for later phases. Warehousing tenants frequently install sprinkler grids, roof-mounted chillers and compressed-air reticulation in one fit-out, so splitting the bill of materials by tenant unit saves sorting at the gate. Seafront villas and resort amenities need lagoon circulation and irrigation flanges where salty humidity argues for stainless rather than plain carbon. Developers phasing plots over several years can freeze a flange schedule once and repeat it per phase, which keeps spare parts interchangeable; mention the phase numbers and expected call-off rhythm, and each release is quoted against that frozen list."
       ],
       "industries": [
         "District cooling and utilities",
@@ -2429,7 +2669,7 @@ export const exportCitiesData = {
       "region": "Asir Province",
       "paragraphs": [
         "Khamis Mushait is a city in Asir Province with 535,065 residents at the 2022 census, described as the fourth-largest trading centre in Saudi Arabia. It sits 2,066 m above sea level, 884 km from Riyadh, and King Khalid Air Base, with a 12,400 ft runway, is beside the city. Flanges land at the Port of Jazan, roughly 160 km south in a straight line, and climb into Asir by road.",
-        "Traders and contractors here buy a wide range: Class 150 and 300 slip-ons and weld necks, blind flanges and threaded flanges for small lines. A stock-style list with sizes, classes and quantities can be quoted line by line. Traders who restock regularly can send the same list format each time, grouped by type and class, which keeps quotes quick to compare. Stainless lines for food plants or hospitals should name F304 or F316L, and dairy or bottling buyers can ask for the certificate to show each heat in full."
+        "Traders and contractors here buy a wide range: Class 150 and 300 slip-ons and weld necks, blind flanges and threaded flanges for small lines. A stock-style list with sizes, classes and quantities can be quoted line by line. Traders who restock regularly can send the same list format each time, grouped by type and class, which keeps quotes quick to compare. Stainless lines for food plants or hospitals should name F304 or F316L, and dairy or bottling buyers can ask for the certificate to show each heat in full. Wholesalers restocking warehouses usually move fastest on 2, 3 and 4 inch slip-ons, so balancing an assortment toward those sizes reduces dead inventory. Day-night temperature swings cause thermal cycling that can loosen bolting over time, so torque checks after commissioning are worthwhile."
       ],
       "industries": [
         "Trading houses and stockists",
@@ -2573,7 +2813,7 @@ export const exportCitiesData = {
       "region": "Madinah Province",
       "paragraphs": [
         "Knowledge Economic City is a development of about 4.8 km² in Medina, launched by King Abdullah bin Abdulaziz in June 2006 as the third of six economic cities. The project was valued at 30 billion riyals and planned to create 20,000 jobs and homes for 150,000 people. Flanges for the site land at Yanbu Commercial Port on the Red Sea and travel inland to Medina by road.",
-        "Mixed-use districts like this need building services, chilled water and fire lines. Class 150 and 300 flanges in A105 or F316L cover most of them; give the pipe schedule for each weld neck and list blind flanges for future branches."
+        "Mixed-use districts like this need building services, chilled water and fire lines. Class 150 and 300 flanges in A105 or F316L cover most of them; give the pipe schedule for each weld neck and list blind flanges for future branches. Lecture halls, research laboratories and hostels each bring their own mechanical rooms; number every room on the requisition and we bundle accordingly. Laboratory fume-scrubber drains and deionised-water loops call for F316L, while heating hot-water and condenser circuits stay with forged carbon steel."
       ],
       "industries": [
         "Building services contractors",
@@ -3577,7 +3817,7 @@ export const exportCitiesData = {
       "region": "Makkah Province (Al Qunfudhah Governorate)",
       "paragraphs": [
         "Al Qunfudhah is a Red Sea city in Tihamah, Makkah Province, with 42,447 residents in the town and 205,188 in the governorate in 2022; the governorate covers about 5,195 km². It hosts branches of Umm Al-Qura University and Imam Muhammad ibn Saud Islamic University and a technical industrial institute, and a regional airport was started in 2018. The nearest port we ship to is the Port of Jazan, roughly 290 km south-east in a straight line; Jeddah is also an option.",
-        "Seawater, campus and municipal lines are the usual mix. Name the grade on every seawater line, give the schedule for each weld neck, and list the blind flanges for tests and tie-ins."
+        "Seawater, campus and municipal lines are the usual mix. Name the grade on every seawater line, give the schedule for each weld neck, and list the blind flanges for tests and tie-ins. Reverse-osmosis skids along this coast handle concentrated reject brine, so super-duplex or duplex flanges outlast austenitic grades on high-pressure membranes; low-pressure permeate can stay F316L. Campus chillers and dormitory plumbing add bulk Class 150 carbon pieces, ideally grouped under separate purchase-order lines."
       ],
       "industries": [
         "Water and desalination",
@@ -3600,7 +3840,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 345 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 298.5 mm bolt circle; the ring-joint version takes ring R48. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -3758,16 +3998,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "ar-rass",
     "url": "/export/saudi-arabia/ar-rass/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ar Rass | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ar Rass | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ar Rass, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ar rass; flange supplier ar rass; flange wholesaler ar rass; flange exporter to ar rass",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "How can I get a flange price quote for a project in Ar Rass?",
+    "h1": "Flange Supplier in Ar Rass, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Ar Rass, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Ar Rass water networks, farms and pump stations in Al-Qassim: ASME B16.5 slip-on, weld neck and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ar rass; flange manufacturer for ar rass; flange price ar rass; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Saudi Arabia?",
     "faqQ3": "What flange standards do you certify to for Saudi Arabia projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for water contractors, farm owners and municipal maintenance teams in Ar Rass, the Al-Qassim governorate south-west of Buraidah.",
+    "local": {
+      "region": "Al-Qassim Province (Ar Rass Governorate)",
+      "paragraphs": [
+        "Ar Rass lies in Al-Qassim Province, south-west of Buraidah, at an elevation of about 691 m, and Wadi al-Rummah crosses the city. It is the largest governorate in Qassim by area and the third largest by population, with 121,359 residents in 2022, 19 sub-governorates and around 200 villages. The name means an old well: settlers rebuilt the ruined town and extended it into agriculture. The climate is one of extremes, with winter temperatures from about −3 °C to 21 °C and summer temperatures from 39 °C to 50 °C.",
+        "Water for some 200 villages depends on pumping stations, storage tanks, sewage lift stations and long distribution mains, alongside the wells on farms. Pump and valve connections on the mains use Class 150 weld neck and slip-on flanges in A105; treated and chlorinated water lines take F316L; lift stations need blind flanges on inspection openings and spare outlets. Lines laid in winter and run in summer see a wide temperature swing, so give the design temperature as well as the pressure. Send the size, class, facing and pipe schedule for each line, and the quote confirms the ASME B16.5 parts with EN 10204 3.1 certificates."
+      ],
+      "industries": [
+        "Qassim village water networks",
+        "Ar Rass sewage lift stations",
+        "Farm well pumping"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ar_Rass",
+        "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, roughly 580 km west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit drinking-water mains in Ar Rass?",
+        "a": "Village supply mains usually take Class 150 weld neck or slip-on flanges in A105 on the pumping side, and F316L stainless where the water is treated or chlorinated. Give the pipe size, schedule and working pressure, and the quote confirms each flange to ASME B16.5 with its EN 10204 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3-1/2 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 230 mm across with a minimum thickness of 35 mm, and takes 8 studs of 7/8 in on a 184.2 mm bolt circle; the ring-joint version takes ring R34. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 400 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 60.1 bar at 150 °C (material group 1.1), against 68.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/ras-tanura": {
     "tier": "1",
@@ -3930,7 +4200,7 @@ export const exportCitiesData = {
       "region": "Makkah Region (Ranyah Governorate)",
       "paragraphs": [
         "Ranyah is a governorate in the Makkah Region, lying in the valley of the same name, with 45,942 residents in 2010. Public detail on the town is limited, so we confirm the road route once you send the site address. Flanges for Ranyah come by sea to Jeddah Islamic Port, roughly 280 km west in a straight line, then go on by road. A full line list sent in one RFQ keeps the order in one consignment and avoids a second, separate road trip.",
-        "Valley towns usually order water supply, pumping and farm irrigation lines, with spares for maintenance. Class 150 A105 slip-ons cover most low-pressure water; give the pump discharge pressure where it is higher."
+        "Valley towns usually order water supply, pumping and farm irrigation lines, with spares for maintenance. Class 150 A105 slip-ons cover most low-pressure water; give the pump discharge pressure where it is higher. Wadi farms lift groundwater with diesel or solar-powered pumpsets whose discharge spools are short and easily misaligned; supplying matching companion pieces for both ends of each spool keeps alignment true. Municipal reservoirs and tanker filling stations need sturdy blind ends for future extensions."
       ],
       "industries": [
         "Water supply and pumping",
@@ -4060,16 +4330,51 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "sabt-al-alaya",
     "url": "/export/saudi-arabia/sabt-al-alaya/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Sabt Al Alaya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Sabt Al Alaya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Sabt Al Alaya, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving sabt al alaya; flange supplier sabt al alaya; flange wholesaler sabt al alaya; flange exporter to sabt al alaya",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Sabt Al Alaya, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Sabt Al Alaya, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for Sabt Al Alaya water pumping, hospital plant rooms and building work in Balqarn, Aseer: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC.",
+    "keywords": "flange supplier sabt al alaya; flange manufacturer for sabt al alaya; flange price sabt al alaya; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Sabt Al Alaya?",
     "faqQ3": "What quality testing is performed before export to Saudi Arabia?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for municipal contractors, hospital maintenance teams and builders in Sabt Al Alaya, the seat of Balqarn Governorate in Aseer.",
+    "local": {
+      "region": "Aseer Province (seat of Balqarn Governorate)",
+      "paragraphs": [
+        "Sabt Al Alaya is the seat of Balqarn Governorate, in the north-west of Aseer Province, north of Abha. The governorate is bordered by Al-Bahah Province to the north, Makkah Province to the west, Bishah to the east and Al-Namas and Al-Majardah to the south. It had 60,012 residents in 2022, the sixth largest population in Aseer, and is divided into 9 administrative centres. The town itself, listed in census tables as Al-'Ulayah, grew from 17,341 people in 2004 to 19,956 in 2010 and 20,250 in 2022. Roads 30 and 15 serve it, Abha Airport, 242 km away, is the nearest airport, and the town has its own hospital.",
+        "A governorate seat needs water pumped to its villages, plant rooms for its hospital and government buildings, and services for new houses and schools. Pump stations and water mains use Class 150 and 300 slip-on and weld neck flanges in A105; hospital plant rooms take weld neck flanges on chilled-water, hot-water and fire lines, with F304 or F316L on clean and drinking water; blinds close branches kept for later extensions. Send a list with size, class, facing and grade for each line, or the dimensions of the flange you are replacing, and the quote confirms the ASME B16.5 part with an EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Balqarn municipal water pumping",
+        "Hospital plant room maintenance",
+        "Governorate building projects"
+      ],
+      "sources": [
+        "https://saudipedia.com/en/article/1147/geography/provinces-and-cities/balqarn-governorate",
+        "https://www.okaz.com.sa/article/228083",
+        "https://al-jazirah.com/2003/20030329/hv1.htm",
+        "https://www.citypopulation.de/en/saudiarabia/asir/0611__balqarn/",
+        "https://sabq.org/article/0yXyk-I",
+        "https://en.wikipedia.org/wiki/Jeddah_Islamic_Port",
+        "https://en.wikipedia.org/wiki/Jizan"
+      ],
+      "port": "Jeddah Islamic Port or the Port of Jazan, then by road (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which port do flanges for Sabt Al Alaya arrive through?",
+        "a": "Sea freight can land at Jeddah Islamic Port or the Port of Jazan and continue by road to Balqarn. The quote names the port and the Incoterm, and each flange ships with its EN 10204 3.1 certificate, the Certificate of Origin and the commercial invoice."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 380 mm across with a minimum thickness of 47.7 mm, and takes 12 studs of 1 in on a 330.2 mm bolt circle; the ring-joint version takes ring R49. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 400 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 64.2 bar at 50 °C (material group 2.2), against 66.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/sabya": {
     "tier": "1",
@@ -4464,16 +4769,47 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "as-sulayyil",
     "url": "/export/saudi-arabia/as-sulayyil/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in As Sulayyil | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier As Sulayyil | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to As Sulayyil, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving as sulayyil; flange supplier as sulayyil; flange wholesaler as sulayyil; flange exporter to as sulayyil",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "How can I get a flange price quote for a project in As Sulayyil?",
+    "h1": "Flange Supplier in As Sulayyil, Saudi Arabia",
+    "metaTitle": "Flange Supplier in As Sulayyil, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for As Sulayyil water supply, road services and building work in southern Riyadh Province: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC.",
+    "keywords": "flange supplier as sulayyil; flange manufacturer for as sulayyil; flange price as sulayyil; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Saudi Arabia?",
     "faqQ3": "What flange standards do you certify to for Saudi Arabia projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, water suppliers and maintenance teams in As Sulayyil, the governorate at the southern end of Riyadh Province.",
+    "local": {
+      "region": "Riyadh Province (Al-Sulayyil Governorate, southern Najd)",
+      "paragraphs": [
+        "Al-Sulayyil Governorate covers 58,000 km² in the south of Riyadh Province, in Najd, with its seat at Al-Sulayyil City, 532 km south of Riyadh. It had roughly 35,000 residents in 2022 and is divided into 13 administrative centres. Al-Aflaj borders it to the north, Najran Region to the south, the Eastern Province to the east and Wadi ad-Dawasir to the west. Main Road 10, which runs from the south-west of the kingdom to the Saudi–UAE border, passes through the governorate and is its main land route. The nearest airport is at Wadi ad-Dawasir, about 52 km away, and the nearest international airport is King Khalid International in Riyadh, 563 km away.",
+        "Pipework here serves water supply for the administrative centres, the service stations and workshops along Road 10, and the schools, clinics and offices of the town. Water and fire lines take Class 150 and 300 slip-on and weld neck flanges in A105; small-bore fuel and compressed-air lines at service stations use threaded and socket weld flanges in A105; drinking water uses F316L. Because every delivery travels a long way by road, it pays to order spares and blind flanges in the same consignment. Send a full list with size, class, facing and grade, and the quote confirms each item to ASME B16.5 with an EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Administrative-centre water supply",
+        "Road 10 service stations",
+        "Southern Najd building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/As_Sulayyil",
+        "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%84",
+        "https://en.wikipedia.org/wiki/Jizan"
+      ],
+      "port": "Port of Jazan, Jizan, roughly 510 km south-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which Saudi port serves an As Sulayyil delivery?",
+        "a": "The nearest seaport in a straight line is the Port of Jazan, but Jeddah Islamic Port or King Abdulaziz Port in Dammam can suit better, depending on your forwarder and the road route. The quote names the port of discharge and the Incoterm, so you know where responsibility passes to you."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 4 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 35 mm, and takes 8 studs of 7/8 in on a 200.2 mm bolt circle; the ring-joint version takes ring R37. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 400 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 58.4 bar at 200 °C (material group 1.1), against 68.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/taif": {
     "tier": "1",
@@ -4543,7 +4879,7 @@ export const exportCitiesData = {
       "region": "Tabuk Province",
       "paragraphs": [
         "Tabuk is the capital of Tabuk Province, with 594,350 residents at the 2022 census. It is home to the University of Tabuk, founded in 2006 with branches in Umluj, Haql, Tayma and Duba, the private Fahd bin Sultan University and technical colleges, and Prince Sultan International Airport serves it. The 16th-century Tabuk Castle on the old Hajj route is open to visitors. Flanges for Tabuk land at Yanbu Commercial Port, roughly 500 km south in a straight line.",
-        "Water, power, campus and hospital services are the main buyers, plus contractors working on the north-west coast. List each line with class, facing and grade; one consignment can carry lines for Tabuk and for coastal sites, each marked with its delivery point. Hospital and campus plant rooms often mix carbon steel and stainless on one list, so name the grade line by line rather than once for the whole order."
+        "Water, power, campus and hospital services are the main buyers, plus contractors working on the north-west coast. List each line with class, facing and grade; one consignment can carry lines for Tabuk and for coastal sites, each marked with its delivery point. Hospital and campus plant rooms often mix carbon steel and stainless on one list, so name the grade line by line rather than once for the whole order. Hospital sterilisation, laundry and kitchen steam lines need Class 300 forged pieces with confirmed temperature ratings, whereas campus irrigation reticulation runs comfortably at Class 150. Where pipework sits outdoors, give the coldest design temperature as well as the hottest."
       ],
       "industries": [
         "Utilities and water",
@@ -5010,16 +5346,46 @@ export const exportCitiesData = {
     "countrySlug": "saudi-arabia",
     "citySlug": "al-ula",
     "url": "/export/saudi-arabia/al-ula/",
-    "whyThisCity": "Named locality in Saudi Arabia's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al-'Ula | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al-'Ula | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al-'Ula, Saudi Arabia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al-'ula; flange supplier al-'ula; flange wholesaler al-'ula; flange exporter to al-'ula",
-    "standards": "ASME B16.5 + SASO + Saudi Aramco specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
+    "h1": "Flange Supplier in Al-'Ula, Saudi Arabia",
+    "metaTitle": "Flange Supplier in Al-'Ula, Saudi Arabia | Remax Forge",
+    "metaDescription": "Flanges for AlUla oasis farms, heritage-site facilities and resorts in Medina Province: ASME B16.5 weld neck, slip-on and blind flanges with 3.1 MTC.",
+    "keywords": "flange supplier al-'ula; flange manufacturer for al-'ula; flange price al-'ula; flange exporter to saudi arabia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Al-'Ula?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for farm owners, building contractors and facility teams in Al-'Ula (AlUla), the oasis city of Medina Province on the old incense route.",
+    "local": {
+      "region": "Medina Province (AlUla Governorate, Hejaz)",
+      "paragraphs": [
+        "AlUla is an ancient oasis city and governorate in Medina Province, in the Hejaz, which grew up on the incense route and later had a stop on the Hejaz railway. Hegra, 22 km to the north, was the first site in Saudi Arabia to be inscribed as a UNESCO World Heritage Site. The governorate had 60,103 residents in 2022, and the area has seen agricultural and urban growth since the 1980s. Tayma lies about 110 km to the north-east, and Prince Abdul Majeed bin Abdulaziz International Airport serves the city. Summers are very hot, with a July mean high of 43.0 °C and a record of 47.5 °C, while January nights average 6.3 °C. Plans for the area aim to welcome 2 million tourists by 2030.",
+        "Palm farms, visitor sites and new resorts bring three kinds of pipework: well pumps and irrigation mains in the oasis; chilled water, fire protection and drinking water in visitor and hotel buildings; and fuel and water supply at remote facilities. Irrigation and fire mains mostly take Class 150 slip-on and weld neck flanges in A105, drinking and treated water lines use F316L, and blinds close branches kept for later phases. Surface pipework in the summer sun can run well above the 38 °C column of the pressure tables, so give the design temperature with each line. The quote confirms the ASME B16.5 size, class and facing, with an EN 10204 3.1 certificate for each heat."
+      ],
+      "industries": [
+        "Oasis palm farm water lines",
+        "Heritage-site visitor facilities",
+        "Desert resort plant rooms"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AlUla",
+        "https://en.wikipedia.org/wiki/Yanbu_Commercial_Port"
+      ],
+      "port": "Yanbu Commercial Port, Yanbu, roughly 280 km south in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do AlUla's summer temperatures change the flange rating?",
+        "a": "They can. ASME B16.5 ratings fall as the temperature rises above 38 °C, and AlUla's July highs average 43 °C, so state the real design temperature of each line rather than the air temperature alone. Between 38 °C and 50 °C the drop is small for carbon and stainless steel flanges, but the quote still rates each one on your figure."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3-1/2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 215 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 5/8 in on a 177.8 mm bolt circle; the ring-joint version takes ring R33. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 400 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 62.1 bar at 100 °C (material group 1.1), against 68.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "saudi-arabia/um-al-sahek": {
     "tier": "1",
@@ -6652,7 +7018,7 @@ export const exportCitiesData = {
       "region": "Zone 56, Al Rayyan Municipality",
       "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)",
       "paragraphs": [
-        "Abu Hamour is a 7.2 square kilometre district in Zone 56 of Al Rayyan. It has a refined petroleum products depot that was run by NODCO, a QatarEnergy subsidiary, and has been operated by Qatar Fuel since 2002. The wholesale market that used to be here moved to Umm Salal Ali in 2017. A 2010 account described 900 to 1,000 houses, many of them without sewage or running water at the time, and an Abu Hamour station is on the Doha Metro Green Line route.",
+        "Abu Hamour is a 7.2 square kilometre district in Zone 56 of Al Rayyan. It has a refined petroleum products depot. The wholesale market that used to be here moved to Umm Salal Ali in 2017. A 2010 account described 900 to 1,000 houses, many of them without sewage or running water at the time, and an Abu Hamour station is on the Doha Metro Green Line route.",
         "Fuel depots use carbon steel flanges on product transfer, loading and fire-water systems, often in Class 150 and 300 with raised face. Sewage and water network extensions in the residential parts of the district need flanged valves and fittings too."
       ],
       "industries": [
@@ -6955,16 +7321,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "barahat-al-jufairi",
     "url": "/export/qatar/barahat-al-jufairi/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Barahat Al Jufairi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Barahat Al Jufairi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Barahat Al Jufairi, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving barahat al jufairi; flange supplier barahat al jufairi; flange wholesaler barahat al jufairi; flange exporter to barahat al jufairi",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Barahat Al Jufairi?",
+    "h1": "Flange Supplier in Barahat Al Jufairi, Qatar",
+    "metaTitle": "Flange Supplier in Barahat Al Jufairi, Qatar | Remax Forge",
+    "metaDescription": "Flanges for heritage restoration and old-town buildings in Barahat Al Jufairi, central Doha: ASME B16.5 threaded, slip-on and blind flanges, 3.1 MTC.",
+    "keywords": "flange supplier barahat al jufairi; flange manufacturer for barahat al jufairi; flange price barahat al jufairi; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Barahat Al Jufairi?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for restoration contractors, building maintenance teams and traders in Barahat Al Jufairi, a 0.09 km² quarter of old Doha.",
+    "local": {
+      "region": "Doha Municipality (Zone 5)",
+      "paragraphs": [
+        "Barahat Al Jufairi is a 0.09 km² district in Zone 5 of Doha. It is named after the Al Jufairi tribe, and baraha means a public space; the area was once a central marketplace of the old town. Al Ahli Sports Club had its headquarters here when it was founded in 1950. Two old houses survive: the Mohammed Said Nasrallah House, built in the late 19th or early 20th century on a 21 by 27 m plot with eleven rooms and wind towers, restored in 1981, and the two-storey Ismail Mandani House of 1925, with fifteen rooms on its ground floor.",
+        "Old-town buildings bring unusual pipework jobs: replacing corroded water and drainage connections in restored houses, fitting new chilled-water and fire lines behind heritage walls, and serving small shops and workshops. Most of it is small bore, so threaded and socket weld flanges in A105 or F316L do much of the work, with Class 150 slip-on flanges on pump sets and blinds where old lines are capped. Send sizes, schedules and the facing you need; if the old part is an unusual size, a sketch with dimensions lets the quote confirm whether a standard ASME B16.5 flange will fit."
+      ],
+      "industries": [
+        "Heritage house restoration",
+        "Old souq shop and workshop plumbing",
+        "Small-bore water and drainage repairs"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barahat_Al_Jufairi",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply small-bore flanges for restoration work in Barahat Al Jufairi?",
+        "a": "Yes. Threaded and socket weld flanges from NPS 1/2 to 2 in A105 or F316L are standard items. List each size with its class, facing and the pipe it must suit, and the quote confirms the matching ASME B16.5 parts and certificates."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 18 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 745 mm across with a minimum thickness of 82.6 mm, and takes 20 studs of 1-5/8 in on a 654.1 mm bolt circle; the ring-joint version takes ring R69. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 2500 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 388.3 bar at 100 °C (material group 1.1), against 425.5 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/bu-fasseela": {
     "tier": "1",
@@ -7127,16 +7524,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "dahl-al-hamam",
     "url": "/export/qatar/dahl-al-hamam/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Dahl Al Hamam | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Dahl Al Hamam | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Dahl Al Hamam, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving dahl al hamam; flange supplier dahl al hamam; flange wholesaler dahl al hamam; flange exporter to dahl al hamam",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Dahl Al Hamam?",
+    "h1": "Flange Supplier in Dahl Al Hamam, Qatar",
+    "metaTitle": "Flange Supplier in Dahl Al Hamam, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Dahl Al Hamam villas, park irrigation and community buildings in Doha: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier dahl al hamam; flange manufacturer for dahl al hamam; flange price dahl al hamam; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa owners, landscaping contractors and maintenance firms in Dahl Al Hamam, the Doha district named after its pigeon cavern.",
+    "local": {
+      "region": "Doha Municipality (Zone 32)",
+      "paragraphs": [
+        "Dahl Al Hamam is a 1.4 km² district of Doha that forms Zone 32 together with Madinat Khalifa North, which adjoins it to the south-west; the zone had 12,364 residents. The name joins dahl, a cavern, and hamam, pigeon, after the cavern in the north of its public park. The park has more than 50 kinds of ornamental plants, many not native to Qatar, an amphitheatre for concerts and plays, and three playgrounds for children of different ages. The district also has the Qatar Social Cultural Centre for the Blind, and Al Markhiya Street and Al Shamal Road run past it.",
+        "Parks and villa gardens depend on irrigation pumps, filters and buried mains, where Class 150 slip-on and weld neck flanges in A105 connect pumps and valves, and F316L suits treated water. Community buildings add domestic water, fire and air-conditioning lines; villas mostly need threaded and small slip-on flanges on tank and pump connections. Blind flanges seal spare outlets on irrigation headers. Send the pipe material, size and schedule, plus the pump or valve flange it must meet, and the quote confirms each ASME B16.5 size and class."
+      ],
+      "industries": [
+        "Park irrigation pump stations",
+        "Villa tank and pump connections",
+        "Community centre building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dahl_Al_Hamam",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you make flanges for irrigation pumps in Dahl Al Hamam gardens and parks?",
+        "a": "Yes. Pump and valve connections on irrigation mains usually take Class 150 slip-on or weld neck flanges in A105, or F316L on treated water. Give the pump outlet size, pipe schedule and facing, and the quote confirms the matching parts."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 88.9 mm, and takes 24 studs of 1-5/8 in on a 723.9 mm bolt circle; the ring-joint version takes ring R73. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 2500 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 365 bar at 200 °C (material group 1.1), against 425.5 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/doha-international-airport": {
     "tier": "1",
@@ -7436,16 +7864,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "ad-dawhah-al-jadidah",
     "url": "/export/qatar/ad-dawhah-al-jadidah/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ad Dawhah al Jadidah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ad Dawhah al Jadidah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ad Dawhah al Jadidah, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ad dawhah al jadidah; flange supplier ad dawhah al jadidah; flange wholesaler ad dawhah al jadidah; flange exporter to ad dawhah al jadidah",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What flange standards do you certify to for Qatar projects?",
+    "h1": "Flange Supplier in Ad Dawhah al Jadidah, Qatar",
+    "metaTitle": "Flange Supplier in Ad Dawhah al Jadidah, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Ad Dawhah al Jadidah compounds and apartment blocks in central Doha: slip-on, weld neck and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ad dawhah al jadidah; flange manufacturer for ad dawhah al jadidah; flange price ad dawhah al jadidah; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Ad Dawhah al Jadidah?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for maintenance firms, MEP contractors and building owners in Ad Dawhah al Jadidah, the central Doha district beside B Ring Road.",
+    "local": {
+      "region": "Doha Municipality (Zone 15)",
+      "paragraphs": [
+        "Ad Dawhah al Jadidah is a 0.5 km² district in Zone 15 of Doha, home to 13,059 people at the 2010 census, mostly in residential compounds and apartment blocks. B Ring Road separates it from Fereej Bin Durham and Najma to the south; Rawdat Al Khail lies to the south-west, Fereej Abdel Aziz across Rawdat Al Khail Street to the west, Mushayrib and Al Asmakh across Ahmed Bin Mohammed Bin Thani Street to the north, and Old Al Ghanim across Airport Street to the east. Al Doha Al Jadeda station on the Red Line, opened on 8 May 2019, stands at the junction of B Ring Road and Airport Street, and the Al Hilal Building is on Al Dhahran Street.",
+        "Compounds and apartment blocks keep their pipework in plant rooms and risers: booster pumps, water tanks, chilled-water risers and fire mains. Most of it runs on Class 150 slip-on and weld neck flanges in A105, threaded flanges on small-bore connections and F316L on drinking-water lines. When a flange fails in an older building, send the outside diameter, bolt circle and number of bolt holes of the piece being replaced, so the new one bolts straight on. Blind flanges for capped risers can go on the same quote."
+      ],
+      "industries": [
+        "Residential compound plant rooms",
+        "Apartment riser and pump-room repairs",
+        "Doha facility management firms"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ad_Dawhah_al_Jadidah",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you match a flange already fitted in an Ad Dawhah al Jadidah building?",
+        "a": "In most cases, yes. Measure the outside diameter, bolt circle, number and size of bolt holes and the facing, and add a photo. The quote confirms the matching ASME B16.5 size and class, or flags a non-standard piece that needs a drawing."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 330 mm across with a minimum thickness of 44.5 mm, and takes 8 studs of 1 in on a 266.7 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 2500 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 417.7 bar at 50 °C (material group 1.1), against 425.5 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/al-ebb": {
     "tier": "1",
@@ -7889,16 +8348,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-amir",
     "url": "/export/qatar/fereej-al-amir/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Amir | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Amir | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Amir, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al amir; flange supplier fereej al amir; flange wholesaler fereej al amir; flange exporter to fereej al amir",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
+    "h1": "Flange Supplier in Fereej Al Amir, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Amir, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Amir homes and building services in Al Rayyan, next to Al Sadd: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al amir; flange manufacturer for fereej al amir; flange price fereej al amir; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Qatar buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Fereej Al Amir?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for plumbing contractors, villa maintenance teams and traders in Fereej Al Amir, the Al Rayyan district between Luaib and Al Sadd.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 54)",
+      "paragraphs": [
+        "Fereej Al Amir is a 2.7 km² district of Al Rayyan Municipality, standing at an elevation of 24 m. In the 2015 census it was counted in Zone 54, which had 24,593 residents across Fereej Al Amir, Baaya, Muraikh, Luaib, Fereej Al Soudan and Mehairja. Luaib borders it to the west, Fereej Al Soudan and Mehairja to the south, Al Sadd in Doha Municipality to the east and Old Al Rayyan to the north, which places the district right on the line between the two municipalities.",
+        "Building-services work is the usual source of flange orders here: water tanks and booster pumps, chilled-water air-conditioning plant, fire hydrant and sprinkler lines, and the occasional garden irrigation set. Class 150 slip-on flanges in A105 cover most pump and tank connections, weld neck flanges suit fire mains that see pressure testing, and threaded flanges handle small-bore domestic lines. For drinking water, specify F316L or F304L stainless. When ordering a replacement, the outside diameter, bolt circle diameter and bolt-hole count of the old flange are enough for the quote to confirm the matching ASME B16.5 size and class."
+      ],
+      "industries": [
+        "Villa booster pump and tank work",
+        "Fire hydrant and sprinkler lines",
+        "Rayyan and Sadd building maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Amir",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange class do Fereej Al Amir building water systems need?",
+        "a": "Most domestic water, irrigation and air-conditioning lines in villas and apartment blocks run at Class 150. Fire mains or pump discharges with higher test pressures may need Class 300; check the system design pressure and the quote confirms the class against ASME B16.5 ratings."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 24 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 940 mm across with a minimum thickness of 101.6 mm, and takes 24 studs of 1-7/8 in on a 838.2 mm bolt circle; the ring-joint version takes ring R77. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 2500 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 349.5 bar at 250 °C (material group 1.1), against 425.5 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/fereej-al-asiri": {
     "tier": "1",
@@ -7907,16 +8397,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-asiri",
     "url": "/export/qatar/fereej-al-asiri/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Asiri | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Asiri | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Asiri, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al asiri; flange supplier fereej al asiri; flange wholesaler fereej al asiri; flange exporter to fereej al asiri",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Which flange materials and grades are most common for Qatar buyers?",
+    "h1": "Flange Supplier in Fereej Al Asiri, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Asiri, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Asiri shops, offices and training centres on the Doha border: ASME B16.5 slip-on, weld neck, threaded, blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al asiri; flange manufacturer for fereej al asiri; flange price fereej al asiri; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Fereej Al Asiri?",
     "faqQ3": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for MEP contractors, shop fit-out teams and maintenance firms in Fereej Al Asiri, the Al Rayyan district on the Doha border.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 56, on the Doha border)",
+      "paragraphs": [
+        "Fereej Al Asiri, often just called Al Asiri, is a district of Al Rayyan Municipality in Zone 56. It lies on the border with Doha Municipality and so counts as part of the Doha Metropolitan Area. Al Mamoura borders it to the south, New Salata to the east and Fereej Al Nasr to the north. Its best-known landmark is the Al Asiri Interchange. The district also holds the Al Faleh Training Centre, affiliated to Doha Academy, and a busy row of businesses off Usama bin Munqith Street.",
+        "Shops, offices and training centres each bring their own pipework jobs. Shop and restaurant fit-outs need threaded and socket weld flanges for water and drainage connections; training and office buildings run Class 150 chilled-water and fire lines with weld neck and slip-on flanges; and the plant rooms behind them need tank and booster-pump flanges in A105 or F316L. Blind flanges close off spare branches for later tenants. Send a list with size, class, facing, schedule and grade for each item, and the quote gives one line per flange with the certificate it carries."
+      ],
+      "industries": [
+        "Shop and office fit-outs",
+        "Training centre building services",
+        "Usama bin Munqith Street businesses"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Asiri",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can one quote cover flanges for several Fereej Al Asiri shop fit-outs?",
+        "a": "Yes. List the items per shop or unit, with size, class, facing and grade, and the quote keeps them as separate groups so each fit-out has its own lines and certificates. Marking and labelling per unit can be asked for on the RFQ; the quote confirms what is offered."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 150 mm across with a minimum thickness of 28.6 mm, and takes 4 studs of 7/8 in on a 101.6 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 2500 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 331.8 bar at 300 °C (material group 1.1), against 425.5 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/fereej-al-asmakh": {
     "tier": "1",
@@ -7925,16 +8446,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-asmakh",
     "url": "/export/qatar/fereej-al-asmakh/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Asmakh | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Asmakh | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Asmakh, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al asmakh; flange supplier fereej al asmakh; flange wholesaler fereej al asmakh; flange exporter to fereej al asmakh",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to Fereej Al Asmakh?",
+    "h1": "Flange Supplier in Fereej Al Asmakh, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Asmakh, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Asmakh restoration and old Doha buildings beside Souq Waqif: ASME B16.5 threaded, slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al asmakh; flange manufacturer for fereej al asmakh; flange price fereej al asmakh; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Fereej Al Asmakh?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for restoration contractors, MEP subcontractors and building owners in Fereej Al Asmakh, one of the oldest districts of Doha.",
+    "local": {
+      "region": "Doha Municipality (Zone 5)",
+      "paragraphs": [
+        "Fereej Al Asmakh is a 0.77 km² district in Zone 5 of Doha and one of the city's oldest, set beside Souq Waqif, Al Najada and Msheireb Downtown Doha. In 2024 the Public Works Authority began a restoration programme, part of the Doha Central District project, that divides the area into three zones and conserves historic buildings such as Doha Palace, the Amna bint Wahab School, Sheikh Fahad's Palace and the Cultural Gallery, alongside old houses and mosques. Builders are using traditional methods, wooden beams and palm-frond roofs, with modern reinforcement, and the streets and alleys are being repaved in granite.",
+        "Restoration work hides modern services inside old walls: new water, drainage, fire and air-conditioning lines have to fit narrow chases and small plant rooms. That favours compact parts such as threaded and socket weld flanges in A105 or F316L on small-bore lines, Class 150 slip-on and weld neck flanges on pump and chiller connections, and blinds where services are left ready for later fit-out. Heritage consultants usually want full traceability, so each flange carries its heat number on an EN 10204 3.1 certificate. Send the services drawings or a list, and the quote matches each item."
+      ],
+      "industries": [
+        "Heritage quarter restoration services",
+        "Old Doha house conversions",
+        "Souq-side shop and cafe plumbing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Asmakh",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges with traceable certificates for Fereej Al Asmakh restoration contracts?",
+        "a": "Yes. Every flange carries a heat number that matches its EN 10204 3.1 certificate, and 3.2 certification with third-party inspection can be quoted when the consultant asks for it. Give the specification with your list and the quote names the certificate on each line."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/4 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 160 mm across with a minimum thickness of 28.6 mm, and takes 4 studs of 7/8 in on a 111.3 mm bolt circle; the ring-joint version takes ring R18. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 300 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 31.6 bar at 300 °C (material group 2.2), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/fereej-al-murra": {
     "tier": "1",
@@ -7943,16 +8495,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-murra",
     "url": "/export/qatar/fereej-al-murra/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Murra | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Murra | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Murra, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al murra; flange supplier fereej al murra; flange wholesaler fereej al murra; flange exporter to fereej al murra",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Fereej Al Murra, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Murra, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Murra homes and workshops beside Doha Industrial Area: ASME B16.5 weld neck, slip-on, socket weld and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al murra; flange manufacturer for fereej al murra; flange price fereej al murra; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Fereej Al Murra?",
     "faqQ3": "What quality testing is performed before export to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for workshops, fabricators and building contractors in Fereej Al Murra, the Al Rayyan district on the northern edge of Doha Industrial Area.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 55)",
+      "paragraphs": [
+        "Fereej Al Murra is a 1.1 km² district of Al Rayyan Municipality at an elevation of 27 m, named after the Al Murrah tribe, who settled the area in the 1960s. The 2015 census counted it in Zone 55, which had 283,675 residents and also takes in Bu Sidra, Al Aziziya, Al Waab, Fereej Al Soudan, Muaither, Al Mearad, New Fereej Al Ghanim, Fereej Al Manaseer and Al Sailiya. Bu Sidra borders it to the west, the Doha Industrial Area to the south, Ain Khaled to the east and south-east, New Fereej Al Ghanim to the east and Al Aziziya to the north.",
+        "With the industrial area next door, buyers here range from households to fabrication shops. Workshops order weld neck, socket weld and slip-on flanges in A105 for skids, pump sets and compressed-air lines, often in Class 300 and 600, plus F316L for food and water equipment. Homes need Class 150 slip-on and threaded flanges on tanks and pumps. Fabricators can combine several jobs in one enquiry, with every flange traceable by heat number to its 3.1 certificate; ask on the RFQ for job-wise marking and the quote confirms what is offered."
+      ],
+      "industries": [
+        "Industrial area fabrication shops",
+        "Skid and pump-set builders",
+        "Al Murra household plumbing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Murra",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can Fereej Al Murra workshops order Class 300 and 600 flanges for fabrication?",
+        "a": "Yes. Weld neck, socket weld, blind and slip-on flanges are made in Class 150 to 2500 to ASME B16.5. Give size, class, facing, bore schedule and grade for each, and the quote confirms the parts with their 3.1 certificates."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 215 mm across with a minimum thickness of 38.1 mm, and takes 8 studs of 7/8 in on a 165.1 mm bolt circle; the ring-joint version takes ring R24. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 600 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 84.4 bar at 100 °C (material group 2.2), against 99.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/fereej-al-manaseer": {
     "tier": "1",
@@ -7961,16 +8544,48 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-manaseer",
     "url": "/export/qatar/fereej-al-manaseer/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Manaseer | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Manaseer | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Manaseer, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al manaseer; flange supplier fereej al manaseer; flange wholesaler fereej al manaseer; flange exporter to fereej al manaseer",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "How can I get a flange price quote for a project in Fereej Al Manaseer?",
+    "h1": "Flange Supplier in Fereej Al Manaseer, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Manaseer, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Manaseer homes, park irrigation and metro-side works in Al Rayyan: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al manaseer; flange manufacturer for fereej al manaseer; flange price fereej al manaseer; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Qatar?",
     "faqQ3": "What flange standards do you certify to for Qatar projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, irrigation installers and maintenance teams in Fereej Al Manaseer, a small district of Al Rayyan beside Muaither.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 55)",
+      "paragraphs": [
+        "Fereej Al Manaseer is a 0.3 km² district of Al Rayyan Municipality at an elevation of 22 m. The 2015 census placed it in Zone 55, which had 283,675 residents over 82.4 km², shared with Bu Sidra, Al Aziziya, Al Waab, Fereej Al Soudan, New Fereej Al Ghanim, Fereej Al Murra, Muaither, Al Sailiya and Al Mearad. Bu Sidra lies to its south, Al Aziziya to the east, Baaya to the north and Muaither to the north and west. An underground Al Manaseer station on the Gold Line of the Doha Metro is under construction in Phase 2A, and Fereej Al Manaseer Park lies on Al Hummaid Street.",
+        "Construction around a new metro station brings temporary dewatering lines, utility diversions and permanent drainage, all of which use flanged joints that can be taken apart. Class 150 slip-on and weld neck flanges in A105 suit water and drainage, blinds close off lines between stages, and F316L serves drinking and treated water. The park's irrigation pumps and the district's homes add a steady run of small replacements. Send the pipe size, schedule and grade for each line, and the quote confirms the ASME B16.5 part and the certificate supplied."
+      ],
+      "industries": [
+        "Metro-side utility diversions",
+        "Park irrigation pumps",
+        "Zone 55 home maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Manaseer",
+        "https://en.wikipedia.org/wiki/Al_Rayyan",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply blind flanges to cap lines between work stages in Fereej Al Manaseer?",
+        "a": "Yes. Blind flanges in A105 or stainless are made in the same size, class and facing as the flange they close, so a line can be capped safely between stages. Give the size, class and facing of each, and the quote confirms the parts and certificates."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/2 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 180 mm across with a minimum thickness of 31.8 mm, and takes 4 studs of 1 in on a 124.0 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 600 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 96.2 bar at 50 °C (material group 2.2), against 99.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/fereej-al-nasr": {
     "tier": "1",
@@ -7979,16 +8594,48 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-nasr",
     "url": "/export/qatar/fereej-al-nasr/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Nasr | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Nasr | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Nasr, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al nasr; flange supplier fereej al nasr; flange wholesaler fereej al nasr; flange exporter to fereej al nasr",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What quality testing is performed before export to Qatar?",
+    "h1": "Flange Supplier in Fereej Al Nasr, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Nasr, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Nasr shops, clinics and restaurants on Al Nasr Street, Doha: ASME B16.5 threaded, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al nasr; flange manufacturer for fereej al nasr; flange price fereej al nasr; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Qatar projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Fereej Al Nasr?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for shopfitters, clinic maintenance teams and building owners in Fereej Al Nasr, the busy commercial district of Doha around Al Nasr Street.",
+    "local": {
+      "region": "Doha Municipality (Zone 39)",
+      "paragraphs": [
+        "Fereej Al Nasr, often called simply Al Nasr, is a 0.6 km² district of Doha Municipality, listed as district 40 and part of Zone 39 with Al Sadd and New Al Mirqab; the zone had 23,853 residents. Fereej means neighbourhood, and Al Nasr is the name of the first tribe to settle the area. Al Nasr Street, one of its main roads, is known for its dense run of commercial premises: the first private hospital in Qatar, barber shops, tailors, electronics and stationery shops, and several international restaurants.",
+        "Street-front businesses keep their pipework compact: water heaters and small booster pumps, kitchen water and drainage in restaurants, water treatment in clinics, and fire sprinklers in the floors above. That calls mostly for threaded and socket weld flanges from NPS 1/2 to 2, Class 150 slip-on flanges on pump sets, and F316L stainless where hygiene or water quality matters. Blind flanges cap branches left for future tenants. Send a list by shop or floor, with size, class, facing and material, and the quote returns each line with its certificate."
+      ],
+      "industries": [
+        "Al Nasr Street shopfitting",
+        "Clinic water treatment rooms",
+        "Restaurant kitchen services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Nasr_(Doha)",
+        "https://en.wikipedia.org/wiki/New_Al_Mirqab",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit a restaurant or shop refit on Al Nasr Street?",
+        "a": "Mostly threaded and socket weld flanges on small water lines, Class 150 slip-on flanges on pumps and heaters, and blinds for capped branches, in A105 or F316L. Give sizes and facing, plus the outside diameter and bolt circle of any part you must match, and the quote confirms each item."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2-1/2 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 245 mm across with a minimum thickness of 41.3 mm, and takes 8 studs of 1 in on a 190.5 mm bolt circle; the ring-joint version takes ring R27. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 600 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 66.8 bar at 250 °C (material group 2.2), against 99.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/fereej-al-soudan": {
     "tier": "1",
@@ -7997,16 +8644,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-soudan",
     "url": "/export/qatar/fereej-al-soudan/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Soudan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Soudan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Soudan, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al soudan; flange supplier fereej al soudan; flange wholesaler fereej al soudan; flange exporter to fereej al soudan",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What flange standards do you certify to for Qatar projects?",
+    "h1": "Flange Supplier in Fereej Al Soudan, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Soudan, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Soudan homes and building services in Al Rayyan, on the Gold Line: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al soudan; flange manufacturer for fereej al soudan; flange price fereej al soudan; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Fereej Al Soudan?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa contractors, MEP firms and maintenance teams in Fereej Al Soudan, the residential district of Al Rayyan along Al Waab Street.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zones 54 and 55)",
+      "paragraphs": [
+        "Fereej Al Soudan is a mainly residential 3.5 km² district of Al Rayyan Municipality, at an elevation of 23 m, split across Zones 54 and 55. Its name comes from the Al-Suwaidi tribe. Al Waab lies to the south, linked by Al Waab Street, and Fereej Al Nasr and Al Sadd lie to the east. Al Soudan station, underground on the Gold Line of the Doha Metro, opened on 25 November 2019 on Al Waab Street between Joaan and Al Waab stations. The district has a family park with a playground and a football pitch, and planners have marked it for a district centre alongside the Al Rayyan South Metropolitan Centre and the Al Sadd Town Centre.",
+        "Residential streets generate steady maintenance: villa water tanks and booster pumps, garden irrigation, chilled-water plant in apartment blocks and fire lines in the larger buildings. For that work, Class 150 slip-on and weld neck flanges in A105 are the norm, with F304L or F316L on drinking water and threaded flanges on small pump connections. Blind flanges keep spare outlets sealed until a new connection is needed. Send the pipe size and schedule, or measure the flange being replaced, and the quote confirms the ASME B16.5 size, class and facing."
+      ],
+      "industries": [
+        "Al Waab Street villa maintenance",
+        "Apartment chilled-water plant",
+        "Family park irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Soudan",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "What should I send for a flange quote for a Fereej Al Soudan villa?",
+        "a": "A short list is enough: the type of flange, nominal pipe size, class, facing, pipe schedule and material for each item. If you are replacing a part, add its outside diameter, bolt circle and number of bolt holes, and a photo; the quote confirms the match."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 240 mm across with a minimum thickness of 38.1 mm, and takes 8 studs of 7/8 in on a 190.5 mm bolt circle; the ring-joint version takes ring R31. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 600 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 63.2 bar at 300 °C (material group 2.2), against 99.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/fereej-al-zaeem": {
     "tier": "1",
@@ -8015,16 +8693,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "fereej-al-zaeem",
     "url": "/export/qatar/fereej-al-zaeem/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fereej Al Zaeem | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fereej Al Zaeem | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fereej Al Zaeem, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fereej al zaeem; flange supplier fereej al zaeem; flange wholesaler fereej al zaeem; flange exporter to fereej al zaeem",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Fereej Al Zaeem?",
+    "h1": "Flange Supplier in Fereej Al Zaeem, Qatar",
+    "metaTitle": "Flange Supplier in Fereej Al Zaeem, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Fereej Al Zaeem campus, museum and housing work beside Education City: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fereej al zaeem; flange manufacturer for fereej al zaeem; flange price fereej al zaeem; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for campus facility teams, MEP contractors and maintenance firms in Fereej Al Zaeem, the Al Rayyan district that takes in part of Education City.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 52)",
+      "paragraphs": [
+        "Fereej Al Zaeem is a 1.8 km² district of Al Rayyan Municipality at an elevation of 32 m. Mathaf: Arab Museum of Modern Art stands in the district, along with sections of Education City. The 2015 census counted it in Zone 52, which had 18,433 residents and also includes Al Shagub, Old Al Rayyan, Lebday and Al Luqta. Bani Hajer borders it to the west, Gharrafat Al Rayyan to the north, Al Shagub to the east, and New Al Rayyan and Al Wajbah to the south.",
+        "Campus and museum buildings depend on central plant: chilled-water headers and district cooling connections, heating and humidity control for galleries, laboratory water and fire protection. Those systems use Class 150 and 300 weld neck flanges in A105 on mains, slip-on flanges on branches, F316L on laboratory and treated water, and blinds on future connections. Facility teams often need exact replacements during short shutdowns, so give the size, class, facing, schedule and grade, or the dimensions of the old flange, and the quote confirms each part with its 3.1 certificate."
+      ],
+      "industries": [
+        "Campus central plant maintenance",
+        "Museum climate-control systems",
+        "Laboratory water services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fereej_Al_Zaeem",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply stainless flanges for laboratory water in Fereej Al Zaeem campus buildings?",
+        "a": "Yes. F304L and F316L flanges are made to ASME B16.5 in slip-on, weld neck, socket weld, threaded and blind types, each with an EN 10204 3.1 certificate. Give the size, class, facing and pipe schedule, and the quote confirms each line."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 350 mm across with a minimum thickness of 50.8 mm, and takes 8 studs of 1-1/4 in on a 279.4 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 300 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 29.2 bar at 200 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/gharrafat-al-rayyan": {
     "tier": "1",
@@ -8033,16 +8742,48 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "gharrafat-al-rayyan",
     "url": "/export/qatar/gharrafat-al-rayyan/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Gharrafat Al Rayyan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Gharrafat Al Rayyan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Gharrafat Al Rayyan, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving gharrafat al rayyan; flange supplier gharrafat al rayyan; flange wholesaler gharrafat al rayyan; flange exporter to gharrafat al rayyan",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
+    "h1": "Flange Supplier in Gharrafat Al Rayyan, Qatar",
+    "metaTitle": "Flange Supplier in Gharrafat Al Rayyan, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Gharrafat Al Rayyan science park, convention and campus buildings: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier gharrafat al rayyan; flange manufacturer for gharrafat al rayyan; flange price gharrafat al rayyan; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Qatar buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Gharrafat Al Rayyan?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for research facility managers, MEP contractors and maintenance teams in Gharrafat Al Rayyan, home to Qatar Science & Technology Park.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 51)",
+      "paragraphs": [
+        "Gharrafat Al Rayyan is an 8.0 km² district of Al Rayyan Municipality at an elevation of 29 m. It belongs to Zone 51, which it shares with Al Gharrafa, Izghawa, Bani Hajer, Al Seej, Rawdat Egdaim and Al Themaid, and which had 56,027 residents. Gharrafat comes from the Arabic for to scoop up: the low ground acted as a floodplain where people once collected water. The district holds Qatar Science & Technology Park, the Qatar National Convention Centre, Education City housing and other Qatar Foundation facilities. Its health centre also serves southern Umm Salal and Al Daayen, and the General Directorate of Civil Defence is based here.",
+        "Research labs, a convention centre and campus housing run demanding plant: process cooling and chilled water, compressed air, laboratory gases in stainless, and fire protection across large floor areas. Those lines take Class 150 and 300 weld neck flanges in A105 on headers, F304L or F316L on laboratory and clean-water services, socket weld flanges on small-bore gas and air lines, and blinds for capped branches. Each flange carries its heat number on an EN 10204 3.1 certificate, and PMI on stainless can be added. Send the specification and the quote matches it line by line."
+      ],
+      "industries": [
+        "Science park laboratory services",
+        "Convention centre plant rooms",
+        "Education City housing maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gharrafat_Al_Rayyan",
+        "https://en.wikipedia.org/wiki/Al_Rayyan",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you add PMI to stainless flanges for Gharrafat Al Rayyan laboratories?",
+        "a": "Yes. Positive material identification can be carried out on stainless and alloy flanges and recorded with the EN 10204 3.1 certificate, and third-party inspection can be arranged. Ask for it on the enquiry and the quote states the testing included."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 610 mm across with a minimum thickness of 79.4 mm, and takes 20 studs of 1-3/8 in on a 533.4 mm bolt circle; the ring-joint version takes ring R57. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 900 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 144.3 bar at 50 °C (material group 2.2), against 148.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/al-gharrafa": {
     "tier": "1",
@@ -8194,16 +8935,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "hazm-al-markhiya",
     "url": "/export/qatar/hazm-al-markhiya/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Hazm Al Markhiya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Hazm Al Markhiya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Hazm Al Markhiya, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving hazm al markhiya; flange supplier hazm al markhiya; flange wholesaler hazm al markhiya; flange exporter to hazm al markhiya",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "How can I get a flange price quote for a project in Hazm Al Markhiya?",
+    "h1": "Flange Supplier in Hazm Al Markhiya, Qatar",
+    "metaTitle": "Flange Supplier in Hazm Al Markhiya, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Hazm Al Markhiya homes, labs and embassies in Doha: ASME B16.5 slip-on, weld neck, threaded and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier hazm al markhiya; flange manufacturer for hazm al markhiya; flange price hazm al markhiya; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Qatar?",
     "faqQ3": "What flange standards do you certify to for Qatar projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa contractors, embassy facility teams and maintenance firms in Hazm Al Markhiya, the hillside district of Doha off Al Markhiya Street.",
+    "local": {
+      "region": "Doha Municipality (Zone 67)",
+      "paragraphs": [
+        "Hazm Al Markhiya is a 4.2 km² district in Zone 67 of Doha with 8,967 residents in 2015. Hazm means a natural hill, and markhiya refers to the markh tree, Leptadenia pyrotechnica. In 2010 the census found 900 housing units and 71 establishments, with 48% of residents male and a literacy rate of 95.8%. The district has the Water Networks Affairs Laboratory and the Al Markhiya Complex on Saihan Street, the Green Qatar Centre and Qatar Green Centre Park on Jery Al Hesan Street, and the embassies of Venezuela and the Central African Republic. University Street, Al Khafji Street and Al Markhiya Street serve it.",
+        "Villas, embassies and a water laboratory share the district, and each has different pipework. Villas need Class 150 slip-on and threaded flanges on tanks, booster pumps and irrigation; embassy buildings run chilled-water, standby generator fuel and fire lines with weld neck flanges and blinds; laboratories want F316L stainless on sampling and treated-water lines. Send size, class, facing, schedule and grade for each line, or the dimensions of any part you must replace, and the quote confirms the ASME B16.5 parts and the certificate for each."
+      ],
+      "industries": [
+        "Embassy building maintenance",
+        "Water laboratory sampling lines",
+        "Hillside villa irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hazm_Al_Markhiya",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for villa irrigation and water tanks in Hazm Al Markhiya?",
+        "a": "Yes. Tank, pump and irrigation connections usually take Class 150 slip-on or threaded flanges in A105, or F316L on drinking water. Give the pipe size and material, or the old flange's outside diameter, bolt circle and holes, and the quote confirms the match."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 640 mm across with a minimum thickness of 85.8 mm, and takes 20 studs of 1-1/2 in on a 558.8 mm bolt circle; the ring-joint version takes ring R62. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 900 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 126.6 bar at 100 °C (material group 2.2), against 148.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/al-hilal": {
     "tier": "1",
@@ -8310,16 +9082,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "izghawa-al-rayyan",
     "url": "/export/qatar/izghawa-al-rayyan/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Izghawa Al Rayyan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Izghawa Al Rayyan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Izghawa Al Rayyan, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving izghawa al rayyan; flange supplier izghawa al rayyan; flange wholesaler izghawa al rayyan; flange exporter to izghawa al rayyan",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Izghawa Al Rayyan?",
+    "h1": "Flange Supplier in Izghawa Al Rayyan, Qatar",
+    "metaTitle": "Flange Supplier in Izghawa Al Rayyan, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Izghawa homes, farms and park facilities in Al Rayyan: ASME B16.5 slip-on, weld neck and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier izghawa al rayyan; flange manufacturer for izghawa al rayyan; flange price izghawa al rayyan; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa contractors, farm owners and maintenance teams in Izghawa, the district split between Al Rayyan and Umm Salal municipalities.",
+    "local": {
+      "region": "Al Rayyan Municipality (eastern Izghawa, Zone 51)",
+      "paragraphs": [
+        "Izghawa is an 11.8 km² district at an elevation of 25 m, divided between Umm Salal Municipality, which holds the western part, and Al Rayyan Municipality, which holds the east. Most of the urban settlement is on the eastern, Al Rayyan side, partly inside a rawda, while the west has farms and Wadi Izghawa Al Gharbi. Izghawa Park opened in 2006 with trees, ornamental plants, a mosque, a children's play area and volleyball and basketball courts, and in April 2018 a second branch of the Center for the Empowerment and Care of Older Persons, serving people over 60, was built in the park. An elevated Izghawa station on the Green Line is under construction in Phase 2A.",
+        "Housing on the Al Rayyan side and farms on the Umm Salal side make two kinds of order. Villas need Class 150 slip-on and threaded flanges in A105 for tanks, booster pumps and air-conditioning plant, with F316L on drinking water. Farms and the park run irrigation mains where weld neck and slip-on flanges connect pumps, filters and valves, and blinds seal spare outlets. Tell us the pipe size, schedule and material, and the quote confirms each ASME B16.5 part."
+      ],
+      "industries": [
+        "Rawda villa water systems",
+        "Farm and park irrigation mains",
+        "Green Line station-side works"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Izghawa",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you deliver to both the Al Rayyan and Umm Salal parts of Izghawa?",
+        "a": "Yes. Flanges come in through Hamad Port or Hamad International Airport, and the last leg is by road to either side of the district. Give the full site address and receiving contact, and the quote confirms the delivery basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 705 mm across with a minimum thickness of 88.9 mm, and takes 20 studs of 1-5/8 in on a 616.0 mm bolt circle; the ring-joint version takes ring R66. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 900 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 115.5 bar at 150 °C (material group 2.2), against 148.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/izghawa-umm-salal": {
     "tier": "1",
@@ -8637,16 +9440,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "khor-al-adaid",
     "url": "/export/qatar/khor-al-adaid/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Khor Al Adaid | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Khor Al Adaid | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Khor Al Adaid, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving khor al adaid; flange supplier khor al adaid; flange wholesaler khor al adaid; flange exporter to khor al adaid",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Khor Al Adaid?",
+    "h1": "Flange Supplier in Khor Al Adaid, Qatar",
+    "metaTitle": "Flange Supplier in Khor Al Adaid, Qatar | Remax Forge",
+    "metaDescription": "Flanges for contractors working in remote south-east Qatar around Khor Al Adaid: ASME B16.5 weld neck, slip-on and blind, A105 to duplex F51, 3.1 MTC.",
+    "keywords": "flange supplier khor al adaid; flange manufacturer for khor al adaid; flange price khor al adaid; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors and facility operators who work in the far south-east of Qatar, around the Khor Al Adaid inland sea on the Saudi border.",
+    "local": {
+      "region": "Al Wakrah Municipality (Zone 98, on the Saudi border)",
+      "paragraphs": [
+        "Khor Al Adaid, often called the Inland Sea, is an inlet of the Gulf in south-eastern Qatar on the Saudi border, about 78 km south of Doha. It lies in Zone 98 of Al Wakrah Municipality, an area of 705 km² that recorded just 7 residents in 2015, and it is designated a major tourist destination. The government made it a nature reserve in 2007, and Qatar has proposed it for World Heritage status; it remains on UNESCO's Tentative List. Khor is Arabic for creek, and adaid refers to a group of households once known for ship repair, which pearl-diving vessels visited to have their ships serviced. It once held a small town and was the centre of a long-running territorial dispute between Sheikh Jassim bin Mohammed Al Thani and Sheikh Zayed bin Khalifa Al Nahyan.",
+        "Because the reserve is remote and protected, any pipework job here is planned well in advance: water storage and pumping at visitor facilities, desalination and fuel lines at isolated sites, and repairs that must be done right the first time. Seawater and brackish service call for duplex F51 or F316L flanges; fuel and utility lines use A105 weld neck and slip-on flanges in Class 150 or 300; blinds isolate equipment between visits. Order a spare of each critical size, and send the full list in one enquiry so the quote covers everything for a single delivery."
+      ],
+      "industries": [
+        "Remote site water and desalination",
+        "Visitor facility utilities",
+        "Seawater-service duplex piping"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khor_Al_Adaid",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges for a remote site near Khor Al Adaid?",
+        "a": "Yes. Flanges arrive through Hamad Port or Hamad International Airport and go on by road with your contractor. Send the complete list, including spares, with sizes, classes, facings and grades, so the quote covers the whole job in one consignment."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 18 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 785 mm across with a minimum thickness of 101.6 mm, and takes 20 studs of 1-7/8 in on a 685.8 mm bolt circle; the ring-joint version takes ring R70. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 10.2 bar at 300 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/al-karaana": {
     "tier": "1",
@@ -9492,16 +10326,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "madinat-al-kaaban",
     "url": "/export/qatar/madinat-al-kaaban/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Madinat Al Kaaban | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Madinat Al Kaaban | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Madinat Al Kaaban, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving madinat al kaaban; flange supplier madinat al kaaban; flange wholesaler madinat al kaaban; flange exporter to madinat al kaaban",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Which flange materials and grades are most common for Qatar buyers?",
+    "h1": "Flange Supplier in Madinat Al Kaaban, Qatar",
+    "metaTitle": "Flange Supplier in Madinat Al Kaaban, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Madinat Al Kaaban farms, houses and village services in northern Qatar: ASME B16.5 slip-on, weld neck, threaded, blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier madinat al kaaban; flange manufacturer for madinat al kaaban; flange price madinat al kaaban; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Madinat Al Kaaban?",
     "faqQ3": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for farm owners, village contractors and maintenance teams in Madinat Al Kaaban, the northern Qatar town near the Al Shamal border.",
+    "local": {
+      "region": "Al Khor and Al Thakhira Municipality (Zone 77)",
+      "paragraphs": [
+        "Madinat Al Kaaban is a small town of Al Khor and Al Thakhira Municipality in Zone 77, covering 5.6 km² with 591 residents in 2021, close to the border with Al Shamal. The name comes from the Al-Kaabi tribe, who founded the village and have historically lived here, and by 1976, 50 houses had been built here under the government housing projects of the 1960s and 1970s. To the north-east lies Waab Al Mashrab, a village of about 50 houses with a mosque, a school and farms, likely built around the 1950s and abandoned in 1976 when the government resettled rural Qataris in urban areas; it is now in ruins. A youth centre opened in November 2008. Doha is about 65 km to the south and Madinat ash Shamal about 35 km to the north-west.",
+        "Life here revolves around houses, farms and village services, so the pipework is mostly water: wells and storage tanks, irrigation pumps and filters, and the supply lines to homes and the youth centre. Class 150 slip-on and weld neck flanges in A105 connect pumps and valves, threaded flanges suit small farm lines, and F316L handles drinking water or brackish wells. Blind flanges seal spare branches on irrigation headers. Send sizes, pipe material and schedule, or the dimensions of the flange you are replacing, and the quote confirms the ASME B16.5 parts."
+      ],
+      "industries": [
+        "Northern farm irrigation pumps",
+        "Village water storage and supply",
+        "Al Khor area house maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Madinat_Al_Kaaban",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "How do flanges reach Madinat Al Kaaban in the north of Qatar?",
+        "a": "They arrive through Hamad Port or Hamad International Airport and go north by road; Doha is about 65 km away. Give the delivery address or a Doha collection point, and the quote confirms the delivery basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 855 mm across with a minimum thickness of 108 mm, and takes 20 studs of 2 in on a 749.3 mm bolt circle; the ring-joint version takes ring R74. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 900 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 107 bar at 200 °C (material group 2.2), against 148.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/madinat-khalifa-north": {
     "tier": "1",
@@ -10418,16 +11283,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "new-al-hitmi",
     "url": "/export/qatar/new-al-hitmi/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in New Al Hitmi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier New Al Hitmi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to New Al Hitmi, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving new al hitmi; flange supplier new al hitmi; flange wholesaler new al hitmi; flange exporter to new al hitmi",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What quality testing is performed before export to Qatar?",
+    "h1": "Flange Supplier in New Al Hitmi, Qatar",
+    "metaTitle": "Flange Supplier in New Al Hitmi, Qatar | Remax Forge",
+    "metaDescription": "Flanges for New Al Hitmi clinics, cultural buildings and homes next to Hamad Medical City: ASME B16.5 weld neck, slip-on and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier new al hitmi; flange manufacturer for new al hitmi; flange price new al hitmi; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Qatar projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to New Al Hitmi?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for hospital facility teams, MEP contractors and maintenance firms in New Al Hitmi, the Doha district beside Hamad Medical City.",
+    "local": {
+      "region": "Doha Municipality (Zone 37)",
+      "paragraphs": [
+        "New Al Hitmi is a 0.9 km² district in Zone 37 of Doha, named after the Al-Hitmi family, a branch of the Al Bin Ali. Zone 37, which it shares with Fereej Bin Omran and Hamad Medical City, had 26,121 residents. Hamad Medical City lies to the east across Mohammed Bin Thani Street, Al Sadd to the south across Al Rayyan Road, Al Messila to the west across Jassim Bin Hamad Street and Fereej Bin Omran to the north across Al Yarmouk Street. The district holds Al Hitmi Park on Athba Street, the Fahad Bin Jassim Kidney Centre, the National Council for Culture, Arts and Heritage on Al Yamama Street, Nasser Gardens, the Friends of the Environment Centre and Doha Youth Centre.",
+        "Medical and cultural buildings keep their plant running around the clock, so maintenance teams plan replacements during short shutdowns. Chilled-water, steam and fire lines use Class 150 and 300 weld neck flanges in A105; dialysis and treated-water systems need F316L stainless with clean bores; small-bore services take socket weld and threaded flanges. Blind flanges isolate equipment while it is changed. Send the specification with size, class, facing, schedule and grade, and the quote matches each line with its EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Kidney centre treated-water systems",
+        "Cultural council building services",
+        "Hospital-district maintenance teams"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Al_Hitmi",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply F316L flanges for treated-water systems in New Al Hitmi clinics?",
+        "a": "Yes. F316L slip-on, weld neck, socket weld and blind flanges are made to ASME B16.5 with EN 10204 3.1 certificates, and PMI can be added. Give the size, class, facing and bore schedule, and the quote confirms each part."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 24 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 1040 mm across with a minimum thickness of 139.7 mm, and takes 20 studs of 2-1/2 in on a 901.7 mm bolt circle; the ring-joint version takes ring R78. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 900 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 100.1 bar at 250 °C (material group 2.2), against 148.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/new-al-mirqab": {
     "tier": "1",
@@ -10436,16 +11332,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "new-al-mirqab",
     "url": "/export/qatar/new-al-mirqab/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in New Al Mirqab | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier New Al Mirqab | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to New Al Mirqab, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving new al mirqab; flange supplier new al mirqab; flange wholesaler new al mirqab; flange exporter to new al mirqab",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What flange standards do you certify to for Qatar projects?",
+    "h1": "Flange Supplier in New Al Mirqab, Qatar",
+    "metaTitle": "Flange Supplier in New Al Mirqab, Qatar | Remax Forge",
+    "metaDescription": "Flanges for New Al Mirqab apartments and offices in central Doha, beside Al Sadd: ASME B16.5 slip-on, weld neck and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier new al mirqab; flange manufacturer for new al mirqab; flange price new al mirqab; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to New Al Mirqab?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for building maintenance companies, MEP contractors and landlords in New Al Mirqab, the Doha district that shares Zone 39 with Al Sadd.",
+    "local": {
+      "region": "Doha Municipality (Zone 39)",
+      "paragraphs": [
+        "New Al Mirqab, also known as Al Mirqab Al Jadeed, is a 0.6 km² district of Doha Municipality, numbered district 39. With Al Sadd and Fereej Al Nasr it makes up Zone 39, home to 23,853 people. It takes its name from the older Al Mirqab district. Mirqab comes from the Arabic muraqabah, meaning watching, after a historic watchtower from which people looked out for incoming ships and kept watch over the sea.",
+        "Apartment and office buildings share the same core pipework: rooftop and basement water tanks, booster pumps, chilled-water risers feeding fan-coil units, and wet and dry fire risers. Class 150 slip-on flanges in A105 are the workhorse for pump and tank connections, weld neck flanges suit risers that are pressure tested, and threaded flanges cover small domestic lines. Drinking water should run in F304L or F316L. Blind flanges seal riser ends and spare outlets. Landlords replacing parts in older blocks should measure the outside diameter, bolt circle and bolt holes of the old flange; the quote then confirms the ASME B16.5 size and class, or flags a non-standard part."
+      ],
+      "industries": [
+        "Apartment block riser maintenance",
+        "Office tower fire risers",
+        "Zone 39 landlords and caretakers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Al_Mirqab",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "What do I need to send to replace a flange in a New Al Mirqab building?",
+        "a": "Measure the outside diameter, bolt circle diameter, number and size of bolt holes and the face type, and say what pipe it is welded or screwed to. A photo helps. The quote confirms the matching ASME B16.5 size and class."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 375 mm across with a minimum thickness of 73.1 mm, and takes 8 studs of 1-1/2 in on a 292.1 mm bolt circle; the ring-joint version takes ring R44. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 900 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 94.9 bar at 300 °C (material group 2.2), against 148.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/new-al-rayyan": {
     "tier": "1",
@@ -10454,16 +11381,48 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "new-al-rayyan",
     "url": "/export/qatar/new-al-rayyan/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in New Al Rayyan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier New Al Rayyan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to New Al Rayyan, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving new al rayyan; flange supplier new al rayyan; flange wholesaler new al rayyan; flange exporter to new al rayyan",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to New Al Rayyan?",
+    "h1": "Flange Supplier in New Al Rayyan, Qatar",
+    "metaTitle": "Flange Supplier in New Al Rayyan, Qatar | Remax Forge",
+    "metaDescription": "Flanges for New Al Rayyan villas, equestrian facilities and parks in Al Rayyan city: ASME B16.5 slip-on, weld neck and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier new al rayyan; flange manufacturer for new al rayyan; flange price new al rayyan; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa contractors, stable and arena maintenance teams and landscapers in New Al Rayyan, the southern half of Al Rayyan city.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 53)",
+      "paragraphs": [
+        "New Al Rayyan is the southern part of Al Rayyan, Qatar's second-largest city, and forms district 65 in Zone 53, which it shares with Al Wajbah and Muaither; the zone had 77,875 residents. While Old Al Rayyan grew from traditional villages, New Al Rayyan was laid out with large villas for members of the ruling family. It holds the stables and outdoor arena of the Qatar Equestrian Federation, founded in 1975, with seating for 1,500 spectators and the country's main horse-racing venue. New Al Rayyan Park opened in 2004 on Al Atouriya Street, covering 8,827 m² with a children's play area, a cafeteria and date palms.",
+        "Large villa plots, stables and parks all run on water. Villas need Class 150 slip-on and weld neck flanges in A105 for tanks, booster pumps and air-conditioning plant, with F316L on drinking water. Stables and arenas add wash-down, irrigation and fire lines, and parks need pump and valve flanges on irrigation mains. Blind flanges seal outlets kept for later extensions. Send the pipe size, schedule and material, or measure the flange being replaced, and the quote confirms the ASME B16.5 size, class and facing."
+      ],
+      "industries": [
+        "Equestrian stable and arena services",
+        "Large villa plant rooms",
+        "Al Atouriya Street park irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Rayyan_(city)",
+        "https://en.wikipedia.org/wiki/Al_Rayyan",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for villa and stable water systems in New Al Rayyan?",
+        "a": "Yes. Tank, pump, irrigation and wash-down lines usually take Class 150 slip-on, weld neck or threaded flanges in A105, with F316L for drinking water. Send the sizes and pipe material, and the quote confirms the parts and certificates."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 585 mm across with a minimum thickness of 108 mm, and takes 12 studs of 1-7/8 in on a 482.6 mm bolt circle; the ring-joint version takes ring R54. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 300 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 27.5 bar at 250 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/new-salata": {
     "tier": "1",
@@ -10490,16 +11449,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "new-fereej-al-ghanim",
     "url": "/export/qatar/new-fereej-al-ghanim/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in New Fereej Al Ghanim | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier New Fereej Al Ghanim | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to New Fereej Al Ghanim, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving new fereej al ghanim; flange supplier new fereej al ghanim; flange wholesaler new fereej al ghanim; flange exporter to new fereej al ghanim",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Which flange materials and grades are most common for Qatar buyers?",
+    "h1": "Flange Supplier in New Fereej Al Ghanim, Qatar",
+    "metaTitle": "Flange Supplier in New Fereej Al Ghanim, Qatar | Remax Forge",
+    "metaDescription": "Flanges for New Fereej Al Ghanim homes and Gold Line works in Al Rayyan: ASME B16.5 slip-on, weld neck and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier new fereej al ghanim; flange manufacturer for new fereej al ghanim; flange price new fereej al ghanim; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to New Fereej Al Ghanim?",
     "faqQ3": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for building contractors, plumbers and maintenance teams in New Fereej Al Ghanim, the Al Rayyan district between Al Aziziya and Fereej Al Murra.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 55)",
+      "paragraphs": [
+        "New Fereej Al Ghanim, also called Fereej Al Ghanim Al Jadeed, is a 0.6 km² district of Al Rayyan Municipality at an elevation of 26 m. The 2015 census listed it in Zone 55, which had 283,675 residents and also covers Bu Sidra, Al Aziziya, Al Waab, Fereej Al Soudan, Muaither, Al Mearad, Fereej Al Manaseer, Fereej Al Murra and Al Sailiya. Al Aziziya borders it to the north and east and Fereej Al Murra to the west. An elevated New Al Ghanim station on the Gold Line of the Doha Metro is under construction, launched in Phase 2C.",
+        "Building and civil work in a district this size is mostly maintenance and small projects: house water tanks and pumps, apartment chilled-water plant, fire lines and the utility diversions that come with new rail works. Class 150 slip-on flanges in A105 suit pump and tank connections, weld neck flanges suit buried or pressure-tested lines, threaded flanges cover small domestic pipework and F316L stainless serves drinking water. Blind flanges cap lines between work stages. Send a list with size, class, facing, schedule and grade, and the quote covers each item with its certificate."
+      ],
+      "industries": [
+        "Rail-side utility diversions",
+        "House tank and pump replacements",
+        "Al Aziziya border apartment plant"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Fereej_Al_Ghanim",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges for utility diversions near the New Al Ghanim station works?",
+        "a": "Yes. Diversion work usually needs Class 150 weld neck and slip-on flanges in A105, plus blinds to cap lines between stages. Give the sizes, pipe schedule and facing, and the quote confirms each item with its 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 750 mm across with a minimum thickness of 133.4 mm, and takes 16 studs of 2-1/4 in on a 635.0 mm bolt circle; the ring-joint version takes ring R63. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 1500 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 240.6 bar at 50 °C (material group 2.2), against 248.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/new-fereej-al-khulaifat": {
     "tier": "1",
@@ -10508,16 +11498,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "new-fereej-al-khulaifat",
     "url": "/export/qatar/new-fereej-al-khulaifat/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in New Fereej Al Khulaifat | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier New Fereej Al Khulaifat | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to New Fereej Al Khulaifat, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving new fereej al khulaifat; flange supplier new fereej al khulaifat; flange wholesaler new fereej al khulaifat; flange exporter to new fereej al khulaifat",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to New Fereej Al Khulaifat?",
+    "h1": "Flange Supplier in New Fereej Al Khulaifat, Qatar",
+    "metaTitle": "Flange Supplier in New Fereej Al Khulaifat, Qatar",
+    "metaDescription": "Flanges for New Fereej Al Khulaifat homes and building services in Al Rayyan Zone 56: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier new fereej al khulaifat; flange manufacturer for new fereej al khulaifat; flange price new fereej al khulaifat; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in New Fereej Al Khulaifat?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa contractors, MEP firms and maintenance teams in New Fereej Al Khulaifat, one of the districts of Zone 56 in Al Rayyan Municipality.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 56)",
+      "paragraphs": [
+        "New Fereej Al Khulaifat is listed as a district of Al Rayyan Municipality in Zone 56, together with Fereej Al Asiri, Bu Samra, Al Mamoura, Abu Hamour, Mesaimeer and Ain Khaled. That zone covers 61.1 km² and had 128,928 residents at the 2015 census. Al Rayyan Municipality as a whole spans about 2,450 km² and had 605,712 residents in 2015, with 199 schools and 26 health care facilities counted in that census.",
+        "Most flange orders from homes and small buildings in Zone 56 come from building services: water tanks and booster pumps, chilled-water air-conditioning plant, fire hydrant and sprinkler lines, and garden irrigation. Class 150 slip-on and weld neck flanges in A105 cover the bulk of it; threaded flanges suit small-bore domestic lines; F304L or F316L stainless is the right choice for drinking water. Blind flanges seal spare outlets in plant rooms and riser ends. When you replace an existing flange, measure its outside diameter, bolt circle and number of bolt holes, and the quote will confirm the matching ASME B16.5 size and class. A photo of the old part helps."
+      ],
+      "industries": [
+        "Zone 56 villa maintenance",
+        "Plant-room fire and sprinkler lines",
+        "Garden and courtyard irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Rayyan",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange types do New Fereej Al Khulaifat villas usually need?",
+        "a": "Mostly Class 150 slip-on and threaded flanges in A105 for tanks, pumps and irrigation, F316L on drinking water, and blind flanges for spare outlets. Weld neck flanges suit fire mains that are pressure tested. List sizes and facing, and the quote confirms each item."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 825 mm across with a minimum thickness of 146.1 mm, and takes 16 studs of 2-1/2 in on a 704.9 mm bolt circle; the ring-joint version takes ring R67. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 1500 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 211 bar at 100 °C (material group 2.2), against 248.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/nu-ayjah": {
     "tier": "1",
@@ -10692,16 +11713,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "old-al-ghanim",
     "url": "/export/qatar/old-al-ghanim/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Old Al Ghanim | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Old Al Ghanim | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Old Al Ghanim, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving old al ghanim; flange supplier old al ghanim; flange wholesaler old al ghanim; flange exporter to old al ghanim",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Old Al Ghanim?",
+    "h1": "Flange Supplier in Old Al Ghanim, Qatar",
+    "metaTitle": "Flange Supplier in Old Al Ghanim, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Old Al Ghanim shops, offices and rebuilt blocks in downtown Doha: ASME B16.5 slip-on, weld neck, threaded and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier old al ghanim; flange manufacturer for old al ghanim; flange price old al ghanim; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, shop owners and building managers in Old Al Ghanim, part of the historic downtown of Doha.",
+    "local": {
+      "region": "Doha Municipality (Zones 6 and 16)",
+      "paragraphs": [
+        "Old Al Ghanim is a 0.7 km² district of Doha, across Zones 6 and 16, with 17,692 residents at the 2010 census, and part of the city's historic downtown. It is named after the Al Ghanim branch of the Al Bin Ali and grew up in the early 1950s as oil and gas revenue arrived. Many local businesses were moved to other parts of Doha by the Ministry of Municipality and Environment so that large-scale reconstruction and Doha Metro works could go ahead. Al Ghanim Central Bus Station is here, and Bayt Al Zaman, an early-1950s family home with decorated façades, was where women once bought textiles instead of going to Souq Waqif.",
+        "Rebuilding an old downtown means new services in new blocks alongside repairs in buildings that stayed: chilled-water and fire mains for the new developments, and replacement pump, tank and drainage flanges in older shops and flats. New-build work uses Class 150 and 300 weld neck flanges in A105 with blinds on future connections; repairs lean on slip-on and threaded flanges, often in sizes that must match what is already there. Send the dimensions of the old part with any replacement, and the quote confirms the ASME B16.5 match or flags a non-standard piece."
+      ],
+      "industries": [
+        "Downtown redevelopment MEP",
+        "Older shop and flat repairs",
+        "Bus station area building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Al_Ghanim",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you match old flanges in Old Al Ghanim buildings?",
+        "a": "Often, yes. Many older flanges still follow ASME B16.5 dimensions. Send the outside diameter, bolt circle, number and size of bolt holes and the thickness; the quote confirms the standard size that fits, or tells you that the part is non-standard."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 18 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 915 mm across with a minimum thickness of 162 mm, and takes 16 studs of 2-3/4 in on a 774.7 mm bolt circle; the ring-joint version takes ring R71. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 1500 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 192.5 bar at 150 °C (material group 2.2), against 248.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/old-al-hitmi": {
     "tier": "1",
@@ -10710,16 +11762,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "old-al-hitmi",
     "url": "/export/qatar/old-al-hitmi/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Old Al Hitmi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Old Al Hitmi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Old Al Hitmi, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving old al hitmi; flange supplier old al hitmi; flange wholesaler old al hitmi; flange exporter to old al hitmi",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
+    "h1": "Flange Supplier in Old Al Hitmi, Qatar",
+    "metaTitle": "Flange Supplier in Old Al Hitmi, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Old Al Hitmi buildings and high-rises in central Doha: ASME B16.5 slip-on, weld neck, threaded and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier old al hitmi; flange manufacturer for old al hitmi; flange price old al hitmi; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Qatar buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Old Al Hitmi?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for building owners, plumbers and MEP contractors in Old Al Hitmi, a small central Doha district next to Al Rufaa.",
+    "local": {
+      "region": "Doha Municipality (Zone 17)",
+      "paragraphs": [
+        "Old Al Hitmi is a 0.05 km² district in Zone 17 of Doha, which it shares with Al Rufaa; the zone had 6,028 residents. The Al Bin Ali tribe settled the area in the early 1900s, the Al Hitmi family arrived in the 1930s and the district took their name in the 1940s. Years of neglect left most of the older buildings in varying states of disrepair, while oil income in the 1970s and 1980s brought modern high-rise buildings. Roads are cluttered, sidewalks are few and parking is scarce.",
+        "That mix sets the work. Older buildings need replacement flanges for corroded water, drainage and pump connections, often small bore and threaded, while the high-rises run chilled-water risers, booster pump sets and fire lines with Class 150 and 300 weld neck and slip-on flanges in A105. With tight streets and little parking, it helps to group everything for one building in a single order and give a receiving contact. F316L is the choice for drinking water. Send sizes, facing and material, and the quote confirms each ASME B16.5 part."
+      ],
+      "industries": [
+        "High-rise booster pump sets",
+        "Older building pipe repairs",
+        "Al Rufaa and Al Hitmi caretakers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Al_Hitmi",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you deliver flanges to a building on Old Al Hitmi's narrow streets?",
+        "a": "Delivery goes to the address you give, through Hamad Port or Hamad International Airport and then by road. With little parking nearby, name a receiving contact and a delivery window, and the quote confirms the delivery basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 985 mm across with a minimum thickness of 177.8 mm, and takes 16 studs of 3 in on a 831.9 mm bolt circle; the ring-joint version takes ring R75. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 1500 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 178.3 bar at 200 °C (material group 2.2), against 248.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/old-al-rayyan": {
     "tier": "1",
@@ -10728,16 +11811,48 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "old-al-rayyan",
     "url": "/export/qatar/old-al-rayyan/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Old Al Rayyan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Old Al Rayyan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Old Al Rayyan, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving old al rayyan; flange supplier old al rayyan; flange wholesaler old al rayyan; flange exporter to old al rayyan",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Which flange materials and grades are most common for Qatar buyers?",
+    "h1": "Flange Supplier in Old Al Rayyan, Qatar",
+    "metaTitle": "Flange Supplier in Old Al Rayyan, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Old Al Rayyan homes, public buildings and maintenance work in Al Rayyan city: ASME B16.5 slip-on, weld neck and blind flanges, 3.1 MTC.",
+    "keywords": "flange supplier old al rayyan; flange manufacturer for old al rayyan; flange price old al rayyan; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Old Al Rayyan?",
     "faqQ3": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, public-building maintenance teams and villa owners in Old Al Rayyan, the northern half of Al Rayyan city.",
+    "local": {
+      "region": "Al Rayyan Municipality (Zone 52)",
+      "paragraphs": [
+        "Old Al Rayyan is the northern part of Al Rayyan, Qatar's second-largest city, and forms district 61 in Zone 52. It grew from traditional villages and today holds the municipal headquarters, the Al Rayyan Security Department and the Al Rayyan Pediatric Emergency Center, while the Al Rayyan Public Library was inaugurated on 4 October 1982 by the Minister of Education. The city's name comes from the Arabic ray, irrigation, because its low ground acted as a floodplain. Al Rayyan joined the UNESCO Global Network of Learning Cities in 2022, and Education City Stadium, a 2022 World Cup venue with 40,000 seats and solar panels on its roof, opened on 15 June 2020.",
+        "Public buildings, clinics and homes give a steady flow of maintenance: chilled-water and fire mains in public buildings, treated-water lines in clinics, and tanks, pumps and irrigation at villas. Class 150 and 300 weld neck flanges in A105 serve the larger mains, slip-on and threaded flanges cover pump and domestic connections, and F316L handles medical and drinking water. Blind flanges isolate plant during repairs. Send the specification or list with size, class, facing and grade, and the quote confirms each part with its certificate."
+      ],
+      "industries": [
+        "Municipal building maintenance",
+        "Clinic treated-water lines",
+        "Traditional-quarter house repairs"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Rayyan_(city)",
+        "https://en.wikipedia.org/wiki/Al_Rayyan",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for public building maintenance in Old Al Rayyan?",
+        "a": "Yes. Send the approved material list or a schedule with size, class, facing, pipe schedule and grade. The quote follows it line by line, names the certificate for each flange and can include third-party inspection if the contract requires it."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 24 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 1170 mm across with a minimum thickness of 203.2 mm, and takes 16 studs of 3-1/2 in on a 990.6 mm bolt circle; the ring-joint version takes ring R79. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 1500 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 166.9 bar at 250 °C (material group 2.2), against 248.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/onaiza": {
     "tier": "1",
@@ -10988,16 +12103,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "rawdat-al-hamama",
     "url": "/export/qatar/rawdat-al-hamama/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Rawdat Al Hamama | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Rawdat Al Hamama | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Rawdat Al Hamama, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving rawdat al hamama; flange supplier rawdat al hamama; flange wholesaler rawdat al hamama; flange exporter to rawdat al hamama",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Rawdat Al Hamama?",
+    "h1": "Flange Supplier in Rawdat Al Hamama, Qatar",
+    "metaTitle": "Flange Supplier in Rawdat Al Hamama, Qatar | Remax Forge",
+    "metaDescription": "Flanges for the Rawdat Al Hamama housing subdivision, farms and villas north of Doha: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier rawdat al hamama; flange manufacturer for rawdat al hamama; flange price rawdat al hamama; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for housing contractors, farm owners and villa maintenance teams in Rawdat Al Hamama, the Al Daayen village about 10 km north of Doha.",
+    "local": {
+      "region": "Al Daayen Municipality (Zone 70)",
+      "paragraphs": [
+        "Rawdat Al Hamama is a village of Al Daayen Municipality in Zone 70, covering 15.3 km² between the Al Khor Expressway and Al Shamal Road, about 3 km north of Al Kheesa and 10 km north of Doha. Rawdat means a depression and hamama a dove. The area has long been used for farming and grazing; in 1908 Lorimer described Al Hamāma as a Bedouin camping ground with a masonry well yielding brackish water at 2 fathoms. Today the government is building a housing subdivision here with a target capacity of 30,000 residents, and infrastructure works in 2017 improved its road system of roughly 19.5 km.",
+        "A subdivision for 30,000 people needs a lot of building services in a short time: house water tanks and booster pumps, irrigation for gardens and public spaces, and fire and chilled-water lines in schools and community buildings. Contractors usually standardise on Class 150 slip-on and weld neck flanges in A105, threaded flanges on small pump connections and F316L for drinking water, with blinds left on branches for later phases. Farms around the village add pump and filter flanges on irrigation mains. Send a schedule by house type or phase, and the quote groups the lines to match."
+      ],
+      "industries": [
+        "Housing subdivision contractors",
+        "Al Khor Expressway farm irrigation",
+        "Phase-by-phase MEP supply"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rawdat_Al_Hamama",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote flanges for a Rawdat Al Hamama housing contract by phase?",
+        "a": "Yes. Send the schedule split by phase or house type, with size, class, facing, schedule and grade for each line. The quote groups the items the same way, so each phase can be ordered and certified separately."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3/4 Class 2500 flange?",
+        "a": "Per ASME B16.5 it is 140 mm across with a minimum thickness of 31.8 mm, and takes 4 studs of 3/4 in on a 95.3 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 1500 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 158.1 bar at 300 °C (material group 2.2), against 248.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/rawdat-al-khail": {
     "tier": "1",
@@ -11006,16 +12152,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "rawdat-al-khail",
     "url": "/export/qatar/rawdat-al-khail/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Rawdat Al Khail | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Rawdat Al Khail | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Rawdat Al Khail, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving rawdat al khail; flange supplier rawdat al khail; flange wholesaler rawdat al khail; flange exporter to rawdat al khail",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
+    "h1": "Flange Supplier in Rawdat Al Khail, Qatar",
+    "metaTitle": "Flange Supplier in Rawdat Al Khail, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Rawdat Al Khail mixed-use buildings along C Ring Road and Salwa Road: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier rawdat al khail; flange manufacturer for rawdat al khail; flange price rawdat al khail; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Qatar buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Rawdat Al Khail?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for developers, MEP contractors and facility managers in Rawdat Al Khail, the Doha district also known as Al Muntazah.",
+    "local": {
+      "region": "Doha Municipality (Zone 24)",
+      "paragraphs": [
+        "Rawdat Al Khail, also known as Al Muntazah, is a 1.7 km² district in Zone 24 of Doha with 17,219 residents, lying just outside the downtown boundary. B Ring Road, C Ring Road, Salwa Road and Rawdat Al Khail Street serve it, and the district master plan steers mixed-use development along C Ring Road and Salwa Road. An underground Al Muntazah station is under construction in Phase 2B of the Doha Metro. In early 1888, during the Qatari and Abu Dhabi war, about 250 Bedouin raiders from Abu Dhabi attacked Doha, then called Al Bidda, and Sheikh Joaan, a son of Jassim bin Mohammed Al Thani, was killed making a last stand against them at Rawdat Al Khail; Jassim's campaign the next year culminated in the Battle of Khannour. In June 1969 the first stage of the national housing programme was completed here: 86 homes with roads, electricity and water.",
+        "Mixed-use blocks combine shops, offices and flats over shared plant: chilled-water risers, booster pumps, fire mains and sprinklers, and kitchen and drainage services at street level. Those systems run mainly on Class 150 and 300 weld neck and slip-on flanges in A105, with threaded flanges on small lines, F316L on drinking water and blinds on riser ends kept for later tenants. Contractors working floor by floor can list items per level; send size, class, facing, schedule and grade, and the quote matches the schedule."
+      ],
+      "industries": [
+        "Mixed-use block MEP contractors",
+        "Salwa Road commercial buildings",
+        "C Ring Road facility managers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rawdat_Al_Khail",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges for a mixed-use building on Salwa Road in Rawdat Al Khail?",
+        "a": "Yes. Send the MEP flange schedule, by floor or system if that helps, with size, class, facing, schedule and grade. The quote returns one line per item with its certificate, and blinds for future tenant connections can be added."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 2500 flange?",
+        "a": "Per ASME B16.5 it is 160 mm across with a minimum thickness of 35 mm, and takes 4 studs of 7/8 in on a 108.0 mm bolt circle; the ring-joint version takes ring R18. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 2500 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 400.9 bar at 50 °C (material group 2.2), against 413.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/rawdat-egdaim": {
     "tier": "1",
@@ -11460,16 +12637,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "as-salatah",
     "url": "/export/qatar/as-salatah/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in As Salatah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier As Salatah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to As Salatah, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving as salatah; flange supplier as salatah; flange wholesaler as salatah; flange exporter to as salatah",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Is there a minimum order quantity for export orders to As Salatah?",
+    "h1": "Flange Supplier in As Salatah, Qatar",
+    "metaTitle": "Flange Supplier in As Salatah, Qatar | Remax Forge",
+    "metaDescription": "Flanges for As Salatah commercial and government buildings in Doha: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier as salatah; flange manufacturer for as salatah; flange price as salatah; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Qatar projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in As Salatah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for MEP contractors, facility managers and maintenance teams in As Salatah, the commercial district of Doha near Hamad International Airport.",
+    "local": {
+      "region": "Doha Municipality (Zone 18)",
+      "paragraphs": [
+        "As Salatah is a 0.4 km² district in Zone 18 of Doha, mainly commercial and close to Hamad International Airport. It takes its name from the Sulaiti tribe, and in the early 1900s it was the seat of government under Sheikh Jassim bin Mohammed Al Thani, until the seat moved to central Doha in 1923. In the 1970s the whole district was redeveloped under a master plan for Doha to modernise the cityscape. Today it holds the Civil Aviation Authority and the National Museum of Qatar, while Al Sulaiti House, built in the mid-20th century, is home to the Qatar Folkloric Troupe.",
+        "Museums, offices and government buildings run large chilled-water, fire protection and domestic water systems, and they expect documented parts. Those lines use Class 150 and 300 weld neck flanges in A105 on headers, slip-on flanges on branch lines and F304L or F316L on water treatment and drinking-water service, with blind flanges for future connections. Each flange carries its heat number on an EN 10204 3.1 certificate, and third-party inspection can be added when a consultant asks for it. Send the approved material list and the quote follows it line by line."
+      ],
+      "industries": [
+        "Museum and gallery building services",
+        "Government office HVAC maintenance",
+        "Airport-side commercial buildings"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/As_Salatah",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges that match a consultant's approved material list for As Salatah?",
+        "a": "Yes. Send the approved list or specification with grade, class, facing and schedule for each item. The quote follows it line by line and names the certificate for each flange, so the submittal can go to the consultant without retyping."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 685 mm across with a minimum thickness of 76.2 mm, and takes 20 studs of 1-1/2 in on a 603.3 mm bolt circle; the ring-joint version takes ring R65. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 10.2 bar at 300 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/al-sailiya": {
     "tier": "1",
@@ -11935,16 +13143,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "al-thumama-al-wakrah",
     "url": "/export/qatar/al-thumama-al-wakrah/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Thumama Al Wakrah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Thumama Al Wakrah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Thumama Al Wakrah, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al thumama al wakrah; flange supplier al thumama al wakrah; flange wholesaler al thumama al wakrah; flange exporter to al thumama al wakrah",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What quality testing is performed before export to Qatar?",
+    "h1": "Flange Supplier in Al Thumama Al Wakrah, Qatar",
+    "metaTitle": "Flange Supplier in Al Thumama Al Wakrah, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Al Thumama villas, housing blocks and service buildings on the Doha and Al Wakrah boundary: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC.",
+    "keywords": "flange supplier al thumama al wakrah; flange manufacturer for al thumama al wakrah; flange price al thumama al wakrah; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Qatar projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Al Thumama Al Wakrah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa contractors, maintenance teams and MEP firms in Al Thumama, the district split between Doha and Al Wakrah municipalities.",
+    "local": {
+      "region": "Doha and Al Wakrah municipalities (Zones 46 and 47)",
+      "paragraphs": [
+        "Al Thumama straddles the boundary of Doha and Al Wakrah municipalities across Zones 46 and 47, covering about 7 km² at an elevation of 12 m. The 2010 census counted 16,596 residents, 3,451 housing units and 124 establishments, with men making up 63% of the population; most residents are Qataris and Arab expatriates. Airport Street and Al Fadail Street are its main roads, and two bus lines from Al Ghanim Bus Station end here. Al Thumama Stadium, a 2022 World Cup venue with 40,000 seats, was designed by the Qatari architect Ibrahim Jaidah in the shape of the gahfiya, the traditional woven cap.",
+        "Villas and housing blocks here need Class 150 flanges for water tanks, booster pumps, irrigation and air-conditioning plant: slip-on and weld neck in A105, threaded flanges on small-bore lines and F316L where the water is for drinking. Larger venues and service buildings add fire mains and chilled-water headers, where weld neck flanges and blinds for future branches are standard. Send the pipe size, schedule and grade for each line, or the old flange's dimensions, and the quote confirms the ASME B16.5 size, class and facing."
+      ],
+      "industries": [
+        "Villa water and irrigation systems",
+        "Venue fire main and chilled-water work",
+        "Al Wakrah boundary housing maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Thumama_(Doha)",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you deliver to the Al Wakrah side of Al Thumama?",
+        "a": "Yes. Flanges arrive through Hamad Port or Hamad International Airport whichever side of the boundary the site is on; only the final road delivery changes. Give the street, zone number and receiving contact, and the quote confirms the delivery basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 605 mm across with a minimum thickness of 69.9 mm, and takes 20 studs of 1-3/8 in on a 527.1 mm bolt circle; the ring-joint version takes ring R61. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 10 bar at 300 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/umm-bab": {
     "tier": "1",
@@ -12337,16 +13576,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "wadi-al-banat",
     "url": "/export/qatar/wadi-al-banat/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Wadi Al Banat | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Wadi Al Banat | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Wadi Al Banat, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving wadi al banat; flange supplier wadi al banat; flange wholesaler wadi al banat; flange exporter to wadi al banat",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What flange standards do you certify to for Qatar projects?",
+    "h1": "Flange Supplier in Wadi Al Banat, Qatar",
+    "metaTitle": "Flange Supplier in Wadi Al Banat, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Wadi Al Banat workshops, campus buildings and villas near the Umm Salal border: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier wadi al banat; flange manufacturer for wadi al banat; flange price wadi al banat; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Wadi Al Banat?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, campus facility teams and maintenance firms in Wadi Al Banat, the district where Doha, Al Daayen and Umm Salal meet.",
+    "local": {
+      "region": "Al Daayen area (Doha census district, Zone 69)",
+      "paragraphs": [
+        "Wadi Al Banat lies physically within Al Daayen but is counted as a census district of Doha, in Zone 69, covering 9.7 km² near the borders with Doha and Umm Salal municipalities. Its name means valley of the girls, after a valley that was a popular place for young girls to play. A vehicle inspection centre opened here in December 2014 on a 7,500 m² site with a security office, parking and a customer lounge, and the Doha Institute for Graduate Studies stands on Al Tarfa Street.",
+        "Inspection halls, a graduate campus and the homes around them each need their own pipework: compressed air and wash-down lines in vehicle halls, chilled water, fire protection and laboratory water on campus, and tanks, pumps and irrigation in villas. Compressed air lines take socket weld and threaded flanges in A105, often Class 300; campus mains use Class 150 weld neck flanges with blinds on spare branches; drinking and laboratory water calls for F316L. Send a list with size, class, facing and grade for each line, and the quote confirms the ASME B16.5 parts and certificates."
+      ],
+      "industries": [
+        "Vehicle inspection hall services",
+        "Graduate campus plant rooms",
+        "Al Tarfa Street villa maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wadi_Al_Banat",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply socket weld flanges for compressed air lines in Wadi Al Banat workshops?",
+        "a": "Yes. Socket weld and threaded flanges from NPS 1/2 to 2 are made to ASME B16.5 in A105 or stainless. Give the size, class and pipe schedule, and the quote confirms each item with its EN 10204 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/4 Class 2500 flange?",
+        "a": "Per ASME B16.5 it is 185 mm across with a minimum thickness of 38.1 mm, and takes 4 studs of 1 in on a 130.0 mm bolt circle; the ring-joint version takes ring R21. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 2500 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 351.6 bar at 100 °C (material group 2.2), against 413.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/wadi-al-sail": {
     "tier": "1",
@@ -12355,16 +13625,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "wadi-al-sail",
     "url": "/export/qatar/wadi-al-sail/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Wadi Al Sail | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Wadi Al Sail | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Wadi Al Sail, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving wadi al sail; flange supplier wadi al sail; flange wholesaler wadi al sail; flange exporter to wadi al sail",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Wadi Al Sail?",
+    "h1": "Flange Supplier in Wadi Al Sail, Qatar",
+    "metaTitle": "Flange Supplier in Wadi Al Sail, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Wadi Al Sail broadcast, government and hospital buildings in Doha: ASME B16.5 weld neck, slip-on and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier wadi al sail; flange manufacturer for wadi al sail; flange price wadi al sail; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
     "faqQ3": "Which flange materials and grades are most common for Qatar buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for government facility teams, MEP contractors and maintenance firms in Wadi Al Sail, the central Doha district built in a wadi.",
+    "local": {
+      "region": "Doha Municipality (Zones 12 and 20)",
+      "paragraphs": [
+        "Wadi Al Sail is a 2.2 km² district of Doha across Zones 12 and 20, and as its name suggests, the original settlement was built in a wadi. The 2010 census counted only 88 housing units, 17 establishments and 547 residents, 31% of them male, with a literacy rate of 100%. It is home to several large institutions: the national radio and television complex on Khalifa Street, with about 70,000 m² of landscaping and 56,000 m² of paved area, a hospital on Ahmed bin Ali Street, the Ministry of Interior on Al Thumama Street, and a Civil Defence Center completed in 2012 on a 40,425 m² site, with five traditional-style buildings, a fire station, offices and a drill area. Fereej Bin Omran and Fereej Kulaib are neighbours.",
+        "Broadcasting, government and emergency-service buildings cannot afford long outages, so their maintenance teams plan around short shutdowns and want exact replacements. Chilled-water and fire mains use Class 150 and 300 weld neck flanges in A105; standby generator fuel lines and fire-station pump sets take weld neck and blind flanges; treated and drinking water use F316L. Each flange carries its heat number on an EN 10204 3.1 certificate, with third-party inspection on request. Send the specification and existing dimensions, and the quote matches each line."
+      ],
+      "industries": [
+        "Broadcast complex plant rooms",
+        "Civil defence fire-station pump sets",
+        "Ministry building maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wadi_Al_Sail",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges with third-party inspection for Wadi Al Sail government buildings?",
+        "a": "Yes. Third-party inspection and EN 10204 3.2 certification can be arranged on request, alongside the standard 3.1 certificate. Name the inspection agency or the contract requirement on the enquiry, and the quote states the inspection included."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/2 Class 2500 flange?",
+        "a": "Per ASME B16.5 it is 205 mm across with a minimum thickness of 44.5 mm, and takes 4 studs of 1-1/8 in on a 146.1 mm bolt circle; the ring-joint version takes ring R23. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 2500 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 320.8 bar at 150 °C (material group 2.2), against 413.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/wadi-al-wasaah": {
     "tier": "1",
@@ -12373,16 +13674,47 @@ export const exportCitiesData = {
     "countrySlug": "qatar",
     "citySlug": "wadi-al-wasaah",
     "url": "/export/qatar/wadi-al-wasaah/",
-    "whyThisCity": "Named locality in Qatar's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Wadi Al Wasaah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Wadi Al Wasaah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Wadi Al Wasaah, Qatar. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving wadi al wasaah; flange supplier wadi al wasaah; flange wholesaler wadi al wasaah; flange exporter to wadi al wasaah",
-    "standards": "ASME B16.5 + QatarEnergy specs",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
+    "h1": "Flange Supplier in Wadi Al Wasaah, Qatar",
+    "metaTitle": "Flange Supplier in Wadi Al Wasaah, Qatar | Remax Forge",
+    "metaDescription": "Flanges for Wadi Al Wasaah farms, villas and water lines in Al Daayen: ASME B16.5 slip-on, weld neck, threaded and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier wadi al wasaah; flange manufacturer for wadi al wasaah; flange price wadi al wasaah; flange exporter to qatar",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Qatar buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Wadi Al Wasaah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for farm owners, villa contractors and water installers in Wadi Al Wasaah, the Al Daayen village between Umm Salal and Rawdat Al Hamama.",
+    "local": {
+      "region": "Al Daayen Municipality (Zone 70)",
+      "paragraphs": [
+        "Wadi Al Wasaah is a village of Al Daayen Municipality in Zone 70, covering 3.6 km². Umm Salal Municipality borders it to the west, Rawdat Al Hamama to the east and Al Sakhama to the north. Wadi is the Arabic word for a dry river valley and wasaah means wide: the village is named after the broad wadi that crosses the area, running from Umm Salal to Al Khubaiba.",
+        "Village pipework here mostly serves water: wells and storage tanks, irrigation pumps and filters, greenhouse and livestock supply, and the domestic lines of the villas. Class 150 slip-on flanges in A105 join pumps, valves and filters on irrigation mains; weld neck flanges suit longer buried runs; threaded flanges cover small farm and garden lines; F316L stainless suits drinking water and brackish wells. Blind flanges seal outlets kept for future plots. Send the pipe material, size and schedule, or measure the old flange's outside diameter, bolt circle and holes, and the quote confirms the ASME B16.5 parts. One enquiry can cover several farms."
+      ],
+      "industries": [
+        "Wadi-floor farm irrigation",
+        "Greenhouse and livestock water",
+        "Al Daayen village villas"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wadi_Al_Wasaah",
+        "https://en.wikipedia.org/wiki/Hamad_Port",
+        "https://en.wikipedia.org/wiki/Hamad_International_Airport"
+      ],
+      "port": "Hamad Port (sea freight) or Hamad International Airport (air cargo)"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit farm irrigation pumps in Wadi Al Wasaah?",
+        "a": "Pump and valve connections on irrigation mains usually take Class 150 slip-on or weld neck flanges in A105, with blinds on spare outlets and F316L where well water is brackish. Give the pump outlet size, pipe material and schedule, and the quote confirms each item."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 2500 flange?",
+        "a": "Per ASME B16.5 it is 235 mm across with a minimum thickness of 50.9 mm, and takes 8 studs of 1 in on a 171.5 mm bolt circle; the ring-joint version takes ring R26. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 2500 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 297.2 bar at 200 °C (material group 2.2), against 413.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "qatar/wadi-lusail": {
     "tier": "1",
@@ -12733,16 +14065,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "hawalli",
     "url": "/export/kuwait/hawalli/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Hawalli | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Hawalli | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Hawalli, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving hawalli; flange supplier hawalli; flange wholesaler hawalli; flange exporter to hawalli",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
+    "h1": "Flange Supplier in Hawalli, Kuwait",
+    "metaTitle": "Flange Supplier in Hawalli, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Hawalli's commercial buildings, MEP and maintenance: Class 150 and 300 weld neck, slip-on and blind flanges, ASME B16.5. Get a quote.",
+    "keywords": "flange supplier hawalli; flange manufacturer for hawalli; flange price hawalli; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Kuwait buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Hawalli?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for traders, MEP contractors and maintenance teams in Hawalli, the area that gives its governorate its name.",
+    "local": {
+      "region": "Hawalli Governorate (namesake area)",
+      "paragraphs": [
+        "Hawally, the area that gives Hawalli Governorate its name, covers about 6.7 km² and had an estimated 218,141 residents in 2022. It began in 1906 as a coastal fishing and pearling village, its name said to come from the sweetness of its well water, and it is now Kuwait's main trading centre for computer goods. Landmarks include the Bin Owaid Mosque of 1920, Bait al-Othman museum and Mohammed Al-Hamad Stadium. Freight comes in through Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line.",
+        "A trading district is full of resellers who stock standard pieces for walk-in buyers and small contractors, so Hawalli enquiries often run as a stock list: common sizes in Class 150 and 300, A105 and F316L, raised face, weld neck and slip-on. Data rooms and electronics showrooms add chilled-water and precision cooling lines. If you resell, say so and give the marking you need on each piece; heat numbers stay on every flange so your customer's certificate still matches. Mixed-container shipments are quoted line by line so you can see what goes into each consignment."
+      ],
+      "industries": [
+        "Traders and stockists",
+        "Commercial and data-room cooling",
+        "Building maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hawally,_Kuwait",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can a Hawalli trader order a standard stock list?",
+        "a": "Yes. Send the list with sizes, classes, types and grades for each line and the quantities you hold; the quote covers every line with its EN 10204 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 155 mm across with a minimum thickness of 19.1 mm, and takes 4 studs of 3/4 in on a 114.3 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 13.3 bar at 100 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/salmiya": {
     "tier": "3",
@@ -12751,16 +14113,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "salmiya",
     "url": "/export/kuwait/salmiya/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Salmiya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Salmiya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Salmiya, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving salmiya; flange supplier salmiya; flange wholesaler salmiya; flange exporter to salmiya",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Kuwait buyers?",
+    "h1": "Flange Supplier in Salmiya, Kuwait",
+    "metaTitle": "Flange Supplier in Salmiya, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Salmiya's commercial towers, hotels and seafront: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote today.",
+    "keywords": "flange supplier salmiya; flange manufacturer for salmiya; flange price salmiya; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Salmiya?",
     "faqQ3": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for MEP contractors and facility teams serving Salmiya's towers, hotels and shopping streets on the Gulf coast.",
+    "local": {
+      "region": "Hawalli Governorate (coastal)",
+      "paragraphs": [
+        "Salmiya is a coastal area of Hawalli Governorate covering about 14.2 km² in 12 blocks; the seaward blocks are mostly commercial and residential and the inland ones mostly residential. Salem Al-Mubarak Street is one of Kuwait's oldest and largest shopping districts, once known for pearls, gold and jewellery, and the Sheikh Abdullah Al-Salem Cultural Centre houses six museums. Badly damaged in the Gulf War, the area was rebuilt from 1993. Imports reach Salmiya via Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line.",
+        "High-rise commercial blocks and hotels on the seafront rely on pressurised services: transfer pumps lifting water to roof tanks, high-zone sprinkler risers and district-cooling interface stations. Pressure grows with building height, so the lowest floors of a tall riser may need Class 300 where the upper zones manage with Class 150; mark the zone on each line. Museums and cultural venues add humidity-control plant with stainless pipework. For refurbishments in the older blocks, send a photo and the stamped markings of existing flanges, which tell us the standard and class to match."
+      ],
+      "industries": [
+        "High-rise and hotel MEP",
+        "District-cooling interfaces",
+        "Cultural venue plant"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Salmiya",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do Salmiya high-rise risers need a higher flange class?",
+        "a": "Often the lower zones do. Static head adds to pump pressure, so give the working pressure at each zone and we match the ASME B16.5 class to it, usually Class 150 above and Class 300 at the base."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 320 mm across with a minimum thickness of 35 mm, and takes 12 studs of 3/4 in on a 269.7 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 40 bar at 50 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/farwaniya": {
     "tier": "3",
@@ -12769,16 +14161,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "farwaniya",
     "url": "/export/kuwait/farwaniya/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Farwaniya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Farwaniya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Farwaniya, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving farwaniya; flange supplier farwaniya; flange wholesaler farwaniya; flange exporter to farwaniya",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Farwaniya?",
+    "h1": "Flange Supplier in Farwaniya, Kuwait",
+    "metaTitle": "Flange Supplier in Farwaniya, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Farwaniya's housing, hospitals and airport-side work: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier farwaniya; flange manufacturer for farwaniya; flange price farwaniya; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Farwaniya?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for contractors and facility teams in Farwaniya, inside the Kuwait City agglomeration and close to the airport.",
+    "local": {
+      "region": "Farwaniya Governorate (Kuwait City agglomeration)",
+      "paragraphs": [
+        "Farwaniya is an area of Farwaniya Governorate within the Kuwait City agglomeration, described as the most populated area in Kuwait. The Ghazali Expressway runs along its west side and the airport road along its east, and its neighbourhoods hold mosques, hospitals, a university and parks. Kuwait International Airport lies in the same governorate, and sea cargo comes in through Shuwaikh Port on Kuwait Bay, roughly 10 km north in a straight line.",
+        "The airport next door makes urgent air shipments practical for small, critical items such as a few replacement weld necks for a hospital chiller, while full container loads go by sea. Say which lines are urgent so they can be split from the main order, and the quote states the options for each. The densely built residential blocks create constant replacement demand for pump-room, tank and riser flanges, mostly Class 150 A105 and F304L. University and hospital campuses add larger chilled-water and steam services needing weld necks and blinds."
+      ],
+      "industries": [
+        "Residential pump rooms and risers",
+        "Hospital and university plant",
+        "Airport-area facilities"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Farwaniya,_Kuwait",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km north in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can urgent flanges for Farwaniya go by air?",
+        "a": "Yes, small urgent lines can be quoted for air freight to Kuwait International Airport, which is in the same governorate. Mark the urgent lines on the RFQ and the quote shows sea and air options."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 280 mm across with a minimum thickness of 33.4 mm, and takes 8 studs of 3/4 in on a 235.0 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 47.8 bar at 50 °C (material group 2.1), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/jahra": {
     "tier": "3",
@@ -12787,16 +14209,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "jahra",
     "url": "/export/kuwait/jahra/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Jahra | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jahra | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jahra, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jahra; flange supplier jahra; flange wholesaler jahra; flange exporter to jahra",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Jahra, Kuwait",
+    "metaTitle": "Flange Supplier in Jahra, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Jahra's farms, water and building projects: Class 150 to 600 weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier jahra; flange manufacturer for jahra; flange price jahra; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Jahra?",
     "faqQ3": "What quality testing is performed before export to Kuwait?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, farms and utility teams in Jahra, the capital of Kuwait's north-western governorate.",
+    "local": {
+      "region": "Al Jahra Governorate (governorate capital)",
+      "paragraphs": [
+        "Al Jahra lies 32 km west of central Kuwait City and is the capital of both Al Jahra Governorate and Al Jahra District, with 73,656 residents recorded in 2025. It grew as an agricultural settlement of date palms, wheat and barley and as a trading stop on the way into the capital, and today Highway 80 runs from it to Abdaly on the Iraqi border. The town is among the hottest places on record: 53.5 °C was measured here on 1 July 2021. The nearest seaport is Shuwaikh Port on Kuwait Bay, roughly 25 km east in a straight line.",
+        "Desert heat matters for the joint as much as for the crew. Sun-exposed piping on farms, reservoirs and roadside pumping plants can run well above ambient, so give the real design temperature for every line rather than a nominal figure; the class and the gasket are chosen against it. Irrigation and agricultural networks mostly take Class 150 slip-on and blind flanges, while booster stations, district cooling and fuel lines move up to weld necks. Contractors building along the highway corridor often combine several work packages, and a single enquiry with each package itemised keeps the certification tidy."
+      ],
+      "industries": [
+        "Farms and irrigation",
+        "Water and booster stations",
+        "Highway-corridor construction"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Jahra",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 25 km east in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Does Jahra's heat change the flange I should order?",
+        "a": "It can. ASME B16.5 ratings fall as temperature rises, so a line that sits in full sun may need a higher class than the same line indoors. Give the design temperature on the RFQ and we check the rating for that grade and class before quoting."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 345 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 298.5 mm bolt circle; the ring-joint version takes ring R48. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/al-ahmadi": {
     "tier": "3",
@@ -12817,7 +14269,7 @@ export const exportCitiesData = {
     "local": {
       "region": "Ahmadi Governorate (governorate capital, oil town founded 1946)",
       "paragraphs": [
-        "Al Ahmadi is the capital of the Ahmadi Governorate, covering 60 km² with about 23,913 residents. It was founded in 1946 with the discovery of oil and named after Sheikh Ahmad Al Jaber Al Sabah. The town is the headquarters of the Kuwait National Petroleum Company (KNPC) and the Kuwait Oil Company (KOC), and many of the country's refineries are located there.",
+        "Al Ahmadi is the capital of the Ahmadi Governorate, covering 60 km² with about 23,913 residents. It was founded in 1946 with the discovery of oil and named after Sheikh Ahmad Al Jaber Al Sabah. The town hosts the head offices of Kuwait's state oil companies, and many of the country's refineries are located there.",
         "Refinery and oilfield maintenance in Al Ahmadi needs flanges matched exactly to what is installed: weld neck flanges with the bore matched to the pipe schedule, RTJ flanges in Class 900 to 2500 for high-pressure hydrocarbon and gas lines, A350 LF2 where low-temperature impact testing is required, and duplex F51 for produced water. Send the end-user specification and data sheets; we quote what we can supply against them and say clearly what we cannot."
       ],
       "industries": [
@@ -12852,16 +14304,47 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "mubarak-al-kabeer",
     "url": "/export/kuwait/mubarak-al-kabeer/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Mubarak Al-Kabeer | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mubarak Al-Kabeer | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mubarak Al-Kabeer, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mubarak al-kabeer; flange supplier mubarak al-kabeer; flange wholesaler mubarak al-kabeer; flange exporter to mubarak al-kabeer",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Kuwait?",
+    "h1": "Flange Supplier in Mubarak Al-Kabeer, Kuwait",
+    "metaTitle": "Flange Supplier in Mubarak Al-Kabeer, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Mubarak Al-Kabeer's manufacturing, port and building work: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier mubarak al-kabeer; flange manufacturer for mubarak al-kabeer; flange price mubarak al-kabeer; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Kuwait projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Mubarak Al-Kabeer?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for manufacturers, contractors and facility teams in Mubarak Al-Kabeer, Kuwait's newest governorate.",
+    "local": {
+      "region": "Mubarak Al-Kabeer Governorate (namesake area)",
+      "paragraphs": [
+        "Mubarak Al-Kabeer is the area that names Kuwait's newest governorate, created on 27 November 1999 when it was split from Hawalli and named after Mubarak Al-Sabah, ruler from 1896 to 1915. The governorate covers 104 km² along the Gulf and had 279,666 residents in the 2021 census; of its 141,205 employed people, manufacturing accounted for 68,755, ahead of transport and storage at 26,191. Mubarak Al-Kabeer Port is also in the governorate. Sea cargo is landed at Shuwaikh Port on Kuwait Bay, roughly 25 km north-west in a straight line.",
+        "A workforce weighted towards manufacturing and logistics means steady maintenance demand: compressed air, cooling water, process steam and fuel lines in factories, and firewater and chilled water in warehouses. Weld neck, slip-on and socket weld flanges in A105 and F316L cover most of it, Class 150 to 600. Plant engineers can send the maintenance spares list with drawing tag numbers; matching tags on the marking makes stores receiving faster. For new plants, give the piping class sheet and we quote every flange item it calls for."
+      ],
+      "industries": [
+        "Manufacturing plants",
+        "Transport and storage",
+        "Residential and civic building"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mubarak_Al-Kabeer_(area)",
+        "https://en.wikipedia.org/wiki/Mubarak_Al-Kabeer_(governorate)",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 25 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote a factory's flange spares list in Mubarak Al-Kabeer?",
+        "a": "Yes. Send the spares list with tag numbers, sizes, classes, facings and grades; the quote covers each line and states how the tags can be marked on the flanges."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 420 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 349.3 mm bolt circle; the ring-joint version takes ring R49. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 600 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 77 bar at 150 °C (material group 2.2), against 99.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/fahaheel": {
     "tier": "3",
@@ -12870,16 +14353,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "fahaheel",
     "url": "/export/kuwait/fahaheel/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fahaheel | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fahaheel | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fahaheel, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fahaheel; flange supplier fahaheel; flange wholesaler fahaheel; flange exporter to fahaheel",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Kuwait projects?",
+    "h1": "Flange Supplier in Fahaheel, Kuwait",
+    "metaTitle": "Flange Supplier in Fahaheel, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Fahaheel's refinery-belt contractors and coastal plant: weld neck, RTJ and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier fahaheel; flange manufacturer for fahaheel; flange price fahaheel; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Fahaheel?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for maintenance contractors, fabricators and marine buyers based in Fahaheel on Kuwait's southern coast.",
+    "local": {
+      "region": "Ahmadi Governorate (coastal, east of Ahmadi)",
+      "paragraphs": [
+        "Fahaheel is a coastal area of Ahmadi Governorate on the Persian Gulf, east of the oil town of Ahmadi. Its fish market is supplied directly by fishermen landing at the local wharf, with the shrimp season running from September into early February, and the area also holds Al Kout Mall among a mix of traditional and modern shops. The name comes from a diminutive of the Arabic word for a male palm tree. Cargo is routed through Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line.",
+        "Being next door to Ahmadi, Fahaheel is a natural base for crews that service the southern oil and refining installations, so enquiries here lean towards weld neck flanges in Class 300 to 1500, ring-type-joint grooves and blinds for isolation. Carbon steel A105 and low-temperature LF2 cover most hydrocarbon service; duplex F51 is worth considering for seawater cooling and anything near the wharf. Send the line class or piping specification with the enquiry: it lets us check the material, rating and facing against the operator's requirements instead of guessing."
+      ],
+      "industries": [
+        "Refinery and oilfield maintenance",
+        "Marine and wharf work",
+        "Commercial building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fahaheel",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply RTJ weld neck flanges for work near Fahaheel?",
+        "a": "Yes. Weld neck and blind flanges can be machined with ring-joint grooves to ASME B16.5; state the ring number, size and class on the RFQ, plus the pipe schedule so the bore matches."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 380 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 317.5 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 900 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 139.8 bar at 100 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/mahboula": {
     "tier": "3",
@@ -12888,16 +14401,47 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "mahboula",
     "url": "/export/kuwait/mahboula/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Mahboula | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mahboula | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mahboula, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mahboula; flange supplier mahboula; flange wholesaler mahboula; flange exporter to mahboula",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Mahboula?",
+    "h1": "Flange Supplier in Mahboula, Kuwait",
+    "metaTitle": "Flange Supplier in Mahboula, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Mahboula's new apartment blocks and services: weld neck, slip-on and threaded flanges to ASME B16.5 with 3.1 MTC. Ask for a quote today.",
+    "keywords": "flange supplier mahboula; flange manufacturer for mahboula; flange price mahboula; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
     "faqQ3": "Which flange materials and grades are most common for Kuwait buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for the developers and MEP contractors who have built Mahboula's apartment districts on Kuwait's southern coast.",
+    "local": {
+      "region": "Ahmadi Governorate (coastal, 36 km south of Kuwait City)",
+      "paragraphs": [
+        "Mahboula is a district on the Persian Gulf in Ahmadi Governorate, about 36 km south of Kuwait City, between Fintas and Abu Halifa. Expansion plans announced for the southern oil industry in 2013 brought a wave of residential building to nearby areas, Mahboula among them, and by 2016 dozens of new apartment buildings had gone up. Freight for the district arrives at Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line.",
+        "Fast-built residential districts depend on MEP packages delivered in repeating sets: one stack of risers, pumps and tank connections per tower. Put your order together the same way, one block of lines per building type, and include the drawing reference for each; identical sets can then be forged and checked as a batch. Most of it is Class 150 A105 slip-on and weld neck with raised faces, threaded flanges on small water branches, and stainless F304L for potable runs. Retrofits in older blocks should include the measured dimensions of the flange being replaced."
+      ],
+      "industries": [
+        "Apartment tower MEP packages",
+        "Residential water and drainage",
+        "Building retrofits"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mahboula",
+        "https://en.wikipedia.org/wiki/Mahboula_(Arabic_Wikipedia)",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote repeat flange sets for several Mahboula towers?",
+        "a": "Yes. List one set per building type with quantities per tower; the quote covers the set and states how the lines will be marked, so each tower's flanges can be traced to their 3.1 certificates."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2-1/2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 180 mm across with a minimum thickness of 20.7 mm, and takes 4 studs of 5/8 in on a 139.7 mm bolt circle; the ring-joint version takes ring R25. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 15.7 bar at 100 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/jabriya": {
     "tier": "3",
@@ -12906,16 +14450,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "jabriya",
     "url": "/export/kuwait/jabriya/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Jabriya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jabriya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jabriya, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jabriya; flange supplier jabriya; flange wholesaler jabriya; flange exporter to jabriya",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
+    "h1": "Flange Supplier in Jabriya, Kuwait",
+    "metaTitle": "Flange Supplier in Jabriya, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Jabriya's hospital, embassy and residential plant rooms: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier jabriya; flange manufacturer for jabriya; flange price jabriya; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Kuwait buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Jabriya?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for healthcare, residential and institutional building services in Jabriya, in Hawalli Governorate.",
+    "local": {
+      "region": "Hawalli Governorate",
+      "paragraphs": [
+        "Jabriya is a large, mainly residential area of Hawalli Governorate, bordering Surra, Hawalli, Salmiya and Bayan, with an estimated 66,056 residents at the end of 2007. Mubarak Al-Kabeer Hospital, one of Kuwait's six public hospitals, was built here in 1982, and the Tariq Rajab Museum opened in 1980; several embassies also stand in the area. The Fahaheel Expressway gives access south. Cargo arrives at Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line.",
+        "Hospital plant is the most demanding work here: chilled water, heating hot water and steam for sterilisation, firewater and medical-grade water treatment, all running round the clock with little room for shutdowns. Weld neck flanges in A105 and F316L, Class 150 and 300, cover most of it; steam headers need the rating checked at operating temperature. Plan replacement flanges so they arrive before the isolation window, and ask for the documents to be issued ahead of dispatch so your engineers can review them. Embassies and villas mostly want small slip-on and threaded flanges for water and irrigation."
+      ],
+      "industries": [
+        "Hospital central plant",
+        "Embassy and institutional buildings",
+        "Residential services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jabriya",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges does a Jabriya hospital steam line need?",
+        "a": "Steam headers usually take A105 weld neck flanges in Class 150 or 300; the class depends on steam pressure at its temperature. Give both on the RFQ and we confirm the rating from ASME B16.5."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 190 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 5/8 in on a 152.4 mm bolt circle; the ring-joint version takes ring R29. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 43.8 bar at 200 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/mangaf": {
     "tier": "3",
@@ -12924,16 +14498,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "mangaf",
     "url": "/export/kuwait/mangaf/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Mangaf | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mangaf | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mangaf, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mangaf; flange supplier mangaf; flange wholesaler mangaf; flange exporter to mangaf",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Kuwait buyers?",
+    "h1": "Flange Supplier in Mangaf, Kuwait",
+    "metaTitle": "Flange Supplier in Mangaf, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Mangaf's apartment, hotel and contractor work: Class 150 and 300 weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier mangaf; flange manufacturer for mangaf; flange price mangaf; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Mangaf?",
     "faqQ3": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for building-services and maintenance contractors in Mangaf, on the Gulf coast south of Kuwait City.",
+    "local": {
+      "region": "Ahmadi Governorate (coastal, east of Ahmadi)",
+      "paragraphs": [
+        "Mangaf is a small coastal area of about 1.8 km² in Ahmadi Governorate, east of Ahmadi town and south of Kuwait City. Tens of thousands of people live there, many of them workers from India, Bangladesh and Egypt in apartment blocks, and the Al Azeeziya strip of shops and restaurants sits beside a waterfront resort. Shipments come in via Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line.",
+        "Dense apartment districts put the weight on life-safety services: wet riser and sprinkler mains, fire pump discharge and booster sets, plus domestic water tanks on the roofs. Those systems commonly run Class 150 or 300 A105 weld necks and slip-ons with raised faces and need test records that the building's fire consultant can trace. Ask for hydrostatic test certificates where your specification calls for them, and tell us the approval body the design follows; the quote states which inspection documents accompany each flange. Hotel plant rooms nearby add chilled-water headers and stainless F316L for treated water."
+      ],
+      "industries": [
+        "Apartment fire and water services",
+        "Hotel and resort plant rooms",
+        "Contractor workforce housing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mangaf",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 35 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit fire pump and riser work in Mangaf?",
+        "a": "Fire mains usually take A105 weld neck or slip-on flanges in Class 150 or 300 with raised faces. Give the system working and test pressures, and we confirm the class against ASME B16.5 for that temperature."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 210 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 168.1 mm bolt circle; the ring-joint version takes ring R31. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 45.1 bar at 150 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/fintas": {
     "tier": "3",
@@ -12942,16 +14546,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "fintas",
     "url": "/export/kuwait/fintas/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Fintas | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Fintas | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Fintas, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving fintas; flange supplier fintas; flange wholesaler fintas; flange exporter to fintas",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Fintas?",
+    "h1": "Flange Supplier in Fintas, Kuwait",
+    "metaTitle": "Flange Supplier in Fintas, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Fintas' homes, coastal services and contractors: slip-on, weld neck and blind flanges to ASME B16.5 with 3.1 MTC. Get a written quote.",
+    "keywords": "flange supplier fintas; flange manufacturer for fintas; flange price fintas; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Fintas?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors and facility teams in Fintas, a coastal suburb on the southern side of Kuwait City.",
+    "local": {
+      "region": "South of Kuwait City (Ahmadi / Mubarak Al-Kabeer)",
+      "paragraphs": [
+        "Al Fintas is a suburb south of Kuwait City with about 23,000 inhabitants, standing some 17 m above sea level on the Gulf shore; sources place it in Ahmadi Governorate or in Mubarak Al-Kabeer. Its beach lies on the shipping side of the coast, where studies have recorded tar washed up from passing tankers. Goods arrive through Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line.",
+        "A shoreline suburb means salt-laden air and splash, which shortens the life of plain carbon steel exposed outdoors. For seafront pumping, cooling-tower and irrigation outlets, consider stainless F316L or duplex F51 flanges, and keep A105 for buried or indoor service in sheltered positions. Villas and low-rise apartments mostly need small Class 150 slip-ons and threaded pieces; municipal sewer lifts and stormwater outfalls need larger weld necks and blinds. Tell us whether the flange will sit above ground, buried or in a chamber, so the grade choice follows the exposure."
+      ],
+      "industries": [
+        "Villa and apartment contractors",
+        "Stormwater and sewer lifts",
+        "Seafront pumping"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fintās",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flange grade should I use near the Fintas seafront?",
+        "a": "For exposed seawater or salt-spray service, stainless F316L or duplex F51 resist corrosion far better than carbon steel. Give the fluid, temperature and location on the RFQ and we quote the grade that fits."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 3/4 in on a 215.9 mm bolt circle; the ring-joint version takes ring R40. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/sabah-al-salem": {
     "tier": "3",
@@ -12960,16 +14594,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "sabah-al-salem",
     "url": "/export/kuwait/sabah-al-salem/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Sabah Al Salem | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Sabah Al Salem | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Sabah Al Salem, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving sabah al salem; flange supplier sabah al salem; flange wholesaler sabah al salem; flange exporter to sabah al salem",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Sabah Al Salem, Kuwait",
+    "metaTitle": "Flange Supplier in Sabah Al Salem, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Sabah Al Salem homes, shops and schools in Mubarak Al-Kabeer: slip-on, threaded and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier sabah al salem; flange manufacturer for sabah al salem; flange price sabah al salem; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Sabah Al Salem?",
     "faqQ3": "What quality testing is performed before export to Kuwait?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for plumbing contractors, building maintenance teams and traders in Sabah Al Salem, in Kuwait's Mubarak Al-Kabeer Governorate.",
+    "local": {
+      "region": "Mubarak Al-Kabeer Governorate (13 blocks)",
+      "paragraphs": [
+        "Sabah Al Salem is an area of Mubarak Al-Kabeer Governorate with 139,163 residents in 2022, spread over 13 blocks. It is a mixed development where housing sits alongside commercial, educational and entertainment uses, at an elevation of about 7 m. Mishref lies to the north, Adan to the south, Sabhan to the west and Messila to the east and south-east. The area is named after Sheikh Sabah Al-Salim Al-Sabah, the 12th Ruler and second Emir of Kuwait. For sea freight, the nearest commercial port is Shuwaikh Port on Kuwait Bay, roughly 15 km north-west in a straight line.",
+        "Most enquiries from an area like this come from building services: water tanks and booster sets in houses, chilled-water and fire lines in schools and shopping blocks, and replacements on pump discharges. That work runs mainly on Class 150 slip-on and weld neck flanges in A105, threaded flanges on small-bore lines, and F316L where the water is for drinking. Blind flanges close off tee branches left for future extensions. If you are replacing an old flange, measure the outside diameter, the bolt circle and the number of bolt holes, and say whether the face is raised; the quote then confirms the matching ASME B16.5 size and class."
+      ],
+      "industries": [
+        "Villa plumbing and water tanks",
+        "School and mall building services",
+        "Mubarak Al-Kabeer maintenance traders"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sabah_Al-Salem",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 15 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you match a flange already fitted in a Sabah Al Salem house?",
+        "a": "Usually, yes. Send the outside diameter, bolt circle diameter, number and size of bolt holes and the facing of the old flange, with a photo if you have one. The quote confirms the ASME B16.5 size and class that mates with it, or tells you if it is a non-standard piece."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 24 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 915 mm across with a minimum thickness of 68.3 mm, and takes 24 studs of 1-1/2 in on a 812.8 mm bolt circle; the ring-joint version takes ring R77. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 900 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 135.2 bar at 150 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/khaitan": {
     "tier": "3",
@@ -12978,16 +14642,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "khaitan",
     "url": "/export/kuwait/khaitan/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Khaitan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Khaitan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Khaitan, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving khaitan; flange supplier khaitan; flange wholesaler khaitan; flange exporter to khaitan",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Khaitan?",
+    "h1": "Flange Supplier in Khaitan, Kuwait",
+    "metaTitle": "Flange Supplier in Khaitan, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Khaitan's dense housing and building maintenance: Class 150 slip-on, weld neck and threaded flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier khaitan; flange manufacturer for khaitan; flange price khaitan; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Kuwait?",
     "faqQ3": "What flange standards do you certify to for Kuwait projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for maintenance contractors and building owners in Khaitan, one of the most crowded areas of Farwaniya Governorate.",
+    "local": {
+      "region": "Farwaniya Governorate",
+      "paragraphs": [
+        "Khaitan is an area of Farwaniya Governorate near Kuwait City with 191,415 residents in June 2024 on just 7.03 km², a density of about 27,200 people per km². It began as an agricultural village, was laid out in 1948 when the government built homes and distributed land, and is divided into 10 blocks; it is also home to Khaitan Sporting Club. Goods reach Khaitan via Shuwaikh Port on Kuwait Bay, roughly 5 km north-west in a straight line.",
+        "Packed neighbourhoods built over many decades mean a lot of ageing plumbing and pump equipment, and repair crews need replacements that fit what is already installed. Older buildings may carry flanges to other standards, so measure the outside diameter, bolt circle, hole count and thickness before ordering, or send the marking. New infill blocks need Class 150 slip-ons for water and drainage, threaded flanges on small branches and blinds on capped mains. A maintenance contractor covering many buildings can agree a recurring list, and the quote confirms how repeat orders are handled."
+      ],
+      "industries": [
+        "Building maintenance and repair",
+        "Infill residential construction",
+        "Sports club facilities"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khaitan",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 5 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "How do I replace an old flange in a Khaitan building?",
+        "a": "Measure the outside diameter, bolt circle, number and size of bolt holes and thickness, or send the stamped marking. We identify the matching standard and class and quote a flange that mates without changing the pipework."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/4 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 12.1 bar at 250 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/sulaibikhat": {
     "tier": "3",
@@ -12996,16 +14690,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "sulaibikhat",
     "url": "/export/kuwait/sulaibikhat/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Sulaibikhat | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Sulaibikhat | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Sulaibikhat, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving sulaibikhat; flange supplier sulaibikhat; flange wholesaler sulaibikhat; flange exporter to sulaibikhat",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Kuwait?",
+    "h1": "Flange Supplier in Sulaibikhat, Kuwait",
+    "metaTitle": "Flange Supplier in Sulaibikhat, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Sulaibikhat's housing, schools and utility work: slip-on, weld neck and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier sulaibikhat; flange manufacturer for sulaibikhat; flange price sulaibikhat; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Kuwait projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Sulaibikhat?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for housing, utility and maintenance contractors working in Sulaibikhat, on the western side of Kuwait City.",
+    "local": {
+      "region": "Capital Governorate (district of Kuwait City)",
+      "paragraphs": [
+        "Sulaibikhat is a district of Kuwait City in the Capital Governorate, five blocks spread over 16.1 km² with 34,361 residents counted in 2022. It lies west of the city centre, at an elevation of about 9 m. During the British period a residential camp of some 200 bungalows stood here beside the water. Freight for Sulaibikhat lands at Shuwaikh Port on Kuwait Bay, roughly 10 km north-east in a straight line.",
+        "Work here is mostly residential and civic: villas, apartment blocks, schools, mosques and the pumping stations that feed them. Those jobs use Class 150 slip-on and weld neck flanges in A105 for firewater and irrigation mains, with stainless F304L or F316L where potable water or treated effluent flows. Housing contractors usually order small quantities across many sizes, so group the lines by building or by pump room on your enquiry; that lets us batch the forging and mark each bundle for its destination if you ask, with the quote confirming what is possible."
+      ],
+      "industries": [
+        "Residential and villa construction",
+        "Schools and civic buildings",
+        "Water pumping stations"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sulaibikhat",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km north-east in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges do pump rooms in Sulaibikhat usually need?",
+        "a": "Pump suction and discharge headers mostly take Class 150 weld neck flanges, with slip-ons on lower-duty branches and blinds on future tie-ins. Give the pump nozzle rating so the flange class matches it rather than the pipe alone."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 4 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 230 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 5/8 in on a 190.5 mm bolt circle; the ring-joint version takes ring R36. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 18.3 bar at 50 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/ardhiya": {
     "tier": "3",
@@ -13014,16 +14738,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "ardhiya",
     "url": "/export/kuwait/ardhiya/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Ardhiya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ardhiya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ardhiya, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ardhiya; flange supplier ardhiya; flange wholesaler ardhiya; flange exporter to ardhiya",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Kuwait projects?",
+    "h1": "Flange Supplier in Ardhiya, Kuwait",
+    "metaTitle": "Flange Supplier in Ardhiya, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Ardhiya's industrial, crafts and storage zones: weld neck, slip-on, socket weld and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ardhiya; flange manufacturer for ardhiya; flange price ardhiya; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Ardhiya?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to workshops, storage operators and contractors in Ardhiya, on the inland side of Farwaniya Governorate.",
+    "local": {
+      "region": "Farwaniya Governorate (near Kuwait City)",
+      "paragraphs": [
+        "Ardiya, also spelt Ardhiya, is an area of Farwaniya Governorate near Kuwait City with 65,850 residents counted in June 2024. Its sub-areas include an industrial and crafts zone, a governmental zone and a storage district, and it is home to Jaber Al-Ahmad International Stadium, the largest stadium in Kuwait. Imports reach the area through Shuwaikh Port on Kuwait Bay, roughly 5 km north-east in a straight line.",
+        "The crafts and industrial blocks are full of small fabricators, pump repairers and HVAC installers who buy in mixed lots. Socket weld and threaded flanges up to 2 inch suit instrument and utility tie-ins; slip-ons and weld necks cover larger process and chilled-water runs. Storage operators replacing tank nozzles or loading-arm connections should send the nozzle schedule and existing facing, because a flat face mating a raised face is a common source of leaks. When stadium or arena services are involved, firewater and chilled-water lines typically run Class 150 in A105, with blinds on the future connections."
+      ],
+      "industries": [
+        "Industrial and crafts workshops",
+        "Storage and warehousing",
+        "Stadium and venue services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ardiya",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 5 km north-east in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you sell small lots to Ardhiya workshops?",
+        "a": "Yes. Workshops can enquire for mixed small quantities across sizes and types; list each line with its size, class, facing and grade, and the quote states what can be supplied on that order."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 165 mm across with a minimum thickness of 20.7 mm, and takes 8 studs of 5/8 in on a 127.0 mm bolt circle; the ring-joint version takes ring R23. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 300 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 42.2 bar at 100 °C (material group 2.2), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/abu-halifa": {
     "tier": "3",
@@ -13032,16 +14786,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "abu-halifa",
     "url": "/export/kuwait/abu-halifa/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Abu Halifa | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Abu Halifa | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Abu Halifa, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving abu halifa; flange supplier abu halifa; flange wholesaler abu halifa; flange exporter to abu halifa",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Abu Halifa?",
+    "h1": "Flange Supplier in Abu Halifa, Kuwait",
+    "metaTitle": "Flange Supplier in Abu Halifa, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Abu Halifa's malls, schools and beachfront services: Class 150 and 300 weld neck and slip-on flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier abu halifa; flange manufacturer for abu halifa; flange price abu halifa; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
     "faqQ3": "Which flange materials and grades are most common for Kuwait buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for facility managers and building-services contractors in Abu Halifa, on the Gulf coast of Ahmadi Governorate.",
+    "local": {
+      "region": "Ahmadi Governorate",
+      "paragraphs": [
+        "Abu Halifa is an area of Ahmadi Governorate on the coast south of Kuwait City, lying only about 5 m above sea level. It holds a vocational training campus, the Kuwait Magic Mall, parks, walking tracks, beaches, schools and mosques, and much of its population is made up of workers from India. Imports are landed at Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line.",
+        "Shopping centres, training campuses and seaside facilities share the same core services: chilled water from central plants, firewater mains, domestic water and drainage lift stations. Mall chiller plants run large-diameter Class 150 weld necks and blinds; training workshops often need a variety of small socket weld pieces for compressed air and process demonstrations. With the ground so low and close to the shore, chambers can flood with brackish water, so specify stainless or duplex for valves pits and outfalls. Note on the enquiry which lines feed occupied buildings so the documentation pack can be arranged per facility."
+      ],
+      "industries": [
+        "Shopping mall central plant",
+        "Training campus workshops",
+        "Beachfront facilities"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abu_Halifa",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 30 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "What flanges does a mall chiller plant in Abu Halifa need?",
+        "a": "Chiller headers and cooling-water lines mostly take Class 150 weld neck flanges in A105, sized from 6 to 24 inch, with blinds on spare connections. Send the plant schedule and we quote every line against it."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 485 mm across with a minimum thickness of 30.2 mm, and takes 12 studs of 7/8 in on a 431.8 mm bolt circle; the ring-joint version takes ring R56. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 19.2 bar at 50 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/shuwaikh": {
     "tier": "3",
@@ -13050,16 +14834,47 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "shuwaikh",
     "url": "/export/kuwait/shuwaikh/",
-    "whyThisCity": "Kuwait's main port and industrial storage area.",
-    "h1": "Flange Supplier in Shuwaikh | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Shuwaikh | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Shuwaikh, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving shuwaikh; flange supplier shuwaikh; flange wholesaler shuwaikh; flange exporter to shuwaikh",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
+    "h1": "Flange Supplier in Shuwaikh, Kuwait",
+    "metaTitle": "Flange Supplier in Shuwaikh, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Shuwaikh's port, industrial area and power plant work: weld neck, blind and slip-on flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier shuwaikh; flange manufacturer for shuwaikh; flange price shuwaikh; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Kuwait buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Shuwaikh?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for traders, workshops and plant contractors in Shuwaikh, shipped by sea straight into the port in the district.",
+    "local": {
+      "region": "Capital Governorate (seaside district of Kuwait City)",
+      "paragraphs": [
+        "Shuwaikh is a seaside district of Kuwait City on the south shore of Kuwait Bay, eight blocks that hold an industrial area, healthcare and education zones, and the commercial port that shares its name. Shuwaikh Port, managed by the Kuwait Ports Authority, covers 320 hectares of land and 120 of water, with 21 berths along 4,055 m of quay and an approach channel dredged to 8.5 m for about 8 km. The district also has a 200 MW peaking power plant, built to supply Kuwait City through the months of highest demand.",
+        "Because the cargo arrives a short drive from the workshops, Shuwaikh buyers often consolidate several jobs in one container: stockist replenishment, fabricator cut lists and shutdown spares for the peaking plant. Power station work needs weld necks in Class 300 and 600 with bores machined to the pipe schedule, plus blinds for isolation during inspections. Fabrication yards and traders tend to want a broad spread of slip-ons, socket welds and threaded pieces from 1/2 to 4 inch. Tell us which lines are replacements: give the outside diameter, bolt circle and stud count of the flange coming out, so the new piece mates without rework."
+      ],
+      "industries": [
+        "Industrial area workshops and traders",
+        "Power plant maintenance",
+        "Port and marine services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shuwaikh",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port, inside the district itself (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship flanges directly to Shuwaikh Port?",
+        "a": "Yes. Shuwaikh Port is Kuwait's main commercial port and sits inside the district, so most Shuwaikh orders are shipped by sea to it. State the consignee and whether you want CFR or CIF terms; the quote confirms the shipping basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 445 mm across with a minimum thickness of 46.1 mm, and takes 16 studs of 1 in on a 387.4 mm bolt circle; the ring-joint version takes ring R53. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 83.9 bar at 250 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/keifan": {
     "tier": "3",
@@ -13068,16 +14883,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "keifan",
     "url": "/export/kuwait/keifan/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Keifan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Keifan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Keifan, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving keifan; flange supplier keifan; flange wholesaler keifan; flange exporter to keifan",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Kuwait buyers?",
+    "h1": "Flange Supplier in Keifan, Kuwait",
+    "metaTitle": "Flange Supplier in Keifan, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Keifan's villas, embassies and club facilities: Class 150 slip-on, weld neck and threaded flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier keifan; flange manufacturer for keifan; flange price keifan; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Keifan?",
     "faqQ3": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa builders and facility managers in Keifan, one of Kuwait City's established residential areas.",
+    "local": {
+      "region": "Capital Governorate (area of Kuwait City)",
+      "paragraphs": [
+        "Kaifan, or Keifan, is an area of Kuwait City in the Capital Governorate with 28,919 residents in 2022, at about 18 m elevation. It is home to Kuwait SC, held Kuwait's first cooperative society and is counted among the country's prestigious districts, with large residential plots of 750 to 1,250 m²; the embassies of Indonesia and Romania are here. Shipments come in via Shuwaikh Port on Kuwait Bay, only a few kilometres away.",
+        "Large plots carry large private plant: villa chillers, basement pump rooms, irrigation for gardens and standby generators. Owners rebuilding old houses commonly upgrade from screwed fittings to flanged pump sets, with Class 150 A105 or stainless F316L flanges sized 1 to 6 inch. Cooperative stores and club grounds add refrigeration and firewater lines. Architects and consultants can send a schedule of flanges per villa; we quote the whole schedule with matching weld neck, slip-on or threaded types for each connection."
+      ],
+      "industries": [
+        "Villa rebuilds and upgrades",
+        "Club and sports grounds",
+        "Embassy facilities"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kaifan",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, only a few kilometres away (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges are used on villa chiller connections in Keifan?",
+        "a": "Villa chillers and pump sets usually take Class 150 weld neck or slip-on flanges in A105 or F316L, raised face, 2 to 6 inch. Give the equipment nozzle sizes and ratings and we quote to match."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 150 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 120.7 mm bolt circle; the ring-joint version takes ring R22. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 11.2 bar at 200 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/adiliya": {
     "tier": "3",
@@ -13086,16 +14931,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "adiliya",
     "url": "/export/kuwait/adiliya/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Adiliya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Adiliya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Adiliya, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving adiliya; flange supplier adiliya; flange wholesaler adiliya; flange exporter to adiliya",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Adiliya?",
+    "h1": "Flange Supplier in Adiliya, Kuwait",
+    "metaTitle": "Flange Supplier in Adiliya, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Adiliya's campus, stadium and residential plant: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a written quote.",
+    "keywords": "flange supplier adiliya; flange manufacturer for adiliya; flange price adiliya; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Adiliya?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for campus, sports venue and residential contractors in Adiliya, a suburb of Kuwait City.",
+    "local": {
+      "region": "Capital Governorate (suburb of Kuwait City)",
+      "paragraphs": [
+        "Adailiya, also written Adiliya, is a Kuwait City suburb in the Capital Governorate: four blocks on 2.68 km² with 21,996 residents in 2022, bounded by the 3rd and 4th Ring Roads, Damascus Street and Route 50. It hosts a campus of the Public Authority for Applied Education and Training, Kazma Sport Club and its stadium of up to 16,000 seats, the Kuwait Football Association headquarters and a water towers park. Imports land at Shuwaikh Port on Kuwait Bay, only a few kilometres away.",
+        "Technical colleges teach on real plant, so a campus enquiry may mix workshop rigs (small socket weld and threaded flanges in several grades) with the central services that run the buildings. Stadium plant brings firewater ring mains, pitch irrigation and large chilled-water headers in Class 150 weld necks. For training rigs where students assemble and dismantle joints, ask for the flanges to be marked clearly with grade and class; the quote states the marking that applies. Residential blocks need the usual Class 150 water and drainage pieces."
+      ],
+      "industries": [
+        "Technical college workshops",
+        "Stadium and sports facilities",
+        "Residential services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adailiya",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, only a few kilometres away (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply mixed-grade flanges for a training workshop in Adiliya?",
+        "a": "Yes. List each grade, size, class and type you need for the rigs; every flange carries its grade and heat marking and ships with a 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3/4 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.2 bar at 200 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/al-nuwaiseeb": {
     "tier": "3",
@@ -13104,16 +14979,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "al-nuwaiseeb",
     "url": "/export/kuwait/al-nuwaiseeb/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Nuwaiseeb | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Nuwaiseeb | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Nuwaiseeb, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al nuwaiseeb; flange supplier al nuwaiseeb; flange wholesaler al nuwaiseeb; flange exporter to al nuwaiseeb",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Kuwait projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Al Nuwaiseeb, Kuwait",
+    "metaTitle": "Flange Supplier in Al Nuwaiseeb, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Al Nuwaiseeb's border-area utilities and coastal works: weld neck, slip-on and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al nuwaiseeb; flange manufacturer for al nuwaiseeb; flange price al nuwaiseeb; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Al Nuwaiseeb?",
     "faqQ3": "What quality testing is performed before export to Kuwait?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors and utility teams working in Al Nuwaiseeb, the district on Kuwait's southern border.",
+    "local": {
+      "region": "Ahmadi Governorate (southern border district)",
+      "paragraphs": [
+        "Al-Nuwaiseeb is a district in the far south of Ahmadi Governorate, bordering both the Persian Gulf and Saudi Arabia, with a recorded population of just 537. Its weather station logged 53.2 °C on 22 June 2021, cited as the highest temperature ever recorded in the Middle East. Sea cargo is landed at Shuwaikh Port on Kuwait Bay, roughly 95 km north-west in a straight line and taken south by road.",
+        "With so few residents, demand here comes from infrastructure rather than housing: border facilities, roadside utilities, desalinated water transfer and coastal pumping. Extreme surface temperatures make the rated pressure at the true metal temperature essential, so state the maximum design temperature for each line. Remote sites also gain from complete deliveries; include gaskets and bolting in your scope only if your specification lists them, otherwise flanges are quoted alone. Ask for each crate to be packed and labelled by line or by tie-in point, and the quote will confirm what packing and marking can be offered."
+      ],
+      "industries": [
+        "Border and roadside facilities",
+        "Water transfer and pumping",
+        "Coastal infrastructure"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Nuwaiseeb",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 95 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "How do you deliver flanges to a remote site like Al Nuwaiseeb?",
+        "a": "Sea freight goes to Shuwaikh Port and the onward road delivery south is agreed on the quote. Give the site location and the Incoterm you prefer, and the quote sets out the shipping basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 595 mm across with a minimum thickness of 35 mm, and takes 16 studs of 1 in on a 539.8 mm bolt circle; the ring-joint version takes ring R64. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/salwa": {
     "tier": "3",
@@ -13122,16 +15027,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "salwa",
     "url": "/export/kuwait/salwa/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Salwa | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Salwa | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Salwa, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving salwa; flange supplier salwa; flange wholesaler salwa; flange exporter to salwa",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Salwa?",
+    "h1": "Flange Supplier in Salwa, Kuwait",
+    "metaTitle": "Flange Supplier in Salwa, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Salwa's villas, embassies and seafront plant: Class 150 slip-on, weld neck and blind flanges, ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier salwa; flange manufacturer for salwa; flange price salwa; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Kuwait?",
     "faqQ3": "What flange standards do you certify to for Kuwait projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa builders, embassy facility teams and contractors in Salwa, on the coast of Hawalli Governorate.",
+    "local": {
+      "region": "Hawalli Governorate (coastal)",
+      "paragraphs": [
+        "Salwa is an area of Hawalli Governorate with 36,108 residents, bordered by Rumaithiya to the north, Bayan and Mishref to the west, Messila to the south and the Persian Gulf to the east. Kuwait's first zoo opened here in 1954 before moving to the Kuwait Zoo in 1968, and the South African Embassy is located in the area. Shipments land at Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line.",
+        "Villas and diplomatic compounds call for well-finished small-bore work: swimming-pool circulation, irrigation, generator fuel and domestic water, typically Class 150 slip-on and threaded flanges up to 4 inch. Pool and seafront plant can see chlorinated or brackish water, so stainless F316L is the usual pick there. Compounds with their own standby generators need fuel day-tank connections in A105 with weld necks. Small orders are welcome; keep each villa or compound as its own list on the enquiry, and the quote confirms the marking and packing options for each. Garden pumping for mature trees and lawns tends to run continuously through summer nights, and bronze-coloured corrosion stains around joints usually mean a gasket or grade mismatch worth correcting during the next replacement."
+      ],
+      "industries": [
+        "Villa construction",
+        "Diplomatic compounds",
+        "Pool and seafront plant"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Salwa,_Kuwait",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 15 km west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply small flange orders for Salwa villas?",
+        "a": "Yes. Send each villa's list with size, type, class, facing and grade per line; small and mixed lots are quoted the same way as large ones, with a 3.1 certificate for every flange."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 110 mm across with a minimum thickness of 12.7 mm, and takes 4 studs of 1/2 in on a 79.2 mm bolt circle; the ring-joint version takes ring R15. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 12 bar at 150 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/messilah": {
     "tier": "3",
@@ -13140,16 +15075,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "messilah",
     "url": "/export/kuwait/messilah/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Messilah | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Messilah | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Messilah, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving messilah; flange supplier messilah; flange wholesaler messilah; flange exporter to messilah",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Kuwait?",
+    "h1": "Flange Supplier in Messilah, Kuwait",
+    "metaTitle": "Flange Supplier in Messilah, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Messilah's beach hotels, water park and coastal plant: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier messilah; flange manufacturer for messilah; flange price messilah; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Kuwait projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Messilah?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for hotel, leisure and coastal contractors in Messilah, on the Gulf shore of Mubarak Al-Kabeer Governorate.",
+    "local": {
+      "region": "Mubarak Al-Kabeer Governorate (coastal)",
+      "paragraphs": [
+        "Messila is a coastal area of Mubarak Al-Kabeer Governorate, south of Salwa. It is home to the Messila Water Village, founded in 1992, and to a large beach hotel resort on the shore. Freight for Messilah lands at Shuwaikh Port on Kuwait Bay, roughly 20 km north-west in a straight line.",
+        "Leisure sites move huge volumes of water: wave and slide pumps, filtration skids, balancing tanks and the chilled-water plant behind every hotel wing. Filtration and pool circuits carry chlorine and salt, so stainless F316L or duplex F51 flanges outlast carbon steel; large circulation mains are usually Class 150 weld necks in 8 to 20 inch. Kitchens and laundries add steam and hot-water lines rated at temperature. Seasonal resorts often do their maintenance in the cooler months, so plan the enquiry early and note the target arrival date; the quote confirms whether that date can be met. Wave machines create surging loads, so heavier weld necks resist fatigue better than slip-ons on those discharges; mention cyclic duty if it applies. Sand carried in from the beach wears pump casings and erodes gasket seats, which is why maintenance teams keep a few spare blinds and companion flanges in their storeroom ahead of the busy summer weekends."
+      ],
+      "industries": [
+        "Water park pumping and filtration",
+        "Beach hotel plant rooms",
+        "Coastal maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Messila",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 20 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit water park filtration in Messilah?",
+        "a": "Filtration and circulation lines with chlorinated water are best in stainless F316L or duplex F51, usually Class 150 weld neck or slip-on. Give the pipe size, schedule and chemistry, and we quote a grade to match."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 700 mm across with a minimum thickness of 41.3 mm, and takes 20 studs of 1-1/8 in on a 635.0 mm bolt circle; the ring-joint version takes ring R72. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 16.2 bar at 100 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/zahra": {
     "tier": "3",
@@ -13158,16 +15123,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "zahra",
     "url": "/export/kuwait/zahra/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Zahra | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Zahra | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Zahra, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving zahra; flange supplier zahra; flange wholesaler zahra; flange exporter to zahra",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Kuwait projects?",
+    "h1": "Flange Supplier in Zahra, Kuwait",
+    "metaTitle": "Flange Supplier in Zahra, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Zahra's malls, government buildings and homes: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a written quote.",
+    "keywords": "flange supplier zahra; flange manufacturer for zahra; flange price zahra; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Zahra?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for building-services contractors and facility teams in Zahra, part of South Surra in Hawalli Governorate.",
+    "local": {
+      "region": "Hawalli Governorate (South Surra)",
+      "paragraphs": [
+        "Zahra is an area of Hawalli Governorate with 32,064 residents, divided into eight blocks and forming part of the South Surra region together with Shuhada, Siddeeq, Salam and Hittin. The 360 Mall is its best-known attraction, many government agencies have offices here, and the embassies of Sierra Leone, Jamaica and Kenya stand in Block 8. Freight is routed through Shuwaikh Port on Kuwait Bay, roughly 10 km north-west in a straight line.",
+        "Government offices and a regional mall bring large central plants with long running hours: chilled-water loops, cooling towers, firewater rings and domestic water boosters. Those use Class 150 A105 weld necks and blinds from 4 to 20 inch, with F316L on treated-water and cooling-tower make-up lines. Public-sector buildings usually come with a consultant's specification; attach it, and the quote lists every flange item against its clause. Homes in the eight blocks add small slip-ons and threaded flanges for water and irrigation. Retail tenants fitting out shops inside a mall often need their own small loops tied into the landlord's chilled-water riser; quote those tenant packages separately from the base-build so invoices and certificates follow whoever pays. Agencies relocating archives or server rooms between buildings sometimes add precision-cooling skids whose nozzle flanges must match imported equipment, frequently Class 300 lap-joint or socket weld."
+      ],
+      "industries": [
+        "Mall central plant",
+        "Government office buildings",
+        "Residential services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zahra_(Kuwait)",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay, roughly 10 km north-west in a straight line (sea freight); Kuwait International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote flanges against a government building specification in Zahra?",
+        "a": "Yes. Attach the specification and the flange schedule; the quote lists each item with its standard, class, facing and grade, and every flange ships with a 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 18 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 635 mm across with a minimum thickness of 38.1 mm, and takes 16 studs of 1-1/8 in on a 577.9 mm bolt circle; the ring-joint version takes ring R68. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 10.2 bar at 300 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/al-khiran": {
     "tier": "3",
@@ -13176,16 +15171,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "al-khiran",
     "url": "/export/kuwait/al-khiran/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Khiran | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Khiran | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Khiran, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al khiran; flange supplier al khiran; flange wholesaler al khiran; flange exporter to al khiran",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Al Khiran?",
+    "h1": "Flange Supplier in Al Khiran, Kuwait",
+    "metaTitle": "Flange Supplier in Al Khiran, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Al Khiran's Sea City canal, marina and housing work: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier al khiran; flange manufacturer for al khiran; flange price al khiran; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
     "faqQ3": "Which flange materials and grades are most common for Kuwait buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for the canal, marina and residential contractors building out Al Khiran on Kuwait's southern coast.",
+    "local": {
+      "region": "Ahmadi Governorate (far south coast)",
+      "paragraphs": [
+        "Al Khiran, in Ahmadi Governorate near the southern border, is the setting of Sabah Al Ahmad Sea City, a town made by digging canals into the desert rather than reclaiming land from the sea. The canals give about 200 km of artificial shoreline; the first phase was opened to the sea in 2004 and the city was inaugurated in mid-2016. It is described as the first urban area in Kuwait built entirely by the private sector, on a plan of ten phases over 25 years.",
+        "A canal city brings marine-grade work into ordinary housing: seawater intakes and circulation pumps that keep the waterways moving, marina fuel and freshwater pedestals, and pumped drainage behind every quay wall. For anything wetted by seawater, duplex F51 or super duplex F53 is the safer choice; A105 suits fuel and freshwater lines in sheltered service. Phased developments order in waves, so quote references by phase help match each delivery to its handover. Tell us the delivery address for the site compound, as the road haul from the port is arranged on the quote."
+      ],
+      "industries": [
+        "Canal and seawater pumping",
+        "Marina services",
+        "Phased residential construction"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sabah_Al_Ahmad_Sea_City",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on Kuwait Bay (sea freight), with the road haul south to Al Khiran arranged on the quote"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit seawater pumping in Al Khiran's canals?",
+        "a": "Duplex F51 or super duplex F53 weld neck flanges handle seawater far better than carbon or 316 steel. Give the pump rating, temperature and pipe schedule, and the quote states the grade, class and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 535 mm across with a minimum thickness of 33.4 mm, and takes 12 studs of 1 in on a 476.3 mm bolt circle; the ring-joint version takes ring R59. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 51.7 bar at 50 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "kuwait/failaka-island": {
     "tier": "3",
@@ -13194,16 +15219,46 @@ export const exportCitiesData = {
     "countrySlug": "kuwait",
     "citySlug": "failaka-island",
     "url": "/export/kuwait/failaka-island/",
-    "whyThisCity": "Named locality in Kuwait's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Failaka Island | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Failaka Island | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Failaka Island, Kuwait. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving failaka island; flange supplier failaka island; flange wholesaler failaka island; flange exporter to failaka island",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Kuwait?",
+    "h1": "Flange Supplier in Failaka Island, Kuwait",
+    "metaTitle": "Flange Supplier in Failaka Island, Kuwait | Remax Forge",
+    "metaDescription": "Flanges for Failaka Island's tourism, utilities and offshore-related work: weld neck, slip-on and blind flanges to ASME B16.5, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier failaka island; flange manufacturer for failaka island; flange price failaka island; flange exporter to kuwait",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Kuwait buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Failaka Island?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges for contractors restoring and developing Failaka Island, about 20 km off Kuwait City in the Persian Gulf.",
+    "local": {
+      "region": "Capital Governorate (island in the Gulf)",
+      "paragraphs": [
+        "Failaka Island lies about 20 km off Kuwait City, some 14 km long and 6.5 km wide, and had just 147 residents in the 2011 census. It was inhabited from antiquity, with Dilmun-era and Hellenistic sites excavated by a Danish team in 1958 to 1963, until Iraqi forces expelled its people during the 1990 to 1991 war and mined its beaches; the mines were later cleared. Visitors now come for beaches, fishing and boating, and in July 2024 a sizeable light oil and gas discovery was announced offshore east of the island.",
+        "Island work has to arrive complete, because a missing flange means another boat crossing. Order utility, tourism and desalination packages with each line listed, spares included if your specification calls for them, and choose duplex F51 or F316L for anything near seawater; A105 suits sheltered fuel and freshwater lines. Restoration of heritage-area buildings may need small flanges matched to old pipework, so send measured dimensions. Offshore appraisal of the new discovery is a separate specialist field; for any such work, send the operator's material specification with the enquiry."
+      ],
+      "industries": [
+        "Tourism and resort utilities",
+        "Desalination and water",
+        "Heritage-site restoration"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Failaka_Island",
+        "https://en.wikipedia.org/wiki/Shuwaikh_Port"
+      ],
+      "port": "Shuwaikh Port on the mainland (sea freight), then a crossing to the island arranged with the buyer"
+    },
+    "faqs": [
+      {
+        "q": "How are flanges delivered to Failaka Island?",
+        "a": "Sea freight lands at Shuwaikh Port on the mainland; the crossing to the island is arranged by the buyer or quoted as an option. State the final delivery point on the RFQ and the quote confirms the basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 24 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/muscat": {
     "tier": "3",
@@ -13643,16 +15698,46 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "al-madina-a-zarqa",
     "url": "/export/oman/al-madina-a-zarqa/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Al Madina A'Zarqa | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Al Madina A'Zarqa | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Al Madina A'Zarqa, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving al madina a'zarqa; flange supplier al madina a'zarqa; flange wholesaler al madina a'zarqa; flange exporter to al madina a'zarqa",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Al Madina A'Zarqa?",
+    "h1": "Flange Supplier in Al Madina A'Zarqa, Oman",
+    "metaTitle": "Flange Supplier in Al Madina A'Zarqa, Oman | Remax Forge",
+    "metaDescription": "Flanges for building, farm and utility work on the Al Sawadi coast, where the Blue City was planned: ASME B16.5 weld neck, slip-on and blind, 3.1 MTC.",
+    "keywords": "flange supplier al madina a'zarqa; flange manufacturer for al madina a'zarqa; flange price al madina a'zarqa; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Oman projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Al Madina A'Zarqa?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors and maintenance teams working around Al Sawadi, the stretch of coast where Al Madina A'Zarqa, the Blue City, was planned.",
+    "local": {
+      "region": "Al Sawadi coast on the Gulf of Oman (planned city; closed down in 2012)",
+      "paragraphs": [
+        "Al Madina A'Zarqa, also called the Blue City, was planned as a new waterfront city on 32 km² of land with 16 km of coastline at Al Sawadi, about 45 minutes from Muscat. The plans included 20 hotels, hospitals, a university, shopping centres, a marina and schools, and the scheme was presented as support for the government's Vision 2020 aim of moving the economy away from fossil fuel. It never reached that size: the project came close to liquidation in 2010, and in 2012 it was bought by Oman's sovereign wealth fund and then closed down. This page therefore serves buyers on the Al Sawadi coast in general, not a finished city.",
+        "Projects on this coast now come in smaller pieces than the original masterplan: houses, farm irrigation, water storage and the utility lines that serve them. That calls mainly for Class 150 slip-on and weld neck flanges in A105, with F316L or duplex F51 where pipework runs close to seawater or carries brackish water. Lap joint flanges with stub ends suit stainless lines that must be taken apart for cleaning, and blind flanges cap branches kept for later connections. Send the pipe material, size and schedule, and the quote sets the flange type, facing and bore."
+      ],
+      "industries": [
+        "Coastal villa and farm water systems",
+        "Brackish-water irrigation lines",
+        "Al Sawadi building contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blue_City,_Oman",
+        "https://en.wikipedia.org/wiki/Port_of_Sohar"
+      ],
+      "port": "SOHAR Port and Freezone, Liwa, roughly 140 km north-west in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Is Al Madina A'Zarqa a finished city?",
+        "a": "No. The Blue City was planned for 32 km² at Al Sawadi, but after coming close to liquidation in 2010 it was bought by Oman's sovereign wealth fund in 2012 and closed down. We keep this page because buyers still search for it; orders for the Al Sawadi coast travel by sea to SOHAR Port and then by road to site."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1/2 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 95 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 66.5 mm bolt circle; the ring-joint version takes ring R11. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 12.1 bar at 250 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/al-suwaiq": {
     "tier": "3",
@@ -13674,7 +15759,7 @@ export const exportCitiesData = {
       "region": "Al Batinah North Governorate (Wilayat of Suwayq)",
       "paragraphs": [
         "Suwayq is a wilayat of Al Batinah North about 135 km from Muscat, roughly 48 km wide and 80 km long, with about 140,577 people in 2021 across 32 villages. It has some 31 aflaj and four natural springs, and Al Suwaiq fort was restored in 1992. Flanges come in through SOHAR Port and Freezone, Liwa, roughly 110 km north-west in a straight line, south down the coast road.",
-        "Thirty-two villages make for many small water schemes; Class 150 A105 slip-ons and blinds are the core of most lists. Name the facing for every valve and pump joint, and give F316L where treated water is stored. Fishing harbours along the coast need seawater grades; farm and village orders can travel together. The restored fort and village schools need fire and water services in Class 150 carbon steel."
+        "Thirty-two villages make for many small water schemes; Class 150 A105 slip-ons and blinds are the core of most lists. Name the facing for every valve and pump joint, and give F316L where treated water is stored. Fishing harbours along the coast need seawater grades; farm and village orders can travel together. The restored fort and village schools need fire and water services in Class 150 carbon steel. Village water schemes connect wells, elevated tanks and distribution rings, so standardising on one flange rating across a scheme simplifies spares for municipal crews. Fruit and fodder growers renewing drip-irrigation headers often prefer lightweight slip-ons that local welders can fit without specialised equipment."
       ],
       "industries": [
         "Village water schemes",
@@ -13793,7 +15878,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 485 mm across with a minimum thickness of 30.2 mm, and takes 12 studs of 7/8 in on a 431.8 mm bolt circle; the ring-joint version takes ring R56. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 50.7 bar at 100 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -14141,16 +16226,45 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "jalan-bani-bu-hassan",
     "url": "/export/oman/jalan-bani-bu-hassan/",
-    "whyThisCity": "Named locality in Oman's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Jalan Bani Bu Hassan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jalan Bani Bu Hassan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jalan Bani Bu Hassan, Oman. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jalan bani bu hassan; flange supplier jalan bani bu hassan; flange wholesaler jalan bani bu hassan; flange exporter to jalan bani bu hassan",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Oman?",
+    "h1": "Flange Supplier in Jalan Bani Bu Hassan, Oman",
+    "metaTitle": "Flange Supplier in Jalan Bani Bu Hassan, Oman | Remax Forge",
+    "metaDescription": "Flanges for farm irrigation, village water supply and workshops in Jalan Bani Bu Hassan: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier jalan bani bu hassan; flange manufacturer for jalan bani bu hassan; flange price jalan bani bu hassan; flange exporter to oman",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Oman projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Jalan Bani Bu Hassan?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for farm owners, water contractors and workshops in Jalan Bani Bu Hassan, a wilayat of Ash Sharqiyah South whose emblem is the date palm.",
+    "local": {
+      "region": "Ash Sharqiyah South Governorate (Wilayat of Jalan Bani Bu Hassan)",
+      "paragraphs": [
+        "Jalan Bani Bu Hassan is a wilayat of Ash Sharqiyah South Governorate, about 300 km from Muscat, with 44,593 residents in 2020 spread across some 87 settlements such as Falaj Al Mashaykh, Al Ghayn, Al Quhaid and Al Juwaira. It borders Al Kamel and Al Wafi to the north, Sur to the north-east, Badiyah and Al Mudhaibi to the west, Mahoot to the south-west, and Jalan Bani Bu Ali and the Arabian Sea to the east. The date palm is its emblem. The wilayat has about 32 aflaj, 25 of them still working, along with springs, the caves of Jebel Qahwan, Arabian oryx and the castles of Oulad Marshid and Al Flaij.",
+        "Agriculture, animal husbandry, camel breeding and fishing are the traditional trades here, so most pipework serves water: borehole pumps, storage tanks, drip and sprinkler mains and the pumping stations of village supply networks. Those lines use Class 150 slip-on and weld neck flanges in A105, threaded flanges on small pump connections, and F316L where the groundwater is brackish. Blind flanges seal the ends of mains that may be extended later. Tell us the pipe material and schedule, or the old flange's dimensions, and the quote confirms the matching ASME B16.5 size."
+      ],
+      "industries": [
+        "Date farm irrigation",
+        "Village water supply pumping",
+        "Borehole and storage tank work"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jalan_Bani_Bu_Hassan_Province"
+      ],
+      "port": "The Omani port that suits the site address, then by road (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges reach Jalan Bani Bu Hassan from an Omani port?",
+        "a": "Yes. The wilayat is in Ash Sharqiyah South, so goods come by sea to the Omani port that suits your address and then by road. Name the site or the receiving yard on the enquiry; the quote confirms the shipping basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3/4 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 900 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 125.8 bar at 250 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "oman/khasab": {
     "tier": "3",
@@ -14194,7 +16308,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 150 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 150 °C?",
         "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -14268,7 +16382,7 @@ export const exportCitiesData = {
       "region": "Ad Dakhiliyah Governorate (Wilayat of Manah)",
       "paragraphs": [
         "Manah borders Adam to the south, Izki to the east and Nizwa to the west, and had 7,749 people at the 2010 census. It has about 13 aflaj and the springs of Ain Al-Bilad and Ain Al-Ma'ia, Al-Fiqain Fort reopened in 1994 after restoration, and the Sultan Qaboos College for Teaching Arabic to Non-Native Speakers is based there. Cargo lands at SOHAR Port and Freezone, Liwa, roughly 210 km north-west in a straight line.",
-        "Water and campus buildings make up most orders: pumps, tanks and mains in Class 150, with F316L where treated water is stored. Give the building or site for each line so delivery can be split. Springs feed farm tanks; tank outlets need blind flanges and slip-ons in the tank's material."
+        "Water and campus buildings make up most orders: pumps, tanks and mains in Class 150, with F316L where treated water is stored. Give the building or site for each line so delivery can be split. Springs feed farm tanks; tank outlets need blind flanges and slip-ons in the tank's material. Falaj channels and spring-fed cisterns rarely need pressure ratings above Class 150, but submersible borehole pumps feeding header tanks can surge on start-up; ask for weld necks on those risers. College workshops and laboratories sometimes want a handful of threaded stainless pieces for demonstration rigs, which can ride along with a larger civil order. Mosque ablution blocks, clinics and government offices in the wilayat use modest domestic-water boosters; an enquiry naming each building keeps the packing list readable for whoever receives the crates. Long gravity mains with pressure-reducing stations are another place where blinds and reducing flanges earn their keep."
       ],
       "industries": [
         "Water supply",
@@ -14625,7 +16739,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 30.2 mm, and takes 8 studs of 3/4 in on a 200.2 mm bolt circle; the ring-joint version takes ring R37. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -14746,7 +16860,7 @@ export const exportCitiesData = {
       "region": "Al Batinah North Governorate",
       "paragraphs": [
         "Saham lies on the Batinah coast between Al Khaboura and Sohar in Al Batinah North, with a population of about 140,000 in 2017. Fishing and farming are its main industries, a livestock market runs before Eid Al Adha, and khors line the shore, among them Khor Al Milh, long a source of salt. Flanges reach Saham from SOHAR Port and Freezone, Liwa, roughly 50 km north-west in a straight line.",
-        "Fish landing sites need seawater grades for pumps and ice plants, while farms need Class 150 carbon steel with flat faces for cast iron pumps. Saham is close enough to Sohar that its lines can share a consignment. Salt workings in the khors and fish markets need corrosion-resistant grades. The livestock market and slaughter facilities need stainless wash water lines. Farms use Class 150 carbon steel from wells to storage. Ice plants at the landing sites run brine and seawater circuits that need duplex or stainless throughout."
+        "Fish landing sites need seawater grades for pumps and ice plants, while farms need Class 150 carbon steel with flat faces for cast iron pumps. Saham is close enough to Sohar that its lines can share a consignment. Salt workings in the khors and fish markets need corrosion-resistant grades. The livestock market and slaughter facilities need stainless wash water lines. Farms use Class 150 carbon steel from wells to storage. Ice plants at the landing sites run brine and seawater circuits that need duplex or stainless throughout. Ice plants and cold stores use brine and glycol loops where stainless avoids pitting, while fishing-harbour fuel bowsers want carbon weld necks with gaskets chosen for diesel. Date-palm plantations typically replace corroded irrigation manifolds after each harvest season, an easy window for planned orders."
       ],
       "industries": [
         "Fishing and ice plants",
@@ -14769,7 +16883,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 100 mm across with a minimum thickness of 11.2 mm, and takes 4 studs of 1/2 in on a 69.9 mm bolt circle. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -15010,7 +17124,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 585 mm across with a minimum thickness of 52.4 mm, and takes 20 studs of 1-1/8 in on a 514.4 mm bolt circle; the ring-joint version takes ring R61. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 200 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 200 °C?",
         "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -15179,7 +17293,7 @@ export const exportCitiesData = {
       "region": "Capital and Southern Governorates (Sitra island)",
       "paragraphs": [
         "Sitra is an island off the east coast of Bahrain Island, split between the Capital and Southern governorates, with about 72,600 people in 2012. The northern part of the island has been turned into an industrial area, oil storage tanks stand in the south, and the island was built up as the end point of the 42 km gas pipeline from Dhahran in Saudi Arabia. Shipments come in through Khalifa Bin Salman Port at Hidd, roughly 10 km north-east in a straight line.",
-        "Tank farms and terminals run large-bore Class 150 and 300 lines with weld necks, blinds for isolation and ring-joint faces on higher-pressure hydrocarbon service. State the pipe schedule with every weld neck so the bore matches, and give the gasket type for each joint so the facing finish suits it."
+        "Tank farms and terminals run large-bore Class 150 and 300 lines with weld necks, blinds for isolation and ring-joint faces on higher-pressure hydrocarbon service. State the pipe schedule with every weld neck so the bore matches, and give the gasket type for each joint so the facing finish suits it. Tank farms rotate inspections on a fixed cycle, so maintenance planners can forecast blinds, drain spades and nozzle replacements months ahead. Jetty loading arms, vapour recovery headers and foam-deluge firefighting rings each carry distinct ratings; listing them separately avoids mixing incompatible facings in one crate."
       ],
       "industries": [
         "Oil storage and terminals",
@@ -15358,16 +17472,46 @@ export const exportCitiesData = {
     "countrySlug": "bahrain",
     "citySlug": "a-ali",
     "url": "/export/bahrain/a-ali/",
-    "whyThisCity": "Named locality in Bahrain's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in A'ali | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier A'ali | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to A'ali, Bahrain. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving a'ali; flange supplier a'ali; flange wholesaler a'ali; flange exporter to a'ali",
-    "standards": "ASME B16.5 + GCC specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to A'ali?",
+    "h1": "Flange Supplier in A'ali, Bahrain",
+    "metaTitle": "Flange Supplier in A'ali, Bahrain | Remax Forge",
+    "metaDescription": "Flanges for A'ali pottery workshops, villas and apartment blocks in Bahrain's Northern Governorate: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC.",
+    "keywords": "flange supplier a'ali; flange manufacturer for a'ali; flange price a'ali; flange exporter to bahrain",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Bahrain?",
     "faqQ3": "Which flange materials and grades are most common for Bahrain buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for plumbing contractors, building owners and workshops in A'ali, the town in the middle of Bahrain Island known for its burial mounds and pottery.",
+    "local": {
+      "region": "Northern Governorate (centre of Bahrain Island)",
+      "paragraphs": [
+        "A'ali is a major town of the Northern Governorate, in the middle of Bahrain Island, south of Isa Town and north of Riffa; from 2001 to 2014 it lay within the Central Governorate. Its name means high. It covers 11.2 km² and has an estimated 100,533 residents. The town is famous for its Dilmun-era burial mounds, with very large ones in its centre, and for handmade pottery sold by local potters and boutiques. In 1908 Lorimer described it as a considerable village 6 miles south-west of the Manama fort, with 200 houses of pottery-makers and date cultivators, about 8,250 date palms and the largest tumuli on the island. Cargo for A'ali lands at Khalifa Bin Salman Port at Hidd, roughly 20 km east in a straight line.",
+        "Houses, villas and apartment blocks, together with the workshops and shops along the town's roads, need water tanks and booster pumps, chilled-water lines, fire mains and workshop water connections. Small-bore lines take threaded and socket weld flanges in A105; pump sets and mains use Class 150 slip-on and weld neck flanges; drinking-water lines use F316L. If you are matching an old flange, measure its outside diameter, bolt circle and number of holes, note whether the face is raised, and the quote confirms the ASME B16.5 size and class with an EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "A'ali pottery workshop services",
+        "Northern Governorate villa plumbing",
+        "Isa Town–Riffa apartment blocks"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A'ali",
+        "https://en.wikipedia.org/wiki/Khalifa_Bin_Salman_Port"
+      ],
+      "port": "Khalifa Bin Salman Port at Hidd, roughly 20 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange grade suits drinking-water tanks in A'ali homes?",
+        "a": "Stainless F316L is the usual choice for drinking water, with Class 150 slip-on or weld neck flanges on the tank and pump connections, while A105 carbon steel suits fire and chilled-water lines. Give the pipe size and material, and the quote confirms each flange to ASME B16.5 with its EN 10204 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 445 mm across with a minimum thickness of 54 mm, and takes 16 studs of 1-1/8 in on a 387.4 mm bolt circle; the ring-joint version takes ring R53. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 400 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 56.3 bar at 100 °C (material group 2.2), against 66.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bahrain/jidhafs": {
     "tier": "3",
@@ -15700,7 +17844,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -15712,16 +17856,46 @@ export const exportCitiesData = {
     "countrySlug": "bahrain",
     "citySlug": "durrat-al-bahrain",
     "url": "/export/bahrain/durrat-al-bahrain/",
-    "whyThisCity": "Named locality in Bahrain's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Durrat Al Bahrain | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Durrat Al Bahrain | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Durrat Al Bahrain, Bahrain. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving durrat al bahrain; flange supplier durrat al bahrain; flange wholesaler durrat al bahrain; flange exporter to durrat al bahrain",
-    "standards": "ASME B16.5 + GCC specs",
-    "faqQ1": "What is the shipping lead time from Mumbai to Durrat Al Bahrain?",
+    "h1": "Flange Supplier in Durrat Al Bahrain, Bahrain",
+    "metaTitle": "Flange Supplier in Durrat Al Bahrain, Bahrain | Remax Forge",
+    "metaDescription": "Flanges for Durrat Al Bahrain villas, marina and island services in the Southern Governorate: ASME B16.5 slip-on, weld neck and blind, 3.1 MTC.",
+    "keywords": "flange supplier durrat al bahrain; flange manufacturer for durrat al bahrain; flange price durrat al bahrain; flange exporter to bahrain",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Bahrain?",
     "faqQ3": "Which flange materials and grades are most common for Bahrain buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for villa owners, facility managers and contractors on Durrat Al Bahrain, the island resort in Bahrain's Southern Governorate.",
+    "local": {
+      "region": "Southern Governorate (15 reclaimed islands)",
+      "paragraphs": [
+        "Durrat Al Bahrain is the third-largest artificial island development in Bahrain, after Northern City and Diyar Al Muharraq, 40.5 km south of Manama in the Southern Governorate. Its 15 islands cover about 5 km²: six atolls, five fish-shaped islands, two crescents and two small marina islands, joined by 12 bridges. They hold villas with sea or beach views, parks, sports facilities, mosques, shops, restaurants and a marina. The project was planned in 2002 and work began in 2004; two causeways connect the islands to Bahrain Island, and about 1,000 people lived there in 2010. Cargo for the islands lands at Khalifa Bin Salman Port at Hidd, roughly 40 km north in a straight line.",
+        "Villas on reclaimed islands rely on pumped services: water and sewage pumping stations, irrigation for parks and gardens, pool plant rooms, and water and fuel lines at the marina. Pump and tank connections take Class 150 slip-on and weld neck flanges; 316L or duplex F51 is normally used for seawater, brackish water and splash zones, and A105 for fire water. Blind flanges close spare connections in pump rooms. Send the line list with size, class, facing and grade, and the quote confirms each item to ASME B16.5 with its EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Island villa pumping and sewage",
+        "Resort marina maintenance",
+        "Island park irrigation"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Durrat_Al_Bahrain",
+        "https://en.wikipedia.org/wiki/Khalifa_Bin_Salman_Port"
+      ],
+      "port": "Khalifa Bin Salman Port at Hidd, roughly 40 km north in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can one order cover several villas on Durrat Al Bahrain?",
+        "a": "Yes. List each villa or system as its own group on the enquiry, with size, class, facing and grade per line, and the quote keeps the groups apart. Every flange carries its heat number on an EN 10204 3.1 certificate, so replacements can be traced later."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 585 mm across with a minimum thickness of 60.4 mm, and takes 20 studs of 1-1/4 in on a 514.4 mm bolt circle; the ring-joint version takes ring R61. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 400 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 47.6 bar at 200 °C (material group 2.2), against 66.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bahrain/gudaibiya": {
     "tier": "3",
@@ -15874,16 +18048,46 @@ export const exportCitiesData = {
     "countrySlug": "bahrain",
     "citySlug": "diyar-al-muharraq",
     "url": "/export/bahrain/diyar-al-muharraq/",
-    "whyThisCity": "Named locality in Bahrain's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Diyar Al Muharraq | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Diyar Al Muharraq | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Diyar Al Muharraq, Bahrain. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving diyar al muharraq; flange supplier diyar al muharraq; flange wholesaler diyar al muharraq; flange exporter to diyar al muharraq",
-    "standards": "ASME B16.5 + GCC specs",
-    "faqQ1": "Are your flanges third-party inspected for Bahrain projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Diyar Al Muharraq, Bahrain",
+    "metaTitle": "Flange Supplier in Diyar Al Muharraq, Bahrain | Remax Forge",
+    "metaDescription": "Flanges for Diyar Al Muharraq's island city: chilled-water, marina and housing services. ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC.",
+    "keywords": "flange supplier diyar al muharraq; flange manufacturer for diyar al muharraq; flange price diyar al muharraq; flange exporter to bahrain",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Diyar Al Muharraq?",
     "faqQ3": "What quality testing is performed before export to Bahrain?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for MEP contractors, facility managers and marina operators in Diyar Al Muharraq, the island city built on reclaimed land north-east of Manama.",
+    "local": {
+      "region": "Muharraq Governorate (seven reclaimed islands)",
+      "paragraphs": [
+        "Diyar Al Muharraq is a group of seven artificial islands 10.5 km north-east of Manama, on the northern tip of Muharraq Island, after which it is named. It is a master-planned development designed as a self-contained city with commercial and residential facilities, and the islands began to be inhabited in 2015. They hold apartments, villas and townhouses, schools, healthcare and community centres, a large mall, supermarkets, parks and a beachfront marina. A causeway connects the islands to Muharraq Island, buses serve them and boats can reach the marina, while the social housing area of Deerat Al Oyoun lies to the north-west. Cargo for the islands lands at Khalifa Bin Salman Port at Hidd, roughly 15 km south-east in a straight line.",
+        "A city on reclaimed islands needs large shared services: chilled-water mains, pump rooms for towers and villas, fire networks, and marina lines that carry seawater or fuel. Chilled-water and fire mains use Class 150 and 300 weld neck flanges in A105; seawater lines and splash-zone pipework at the marina call for 316L or duplex F51, because chloride pitting and crevice attack start under gaskets; drinking water uses F316L. Send the line list by system with size, class, facing and grade, and the quote confirms each item to ASME B16.5 with an EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Island city chilled-water mains",
+        "Marina fuel and seawater lines",
+        "Muharraq social housing services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diyar_Al_Muharraq",
+        "https://en.wikipedia.org/wiki/Khalifa_Bin_Salman_Port"
+      ],
+      "port": "Khalifa Bin Salman Port at Hidd, roughly 15 km south-east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Which flange material suits seawater lines at the Diyar Al Muharraq marina?",
+        "a": "For raw seawater, duplex F51 is the usual choice, and 316L suits splash zones and brackish cooling water; A105 carbon steel is kept for fresh water, fire and chilled water. Give each line's medium, temperature and pressure, and the quote confirms the grade and class to ASME B16.5."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 520 mm across with a minimum thickness of 57.2 mm, and takes 16 studs of 1-1/4 in on a 450.9 mm bolt circle; the ring-joint version takes ring R57. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 400 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 51.3 bar at 150 °C (material group 2.2), against 66.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bahrain/amwaj-islands": {
     "tier": "3",
@@ -15928,7 +18132,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 355 mm across with a minimum thickness of 47.7 mm, and takes 12 studs of 1 in on a 292.1 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 300 flange rated for at 50 °C?",
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 50 °C?",
         "a": "ASME B16.5 rates it 51.7 bar at 50 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -15952,7 +18156,7 @@ export const exportCitiesData = {
     "local": {
       "region": "Muharraq Governorate (Hidd Industrial Area)",
       "paragraphs": [
-        "Al Hidd sits on a sand spit at the south-east tip of Muharraq Island, with the Hidd Industrial Area built on newly reclaimed land to its south. The industrial area holds a large power plant, a desalination plant that supplies about three quarters of Bahrain's clean water, and the dry dock of the Arab Shipbuilding and Repair Yard. The Shaikh Khalifa Causeway links Hidd to Juffair, and cargo lands at Khalifa Bin Salman Port in the same industrial area.",
+        "Al Hidd sits on a sand spit at the south-east tip of Muharraq Island, with the Hidd Industrial Area built on newly reclaimed land to its south. The industrial area holds a large power plant, a desalination plant that supplies about three quarters of Bahrain's clean water, and a ship repair dry dock. The Shaikh Khalifa Causeway links Hidd to Juffair, and cargo lands at Khalifa Bin Salman Port in the same industrial area.",
         "Desalination and cooling water lines run seawater and brine, so duplex F51 or F316L is the usual call; carbon steel A105 suits steam, fuel and firewater. Ship repair orders are often urgent and mixed: list every size, class and facing on one RFQ and mark which items are for which vessel or plant."
       ],
       "industries": [
@@ -15976,7 +18180,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 405 mm across with a minimum thickness of 28.6 mm, and takes 12 studs of 7/8 in on a 362.0 mm bolt circle; the ring-joint version takes ring R52. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 100 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 100 °C?",
         "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -16708,16 +18912,47 @@ export const exportCitiesData = {
     "countrySlug": "bahrain",
     "citySlug": "umm-al-hassam",
     "url": "/export/bahrain/umm-al-hassam/",
-    "whyThisCity": "Named locality in Bahrain's municipal/census registry (govt./Wikipedia-sourced); included for full national coverage per direction to target every populated place.",
-    "h1": "Flange Supplier in Umm Al Hassam | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Umm Al Hassam | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Umm Al Hassam, Bahrain. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving umm al hassam; flange supplier umm al hassam; flange wholesaler umm al hassam; flange exporter to umm al hassam",
-    "standards": "ASME B16.5 + GCC specs",
-    "faqQ1": "What quality testing is performed before export to Bahrain?",
+    "h1": "Flange Supplier in Umm Al Hassam, Bahrain",
+    "metaTitle": "Flange Supplier in Umm Al Hassam, Bahrain | Remax Forge",
+    "metaDescription": "Flanges for Umm Al Hassam apartments, villas and restaurant kitchens on Manama's south coast: ASME B16.5 slip-on, threaded and blind, 3.1 MTC.",
+    "keywords": "flange supplier umm al hassam; flange manufacturer for umm al hassam; flange price umm al hassam; flange exporter to bahrain",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Bahrain projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Umm Al Hassam?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for MEP contractors, building owners and maintenance teams in Umm Al Hassam, the Manama neighbourhood on the southern coast.",
+    "local": {
+      "region": "Capital Governorate (southern coast of Manama)",
+      "paragraphs": [
+        "Umm Al Hassam is a middle-class neighbourhood on the southern coast of Manama, Bahrain's capital and largest city, where land reclamation has pushed the shoreline out into the Gulf. Its name means Mother of Sea Shells. The area mixes grand villas with newer apartment buildings and is known for its Lebanese and Indian restaurants. Cargo for the neighbourhood lands at Khalifa Bin Salman Port at Hidd, roughly 10 km east in a straight line, in the Hidd Industrial Area.",
+        "Older villas and new apartment blocks need different work. Replacing pipework in an older villa often means matching a flange whose rating is not marked, so measure the outside diameter, bolt circle and number of holes before you order. New apartment buildings need booster sets and chilled-water and fire mains on Class 150 slip-on and weld neck flanges in A105, with F316L on drinking-water lines. Restaurant kitchens take small threaded and socket weld flanges on water and drain lines, and blind flanges cap connections left for later fit-outs. The quote confirms each item to ASME B16.5 with an EN 10204 3.1 certificate."
+      ],
+      "industries": [
+        "Manama apartment MEP packages",
+        "Restaurant kitchen water lines",
+        "Older villa pipework replacement"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Umm_Al_Hassam",
+        "https://en.wikipedia.org/wiki/Manama",
+        "https://en.wikipedia.org/wiki/Khalifa_Bin_Salman_Port"
+      ],
+      "port": "Khalifa Bin Salman Port at Hidd, roughly 10 km east in a straight line (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply flanges for a restaurant fit-out in Umm Al Hassam?",
+        "a": "Yes. Threaded and socket weld flanges suit the small-bore kitchen water and drain lines, with slip-on flanges on larger pumps and tanks. Send the fit-out drawing or a list with size, class and material, and the quote confirms each item to ASME B16.5 with its EN 10204 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 400 flange?",
+        "a": "Per ASME B16.5 it is 650 mm across with a minimum thickness of 63.5 mm, and takes 20 studs of 1-3/8 in on a 571.5 mm bolt circle; the ring-joint version takes ring R65. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 400 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 44.5 bar at 250 °C (material group 2.2), against 66.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bahrain/adliya": {
     "tier": "3",
@@ -17002,7 +19237,7 @@ export const exportCitiesData = {
         "a": "Per ASME B16.5 it is 520 mm across with a minimum thickness of 49.3 mm, and takes 16 studs of 1-1/8 in on a 450.9 mm bolt circle; the ring-joint version takes ring R57. Check these against the mating flange before you order."
       },
       {
-        "q": "What pressure is an duplex F51 Class 150 flange rated for at 150 °C?",
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 150 °C?",
         "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
       }
     ]
@@ -17062,16 +19297,45 @@ export const exportCitiesData = {
     "countrySlug": "germany",
     "citySlug": "hamburg",
     "url": "/export/germany/hamburg/",
-    "whyThisCity": "Germany's largest port; industrial import gateway.",
-    "h1": "Flange Supplier in Hamburg | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Hamburg | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Hamburg, Germany. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving hamburg; flange supplier hamburg; flange wholesaler hamburg; flange exporter to hamburg",
-    "standards": "DIN 2501 / EN 1092-1",
-    "faqQ1": "What quality testing is performed before export to Germany?",
+    "h1": "Flange Supplier in Hamburg, Germany",
+    "metaTitle": "Flange Supplier in Hamburg, Germany | Remax Forge",
+    "metaDescription": "Flanges for Hamburg's shipyards, metal refining and aviation maintenance: ASME B16.5 weld neck, blind and slip-on flanges with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier hamburg; flange manufacturer for hamburg; flange price hamburg; flange exporter to germany",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Germany projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Hamburg?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to shipyards, plant engineers and pipe traders in Hamburg, shipped by sea into Germany's largest port.",
+    "local": {
+      "region": "Free and Hanseatic City of Hamburg (city-state)",
+      "paragraphs": [
+        "Hamburg is both a city and one of Germany's 16 states, the second-largest city in the country with 1,973,896 residents at the end of 2024, bordered by Schleswig-Holstein and Lower Saxony. It sits on the Elbe, and its deep-sea container port is Germany's largest and the third-largest in Europe after Rotterdam and Antwerp. The economy produced €168.3 billion in 2025. Large employers include an aircraft manufacturer, a shipyard, a copper refiner, an aviation maintenance company and consumer goods makers, and the city is crossed by about 2,500 bridges.",
+        "Shipyard and marine customers need flanges that suit both the yard's piping class and the vessel's classification society, so send the rule set with the enquiry. Typical orders cover seawater cooling, ballast and fuel transfer, mostly A105 or stainless F316L in Class 150 to 600, with blinds for hydrotesting. Metal refining and smelting plants use heavier weld necks on acid and steam service, where the material grade matters more than the size. Aviation maintenance hangars ask for small stainless socket weld flanges on hydraulic and fuel test benches. Group mixed packages by vessel hull number or plant unit to keep certificates clear."
+      ],
+      "industries": [
+        "Shipbuilding and ship repair",
+        "Copper and metal refining",
+        "Aviation maintenance"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hamburg"
+      ],
+      "port": "Port of Hamburg on the Elbe (sea freight); Hamburg Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for ships built in Hamburg yards?",
+        "a": "Yes. Give the classification society and the piping class; the quote lists each flange's standard, class, facing and grade, and every piece ships with a 3.1 certificate the surveyor can check."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 485 mm across with a minimum thickness of 30.2 mm, and takes 12 studs of 7/8 in on a 431.8 mm bolt circle; the ring-joint version takes ring R56. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 87.6 bar at 200 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "germany/duisburg": {
     "tier": "2",
@@ -17080,16 +19344,45 @@ export const exportCitiesData = {
     "countrySlug": "germany",
     "citySlug": "duisburg",
     "url": "/export/germany/duisburg/",
-    "whyThisCity": "Largest inland port in the world; steel and heavy industry hub.",
-    "h1": "Flange Supplier in Duisburg | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Duisburg | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Duisburg, Germany. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving duisburg; flange supplier duisburg; flange wholesaler duisburg; flange exporter to duisburg",
-    "standards": "DIN 2501 / EN 1092-1",
-    "faqQ1": "What flange standards do you certify to for Germany projects?",
+    "h1": "Flange Supplier in Duisburg, Germany",
+    "metaTitle": "Flange Supplier in Duisburg, Germany | Remax Forge",
+    "metaDescription": "Flanges for Duisburg's steel, chemical and logistics sites: ASME B16.5 weld neck, slip-on and blind flanges with 3.1 MTC. Get a quote for your line list.",
+    "keywords": "flange supplier duisburg; flange manufacturer for duisburg; flange price duisburg; flange exporter to germany",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Duisburg?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Germany?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to steelworks contractors, chemical plants and distributors in Duisburg, at the heart of the Ruhr.",
+    "local": {
+      "region": "North Rhine-Westphalia (Ruhr area)",
+      "paragraphs": [
+        "Duisburg is an independent city in North Rhine-Westphalia with 500,810 residents at the end of 2025, sitting where the Ruhr flows into the Rhine. Its port is called Europe's largest inland port and is officially treated as a seaport because seagoing vessels call there: 21 docks, 40 km of wharf, more than 20,000 ship calls and over 40 million tonnes of goods a year. The city is a hub for steel, chemicals and logistics, and it is the western terminus of a freight railway that runs from Chongqing in China. It was first mentioned in 883 as Diusburh.",
+        "Steelworks maintenance means blast-furnace cooling water, oxygen, nitrogen and fuel-gas lines, so buyers ask for Class 150 to 600 weld necks in A105, F304L and F316L, often in large diameters. Oxygen service needs cleaning and handling agreed before forging; say so on the enquiry. Chemical customers in the Ruhr add duplex grades for chloride duty. Distributors at the inland port can order mixed lots of standard sizes to restock; state on the RFQ how lots should be packed and labelled, and the quote confirms what we can offer."
+      ],
+      "industries": [
+        "Steel production",
+        "Chemical plants",
+        "Inland port logistics"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Duisburg"
+      ],
+      "port": "Port of Duisburg on the Rhine (seagoing vessels and barges, or via a North Sea port); Düsseldorf Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you deliver flanges to Duisburg's port?",
+        "a": "Yes. Seagoing vessels call at Duisburg's port, or cargo can be trans-shipped from a North Sea port by barge or rail. Tell us your preferred route; the quote confirms it."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 595 mm across with a minimum thickness of 35 mm, and takes 16 studs of 1 in on a 539.8 mm bolt circle; the ring-joint version takes ring R64. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 41.9 bar at 250 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "germany/frankfurt": {
     "tier": "2",
@@ -17098,16 +19391,45 @@ export const exportCitiesData = {
     "countrySlug": "germany",
     "citySlug": "frankfurt",
     "url": "/export/germany/frankfurt/",
-    "whyThisCity": "Central logistics and industrial trading hub.",
-    "h1": "Flange Supplier in Frankfurt | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Frankfurt | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Frankfurt, Germany. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving frankfurt; flange supplier frankfurt; flange wholesaler frankfurt; flange exporter to frankfurt",
-    "standards": "DIN 2501 / EN 1092-1",
-    "faqQ1": "What is the shipping lead time from Mumbai to Frankfurt?",
+    "h1": "Flange Supplier in Frankfurt, Germany",
+    "metaTitle": "Flange Supplier in Frankfurt, Germany | Remax Forge",
+    "metaDescription": "Flanges for Frankfurt's data centres, transport hubs and industry: ASME B16.5 weld neck, slip-on and blind flanges with 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier frankfurt; flange manufacturer for frankfurt; flange price frankfurt; flange exporter to germany",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Germany?",
     "faqQ3": "Which flange materials and grades are most common for Germany buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to building-services contractors, data centre builders and engineers in Frankfurt, on the Main.",
+    "local": {
+      "region": "Hesse (on the Main)",
+      "paragraphs": [
+        "Frankfurt sits on the Main river in Hesse. It was first mentioned in a document from 794 and became an imperial city in 1372. Its airport is described as the busiest in Germany and its central station as the country's second-busiest railway station. DE-CIX, the internet exchange based here, is described as the largest in the world. The article lists automotive, technology and research, consulting and media among the city's sectors.",
+        "Data halls and the exchange's colocation buildings run large chilled-water and condenser loops, so builders here order Class 150 A105 weld neck and blind flanges from 6 to 24 inch, with stainless on treated water. Airport and rail infrastructure adds fuel hydrant, firewater and heating mains with strict inspection records. Office towers need risers with flanged pump connections and isolation valves at every plant floor. Send the mechanical schedule with sizes and pressures; the quote follows it line by line."
+      ],
+      "industries": [
+        "Data centres",
+        "Airport and rail infrastructure",
+        "Commercial building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frankfurt"
+      ],
+      "port": "A North Sea port, then road or rail delivery (sea freight); Frankfurt Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for data centre cooling in Frankfurt?",
+        "a": "Yes. Chilled-water and condenser loops mostly use Class 150 weld neck and blind flanges. Send the pipe sizes and design pressure; the quote lists each piece with its standard and grade."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 24 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 815 mm across with a minimum thickness of 46.1 mm, and takes 20 studs of 1-1/4 in on a 749.3 mm bolt circle; the ring-joint version takes ring R76. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 17.7 bar at 100 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "germany/cologne": {
     "tier": "2",
@@ -17116,16 +19438,45 @@ export const exportCitiesData = {
     "countrySlug": "germany",
     "citySlug": "cologne",
     "url": "/export/germany/cologne/",
-    "whyThisCity": "Major chemical industry cluster.",
-    "h1": "Flange Supplier in Cologne | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Cologne | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Cologne, Germany. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving cologne; flange supplier cologne; flange wholesaler cologne; flange exporter to cologne",
-    "standards": "DIN 2501 / EN 1092-1",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Germany?",
+    "h1": "Flange Supplier in Cologne, Germany",
+    "metaTitle": "Flange Supplier in Cologne, Germany | Remax Forge",
+    "metaDescription": "Flanges for Cologne's chemical, automotive and engine plants: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier cologne; flange manufacturer for cologne; flange price cologne; flange exporter to germany",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Germany buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Cologne?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for chemical, automotive and building-services buyers in Cologne, on the Rhine.",
+    "local": {
+      "region": "North Rhine-Westphalia (Rhineland)",
+      "paragraphs": [
+        "Cologne, Köln in German, is a Rhineland city of 1,025,523 residents at the end of 2025, part of the Rhine-Ruhr metropolitan region in North Rhine-Westphalia. The article names chemicals and automobiles as its main industries, and vehicle and engine manufacturing grew strong during industrialisation. The German Aerospace Centre and the European Astronaut Centre are based here, the national airline has its corporate headquarters in the city, and a major trade-fair ground hosts international exhibitions. Its Gothic cathedral was the tallest building in the world from 1880 to 1890, and Eau de Cologne has been made here since 1709.",
+        "Chemical parks along the Rhine order stainless F316L and duplex weld necks for reactor feeds, solvent transfer and cooling water, with blinds for maintenance isolation. Car and engine plants run compressed air, coolant and test-cell fuel systems where Class 150 and 300 slip-ons and socket welds dominate. Aerospace research facilities ask for small-bore stainless flanges on vacuum and cryogenic test rigs, where traceability matters more than quantity. Mention the test pressure and any cleanliness requirement so we can confirm feasibility before quoting."
+      ],
+      "industries": [
+        "Chemical parks",
+        "Automotive and engine plants",
+        "Aerospace research"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cologne"
+      ],
+      "port": "A North Sea port, then barge up the Rhine or road delivery (sea freight); Cologne Bonn Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flange grades do Cologne chemical plants usually ask for?",
+        "a": "Mostly F316L and duplex weld necks on process lines, and A105 on utilities. Send the fluid list with temperatures; we check each grade against its ASME B16.5 rating before quoting."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 210 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 168.1 mm bolt circle; the ring-joint version takes ring R31. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 50.7 bar at 100 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "germany/mannheim": {
     "tier": "2",
@@ -17134,16 +19485,45 @@ export const exportCitiesData = {
     "countrySlug": "germany",
     "citySlug": "mannheim",
     "url": "/export/germany/mannheim/",
-    "whyThisCity": "Chemical corridor (BASF Ludwigshafen adjacent).",
-    "h1": "Flange Supplier in Mannheim | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mannheim | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mannheim, Germany. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mannheim; flange supplier mannheim; flange wholesaler mannheim; flange exporter to mannheim",
-    "standards": "DIN 2501 / EN 1092-1",
-    "faqQ1": "Which flange materials and grades are most common for Germany buyers?",
+    "h1": "Flange Supplier in Mannheim, Germany",
+    "metaTitle": "Flange Supplier in Mannheim, Germany | Remax Forge",
+    "metaDescription": "Flanges for Mannheim's chemical, energy and engineering plants: weld neck, blind and slip-on flanges to ASME B16.5, 3.1 MTC. Request a written quote.",
+    "keywords": "flange supplier mannheim; flange manufacturer for mannheim; flange price mannheim; flange exporter to germany",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Mannheim?",
     "faqQ3": "Are your flanges third-party inspected for Germany projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for plant engineers and contractors in Mannheim, where the Rhine and the Neckar meet.",
+    "local": {
+      "region": "Baden-Württemberg (Karlsruhe region)",
+      "paragraphs": [
+        "Mannheim is Baden-Württemberg's second-largest city after Stuttgart, with 319,536 residents at the end of 2025, built in 1607 on a grid plan at the confluence of the Rhine and the Neckar. Its harbour is described as Germany's largest inland port, and the city holds the country's second-largest marshalling yard. Pharmaceutical, power-engineering, electronics and consumer-goods groups run factories or headquarters here. A coal-fired power station has operated in the city since 1922, and a large chemical producer founded in Mannheim runs its main works across the Rhine in Ludwigshafen. Karl Benz drove the first automobile here in 1886.",
+        "Pharmaceutical and chemical buyers in the Rhine-Neckar area care about wetted materials and surface finish, so F316L weld necks with smooth bores are common, with A105 reserved for utilities. Power station overhauls need high-temperature Class 600 and 900 flanges, sometimes with ring-joint facings on steam lines. Barge delivery up the Rhine is an option for bulky consignments landed at a North Sea port; say whether you want the goods trans-shipped to the inland harbour or trucked from the coast, and the quote sets the delivery basis."
+      ],
+      "industries": [
+        "Pharmaceutical and chemical production",
+        "Power generation",
+        "Electrical and process engineering"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mannheim"
+      ],
+      "port": "A North Sea port, then barge up the Rhine to Mannheim's inland harbour or road delivery (sea freight); Frankfurt Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges reach Mannheim's inland port by barge?",
+        "a": "That can be arranged. Sea freight lands at a North Sea port and continues up the Rhine to Mannheim's harbour, or by road; state your preference and the quote confirms the delivery basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 420 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 349.3 mm bolt circle; the ring-joint version takes ring R49. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 300 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 35.7 bar at 200 °C (material group 2.2), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "germany/bremen": {
     "tier": "2",
@@ -17152,16 +19532,45 @@ export const exportCitiesData = {
     "countrySlug": "germany",
     "citySlug": "bremen",
     "url": "/export/germany/bremen/",
-    "whyThisCity": "Major port with steel and industrial trade.",
-    "h1": "Flange Supplier in Bremen | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Bremen | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Bremen, Germany. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving bremen; flange supplier bremen; flange wholesaler bremen; flange exporter to bremen",
-    "standards": "DIN 2501 / EN 1092-1",
-    "faqQ1": "Is there a minimum order quantity for export orders to Bremen?",
+    "h1": "Flange Supplier in Bremen, Germany",
+    "metaTitle": "Flange Supplier in Bremen, Germany | Remax Forge",
+    "metaDescription": "Forged flanges for Bremen's aerospace, automotive and port engineering: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier bremen; flange manufacturer for bremen; flange price bremen; flange exporter to germany",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Germany projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Bremen?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for engineering contractors, plant operators and stockists in Bremen, delivered through the Weser ports.",
+    "local": {
+      "region": "Free Hanseatic City of Bremen (city-state)",
+      "paragraphs": [
+        "Bremen is the largest city on the Weser, roughly 60 km upstream from where the river meets the North Sea, and together with Bremerhaven it forms a city-state entirely surrounded by Lower Saxony. Its population stood at 588,413 at the end of 2025, making it Germany's 11th-largest city. The ports of Bremen and Bremerhaven together rank as the country's second-largest port after Hamburg. Aircraft wing equipment, high-lift systems and fuselage sections are built at a large aerospace site, a car plant operates in the city, and Norddeutscher Lloyd, the shipping line, was founded here in 1857.",
+        "Aerospace and vehicle factories run compressed-air rings, process-cooling circuits, utility mains and test rigs, all with tight documentation. Those buyers usually ask for A105 or F316L weld neck and socket weld flanges in Class 150 and 300, each with a 3.1 inspection certificate traceable to the heat. Port engineering firms along the Weser want heavier Class 600 pieces for hydraulic power units and bunker lines. If your drawings come from German engineering offices in metric sizes, state the matching NPS and schedule so the bore lines up with the pipe you will actually weld."
+      ],
+      "industries": [
+        "Aerospace manufacturing",
+        "Automotive assembly",
+        "Port and shipping engineering"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bremen"
+      ],
+      "port": "Ports of Bremen and Bremerhaven on the Weser (sea freight); Bremen Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship to Bremen rather than Hamburg?",
+        "a": "Yes. Bremen and Bremerhaven together form Germany's second-largest port, so Bremen consignments can be routed there directly. Name the port of discharge and the Incoterm on your enquiry; the quote confirms the routing."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 320 mm across with a minimum thickness of 35 mm, and takes 12 studs of 3/4 in on a 269.7 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 13.3 bar at 100 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "netherlands/rotterdam": {
     "tier": "2",
@@ -17170,16 +19579,45 @@ export const exportCitiesData = {
     "countrySlug": "netherlands",
     "citySlug": "rotterdam",
     "url": "/export/netherlands/rotterdam/",
-    "whyThisCity": "Europe's largest port and petrochemical cluster.",
-    "h1": "Flange Supplier in Rotterdam | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Rotterdam | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Rotterdam, Netherlands. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving rotterdam; flange supplier rotterdam; flange wholesaler rotterdam; flange exporter to rotterdam",
-    "standards": "DIN / EN 1092-1",
-    "faqQ1": "Are your flanges third-party inspected for Netherlands projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Rotterdam, Netherlands",
+    "metaTitle": "Flange Supplier in Rotterdam, Netherlands | Remax Forge",
+    "metaDescription": "Flanges for Rotterdam's petrochemical port and refineries: weld neck, blind and slip-on flanges to ASME B16.5, Class 150-2500, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier rotterdam; flange manufacturer for rotterdam; flange price rotterdam; flange exporter to netherlands",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Rotterdam?",
     "faqQ3": "What quality testing is performed before export to Netherlands?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to petrochemical, terminal and maintenance contractors in Rotterdam, Europe's largest seaport.",
+    "local": {
+      "region": "South Holland",
+      "paragraphs": [
+        "Rotterdam, in South Holland, is the second-largest city in the Netherlands by population, with 673,804 residents on 1 January 2026, and the largest by area. The Port of Rotterdam is Europe's largest seaport; it handled 14.2 million TEU in 2025, 12th among the world's container ports, and petrochemical industry is its main activity alongside general cargo and transshipment. The Nieuwe Maas runs through the city, and the Maas and Rhine connect it to the hinterland. The city received its charter in 1340 and was almost destroyed in the 1940 bombing.",
+        "Refineries, chemical plants and tank terminals in the port area order Class 150 to 2500 weld necks, blinds and ring-joint flanges in A105, alloy and stainless grades, often for turnarounds with fixed windows. Tank storage operators need loading arm and manifold flanges. Maintenance contractors want quick replacement of standard sizes. Include the line class and the inspection requirements; the quote lists certificates and any third-party inspection arrangements."
+      ],
+      "industries": [
+        "Petrochemicals and refining",
+        "Tank terminals",
+        "Maintenance contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rotterdam"
+      ],
+      "port": "Port of Rotterdam (sea freight); Amsterdam Airport Schiphol for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply turnaround flanges for Rotterdam plants?",
+        "a": "Yes. Send the full list with line classes and the required date; the quote states each item and whether the timing can be met."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 775 mm across with a minimum thickness of 62 mm, and takes 24 studs of 1-1/4 in on a 685.8 mm bolt circle; the ring-joint version takes ring R73. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 600 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 58.3 bar at 200 °C (material group 2.3), against 82.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "netherlands/amsterdam": {
     "tier": "2",
@@ -17188,16 +19626,45 @@ export const exportCitiesData = {
     "countrySlug": "netherlands",
     "citySlug": "amsterdam",
     "url": "/export/netherlands/amsterdam/",
-    "whyThisCity": "Major trading and distribution hub.",
-    "h1": "Flange Supplier in Amsterdam | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Amsterdam | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Amsterdam, Netherlands. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving amsterdam; flange supplier amsterdam; flange wholesaler amsterdam; flange exporter to amsterdam",
-    "standards": "DIN / EN 1092-1",
-    "faqQ1": "How can I get a flange price quote for a project in Amsterdam?",
+    "h1": "Flange Supplier in Amsterdam, Netherlands",
+    "metaTitle": "Flange Supplier in Amsterdam, Netherlands | Remax Forge",
+    "metaDescription": "Flanges for Amsterdam's port, data centres and buildings: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier amsterdam; flange manufacturer for amsterdam; flange price amsterdam; flange exporter to netherlands",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Netherlands?",
     "faqQ3": "What flange standards do you certify to for Netherlands projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, port operators and data centre builders in Amsterdam.",
+    "local": {
+      "region": "North Holland (national capital)",
+      "paragraphs": [
+        "Amsterdam is the capital and largest city of the Netherlands, in North Holland, with about 940,000 residents in 2026. It appears in a document of 1275, its stock exchange was founded in 1602, and it has more than 100 km of canals and about 1,200 bridges. The Port of Amsterdam, linked to the North Sea by the North Sea Canal, is the fourth-largest in Europe, and the Amsterdam–Rhine Canal, opened in 1952, is the main inland route to the Rhine basin. Finance, trade and technology are major sectors.",
+        "Data centres around the city run large chilled-water loops on Class 150 A105 weld necks and blinds, and port terminals need fuel, firewater and hydraulic flanges. Building-services contractors working along the canals order smaller stainless pieces for water and heating. If goods continue by barge on the Amsterdam–Rhine Canal, tell us the final destination and the quote sets the basis."
+      ],
+      "industries": [
+        "Data centres",
+        "Port terminals",
+        "Building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amsterdam"
+      ],
+      "port": "Port of Amsterdam via the North Sea Canal (sea freight); Amsterdam Airport Schiphol for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship to the Port of Amsterdam?",
+        "a": "Yes. Name the consignee and Incoterm; the quote confirms the shipping basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 345 mm across with a minimum thickness of 27 mm, and takes 8 studs of 3/4 in on a 298.5 mm bolt circle; the ring-joint version takes ring R48. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 47.8 bar at 50 °C (material group 2.1), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "netherlands/moerdijk": {
     "tier": "2",
@@ -17206,16 +19673,45 @@ export const exportCitiesData = {
     "countrySlug": "netherlands",
     "citySlug": "moerdijk",
     "url": "/export/netherlands/moerdijk/",
-    "whyThisCity": "Dedicated chemical industrial zone.",
-    "h1": "Flange Supplier in Moerdijk | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Moerdijk | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Moerdijk, Netherlands. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving moerdijk; flange supplier moerdijk; flange wholesaler moerdijk; flange exporter to moerdijk",
-    "standards": "DIN / EN 1092-1",
-    "faqQ1": "What quality testing is performed before export to Netherlands?",
+    "h1": "Flange Supplier in Moerdijk, Netherlands",
+    "metaTitle": "Flange Supplier in Moerdijk, Netherlands | Remax Forge",
+    "metaDescription": "Flanges for Moerdijk's industrial area and power plant: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a written quote.",
+    "keywords": "flange supplier moerdijk; flange manufacturer for moerdijk; flange price moerdijk; flange exporter to netherlands",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Netherlands projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Moerdijk?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to chemical, power and logistics operators in Moerdijk, North Brabant.",
+    "local": {
+      "region": "North Brabant (municipality)",
+      "paragraphs": [
+        "Moerdijk is a municipality in North Brabant formed by a merger in 1997 and named Moerdijk on 1 April 1998, with 38,467 residents in January 2026; Zevenbergen, its largest town, received city rights in 1427. The Moerdijk industrial area includes a large power plant and uses water transport with access to the North Sea, and road and rail bridges cross the Hollands Diep. A fire at a chemical processing firm on 5 January 2011 sent a toxic smoke cloud over the area. The railway from Dordrecht to Roosendaal runs through the municipality.",
+        "Chemical plants on the industrial area need F316L and duplex weld necks for corrosive service, A105 on steam and utilities, and blinds for maintenance isolation. The power plant orders high-temperature weld necks for steam and feedwater. Firewater and safety systems on chemical sites use Class 150 and 300 flanges on these lines should be ordered with full certificates. Logistics companies with their own port need fuel and firewater flanges."
+      ],
+      "industries": [
+        "Chemical processing",
+        "Power generation",
+        "Water-borne logistics"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moerdijk"
+      ],
+      "port": "Port of Moerdijk on the Hollands Diep (sea freight or barge via Rotterdam); Amsterdam Airport Schiphol for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges reach Moerdijk by water?",
+        "a": "Yes. The industrial area has access to the North Sea, so goods can come by sea or barge from Rotterdam. The quote confirms the route."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 510 mm across with a minimum thickness of 63.5 mm, and takes 16 studs of 1-1/4 in on a 431.8 mm bolt circle; the ring-joint version takes ring R53. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 300 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 26.1 bar at 300 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-korea/ulsan": {
     "tier": "2",
@@ -17224,16 +19720,45 @@ export const exportCitiesData = {
     "countrySlug": "south-korea",
     "citySlug": "ulsan",
     "url": "/export/south-korea/ulsan/",
-    "whyThisCity": "World's largest integrated petrochemical and shipbuilding complex.",
-    "h1": "Flange Supplier in Ulsan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Ulsan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Ulsan, South Korea. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving ulsan; flange supplier ulsan; flange wholesaler ulsan; flange exporter to ulsan",
-    "standards": "JIS B2220 / KS B1503",
-    "faqQ1": "What flange standards do you certify to for South Korea projects?",
+    "h1": "Flange Supplier in Ulsan, South Korea",
+    "metaTitle": "Flange Supplier in Ulsan, South Korea | Remax Forge",
+    "metaDescription": "Flanges for Ulsan's refineries, shipyard and car plant: weld neck, blind and slip-on flanges to ASME B16.5, Class 150-2500, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier ulsan; flange manufacturer for ulsan; flange price ulsan; flange exporter to south korea",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Ulsan?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to South Korea?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for refinery, shipyard and petrochemical contractors in Ulsan, South Korea's industrial capital.",
+    "local": {
+      "region": "Ulsan Metropolitan City (Yeongnam)",
+      "paragraphs": [
+        "Ulsan is a metropolitan city in the Yeongnam region, 70 km north of Busan, with 1,098,421 people in February 2026 and the highest GDP per head of any Korean region. It holds what is described as the world's largest car assembly plant, with capacity of 1.7 million vehicles a year from 50,000 in 1968, and the world's largest shipyard. Two refineries run here, one of 840,000 barrels a day described as the world's third-largest and another of 669,000 barrels a day, and a large petrochemical expansion is due by 2026. The city was promoted to metropolitan status on 15 July 1997.",
+        "Refinery and petrochemical maintenance in Ulsan means Class 300 to 2500 weld necks, ring-joint flanges and blinds in A105 and alloy grades for hydroprocessing, crude and steam service. The shipyard buys seawater, ballast, cargo and fuel flanges in huge quantities, usually against a class society's rules. Car plant utilities use simpler Class 150 pieces. Send the line class and the ring number where relevant; the quote confirms groove dimensions from ASME B16.5."
+      ],
+      "industries": [
+        "Oil refining and petrochemicals",
+        "Shipbuilding",
+        "Automotive assembly"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ulsan"
+      ],
+      "port": "Port of Ulsan (sea freight); Ulsan Airport or Gimhae International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply ring-joint flanges for Ulsan refineries?",
+        "a": "Yes. Give the ring number or line class; we confirm groove size from ASME B16.5 and supply each flange with a 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 545 mm across with a minimum thickness of 69.9 mm, and takes 16 studs of 1-3/8 in on a 469.9 mm bolt circle; the ring-joint version takes ring R53. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 1500 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 219 bar at 200 °C (material group 1.1), against 255.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-korea/busan": {
     "tier": "2",
@@ -17242,16 +19767,45 @@ export const exportCitiesData = {
     "countrySlug": "south-korea",
     "citySlug": "busan",
     "url": "/export/south-korea/busan/",
-    "whyThisCity": "Korea's largest port.",
-    "h1": "Flange Supplier in Busan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Busan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Busan, South Korea. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving busan; flange supplier busan; flange wholesaler busan; flange exporter to busan",
-    "standards": "JIS B2220 / KS B1503",
-    "faqQ1": "What is the shipping lead time from Mumbai to Busan?",
+    "h1": "Flange Supplier in Busan, South Korea",
+    "metaTitle": "Flange Supplier in Busan, South Korea | Remax Forge",
+    "metaDescription": "Flanges for Busan's port, ship repair and industrial region: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier busan; flange manufacturer for busan; flange price busan; flange exporter to south korea",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to South Korea?",
     "faqQ3": "Which flange materials and grades are most common for South Korea buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to marine engineers, ship repairers and traders in Busan, South Korea's busiest port city.",
+    "local": {
+      "region": "Busan Metropolitan City (Yeongnam)",
+      "paragraphs": [
+        "Busan, separated from South Gyeongsang Province in 1963, is a metropolitan city of 3,285,147 people in January 2026. Busan Port is South Korea's busiest and, as of 2025, the world's sixth-largest container port, handling 21.81 million TEU in 2020 across 43 container berths at the North Port and Busan New Port. The city sits in the Southeastern Maritime Industrial Region, South Korea's largest industrial area, and shipbuilding is part of its economy, though services make up 75.8% of output. It hosted the 2002 Asian Games and APEC in 2005.",
+        "Ship repairers and marine engineers in Busan want quick-turn seawater, fuel and ballast flanges in A105, F316L and duplex, often in odd sizes for replacement work; send the dimensions of the old flange with the order. Container terminals need firewater and reefer cooling lines. Some ship equipment follows Japanese or Korean flange standards rather than ASME, so say if a part must match one; we confirm what we can supply."
+      ],
+      "industries": [
+        "Ship repair and marine engineering",
+        "Container terminal services",
+        "Marine trading"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Busan"
+      ],
+      "port": "Busan Port, North Port or Busan New Port (sea freight); Gimhae International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you match a flange removed from a ship in Busan?",
+        "a": "Send the outside diameter, bolt circle, bolt count and thickness; we check it against ASME B16.5 and confirm on the quote whether we can match it."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 190 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 5/8 in on a 152.4 mm bolt circle; the ring-joint version takes ring R29. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 300 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 40 bar at 50 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-korea/seoul": {
     "tier": "2",
@@ -17260,16 +19814,45 @@ export const exportCitiesData = {
     "countrySlug": "south-korea",
     "citySlug": "seoul",
     "url": "/export/south-korea/seoul/",
-    "whyThisCity": "Corporate procurement and trading HQs.",
-    "h1": "Flange Supplier in Seoul | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Seoul | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Seoul, South Korea. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving seoul; flange supplier seoul; flange wholesaler seoul; flange exporter to seoul",
-    "standards": "JIS B2220 / KS B1503",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to South Korea?",
+    "h1": "Flange Supplier in Seoul, South Korea",
+    "metaTitle": "Flange Supplier in Seoul, South Korea | Remax Forge",
+    "metaDescription": "Flanges for Seoul's engineering firms, buildings and IT plants: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier seoul; flange manufacturer for seoul; flange price seoul; flange exporter to south korea",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for South Korea buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Seoul?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for EPC engineering offices, contractors and distributors headquartered in Seoul.",
+    "local": {
+      "region": "Seoul Special Metropolitan City (national capital)",
+      "paragraphs": [
+        "Seoul, founded in 18 BC by Baekje, is South Korea's capital with 9,579,449 residents in early 2026 and about 26 million in the capital region. Its metro economy ranked sixth in the world in 2022, with city GDP of 421.6 billion US dollars in 2024, and the headquarters of the country's largest industrial groups are here. Manufacturing has shifted toward IT, electronics and assembly. The city hosted the 1988 Olympics and the 2010 G20 summit, and its subway carries over 8 million passengers a day on about 940 km of track.",
+        "Many international EPC projects are engineered and purchased from Seoul head offices, so buyers here send full material requisitions with project specifications, inspection plans and vendor data requirements. We quote each line against the requisition, with ASME B16.5 dimensions and 3.1 certificates, and confirm any third-party inspection access on the quote. Building contractors in the capital also order Class 150 flanges for district heating, chilled water and firewater."
+      ],
+      "industries": [
+        "EPC engineering head offices",
+        "District heating and buildings",
+        "IT and electronics plants"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seoul"
+      ],
+      "port": "Incheon Port (sea freight); Incheon International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote against a Seoul EPC material requisition?",
+        "a": "Yes. Send the requisition, specification and inspection plan; the quote answers each line and lists the documents supplied."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 18 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 635 mm across with a minimum thickness of 38.1 mm, and takes 16 studs of 1-1/8 in on a 577.9 mm bolt circle; the ring-joint version takes ring R68. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 15.7 bar at 100 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-korea/incheon": {
     "tier": "2",
@@ -17278,16 +19861,45 @@ export const exportCitiesData = {
     "countrySlug": "south-korea",
     "citySlug": "incheon",
     "url": "/export/south-korea/incheon/",
-    "whyThisCity": "Major port and industrial zone.",
-    "h1": "Flange Supplier in Incheon | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Incheon | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Incheon, South Korea. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving incheon; flange supplier incheon; flange wholesaler incheon; flange exporter to incheon",
-    "standards": "JIS B2220 / KS B1503",
-    "faqQ1": "Which flange materials and grades are most common for South Korea buyers?",
+    "h1": "Flange Supplier in Incheon, South Korea",
+    "metaTitle": "Flange Supplier in Incheon, South Korea | Remax Forge",
+    "metaDescription": "Flanges for Incheon's port, bio plants and car factory: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a written quote.",
+    "keywords": "flange supplier incheon; flange manufacturer for incheon; flange price incheon; flange exporter to south korea",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Incheon?",
     "faqQ3": "Are your flanges third-party inspected for South Korea projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to manufacturers, bio plants and port contractors in Incheon, west of Seoul.",
+    "local": {
+      "region": "Incheon Metropolitan City (Seoul Capital Area)",
+      "paragraphs": [
+        "Incheon is a metropolitan city in the Seoul Capital Area with 3,015,482 people in January 2026, and in 2003 it became South Korea's first free economic zone. Incheon Port is the country's second-largest after Busan, with ferries to Dalian, Qingdao, Tianjin and other Chinese ports. Car manufacturing in Bupyeong and industrial parks at Juan and Namdong anchor its industry, and its bio-manufacturing capacity of 330 kl a year ranks second in the world. Incheon International Airport ranks fourth worldwide for cargo. The city hosted the 2014 Asian Games.",
+        "Bio and pharmaceutical plants need F316L flanges with documented material and surface finish on clean steam, water-for-injection and process lines, often in small bores. The car plant and parts suppliers in the industrial parks use compressed air, coolant and utility mains in A105. Port contractors add firewater and fuel transfer lines. Korean buyers often ask for full traceability and dimensional reports; list any inspection or report you need and the quote confirms it."
+      ],
+      "industries": [
+        "Bio and pharmaceutical manufacturing",
+        "Automotive plants",
+        "Port and logistics"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Incheon"
+      ],
+      "port": "Incheon Port (sea freight); Incheon International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply stainless flanges for Incheon bio plants?",
+        "a": "Yes. F316L weld neck and slip-on flanges with 3.1 certificates; state surface finish and cleaning needs and the quote confirms them."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/4 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 135 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 98.6 mm bolt circle; the ring-joint version takes ring R18. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 12 bar at 150 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "turkey/istanbul": {
     "tier": "2",
@@ -17296,16 +19908,45 @@ export const exportCitiesData = {
     "countrySlug": "turkey",
     "citySlug": "istanbul",
     "url": "/export/turkey/istanbul/",
-    "whyThisCity": "Primary trading and distribution hub.",
-    "h1": "Flange Supplier in Istanbul | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Istanbul | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Istanbul, Turkey. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving istanbul; flange supplier istanbul; flange wholesaler istanbul; flange exporter to istanbul",
-    "standards": "EN 1092-1 / DIN",
-    "faqQ1": "Is there a minimum order quantity for export orders to Istanbul?",
+    "h1": "Flange Supplier in Istanbul, Turkey",
+    "metaTitle": "Flange Supplier in Istanbul, Turkey | Remax Forge",
+    "metaDescription": "Flanges for Istanbul's industry, contractors and stockists: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier istanbul; flange manufacturer for istanbul; flange price istanbul; flange exporter to turkey",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Turkey projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Istanbul?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors, traders and manufacturers in Istanbul, Turkey's largest city.",
+    "local": {
+      "region": "Istanbul Province (Marmara Region)",
+      "paragraphs": [
+        "Istanbul, astride the Bosporus between the Black Sea and the Sea of Marmara, is Turkey's largest city, with 15,754,053 people in the metropolitan municipality at the end of 2025. It produces about 30% of Turkey's economy, and the Istanbul–İzmit corridor is one of the country's main industrial regions. The city has two international airports and several ports, and its historic areas became a UNESCO World Heritage Site in 1985. It lies near the North Anatolian Fault.",
+        "Istanbul traders supply contractors across Turkey, the Balkans and the Caucasus, so they order wide ranges of Class 150 and 300 A105 and F316L flanges in standard sizes to restock. Industrial plants along the Marmara coast need steam, cooling and process lines. Seismic design on buildings and infrastructure favours weld necks on large risers. Exporters re-shipping onwards should say so on the enquiry; we supply documents that list origin and heat numbers clearly."
+      ],
+      "industries": [
+        "Pipe traders and stockists",
+        "Marmara industrial corridor",
+        "Infrastructure and buildings"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Istanbul"
+      ],
+      "port": "Istanbul-area ports on the Sea of Marmara (sea freight); Istanbul Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply stock orders for Istanbul traders?",
+        "a": "Yes. Send the size, class and material list with quantities; the quote prices each line, and the packing list travels with the other export documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on a 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 10.2 bar at 300 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "turkey/izmir": {
     "tier": "2",
@@ -17314,16 +19955,45 @@ export const exportCitiesData = {
     "countrySlug": "turkey",
     "citySlug": "izmir",
     "url": "/export/turkey/izmir/",
-    "whyThisCity": "Aegean industrial port.",
-    "h1": "Flange Supplier in Izmir | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Izmir | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Izmir, Turkey. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving izmir; flange supplier izmir; flange wholesaler izmir; flange exporter to izmir",
-    "standards": "EN 1092-1 / DIN",
-    "faqQ1": "Are your flanges third-party inspected for Turkey projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Izmir, Turkey",
+    "metaTitle": "Flange Supplier in Izmir, Turkey | Remax Forge",
+    "metaDescription": "Flanges for Izmir's export port, free zone and Aegean industry: ASME B16.5 weld neck, slip-on and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier izmir; flange manufacturer for izmir; flange price izmir; flange exporter to turkey",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Izmir?",
     "faqQ3": "What quality testing is performed before export to Turkey?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for manufacturers, free-zone plants and contractors in Izmir, on the Aegean.",
+    "local": {
+      "region": "İzmir Province (Aegean Region)",
+      "paragraphs": [
+        "İzmir, the ancient Smyrna, is the main city of the Aegean Region, with about 3.5 million in the city and 4,504,184 in the province at the end of 2025. The Port of Alsancak is Turkey's main export port by freight, handling 85–90% of the region's exports and about a fifth of the country's, with annual container capacity near one million, and the city's free zone leads Turkey's free zones. Industry makes up 30.5% of the regional economy. The city hosts the İzmir International Fair, and the 2020 Aegean earthquake struck it hard.",
+        "Free-zone manufacturers run process cooling, compressed air and steam on A105 and F316L flanges in Class 150 and 300. Food and agricultural processors in the Aegean region need stainless for washing, brine and steam. Export-oriented plants often need certificates in a set order for their own customers' audits; tell us the format, and the quote lists the documents supplied with the goods."
+      ],
+      "industries": [
+        "Free-zone manufacturing",
+        "Food and agricultural processing",
+        "Port and export logistics"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/İzmir"
+      ],
+      "port": "Port of İzmir (Alsancak) (sea freight); İzmir Adnan Menderes Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship to Izmir's free zone?",
+        "a": "Yes. Name the free-zone consignee and Incoterm; the quote confirms the shipping basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2-1/2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 180 mm across with a minimum thickness of 20.7 mm, and takes 4 studs of 5/8 in on a 139.7 mm bolt circle; the ring-joint version takes ring R25. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 16.2 bar at 100 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "turkey/kocaeli": {
     "tier": "2",
@@ -17332,16 +20002,46 @@ export const exportCitiesData = {
     "countrySlug": "turkey",
     "citySlug": "kocaeli",
     "url": "/export/turkey/kocaeli/",
-    "whyThisCity": "Major refining and heavy-industry zone.",
-    "h1": "Flange Supplier in Kocaeli (Gebze) | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Kocaeli | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Kocaeli (Gebze), Turkey. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving kocaeli; flange supplier kocaeli; flange wholesaler kocaeli; flange exporter to kocaeli",
-    "standards": "EN 1092-1 / DIN",
-    "faqQ1": "How can I get a flange price quote for a project in Kocaeli?",
+    "h1": "Flange Supplier in Kocaeli, Turkey",
+    "metaTitle": "Flange Supplier in Kocaeli, Turkey | Remax Forge",
+    "metaDescription": "Flanges for Kocaeli and Gebze industry on the Gulf of İzmit: ASME B16.5 weld neck, blind and slip-on flanges, A105 to duplex, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier kocaeli (gebze); flange manufacturer for kocaeli (gebze); flange price kocaeli (gebze); flange exporter to turkey",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Turkey?",
     "faqQ3": "What flange standards do you certify to for Turkey projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for plant engineers, fabricators and stockists in Kocaeli Province, from the industrial parks of Gebze to the port facilities of the Gulf of İzmit.",
+    "local": {
+      "region": "Kocaeli Province (Marmara Region)",
+      "paragraphs": [
+        "Kocaeli Province covers 3,397 km² at the eastern end of the Sea of Marmara, wrapped around the Gulf of İzmit, and had 2,102,907 residents in 2023. Its capital is İzmit, though Gebze has overtaken it as the largest district by population. The province borders Istanbul and the Marmara to the west, the Black Sea to the north, Sakarya to the east, Bursa to the south and Yalova to the south-west, and the size and natural conditions of the Bay of İzmit allow extensive port facilities; it is called the industrial capital of Turkey. Gebze, 65 km south-east of Istanbul, has about 407,000 people, ten industrial parks and 1,384 companies employing more than 130,000 workers.",
+        "Plants in a province this industrial need flanges across the full range: Class 150 and 300 weld neck and slip-on flanges in A105 for utilities, Class 600 to 1500 weld necks and ring-joint flanges for process and steam lines, F316L and duplex F51 for chemical and seawater duty, and A350 LF2 where lines run cold. Fabricators serving the industrial parks usually want a spread of sizes from NPS 1/2 to 24 in one consignment. Send the line list with grade, class, facing and schedule; each flange is traceable to an EN 10204 3.1 certificate, and 3.2 with third-party inspection can be quoted."
+      ],
+      "industries": [
+        "Gebze industrial park plants",
+        "Chemical and process plant maintenance",
+        "Gulf of İzmit port engineering"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kocaeli_Province",
+        "https://en.wikipedia.org/wiki/Gebze"
+      ],
+      "port": "Port facilities on the Gulf of İzmit (sea freight)"
+    },
+    "faqs": [
+      {
+        "q": "Do you ship to Gebze as well as İzmit?",
+        "a": "Yes. Both towns sit on the Gulf of İzmit, so consignments can come by sea to port facilities on the bay and then by road. Gebze is at the northern end of the Osman Gazi Bridge across the gulf, and Marmaray rail runs from there to Istanbul's European side; name the delivery town and the quote confirms the route."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 600 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 69.6 bar at 100 °C (material group 2.3), against 82.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "turkey/mersin": {
     "tier": "2",
@@ -17350,16 +20050,45 @@ export const exportCitiesData = {
     "countrySlug": "turkey",
     "citySlug": "mersin",
     "url": "/export/turkey/mersin/",
-    "whyThisCity": "Mediterranean port serving Middle East transshipment.",
-    "h1": "Flange Supplier in Mersin | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mersin | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mersin, Turkey. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mersin; flange supplier mersin; flange wholesaler mersin; flange exporter to mersin",
-    "standards": "EN 1092-1 / DIN",
-    "faqQ1": "What quality testing is performed before export to Turkey?",
+    "h1": "Flange Supplier in Mersin, Turkey",
+    "metaTitle": "Flange Supplier in Mersin, Turkey | Remax Forge",
+    "metaDescription": "Flanges for Mersin's seaport, free zone and nuclear-plant region: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier mersin; flange manufacturer for mersin; flange price mersin; flange exporter to turkey",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Turkey projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Mersin?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to port operators, free-zone plants and contractors in Mersin, on Turkey's Mediterranean coast.",
+    "local": {
+      "region": "Mersin Province (Mediterranean Region)",
+      "paragraphs": [
+        "Mersin is the capital of Mersin Province on the Mediterranean, with 1,954,279 people in the province in 2024 and the longest seashore in Turkey. Its natural harbour holds the Port of Mersin, described as Turkey's largest seaport, with capacity for 6,000 ships a year. The Mersin Free Zone, Turkey's first, opened in 1986. Turkey's first nuclear power plant is under construction at Akkuyu, about 80 miles to the west, Çukurova International Airport opened in August 2024, and a ferry runs to Famagusta. Citrus, cotton and olives are grown in the region.",
+        "Port and free-zone users need firewater, fuel and hydraulic flanges in A105 and stainless. Construction around the nuclear project brings demand for quality-controlled Class 150 to 900 weld necks with full traceability; say if a specific nuclear or quality programme applies, and we confirm on the quote whether we can meet it before you order. Citrus and cotton processing plants use stainless slip-ons on washing and steam service."
+      ],
+      "industries": [
+        "Port and free-zone operations",
+        "Energy construction",
+        "Agricultural processing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mersin"
+      ],
+      "port": "Port of Mersin (sea freight); Çukurova International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship to the Port of Mersin?",
+        "a": "Yes. Mersin is described as Turkey's largest seaport. Name the consignee and Incoterm; the quote confirms the shipping basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 380 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 317.5 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 300 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 32.5 bar at 250 °C (material group 2.1), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "mexico/monterrey": {
     "tier": "2",
@@ -17368,16 +20097,45 @@ export const exportCitiesData = {
     "countrySlug": "mexico",
     "citySlug": "monterrey",
     "url": "/export/mexico/monterrey/",
-    "whyThisCity": "Largest industrial manufacturing hub in Mexico.",
-    "h1": "Flange Supplier in Monterrey | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Monterrey | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Monterrey, Mexico. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving monterrey; flange supplier monterrey; flange wholesaler monterrey; flange exporter to monterrey",
-    "standards": "ASME B16.5 (NAFTA-aligned specs)",
-    "faqQ1": "What flange standards do you certify to for Mexico projects?",
+    "h1": "Flange Supplier in Monterrey, Mexico",
+    "metaTitle": "Flange Supplier in Monterrey, Mexico | Remax Forge",
+    "metaDescription": "Flanges for Monterrey's steel, cement, glass and auto-parts plants: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier monterrey; flange manufacturer for monterrey; flange price monterrey; flange exporter to mexico",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Monterrey?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Mexico?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for manufacturers and contractors in Monterrey, the industrial capital of Nuevo León.",
+    "local": {
+      "region": "Nuevo León (state capital)",
+      "paragraphs": [
+        "Monterrey, founded on 20 September 1596, is the capital and largest city of Nuevo León in northeastern Mexico, at about 540 m elevation, with 1,142,952 people in the city and about 5.3 million in the metropolitan area at the 2020 census. Steel is its leading sector, with mills since 1903, alongside cement, glass, auto parts and brewing. A local cement group is described as the world's third-largest, and the area counts over 13,000 manufacturing companies. Rail freight historically ran from Monterrey to the Gulf port of Tampico.",
+        "Steel and glass furnaces run hot: cooling water, combustion air, natural gas and oxygen lines with A105 and F304L weld necks from Class 150 to 600. Cement kilns need large-diameter flanges on air and dust ducts. Auto-parts factories order compressed-air, hydraulic and coolant flanges in small bores, often socket weld. With freight landing on the Gulf coast and moving inland by rail or truck, buyers often consolidate a quarter's needs into one shipment; list each plant's tags so the consignment can be split on arrival."
+      ],
+      "industries": [
+        "Steel mills",
+        "Cement and glass",
+        "Auto parts manufacturing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monterrey"
+      ],
+      "port": "Gulf ports of Altamira or Veracruz, then rail or road to Monterrey (sea freight); Monterrey International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "How do flanges reach Monterrey?",
+        "a": "By sea to a Gulf port such as Altamira or Veracruz, then by rail or road inland. Name your preferred port; the quote sets the delivery basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 20 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 700 mm across with a minimum thickness of 41.3 mm, and takes 20 studs of 1-1/8 in on a 635.0 mm bolt circle; the ring-joint version takes ring R72. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 79.6 bar at 300 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "mexico/mexico-city": {
     "tier": "2",
@@ -17386,16 +20144,45 @@ export const exportCitiesData = {
     "countrySlug": "mexico",
     "citySlug": "mexico-city",
     "url": "/export/mexico/mexico-city/",
-    "whyThisCity": "National procurement and trading hub.",
-    "h1": "Flange Supplier in Mexico City | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Mexico City | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Mexico City, Mexico. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving mexico city; flange supplier mexico city; flange wholesaler mexico city; flange exporter to mexico city",
-    "standards": "ASME B16.5 (NAFTA-aligned specs)",
-    "faqQ1": "What is the shipping lead time from Mumbai to Mexico City?",
+    "h1": "Flange Supplier in Mexico City, Mexico",
+    "metaTitle": "Flange Supplier in Mexico City, Mexico | Remax Forge",
+    "metaDescription": "Flanges for Mexico City's plants, buildings and water networks: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier mexico city; flange manufacturer for mexico city; flange price mexico city; flange exporter to mexico",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Mexico?",
     "faqQ3": "Which flange materials and grades are most common for Mexico buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors, distributors and facility teams in Mexico City, the country's capital.",
+    "local": {
+      "region": "Federal capital (Valley of Mexico)",
+      "paragraphs": [
+        "Mexico City began as Tenochtitlan around 1325 on islands in Lake Texcoco and stands at about 2,240 m in the Valley of Mexico. It had 9,209,944 residents in 2020 and Greater Mexico City 21,804,515. About 50,000 industries operate in and around the metropolitan area. Parts of the city have sunk by up to nine metres as groundwater is drawn down, and they continue to subside.",
+        "Ground subsidence puts movement on buried and riser piping, so water utilities and building contractors here favour weld necks over slip-ons where joints see bending, and they keep spare blinds for repairs. Factories ring the city with compressed-air, steam and process water lines in A105 and F316L. Distributors serving the capital want a broad mix of Class 150 sizes from 1/2 to 12 inch. Altitude lowers boiling point, so for steam and hot-water lines give the actual operating temperature, not a sea-level assumption."
+      ],
+      "industries": [
+        "Water utilities",
+        "Factories around the capital",
+        "Distributors and stockists"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mexico_City"
+      ],
+      "port": "Port of Veracruz, then road or rail to Mexico City (sea freight); Mexico City International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Does Mexico City's ground subsidence affect flange choice?",
+        "a": "It can. Where pipes move, weld neck flanges handle bending better than slip-ons. Tell us which lines are buried or on risers so the quote suggests the right type."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 150 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 120.7 mm bolt circle; the ring-joint version takes ring R22. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 300 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 37 bar at 150 °C (material group 2.1), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "mexico/tampico": {
     "tier": "2",
@@ -17404,16 +20191,45 @@ export const exportCitiesData = {
     "countrySlug": "mexico",
     "citySlug": "tampico",
     "url": "/export/mexico/tampico/",
-    "whyThisCity": "Gulf Coast oil hub.",
-    "h1": "Flange Supplier in Tampico | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Tampico | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Tampico, Mexico. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving tampico; flange supplier tampico; flange wholesaler tampico; flange exporter to tampico",
-    "standards": "ASME B16.5 (NAFTA-aligned specs)",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Mexico?",
+    "h1": "Flange Supplier in Tampico, Mexico",
+    "metaTitle": "Flange Supplier in Tampico, Mexico | Remax Forge",
+    "metaDescription": "Flanges for Tampico's oil-port heritage, terminals and plants: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier tampico; flange manufacturer for tampico; flange price tampico; flange exporter to mexico",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Mexico buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Tampico?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for terminal operators, plant contractors and stockists in Tampico, Tamaulipas.",
+    "local": {
+      "region": "Tamaulipas (on the Pánuco River)",
+      "paragraphs": [
+        "Tampico, founded on 13 April 1823, sits on the north bank of the Pánuco River about 10 km inland from the Gulf of Mexico, with 297,373 people in the city and 927,379 in the metropolitan area in 2020. Mexico's first oil well was drilled near the city at Ébano in 1901, and in the early 20th century Tampico was the chief oil-exporting port of the Americas. It keeps a port with rail facilities for loading tankers, while containers go mostly through neighbouring Altamira. The Chijol Canal, begun in 1901, runs 120 km south to Tuxpan.",
+        "Tank farms and loading facilities on the river need Class 150 and 300 weld necks and blinds in A105 for hydrocarbon transfer, with swivel and hose-connection flanges matched to the arm. Plant contractors in the region ask for Class 600 and 900 on high-pressure service and request ring-joint facings where the line class calls for them. River humidity and salt air mean outdoor flanges benefit from an alloy or stainless grade on critical small bores. Share the line class sheet; the quote follows it item by item."
+      ],
+      "industries": [
+        "Tank farms and loading terminals",
+        "Plant maintenance contractors",
+        "River port services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tampico"
+      ],
+      "port": "Port of Tampico or neighbouring Altamira on the Gulf of Mexico (sea freight); Tampico International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote ring-joint flanges for Tampico terminals?",
+        "a": "Yes. Give the ring number or the line class; we confirm the groove size from ASME B16.5 and quote the flange with a matching 3.1 certificate."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 210 mm across with a minimum thickness of 31.8 mm, and takes 8 studs of 3/4 in on a 168.1 mm bolt circle; the ring-joint version takes ring R31. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "mexico/altamira": {
     "tier": "2",
@@ -17422,16 +20238,45 @@ export const exportCitiesData = {
     "countrySlug": "mexico",
     "citySlug": "altamira",
     "url": "/export/mexico/altamira/",
-    "whyThisCity": "Major industrial port, petrochemical complex.",
-    "h1": "Flange Supplier in Altamira | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Altamira | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Altamira, Mexico. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving altamira; flange supplier altamira; flange wholesaler altamira; flange exporter to altamira",
-    "standards": "ASME B16.5 (NAFTA-aligned specs)",
-    "faqQ1": "Which flange materials and grades are most common for Mexico buyers?",
+    "h1": "Flange Supplier in Altamira, Mexico",
+    "metaTitle": "Flange Supplier in Altamira, Mexico | Remax Forge",
+    "metaDescription": "Flanges for Altamira's port and industrial corridor: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier altamira; flange manufacturer for altamira; flange price altamira; flange exporter to mexico",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Altamira?",
     "faqQ3": "Are your flanges third-party inspected for Mexico projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to plant contractors, stockists and port operators in Altamira, Tamaulipas.",
+    "local": {
+      "region": "Tamaulipas (Tampico metropolitan area)",
+      "paragraphs": [
+        "Altamira is a port city on the Gulf of Mexico in the state of Tamaulipas, settled on 2 May 1949 and today part of the Tampico metropolitan area, which counted 859,419 people in 2020. The city itself had 79,824 residents at that census. Port business is mainly containerised cargo for ocean-going ships, and neighbouring Tampico relies on Altamira for most container handling. Average yearly rainfall over 1991 to 2020 was 986.1 mm.",
+        "Because containers come straight into Altamira, plant buyers in the corridor can receive flanges close to site without trucking from Veracruz. Process plants on the Gulf coast typically order A105 and F316L weld necks in Class 150 to 600, plus blinds and spacers for turnarounds. For a shutdown, send the job list with a required-on-site date so we can tell you on the quote whether forging fits your window. Contractors bidding several plant packages can request one quote split by package and tag number."
+      ],
+      "industries": [
+        "Container port operations",
+        "Process plants",
+        "Plant turnaround contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altamira,_Tamaulipas"
+      ],
+      "port": "Port of Altamira on the Gulf of Mexico (sea freight); Tampico International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Is Altamira a good port of discharge for Tamaulipas projects?",
+        "a": "Often, yes. Altamira handles most containerised cargo for the Tampico area. Name it as port of discharge and the quote confirms the shipping basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 355 mm across with a minimum thickness of 47.7 mm, and takes 12 studs of 1 in on a 292.1 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 300 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 31.4 bar at 150 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "mexico/veracruz": {
     "tier": "2",
@@ -17440,16 +20285,45 @@ export const exportCitiesData = {
     "countrySlug": "mexico",
     "citySlug": "veracruz",
     "url": "/export/mexico/veracruz/",
-    "whyThisCity": "Mexico's principal Gulf port.",
-    "h1": "Flange Supplier in Veracruz | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Veracruz | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Veracruz, Mexico. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving veracruz; flange supplier veracruz; flange wholesaler veracruz; flange exporter to veracruz",
-    "standards": "ASME B16.5 (NAFTA-aligned specs)",
-    "faqQ1": "Is there a minimum order quantity for export orders to Veracruz?",
+    "h1": "Flange Supplier in Veracruz, Mexico",
+    "metaTitle": "Flange Supplier in Veracruz, Mexico | Remax Forge",
+    "metaDescription": "Flanges for Veracruz port, energy and industrial work: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a written quote.",
+    "keywords": "flange supplier veracruz; flange manufacturer for veracruz; flange price veracruz; flange exporter to mexico",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Mexico projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Veracruz?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, port operators and industrial buyers in Veracruz, on the Gulf of Mexico.",
+    "local": {
+      "region": "Veracruz state (Sotavento region)",
+      "paragraphs": [
+        "Veracruz lies on the Gulf of Mexico about 90 km southeast of the state capital Xalapa, with 537,952 people in the city at the 2020 census. Hernán Cortés founded it on 22 April 1519. Its port is described as Mexico's oldest, largest and historically most significant, the main gateway for most of the country's imports and exports and especially for vehicles. Petroleum led the state economy for much of the 20th century. A nuclear plant near Alto Lucero supplies about 4.5% of Mexico's electricity, and industrial sites in the area make solvents, plastics and metal goods.",
+        "Port terminals, vehicle-handling yards and bulk berths need firewater, fuel and hydraulic piping with A105 weld necks and blinds in Class 150 and 300. Power and process plants in the state ask for Class 600 and above on steam and feedwater, where ring-joint faces may apply. Plastics and solvent works lean on F316L for corrosive service. Gulf humidity and salt air speed up corrosion on exposed bolting, so state if the flanges will sit outdoors near the quay; the grade can be chosen for that."
+      ],
+      "industries": [
+        "Port terminals",
+        "Power generation",
+        "Plastics and solvents"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Veracruz_(city)"
+      ],
+      "port": "Port of Veracruz on the Gulf of Mexico (sea freight); Veracruz International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship flanges to the Port of Veracruz?",
+        "a": "Yes. Veracruz is Mexico's main Gulf port, so flanges can be shipped there directly. Name the consignee and the Incoterm; the quote confirms the shipping basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 4 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 275 mm across with a minimum thickness of 38.1 mm, and takes 8 studs of 7/8 in on a 215.9 mm bolt circle; the ring-joint version takes ring R37. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 45.1 bar at 150 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bangladesh/dhaka": {
     "tier": "2",
@@ -17458,16 +20332,45 @@ export const exportCitiesData = {
     "countrySlug": "bangladesh",
     "citySlug": "dhaka",
     "url": "/export/bangladesh/dhaka/",
-    "whyThisCity": "Capital and primary trading hub.",
-    "h1": "Flange Supplier in Dhaka | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Dhaka | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Dhaka, Bangladesh. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving dhaka; flange supplier dhaka; flange wholesaler dhaka; flange exporter to dhaka",
-    "standards": "ASME B16.5",
-    "faqQ1": "Are your flanges third-party inspected for Bangladesh projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Dhaka, Bangladesh",
+    "metaTitle": "Flange Supplier in Dhaka, Bangladesh | Remax Forge",
+    "metaDescription": "Flanges for Dhaka's textile, dyeing and tannery plants: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a written quote.",
+    "keywords": "flange supplier dhaka; flange manufacturer for dhaka; flange price dhaka; flange exporter to bangladesh",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Dhaka?",
     "faqQ3": "What quality testing is performed before export to Bangladesh?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to textile mills, dyeing houses and contractors in Dhaka, Bangladesh's capital.",
+    "local": {
+      "region": "Dhaka Division (national capital)",
+      "paragraphs": [
+        "Dhaka, established in 1610 as Jahangirnagar, is the capital and largest city of Bangladesh, on the Buriganga River, with about 36.6 million people in its metro area. It is a centre of textile wet processing with between 500 and 700 washing and dyeing factories, and 155 tanneries; Tejgaon, Shyampur and Hazaribagh are its industrial areas. The Adamjee Jute Mills was once the largest jute mill in the world. More than 750 companies are listed on the Dhaka Stock Exchange. A rail link runs to the river port of Narayanganj.",
+        "Dyeing and washing plants run hot water, steam, caustic and dye-liquor lines, so they order A105 for steam and boiler work and F316L where chemicals or hot effluent flow, mostly Class 150 and 300. Effluent treatment plants need stainless flanges on aeration and sludge lines. Tanneries add acid-resistant grades. Garment-sector factories expand quickly and often order small mixed quantities; give the machine maker's nozzle sizes so each flange mates first time."
+      ],
+      "industries": [
+        "Textile dyeing and washing",
+        "Tanneries",
+        "Effluent treatment"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dhaka"
+      ],
+      "port": "Port of Chittagong, then road or rail to Dhaka (sea freight); Hazrat Shahjalal International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges do Dhaka dyeing plants use?",
+        "a": "Mostly A105 on steam and F316L on dye liquor and effluent, Class 150 and 300. Send the fluid and temperature; we check the rating before quoting."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 165 mm across with a minimum thickness of 20.7 mm, and takes 8 studs of 5/8 in on a 127.0 mm bolt circle; the ring-joint version takes ring R23. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 300 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 34.8 bar at 100 °C (material group 2.3), against 41.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bangladesh/chittagong": {
     "tier": "2",
@@ -17476,16 +20379,45 @@ export const exportCitiesData = {
     "countrySlug": "bangladesh",
     "citySlug": "chittagong",
     "url": "/export/bangladesh/chittagong/",
-    "whyThisCity": "Bangladesh's main sea port; closest logistics point from India.",
-    "h1": "Flange Supplier in Chittagong | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Chittagong | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Chittagong, Bangladesh. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving chittagong; flange supplier chittagong; flange wholesaler chittagong; flange exporter to chittagong",
-    "standards": "ASME B16.5",
-    "faqQ1": "How can I get a flange price quote for a project in Chittagong?",
+    "h1": "Flange Supplier in Chittagong, Bangladesh",
+    "metaTitle": "Flange Supplier in Chittagong, Bangladesh | Remax Forge",
+    "metaDescription": "Flanges for Chittagong's refinery, steel, power and shipyard work: weld neck, blind and slip-on flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier chittagong; flange manufacturer for chittagong; flange price chittagong; flange exporter to bangladesh",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Bangladesh?",
     "faqQ3": "What flange standards do you certify to for Bangladesh projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for refinery, steel, power and shipbuilding contractors in Chittagong, Bangladesh's port city.",
+    "local": {
+      "region": "Chittagong Division (divisional capital)",
+      "paragraphs": [
+        "Chittagong, officially Chattogram since 2018, is Bangladesh's second-largest city, with 3,230,507 people in 2022, on the Karnaphuli River. The Port of Chittagong, a natural harbour, is the busiest in Bangladesh and exports tea, jute and petroleum products. The city is home to the country's largest oil refinery, large steel and power projects, and a shipyard building medium-sized ocean-going vessels, and it generates about 40% of national industrial output and 80% of international trade. The Karnaphuli Tunnel is the first underwater road tunnel in South Asia.",
+        "Refinery maintenance needs Class 300 to 1500 weld necks, blinds and ring-joint flanges in A105 and alloy grades. Steel and power plants order large-bore A105 on cooling water and steam, while the shipyard needs seawater, ballast and fuel flanges in duplex and F316L. Garment exporters add boiler and dyeing lines. Since goods land at the port in the city, site deliveries are short; name the consignee and the quote sets the basis."
+      ],
+      "industries": [
+        "Oil refining",
+        "Steel and power plants",
+        "Shipbuilding"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chittagong"
+      ],
+      "port": "Port of Chittagong on the Karnaphuli River (sea freight); Shah Amanat International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship flanges direct to the Port of Chittagong?",
+        "a": "Yes. It is Bangladesh's busiest port. Name the consignee and Incoterm; the quote confirms the shipping basis and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 520 mm across with a minimum thickness of 49.3 mm, and takes 16 studs of 1-1/8 in on a 450.9 mm bolt circle; the ring-joint version takes ring R57. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 600 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 90.2 bar at 150 °C (material group 1.1), against 102.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "bangladesh/narayanganj": {
     "tier": "2",
@@ -17494,16 +20426,45 @@ export const exportCitiesData = {
     "countrySlug": "bangladesh",
     "citySlug": "narayanganj",
     "url": "/export/bangladesh/narayanganj/",
-    "whyThisCity": "Dense industrial belt adjacent to Dhaka.",
-    "h1": "Flange Supplier in Narayanganj | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Narayanganj | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Narayanganj, Bangladesh. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving narayanganj; flange supplier narayanganj; flange wholesaler narayanganj; flange exporter to narayanganj",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Bangladesh?",
+    "h1": "Flange Supplier in Narayanganj, Bangladesh",
+    "metaTitle": "Flange Supplier in Narayanganj, Bangladesh | Remax Forge",
+    "metaDescription": "Flanges for Narayanganj's jute, textile and knitwear plants: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier narayanganj; flange manufacturer for narayanganj; flange price narayanganj; flange exporter to bangladesh",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Bangladesh projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Narayanganj?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to jute mills, knitting and dyeing factories in Narayanganj, south-east of Dhaka.",
+    "local": {
+      "region": "Dhaka Division (Narayanganj District)",
+      "paragraphs": [
+        "Narayanganj is the seat of Narayanganj District, about 16 km south-east of Dhaka, with 967,951 people in 2022 and a city corporation set up on 5 May 2011. It is a centre of business and industry, especially the jute trade and jute processing and the textile sector, and its many jute mills earned it the name Dundee of Bangladesh. Literacy stands at 83.66%, well above the national 74.80%. A river port and four railway stations serve the city.",
+        "Jute mills and textile factories here run boilers, steam headers and humidification systems, so the bulk of demand is Class 150 and 300 A105 weld neck and slip-on flanges, with F316L on dyeing and chemical dosing lines. Many mills replace old equipment piecemeal and need flanges matched to existing pipework; send the outside diameter, bolt circle and number of holes of the flange you are replacing. Mixed small orders can be grouped by factory."
+      ],
+      "industries": [
+        "Jute mills",
+        "Knitwear and textile dyeing",
+        "Boiler and steam systems"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narayanganj"
+      ],
+      "port": "Port of Chittagong, then road or river to Narayanganj (sea freight); Hazrat Shahjalal International Airport, Dhaka, for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you match old flanges in a Narayanganj jute mill?",
+        "a": "Usually. Send the outside diameter, bolt circle, bolt holes and thickness; we check against ASME B16.5 and confirm on the quote."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 280 mm across with a minimum thickness of 23.9 mm, and takes 8 studs of 3/4 in on a 241.3 mm bolt circle; the ring-joint version takes ring R43. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 15.8 bar at 150 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "nigeria/lagos": {
     "tier": "3",
@@ -17512,16 +20473,45 @@ export const exportCitiesData = {
     "countrySlug": "nigeria",
     "citySlug": "lagos",
     "url": "/export/nigeria/lagos/",
-    "whyThisCity": "Commercial capital and primary import gateway.",
-    "h1": "Flange Supplier in Lagos | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Lagos | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Lagos, Nigeria. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving lagos; flange supplier lagos; flange wholesaler lagos; flange exporter to lagos",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Nigeria projects?",
+    "h1": "Flange Supplier in Lagos, Nigeria",
+    "metaTitle": "Flange Supplier in Lagos, Nigeria | Remax Forge",
+    "metaDescription": "Flanges for Lagos refinery, shipyards, fertiliser and port projects: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier lagos; flange manufacturer for lagos; flange price lagos; flange exporter to nigeria",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Lagos?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Nigeria?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for EPC contractors, shipyards and distributors in Lagos, Nigeria's commercial capital.",
+    "local": {
+      "region": "Lagos State",
+      "paragraphs": [
+        "Lagos, in south-western Nigeria, is the leading financial centre of West and Central Africa and generates about 30–35% of Nigeria's GDP. It was the national capital until the seat of government moved to Abuja on 12 December 1991. The Port of Lagos at Apapa handles more than half of Nigeria's maritime trade, alongside Tin Can Island and the Lekki Deep Sea Port, commissioned in 2023. A refinery in Lekki began operating in December 2023 at 650,000 barrels a day, a fertiliser plant has made 3 million tonnes a year since 2022, and three of Nigeria's four largest shipyards are in Lagos.",
+        "The refinery and the fertiliser plant need Class 300 to 2500 weld necks, blinds and ring-joint flanges in A105 and alloy grades, plus F316L on ammonia and urea service. Shipyards and dry docks order seawater and fuel flanges in duplex and stainless. Distributors in Lagos supply contractors across Nigeria and want broad stocks of Class 150 to 600. Nigerian imports need specific documents; tell us what your importer requires and the quote confirms the documents that ship with the goods."
+      ],
+      "industries": [
+        "Refining and fertiliser",
+        "Shipyards and dry docks",
+        "Industrial distributors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lagos"
+      ],
+      "port": "Apapa, Tin Can Island or Lekki Deep Sea Port, Lagos (sea freight); Murtala Muhammed International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship flanges to Apapa or Lekki port?",
+        "a": "Yes. Name the port, consignee and Incoterm; the quote confirms the shipping basis and the documents supplied."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 16 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 650 mm across with a minimum thickness of 55.6 mm, and takes 20 studs of 1-1/4 in on a 571.5 mm bolt circle; the ring-joint version takes ring R65. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 1500 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 233 bar at 100 °C (material group 1.1), against 255.3 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "nigeria/port-harcourt": {
     "tier": "3",
@@ -17530,16 +20520,45 @@ export const exportCitiesData = {
     "countrySlug": "nigeria",
     "citySlug": "port-harcourt",
     "url": "/export/nigeria/port-harcourt/",
-    "whyThisCity": "Center of Nigeria's oil & gas industry.",
-    "h1": "Flange Supplier in Port Harcourt | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Port Harcourt | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Port Harcourt, Nigeria. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving port harcourt; flange supplier port harcourt; flange wholesaler port harcourt; flange exporter to port harcourt",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Port Harcourt?",
+    "h1": "Flange Supplier in Port Harcourt, Nigeria",
+    "metaTitle": "Flange Supplier in Port Harcourt, Nigeria | Remax Forge",
+    "metaDescription": "Flanges for Port Harcourt's refineries, oil and gas projects: weld neck, blind and slip-on flanges to ASME B16.5, Class 150-2500, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier port harcourt; flange manufacturer for port harcourt; flange price port harcourt; flange exporter to nigeria",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Nigeria?",
     "faqQ3": "Which flange materials and grades are most common for Nigeria buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for oil and gas, refinery and fabrication contractors in Port Harcourt, Rivers State.",
+    "local": {
+      "region": "Rivers State (state capital)",
+      "paragraphs": [
+        "Port Harcourt, the capital of Rivers State, was founded in 1912 and named after Lewis Harcourt, when a port was built on the Bonny River to export coal from Enugu over the Eastern Line railway. Nigeria's first crude oil was shipped through the city in 1958, and oil is still its main industry. Two refineries at Eleme, each of about 210,000 barrels a day, operate nearby, and Trans Amadi and Abuloma are the main industrial areas. The metro has about 3.6 million people. The city's seaports are Port Harcourt Wharf and the Federal Ocean Terminal at Onne.",
+        "Oil and gas contractors here buy Class 600 to 2500 weld necks, blinds and ring-joint flanges for wellhead, flowline and processing work, along with stainless and duplex for produced water and chemical injection. Refinery overhauls at Eleme add long lists of A105 and alloy pieces. Fabrication yards in Trans Amadi order mixed quantities for skids and modules. State the line class, design temperature and facing, and the quote confirms each item."
+      ],
+      "industries": [
+        "Oil and gas production",
+        "Refining at Eleme",
+        "Fabrication yards"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Harcourt"
+      ],
+      "port": "Port Harcourt Wharf or Onne (sea freight); Port Harcourt International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply Class 2500 flanges for Port Harcourt oil and gas work?",
+        "a": "Yes, under ASME B16.5. Give the size, facing and grade; the quote confirms rating and documents."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 3 Class 2500 flange?",
+        "a": "Per ASME B16.5 it is 305 mm across with a minimum thickness of 66.7 mm, and takes 8 studs of 1-1/4 in on a 228.6 mm bolt circle; the ring-joint version takes ring R32. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 2500 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 375.6 bar at 150 °C (material group 1.1), against 425.5 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "nigeria/warri": {
     "tier": "3",
@@ -17548,16 +20567,45 @@ export const exportCitiesData = {
     "countrySlug": "nigeria",
     "citySlug": "warri",
     "url": "/export/nigeria/warri/",
-    "whyThisCity": "Niger Delta oil hub.",
-    "h1": "Flange Supplier in Warri | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Warri | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Warri, Nigeria. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving warri; flange supplier warri; flange wholesaler warri; flange exporter to warri",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Nigeria?",
+    "h1": "Flange Supplier in Warri, Nigeria",
+    "metaTitle": "Flange Supplier in Warri, Nigeria | Remax Forge",
+    "metaDescription": "Flanges for Warri's refinery, steel and oil service bases: weld neck, blind and slip-on flanges to ASME B16.5, Class 150-1500, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier warri; flange manufacturer for warri; flange price warri; flange exporter to nigeria",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Nigeria buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Warri?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to refinery, oil service and steel contractors in Warri, Delta State.",
+    "local": {
+      "region": "Delta State (Warri South)",
+      "paragraphs": [
+        "Warri is a city in Delta State with 363,382 people in the urban area and 1,043,122 in the metro in 2016. Its seaport, at Ugbuwangue, is a cargo transfer point between the Niger River and the Atlantic and one of Nigeria's major seaports, run as Delta Ports. A refinery and petrochemical complex operates at Ekpan and Ubeji, most oil companies in Nigeria have offices nearby, and a steel company works in the Ovwian–Aladja area. A 275 km standard-gauge railway from the Ajaokuta steel mills to Warri port opened in September 2020.",
+        "Refinery and petrochemical turnarounds bring lists of Class 300 to 1500 weld necks, blinds and ring-joint flanges in A105 and alloy grades. Oil service bases keep stocks for flowlines, manifolds and production facilities, often with ring-joint faces. The steel plant needs large-bore A105 on cooling water and furnace gas. Humid Niger Delta conditions call for capped, wrapped flanges if goods will be stored outdoors before installation; the quote confirms the protection."
+      ],
+      "industries": [
+        "Oil refining and petrochemicals",
+        "Oil service bases",
+        "Steel production"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Warri"
+      ],
+      "port": "Warri port (Delta Ports) (sea freight); Lagos or Port Harcourt airports for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship flanges to Warri port?",
+        "a": "Yes. Warri's Delta Ports handle imports for local companies. Name the consignee and Incoterm; the quote confirms the shipping basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 4 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 290 mm across with a minimum thickness of 44.5 mm, and takes 8 studs of 1-1/8 in on a 235.0 mm bolt circle; the ring-joint version takes ring R37. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 900 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 131.4 bar at 200 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-africa/johannesburg": {
     "tier": "3",
@@ -17566,16 +20614,45 @@ export const exportCitiesData = {
     "countrySlug": "south-africa",
     "citySlug": "johannesburg",
     "url": "/export/south-africa/johannesburg/",
-    "whyThisCity": "Largest industrial and procurement hub.",
-    "h1": "Flange Supplier in Johannesburg | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Johannesburg | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Johannesburg, South Africa. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving johannesburg; flange supplier johannesburg; flange wholesaler johannesburg; flange exporter to johannesburg",
-    "standards": "ASME B16.5 / SANS",
-    "faqQ1": "Which flange materials and grades are most common for South Africa buyers?",
+    "h1": "Flange Supplier in Johannesburg, South Africa",
+    "metaTitle": "Flange Supplier in Johannesburg, South Africa | Remax Forge",
+    "metaDescription": "Flanges for Johannesburg's mines, steel and cement plants and distributors: ASME B16.5 weld neck, slip-on and blind flanges. Request a quote.",
+    "keywords": "flange supplier johannesburg; flange manufacturer for johannesburg; flange price johannesburg; flange exporter to south africa",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Johannesburg?",
     "faqQ3": "Are your flanges third-party inspected for South Africa projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for mining houses, manufacturers and stockists in Johannesburg, delivered through South African ports.",
+    "local": {
+      "region": "Gauteng (provincial capital)",
+      "paragraphs": [
+        "Johannesburg was established in 1886 after gold was discovered on the Witwatersrand and is now Gauteng's capital, with 4,803,262 people in the metro in 2022, at an elevation of 1,753 m. It produces about 16% of South Africa's GDP and hosts the JSE stock exchange and the Constitutional Court. Mining, the founding industry, now employs 0.7% of workers, while manufacturing, including steel and cement plants, employs 12%. The city has no seaport; City Deep, described as the largest dry port in the world, receives about half of the cargo landed at Durban and Cape Town.",
+        "Mines in Gauteng run deep dewatering, compressed air and backfill lines on Class 300 to 900 flanges, often large bore. Steel and cement works need furnace cooling, kiln air and gas mains. Distributors at City Deep keep wide shelves of Class 150 A105 and F316L for contractors across Gauteng. Send stock replenishment orders by size and class, and ask for each pallet to be listed separately on the packing list so goods can be received straight into the warehouse."
+      ],
+      "industries": [
+        "Mining",
+        "Steel and cement plants",
+        "Industrial distributors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Johannesburg"
+      ],
+      "port": "Port of Durban or Cape Town, then rail or road to City Deep dry port (sea freight); OR Tambo International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "How do flanges reach Johannesburg if it has no seaport?",
+        "a": "They land at Durban or Cape Town and travel inland to City Deep dry port or direct to site. The quote sets the delivery basis you choose."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 560 mm across with a minimum thickness of 66.7 mm, and takes 20 studs of 1-1/4 in on a 489.0 mm bolt circle; the ring-joint version takes ring R57. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 900 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 150.4 bar at 50 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-africa/durban": {
     "tier": "3",
@@ -17584,16 +20661,45 @@ export const exportCitiesData = {
     "countrySlug": "south-africa",
     "citySlug": "durban",
     "url": "/export/south-africa/durban/",
-    "whyThisCity": "Busiest port in Africa.",
-    "h1": "Flange Supplier in Durban | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Durban | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Durban, South Africa. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving durban; flange supplier durban; flange wholesaler durban; flange exporter to durban",
-    "standards": "ASME B16.5 / SANS",
-    "faqQ1": "Is there a minimum order quantity for export orders to Durban?",
+    "h1": "Flange Supplier in Durban, South Africa",
+    "metaTitle": "Flange Supplier in Durban, South Africa | Remax Forge",
+    "metaDescription": "Flanges for Durban's port, sugar refineries and manufacturing: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Ask for a quote.",
+    "keywords": "flange supplier durban; flange manufacturer for durban; flange price durban; flange exporter to south africa",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for South Africa projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Durban?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to plant engineers, port contractors and stockists in Durban, KwaZulu-Natal's largest city.",
+    "local": {
+      "region": "KwaZulu-Natal (eThekwini metro)",
+      "paragraphs": [
+        "Durban, eThekwini in Zulu, is the largest city in KwaZulu-Natal, with about 4.2 million people in the metro in 2022, and gained city status in 1935. The Port of Durban, once called Port Natal, is the busiest in South Africa and the fourth-busiest in the Southern Hemisphere. The metro produced 59.9% of provincial and 9.6% of national GDP in 2018, led by finance, manufacturing, trade and transport. Sugar refining is a major industry, fed by the cane grown mostly in the province, and the N3 freeway carries freight inland to the Witwatersrand.",
+        "Sugar mills and refineries run steam, juice, syrup and condensate lines, where A105 weld necks in Class 150 and 300 handle utilities and F316L covers acidic or hot sugar service. Port engineering and container terminals add firewater and fuel lines. Inland customers on the Witwatersrand often receive goods cleared at Durban and trucked up the N3; give the final delivery address and the quote shows the basis. During crushing season mills cannot stop, so order spares ahead of the off-crop maintenance window."
+      ],
+      "industries": [
+        "Sugar refining",
+        "Port and terminal engineering",
+        "Manufacturing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Durban"
+      ],
+      "port": "Port of Durban (sea freight); King Shaka International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can Durban be the port for inland South African orders?",
+        "a": "Yes. Durban is South Africa's busiest port and freight continues inland by road. Give the final site; the quote sets the delivery basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 10 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 405 mm across with a minimum thickness of 28.6 mm, and takes 12 studs of 7/8 in on a 362.0 mm bolt circle; the ring-joint version takes ring R52. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 150 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 14.8 bar at 150 °C (material group 2.2), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-africa/cape-town": {
     "tier": "3",
@@ -17602,16 +20708,45 @@ export const exportCitiesData = {
     "countrySlug": "south-africa",
     "citySlug": "cape-town",
     "url": "/export/south-africa/cape-town/",
-    "whyThisCity": "Major port and industrial center.",
-    "h1": "Flange Supplier in Cape Town | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Cape Town | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Cape Town, South Africa. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving cape town; flange supplier cape town; flange wholesaler cape town; flange exporter to cape town",
-    "standards": "ASME B16.5 / SANS",
-    "faqQ1": "Are your flanges third-party inspected for South Africa projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Cape Town, South Africa",
+    "metaTitle": "Flange Supplier in Cape Town, South Africa | Remax Forge",
+    "metaDescription": "Flanges for Cape Town's boat building, renewable energy and city projects: ASME B16.5 weld neck, slip-on and blind flanges, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier cape town; flange manufacturer for cape town; flange price cape town; flange exporter to south africa",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Cape Town?",
     "faqQ3": "What quality testing is performed before export to South Africa?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for marine, energy and building contractors in Cape Town, on Table Bay.",
+    "local": {
+      "region": "Western Cape (provincial capital)",
+      "paragraphs": [
+        "Cape Town, founded by the Dutch in 1652, is South Africa's oldest city, the capital of the Western Cape and the seat of Parliament, with 4,772,846 people in the metro in 2022. Its harbour sits on land reclaimed from Table Bay, with the foreshore expansion completed in 1945. The economy produced about 121 billion US dollars in 2020, and the article highlights technology, finance, tourism, boat building and renewable energy among its activities.",
+        "Boat builders and marine repair yards use seawater-resistant stainless and duplex flanges on cooling and ballast circuits, often small bore with socket weld ends. Renewable projects across the Western Cape add flanged water, firewater and balance-of-plant lines in Class 150 and 300. Water-supply and treatment plants use duplex and F316L on brine and treated-water service. State the seawater exposure on the enquiry so the grade is chosen for chloride resistance."
+      ],
+      "industries": [
+        "Boat building and marine repair",
+        "Renewable energy projects",
+        "Water and building services"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cape_Town"
+      ],
+      "port": "Port of Cape Town on Table Bay (sea freight); Cape Town International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flange grades suit seawater service in Cape Town?",
+        "a": "Duplex F51 and F316L are the usual choices for seawater and brine. Give the temperature and chloride level; we check the rating before quoting."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 155 mm across with a minimum thickness of 19.1 mm, and takes 4 studs of 3/4 in on a 114.3 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 19.5 bar at 50 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "south-africa/secunda": {
     "tier": "3",
@@ -17620,16 +20755,45 @@ export const exportCitiesData = {
     "countrySlug": "south-africa",
     "citySlug": "secunda",
     "url": "/export/south-africa/secunda/",
-    "whyThisCity": "Sasol's petrochemical complex.",
-    "h1": "Flange Supplier in Secunda | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Secunda | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Secunda, South Africa. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving secunda; flange supplier secunda; flange wholesaler secunda; flange exporter to secunda",
-    "standards": "ASME B16.5 / SANS",
-    "faqQ1": "How can I get a flange price quote for a project in Secunda?",
+    "h1": "Flange Supplier in Secunda, South Africa",
+    "metaTitle": "Flange Supplier in Secunda, South Africa | Remax Forge",
+    "metaDescription": "Flanges for Secunda's synthetic fuel complex and coal mines: weld neck, blind and slip-on flanges to ASME B16.5, Class 150-2500. Get a quote.",
+    "keywords": "flange supplier secunda; flange manufacturer for secunda; flange price secunda; flange exporter to south africa",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to South Africa?",
     "faqQ3": "What flange standards do you certify to for South Africa projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to maintenance and project contractors around the synthetic fuel complex and coal mines at Secunda.",
+    "local": {
+      "region": "Mpumalanga (Govan Mbeki municipality)",
+      "paragraphs": [
+        "Secunda in Mpumalanga was founded in 1974 after the oil crisis of 1973, with its first residents arriving in 1976, and had 40,198 people in 2011. It is built around a coal-to-liquids complex described as the largest coal liquefaction plant in the world, commissioned in 1980 and 1982, which turns gasified coal into synthetic fuel, diesel and chemicals. Four underground mines supply about 37.3 million tonnes of coal a year, the largest underground coal complex in South Africa, with water drawn from Grootdraai Dam. A 301 m chimney stands over the works. Secunda is about 530 km from Durban.",
+        "Gasifiers, synthesis-gas loops and steam systems run at high pressure and temperature, so contractors here order Class 600 to 2500 weld necks in A105 and alloy grades, often with ring-joint faces, along with blinds for isolation during shutdowns. Mines need Class 150 and 300 flanges on dewatering, slurry and compressed-air lines. Because the site is inland, freight lands at Durban and travels by road; give the delivery gate and any site access rules and the quote reflects them."
+      ],
+      "industries": [
+        "Coal-to-liquids synthetic fuels",
+        "Underground coal mining",
+        "Shutdown and maintenance contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secunda,_Mpumalanga"
+      ],
+      "port": "Port of Durban, about 530 km away, then road delivery (sea freight); OR Tambo International Airport, Johannesburg, for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply high-pressure flanges for Secunda's gasification units?",
+        "a": "Yes, up to Class 2500 under ASME B16.5. Give the line class, design temperature and facing; the quote confirms grade and rating."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 6 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 395 mm across with a minimum thickness of 82.6 mm, and takes 12 studs of 1-3/8 in on a 317.5 mm bolt circle; the ring-joint version takes ring R46. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 900 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 119.5 bar at 300 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "singapore/singapore": {
     "tier": "3",
@@ -17638,16 +20802,45 @@ export const exportCitiesData = {
     "countrySlug": "singapore",
     "citySlug": "singapore",
     "url": "/export/singapore/singapore/",
-    "whyThisCity": "Regional trading, refining and distribution hub.",
-    "h1": "Flange Supplier in Singapore | Remax Forge & Fittings",
-    "metaTitle": "Flanges Delivered in Singapore City | Remax Forge",
-    "metaDescription": "Flange delivery to sites in Singapore city: ASME B16.5, JIS B2220 and EN 1092-1 forged flanges with 3.1 MTC from Mumbai. See the Singapore hub for more.",
-    "keywords": "flange manufacturer serving singapore; flange supplier singapore; flange wholesaler singapore; flange exporter to singapore",
-    "standards": "ASME B16.5",
-    "faqQ1": "What quality testing is performed before export to Singapore?",
+    "h1": "Flange Supplier in Singapore, Singapore",
+    "metaTitle": "Flange Supplier in Singapore, Singapore | Remax Forge",
+    "metaDescription": "Flanges for Singapore's marine, offshore and process industries: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier singapore; flange manufacturer for singapore; flange price singapore; flange exporter to singapore",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Singapore projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Singapore?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for traders, marine engineers and EPC contractors in Singapore.",
+    "local": {
+      "region": "City-state",
+      "paragraphs": [
+        "Singapore became a sovereign republic on 9 August 1965 and is an island city-state with about 6.1 million people in 2025 on 744.3 km² of land. The Port of Singapore is among the busiest in the world, and a new Tuas Port is being built by reclamation, due around 2040. Singapore has the world's largest bunkering port, and its economy has shifted toward high-tech manufacturing such as wafer fabrication. A carbon tax applies to firms emitting over 25,000 tonnes of CO2 a year.",
+        "Singapore traders stock flanges for buyers across Southeast Asia, so they order broad size ranges in A105, F316L and duplex, Class 150 to 1500, with heat numbers clearly listed. Marine and offshore engineers need seawater and fuel flanges for vessel conversions and repairs. Wafer fabs use clean stainless on ultrapure water and process cooling. Bunker terminals order fuel transfer flanges. Re-exporters should note the final destination so the documents match."
+      ],
+      "industries": [
+        "Marine and offshore engineering",
+        "Trading and re-export",
+        "Semiconductor fabs"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Singapore"
+      ],
+      "port": "Port of Singapore (sea freight); Changi Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply Singapore traders for re-export?",
+        "a": "Yes. Send the size and class list and the final destination; the quote confirms the documents and origin details supplied."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1-1/2 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 155 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 3/4 in on a 114.3 mm bolt circle; the ring-joint version takes ring R20. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.8 bar at 200 °C (material group 2.8), against 20 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "singapore/jurong-island": {
     "tier": "3",
@@ -17656,16 +20849,45 @@ export const exportCitiesData = {
     "countrySlug": "singapore",
     "citySlug": "jurong-island",
     "url": "/export/singapore/jurong-island/",
-    "whyThisCity": "Integrated petrochemical complex.",
-    "h1": "Flange Supplier in Jurong Island | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jurong Island | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jurong Island, Singapore. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jurong island; flange supplier jurong island; flange wholesaler jurong island; flange exporter to jurong island",
-    "standards": "ASME B16.5",
-    "faqQ1": "What flange standards do you certify to for Singapore projects?",
+    "h1": "Flange Supplier in Jurong Island, Singapore",
+    "metaTitle": "Flange Supplier in Jurong Island, Singapore | Remax Forge",
+    "metaDescription": "Flanges for Jurong Island's refineries and petrochemical plants: weld neck, blind and slip-on flanges to ASME B16.5, Class 150-2500, 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier jurong island; flange manufacturer for jurong island; flange price jurong island; flange exporter to singapore",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Jurong Island?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Singapore?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to refinery, petrochemical and maintenance contractors on Jurong Island, Singapore.",
+    "local": {
+      "region": "West Region (Western Islands)",
+      "paragraphs": [
+        "Jurong Island was created by reclamation completed in 2009, giving over 3,500 ha, and opened on 14 October 2000; access has been restricted since 2001. Its refineries process about 1.5 million barrels of crude a day, placing Singapore among the world's top three refining centres, and many chemical firms operate there. The chemicals cluster produced 66.5 billion Singapore dollars of output in 2005, about 32% of manufacturing. Gas arrives by a 640 km undersea pipeline from the West Natuna field, cargo moves through jetties such as Sakra and Banyan, and the Jurong Rock Caverns store 1.47 million m³ of liquids. A 200 MW battery started in 2023.",
+        "Refineries and crackers on the island need Class 300 to 2500 weld necks, blinds and ring-joint flanges in A105, alloy and stainless grades for hydrocarbon, hydrogen and steam service. Turnaround contractors ask for complete lists by unit, with tags. Because access is restricted, deliveries go to the contractor's laydown area with the right site passes; tell us the receiving party and the quote sets the delivery basis."
+      ],
+      "industries": [
+        "Refining",
+        "Petrochemicals and crackers",
+        "Turnaround contractors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jurong_Island"
+      ],
+      "port": "Port of Singapore, then road to the island (sea freight); Changi Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you deliver flanges onto Jurong Island?",
+        "a": "Deliveries are made to the receiving contractor, who arranges access to the restricted island. Name them on the enquiry; the quote sets the basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 12 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 675 mm across with a minimum thickness of 123.9 mm, and takes 16 studs of 2 in on a 571.5 mm bolt circle; the ring-joint version takes ring R58. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 900 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 82.4 bar at 250 °C (material group 2.3), against 124.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "malaysia/kuala-lumpur": {
     "tier": "3",
@@ -17674,16 +20896,45 @@ export const exportCitiesData = {
     "countrySlug": "malaysia",
     "citySlug": "kuala-lumpur",
     "url": "/export/malaysia/kuala-lumpur/",
-    "whyThisCity": "National trading and procurement hub.",
-    "h1": "Flange Supplier in Kuala Lumpur | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Kuala Lumpur | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Kuala Lumpur, Malaysia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving kuala lumpur; flange supplier kuala lumpur; flange wholesaler kuala lumpur; flange exporter to kuala lumpur",
-    "standards": "ASME B16.5",
-    "faqQ1": "What is the shipping lead time from Mumbai to Kuala Lumpur?",
+    "h1": "Flange Supplier in Kuala Lumpur, Malaysia",
+    "metaTitle": "Flange Supplier in Kuala Lumpur, Malaysia | Remax Forge",
+    "metaDescription": "Flanges for Kuala Lumpur's buildings, utilities and contractors: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier kuala lumpur; flange manufacturer for kuala lumpur; flange price kuala lumpur; flange exporter to malaysia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Malaysia?",
     "faqQ3": "Which flange materials and grades are most common for Malaysia buyers?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for building-services contractors, consultants and distributors in Kuala Lumpur.",
+    "local": {
+      "region": "Federal Territory (national capital)",
+      "paragraphs": [
+        "Kuala Lumpur, established in 1857, is Malaysia's federal capital and a Federal Territory enclaved within Selangor, with 2,075,600 residents in early 2024 and about 8.8 million in Greater Kuala Lumpur. It was Selangor's capital until 1978 and became federal territory on 1 February 1974. Services account for about 83% of employment, with manufacturing and construction making up the rest, and the metro economy was about RM697 billion in 2024. Port Klang marks the western edge of Greater Kuala Lumpur.",
+        "Towers and malls in the capital run district cooling, chilled-water and firewater systems, so most demand is Class 150 A105 weld neck, slip-on and blind flanges in 4 to 20 inch. Consultants specify grade, facing and testing, and contractors want each floor or riser kept as its own lot. Regional distributors based here also stock small-bore stainless for industrial customers across Selangor. Attach the consultant's specification and we quote item by item against it."
+      ],
+      "industries": [
+        "District cooling and high-rise buildings",
+        "Distributors and traders",
+        "Manufacturing in the Klang Valley"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kuala_Lumpur"
+      ],
+      "port": "Port Klang (sea freight); Kuala Lumpur International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which port do you use for Kuala Lumpur orders?",
+        "a": "Usually Port Klang at the western edge of Greater Kuala Lumpur. Name the consignee and Incoterm; the quote confirms the shipping basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 535 mm across with a minimum thickness of 33.4 mm, and takes 12 studs of 1 in on a 476.3 mm bolt circle; the ring-joint version takes ring R59. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 19.2 bar at 50 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "malaysia/johor-bahru": {
     "tier": "3",
@@ -17692,16 +20943,45 @@ export const exportCitiesData = {
     "countrySlug": "malaysia",
     "citySlug": "johor-bahru",
     "url": "/export/malaysia/johor-bahru/",
-    "whyThisCity": "Major industrial zone bordering Singapore.",
-    "h1": "Flange Supplier in Johor Bahru | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Johor Bahru | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Johor Bahru, Malaysia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving johor bahru; flange supplier johor bahru; flange wholesaler johor bahru; flange exporter to johor bahru",
-    "standards": "ASME B16.5",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Malaysia?",
+    "h1": "Flange Supplier in Johor Bahru, Malaysia",
+    "metaTitle": "Flange Supplier in Johor Bahru, Malaysia | Remax Forge",
+    "metaDescription": "Flanges for Johor Bahru's plants, data centres and logistics hubs: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier johor bahru; flange manufacturer for johor bahru; flange price johor bahru; flange exporter to malaysia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Malaysia buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Johor Bahru?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors and manufacturers in Johor Bahru, across the causeway from Singapore.",
+    "local": {
+      "region": "Johor (state capital)",
+      "paragraphs": [
+        "Johor Bahru is the capital of Johor, founded on 10 March 1855 as Tanjung Puteri and granted city status in 1994, with 858,118 people in 2020 and about 2.5 million in its metro area. It is part of Iskandar Malaysia and the Johor-Singapore Special Economic Zone, and the causeway to Singapore is the busiest land border crossing in the world, carrying about 3,000 logistics lorries a day. The Port of Tanjung Pelepas, described as the world's 11th-busiest port, is Malaysia's largest transshipment hub. Plastics, electrical and electronics, and food processing are named local industries.",
+        "Factories in the special economic zone run process cooling, compressed air and steam on A105 and F316L flanges in Class 150 and 300, while plants with plastics extrusion add hot-oil heating loops at higher temperatures. Food processors want stainless with hygienic surface finish. Contractors serving both sides of the border often split one order between a Johor site and a Singapore site; list the two consignees and we quote the delivery basis for each."
+      ],
+      "industries": [
+        "Plastics and electronics plants",
+        "Food processing",
+        "Cross-border logistics"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Johor_Bahru"
+      ],
+      "port": "Port of Tanjung Pelepas (sea freight); Senai International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can one order be split between Johor Bahru and Singapore?",
+        "a": "Yes. List both consignees with their items; the quote shows the split and the delivery basis for each destination."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2-1/2 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 190 mm across with a minimum thickness of 23.9 mm, and takes 8 studs of 3/4 in on a 149.4 mm bolt circle; the ring-joint version takes ring R26. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 200 °C?",
+        "a": "ASME B16.5 rates it 13.2 bar at 200 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "malaysia/penang": {
     "tier": "3",
@@ -17710,16 +20990,45 @@ export const exportCitiesData = {
     "countrySlug": "malaysia",
     "citySlug": "penang",
     "url": "/export/malaysia/penang/",
-    "whyThisCity": "Port and manufacturing hub.",
-    "h1": "Flange Supplier in Penang | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Penang | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Penang, Malaysia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving penang; flange supplier penang; flange wholesaler penang; flange exporter to penang",
-    "standards": "ASME B16.5",
-    "faqQ1": "Which flange materials and grades are most common for Malaysia buyers?",
+    "h1": "Flange Supplier in Penang, Malaysia",
+    "metaTitle": "Flange Supplier in Penang, Malaysia | Remax Forge",
+    "metaDescription": "Flanges for Penang's semiconductor fabs and electronics plants: stainless and carbon weld neck, slip-on and blind flanges, ASME B16.5. Ask for a quote.",
+    "keywords": "flange supplier penang; flange manufacturer for penang; flange price penang; flange exporter to malaysia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Penang?",
     "faqQ3": "Are your flanges third-party inspected for Malaysia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for facility engineers and contractors at Penang's electronics and semiconductor plants.",
+    "local": {
+      "region": "Penang state (capital George Town)",
+      "paragraphs": [
+        "Penang is a state on the northwest coast of Peninsular Malaysia with 1,740,405 people in 2020 and George Town as its capital. Francis Light founded it as a free port in 1786, and in the late 20th century its economy turned to electronics manufacturing and services. The Bayan Lepas Free Industrial Zone is a major electronics hub accounting for over 5% of global semiconductor sales, and manufacturing made up 46.5% of state GDP in 2023. Penang Island links to the mainland by two bridges, and port functions moved to Seberang Perai in 1974.",
+        "Chip and electronics plants need ultrapure water, process cooling water, exhaust scrubber and bulk gas piping, which means F316L weld neck and slip-on flanges with clean bores and careful packaging, plus A105 on chilled water and fire protection. Cleanroom expansion projects usually come with tight schedules and long schedules of small sizes. Ask for flanges to be bagged and capped to keep particles out; the quote confirms the protection and marking we can offer."
+      ],
+      "industries": [
+        "Semiconductor and electronics fabs",
+        "Cleanroom utilities",
+        "Contract manufacturing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Penang"
+      ],
+      "port": "Penang Port at Seberang Perai (sea freight); Penang International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you supply clean stainless flanges for Penang electronics plants?",
+        "a": "Yes. F316L weld neck and slip-on flanges can be supplied with capped faces and bagged; state cleaning or packaging needs on the enquiry and the quote confirms them."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 110 mm across with a minimum thickness of 12.7 mm, and takes 4 studs of 1/2 in on a 79.2 mm bolt circle; the ring-joint version takes ring R15. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 150 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 15.3 bar at 50 °C (material group 2.3), against 15.9 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "malaysia/bintulu": {
     "tier": "3",
@@ -17728,16 +21037,45 @@ export const exportCitiesData = {
     "countrySlug": "malaysia",
     "citySlug": "bintulu",
     "url": "/export/malaysia/bintulu/",
-    "whyThisCity": "Sarawak LNG hub.",
-    "h1": "Flange Supplier in Bintulu | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Bintulu | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Bintulu, Malaysia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving bintulu; flange supplier bintulu; flange wholesaler bintulu; flange exporter to bintulu",
-    "standards": "ASME B16.5",
-    "faqQ1": "Is there a minimum order quantity for export orders to Bintulu?",
+    "h1": "Flange Supplier in Bintulu, Malaysia",
+    "metaTitle": "Flange Supplier in Bintulu, Malaysia | Remax Forge",
+    "metaDescription": "Flanges for Bintulu's LNG, gas-to-liquids and power plants: weld neck, blind and slip-on flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier bintulu; flange manufacturer for bintulu; flange price bintulu; flange exporter to malaysia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Malaysia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Bintulu?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to LNG, power and process contractors in Bintulu, Sarawak's energy town.",
+    "local": {
+      "region": "Sarawak (Bintulu Division)",
+      "paragraphs": [
+        "Bintulu in Sarawak was a fishing village until oil and gas were found offshore in 1969, and it is now nicknamed the Energy Town of Sarawak, with 114,058 people in 2010. The Malaysia LNG complex was set up here in 1978, and the town also has a gas-to-liquids middle distillate plant, a combined-cycle power station, palm-oil and wood-waste processing, and cement production. Bintulu Port at Tanjung Kidurong, run since 1983, is described as the busiest port in Sarawak. The Samalaju Industrial Park lies 62 km away.",
+        "LNG trains and gas processing run at cryogenic and high-pressure extremes, so buyers here ask for F316L and F304L weld necks rated to low temperatures, plus Class 600 to 1500 A105 or alloy flanges on compression and export lines. Gas-to-liquids units add hot hydrogen and synthesis-gas service where the grade must be checked against temperature. Palm oil mills use simpler Class 150 slip-ons for steam and process water. State the minimum design temperature for cold service; impact testing can be specified and the quote confirms it."
+      ],
+      "industries": [
+        "LNG processing",
+        "Gas-to-liquids and power",
+        "Palm oil and cement"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bintulu"
+      ],
+      "port": "Bintulu Port at Tanjung Kidurong (sea freight); Bintulu Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply low-temperature flanges for Bintulu LNG service?",
+        "a": "Yes, in stainless grades such as F316L and F304L. Give the minimum design temperature and any impact-test requirement; the quote confirms what we can certify."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 900 flange?",
+        "a": "Per ASME B16.5 it is 470 mm across with a minimum thickness of 63.5 mm, and takes 12 studs of 1-3/8 in on a 393.7 mm bolt circle; the ring-joint version takes ring R49. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316L Class 600 flange rated for at 50 °C?",
+        "a": "ASME B16.5 rates it 80 bar at 50 °C (material group 2.3), against 82.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "indonesia/jakarta": {
     "tier": "3",
@@ -17746,16 +21084,45 @@ export const exportCitiesData = {
     "countrySlug": "indonesia",
     "citySlug": "jakarta",
     "url": "/export/indonesia/jakarta/",
-    "whyThisCity": "National trading and procurement hub.",
-    "h1": "Flange Supplier in Jakarta | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Jakarta | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Jakarta, Indonesia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving jakarta; flange supplier jakarta; flange wholesaler jakarta; flange exporter to jakarta",
-    "standards": "ASME B16.5 / JIS",
-    "faqQ1": "Are your flanges third-party inspected for Indonesia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
+    "h1": "Flange Supplier in Jakarta, Indonesia",
+    "metaTitle": "Flange Supplier in Jakarta, Indonesia | Remax Forge",
+    "metaDescription": "Flanges for Jakarta's port, buildings and industrial buyers: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a written quote.",
+    "keywords": "flange supplier jakarta; flange manufacturer for jakarta; flange price jakarta; flange exporter to indonesia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Jakarta?",
     "faqQ3": "What quality testing is performed before export to Indonesia?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to contractors, distributors and facility teams in Jakarta, through the port of Tanjung Priok.",
+    "local": {
+      "region": "Special Capital Region of Jakarta",
+      "paragraphs": [
+        "Jakarta, on the northwest coast of Java, is the Special Capital Region of Indonesia with 11,010,514 registered residents in mid-2025 and about 41.9 million in the wider metro. The Dutch East India Company seized the settlement in 1619 and named it Batavia. The Port of Tanjung Priok in North Jakarta is Indonesia's largest and busiest, while Sunda Kelapa still serves traditional inter-island vessels. Wholesale and retail trade made up 18.01% of the economy in 2024, and the Istiqlal Mosque is the largest in Southeast Asia.",
+        "Jakarta buyers range from high-rise contractors to stockists supplying factories across the metro. Building services take Class 150 A105 weld neck, slip-on and blind flanges for chilled water, firewater and pumped drainage, important in a low-lying coastal city. Distributors ask for mixed small-bore stainless and carbon pieces. Indonesian imports often need importer documents prepared in advance; tell us the importer of record and any certification the importer needs, and the quote confirms which documents ship with the goods."
+      ],
+      "industries": [
+        "High-rise and commercial buildings",
+        "Industrial distributors",
+        "Port and drainage works"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jakarta"
+      ],
+      "port": "Port of Tanjung Priok, North Jakarta (sea freight); Soekarno-Hatta International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship flanges to Tanjung Priok?",
+        "a": "Yes. Tanjung Priok is Indonesia's largest port. Name the importer of record and Incoterm; the quote confirms the documents and shipping basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 1/2 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 90 mm across with a minimum thickness of 9.6 mm, and takes 4 studs of 1/2 in on a 60.5 mm bolt circle. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 150 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 12.1 bar at 250 °C (material group 1.1), against 19.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "indonesia/surabaya": {
     "tier": "3",
@@ -17764,16 +21131,45 @@ export const exportCitiesData = {
     "countrySlug": "indonesia",
     "citySlug": "surabaya",
     "url": "/export/indonesia/surabaya/",
-    "whyThisCity": "Major port and industrial center, East Java.",
-    "h1": "Flange Supplier in Surabaya | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Surabaya | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Surabaya, Indonesia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving surabaya; flange supplier surabaya; flange wholesaler surabaya; flange exporter to surabaya",
-    "standards": "ASME B16.5 / JIS",
-    "faqQ1": "How can I get a flange price quote for a project in Surabaya?",
+    "h1": "Flange Supplier in Surabaya, Indonesia",
+    "metaTitle": "Flange Supplier in Surabaya, Indonesia | Remax Forge",
+    "metaDescription": "Flanges for Surabaya's shipyard, heavy equipment and food plants: ASME B16.5 weld neck, slip-on and blind flanges with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier surabaya; flange manufacturer for surabaya; flange price surabaya; flange exporter to indonesia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What quality testing is performed before export to Indonesia?",
     "faqQ3": "What flange standards do you certify to for Indonesia projects?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to shipbuilders, equipment makers and processors in Surabaya, East Java's capital.",
+    "local": {
+      "region": "East Java (provincial capital)",
+      "paragraphs": [
+        "Surabaya, founded on 31 May 1293 and known as the City of Heroes, is the capital and largest city of East Java, with 3,003,860 people in mid-2025 and about 10 million in its metro area. It lies on the Madura Strait and is linked to Madura island by the Suramadu Bridge. The Port of Tanjung Perak is Indonesia's second-busiest seaport after Tanjung Priok. The city has a large shipyard and naval schools, and shipbuilding, heavy equipment, food processing, electronics and furniture are named industries. Nominal GDP was Rp 715 trillion in 2023.",
+        "Shipyard work calls for seawater, fuel and ballast flanges in A105 and duplex, while heavy-equipment makers order hydraulic flanges in Class 600 and above with tight face finish. Food processors use F316L slip-ons and weld necks for steam, brine and process water. Sugar, tobacco and coffee have long moved through the port, and processors in those trades still run boiler and dryer lines. Group items by shipyard hull or by plant, and the quote keeps certificates in the same order."
+      ],
+      "industries": [
+        "Shipbuilding",
+        "Heavy equipment manufacturing",
+        "Food and agricultural processing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Surabaya"
+      ],
+      "port": "Port of Tanjung Perak, Surabaya (sea freight); Juanda International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can flanges be shipped direct to Tanjung Perak?",
+        "a": "Yes. Tanjung Perak is Indonesia's second-busiest port and serves Surabaya directly. Name the importer and Incoterm; the quote confirms the basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 2 Class 600 flange?",
+        "a": "Per ASME B16.5 it is 165 mm across with a minimum thickness of 25.4 mm, and takes 8 studs of 5/8 in on a 127.0 mm bolt circle; the ring-joint version takes ring R23. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F316 Class 300 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 33.4 bar at 250 °C (material group 2.2), against 49.6 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "indonesia/batam": {
     "tier": "3",
@@ -17782,16 +21178,45 @@ export const exportCitiesData = {
     "countrySlug": "indonesia",
     "citySlug": "batam",
     "url": "/export/indonesia/batam/",
-    "whyThisCity": "Industrial island directly facing Singapore.",
-    "h1": "Flange Supplier in Batam | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Batam | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Batam, Indonesia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving batam; flange supplier batam; flange wholesaler batam; flange exporter to batam",
-    "standards": "ASME B16.5 / JIS",
-    "faqQ1": "What quality testing is performed before export to Indonesia?",
+    "h1": "Flange Supplier in Batam, Indonesia",
+    "metaTitle": "Flange Supplier in Batam, Indonesia | Remax Forge",
+    "metaDescription": "Flanges for Batam's shipyards and free-trade-zone factories: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier batam; flange manufacturer for batam; flange price batam; flange exporter to indonesia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Indonesia projects?",
     "faqQ3": "What is the shipping lead time from Mumbai to Batam?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for shipyards, fabricators and electronics plants in Batam, about 20 km from Singapore.",
+    "local": {
+      "region": "Riau Islands province",
+      "paragraphs": [
+        "Batam is the largest city in the Riau Islands province, with 1,296,960 people in mid-2025, on an island about 20 km off Singapore's south coast. It grew as an industrial boomtown in a free trade zone inside the Indonesia-Malaysia-Singapore Growth Triangle, and an industrial authority manages a 415 km² complex. Shipbuilding and electronics are the key industries; a single factory makes about 70% of the world's tracking tags, and a large AI data centre is planned. In the 1960s a petroleum logistics base operated on nearby Sambu Island. Ferry terminals link Batam with Singapore, Bintan and Johor Bahru.",
+        "Batam shipyards build and repair vessels, so they order seawater, ballast and fuel flanges in A105, F316L and duplex, from small socket weld pieces to large blinds for hydrotest. Offshore module fabricators add Class 600 to 1500 weld necks with ring-joint faces. Electronics plants want clean stainless for ultrapure water and process cooling. Free-trade-zone status can simplify import paperwork; state your zone and importer details and the quote confirms the documents."
+      ],
+      "industries": [
+        "Shipbuilding and repair",
+        "Offshore module fabrication",
+        "Electronics manufacturing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Batam"
+      ],
+      "port": "Batam port terminals in the free trade zone (sea freight); Hang Nadim International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Do you supply flanges for Batam shipyards?",
+        "a": "Yes. Give the classification society and piping class; each flange ships with a 3.1 certificate the surveyor can check."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 280 mm across with a minimum thickness of 33.4 mm, and takes 8 studs of 3/4 in on a 235.0 mm bolt circle; the ring-joint version takes ring R41. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 600 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 101.3 bar at 100 °C (material group 2.8), against 103.4 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "indonesia/balikpapan": {
     "tier": "3",
@@ -17800,16 +21225,45 @@ export const exportCitiesData = {
     "countrySlug": "indonesia",
     "citySlug": "balikpapan",
     "url": "/export/indonesia/balikpapan/",
-    "whyThisCity": "Kalimantan oil & gas hub.",
-    "h1": "Flange Supplier in Balikpapan | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Balikpapan | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Balikpapan, Indonesia. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving balikpapan; flange supplier balikpapan; flange wholesaler balikpapan; flange exporter to balikpapan",
-    "standards": "ASME B16.5 / JIS",
-    "faqQ1": "What flange standards do you certify to for Indonesia projects?",
+    "h1": "Flange Supplier in Balikpapan, Indonesia",
+    "metaTitle": "Flange Supplier in Balikpapan, Indonesia | Remax Forge",
+    "metaDescription": "Flanges for Balikpapan's refinery, oilfield services and port: weld neck, blind and slip-on flanges to ASME B16.5, Class 150-1500. Get a quote.",
+    "keywords": "flange supplier balikpapan; flange manufacturer for balikpapan; flange price balikpapan; flange exporter to indonesia",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Balikpapan?",
     "faqQ3": "Do you handle export documentation and customs paperwork for shipments to Indonesia?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for refinery, oilfield service and maintenance contractors in Balikpapan, East Kalimantan.",
+    "local": {
+      "region": "East Kalimantan",
+      "paragraphs": [
+        "Balikpapan lies on the east coast of Borneo in East Kalimantan, with 688,318 people at the 2020 census. Oil was first drilled here on 10 February 1897, and a refinery covering 2.5 km² has worked in the city since 1922; the wartime bombing burned both the seaport and the refinery. Several oilfield service companies keep regional bases in the city, which is the largest in Kalimantan by GDP and its financial centre. The Port of Semayang was the province's second-busiest seaport, and Kariangau handles containers and industrial cargo.",
+        "Refinery turnarounds bring long lists of Class 300 to 1500 weld necks, blinds and ring-joint flanges in A105 and alloy grades, with hot hydrocarbon service checked against ASME B16.5 temperature ratings. Oilfield service bases keep stocks of wellsite and manifold flanges and want quick replenishment of standard sizes. Coastal humidity on Borneo is high, so ask for flanges to be capped and wrapped for storage on site, and the quote confirms the protection."
+      ],
+      "industries": [
+        "Oil refining",
+        "Oilfield services",
+        "Port and industrial cargo"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Balikpapan"
+      ],
+      "port": "Kariangau or Semayang port, Balikpapan (sea freight); Sepinggan Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you quote a refinery turnaround list for Balikpapan?",
+        "a": "Yes. Send the full list with line classes and the required-on-site date; the quote states each item and whether the timing can be met."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 8 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 485 mm across with a minimum thickness of 92.1 mm, and takes 12 studs of 1-5/8 in on a 393.7 mm bolt circle; the ring-joint version takes ring R50. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 300 °C?",
+        "a": "ASME B16.5 rates it 39.8 bar at 300 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "vietnam/ho-chi-minh-city": {
     "tier": "3",
@@ -17836,16 +21290,45 @@ export const exportCitiesData = {
     "countrySlug": "vietnam",
     "citySlug": "hanoi",
     "url": "/export/vietnam/hanoi/",
-    "whyThisCity": "Capital and northern industrial hub.",
-    "h1": "Flange Supplier in Hanoi | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Hanoi | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Hanoi, Vietnam. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving hanoi; flange supplier hanoi; flange wholesaler hanoi; flange exporter to hanoi",
-    "standards": "ASME B16.5 / JIS",
-    "faqQ1": "Do you handle export documentation and customs paperwork for shipments to Vietnam?",
+    "h1": "Flange Supplier in Hanoi, Vietnam",
+    "metaTitle": "Flange Supplier in Hanoi, Vietnam | Remax Forge",
+    "metaDescription": "Flanges for Hanoi's industrial parks, utilities and contractors: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Request a quote.",
+    "keywords": "flange supplier hanoi; flange manufacturer for hanoi; flange price hanoi; flange exporter to vietnam",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Vietnam buyers?",
     "faqQ3": "Is there a minimum order quantity for export orders to Hanoi?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for contractors, industrial-park tenants and distributors in Hanoi, Vietnam's capital.",
+    "local": {
+      "region": "Red River Delta (national capital)",
+      "paragraphs": [
+        "Hanoi, named Thăng Long when it became the capital in 1010, is a centrally governed city in the Red River Delta with 8,855,946 people in 2025 and an area of 3,359.84 km². Its industrial output grew by 15–19% a year between 1991 and 2005, and in 2013 it produced 12.6% of Vietnam's GDP and attracted 22% of its investment capital. The city tops Vietnam's divisions on the human development index, hosts 83 foreign embassies, and opened Metro Line 3 on 8 August 2024. Trains run to the port of Hải Phòng.",
+        "Industrial parks around the capital host electronics, food and consumer-goods factories that need F316L for process water and A105 for steam, compressed air and firewater, mostly Class 150 and 300. Metro and public building projects order large-diameter blinds and weld necks for water and drainage. Freight lands at Hải Phòng and travels by road or rail to Hanoi; give the final delivery site and the quote sets the basis."
+      ],
+      "industries": [
+        "Industrial parks",
+        "Metro and public infrastructure",
+        "Distributors"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hanoi"
+      ],
+      "port": "Haiphong Port, then road or rail to Hanoi (sea freight); Noi Bai International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "How do flanges reach Hanoi?",
+        "a": "By sea to Haiphong Port, then road or rail to Hanoi. Give the final site; the quote sets the delivery basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 5 Class 150 flange?",
+        "a": "Per ASME B16.5 it is 255 mm across with a minimum thickness of 22.3 mm, and takes 8 studs of 3/4 in on a 215.9 mm bolt circle; the ring-joint version takes ring R40. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an F304 Class 150 flange rated for at 250 °C?",
+        "a": "ASME B16.5 rates it 12.1 bar at 250 °C (material group 2.1), against 19 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "vietnam/hai-phong": {
     "tier": "3",
@@ -17854,16 +21337,45 @@ export const exportCitiesData = {
     "countrySlug": "vietnam",
     "citySlug": "hai-phong",
     "url": "/export/vietnam/hai-phong/",
-    "whyThisCity": "Northern Vietnam's main port.",
-    "h1": "Flange Supplier in Hai Phong | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Hai Phong | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Hai Phong, Vietnam. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving hai phong; flange supplier hai phong; flange wholesaler hai phong; flange exporter to hai phong",
-    "standards": "ASME B16.5 / JIS",
-    "faqQ1": "Which flange materials and grades are most common for Vietnam buyers?",
+    "h1": "Flange Supplier in Hai Phong, Vietnam",
+    "metaTitle": "Flange Supplier in Hai Phong, Vietnam | Remax Forge",
+    "metaDescription": "Flanges for Hai Phong's port, shipbuilding and steel-pipe plants: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier hai phong; flange manufacturer for hai phong; flange price hai phong; flange exporter to vietnam",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Is there a minimum order quantity for export orders to Hai Phong?",
     "faqQ3": "Are your flanges third-party inspected for Vietnam projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge supplies forged flanges to shipyards, factories and contractors in Hai Phong, northern Vietnam's main port city.",
+    "local": {
+      "region": "Red River Delta (centrally governed city)",
+      "paragraphs": [
+        "Hải Phòng is a centrally governed city in the Red River Delta, enlarged on 12 June 2025 when Hải Dương province merged into it, with 4,664,124 people in 2025. Haiphong Port on the Cấm River has the Hoang Dieu, Chua Ve and Dinh Vu docks. Factories make cement, iron, steel pipes, textiles, paper, plastic pipes, motorbikes and ships, and between 2000 and 2007 shipbuilding and steel pipes were among the fastest-growing industries, creating 112,600 industrial jobs. A polyester fibre plant using refinery by-products is planned, and the Kunming–Haiphong railway upgrade was approved in 2025.",
+        "Shipyards on the river need seawater, ballast and fuel flanges in large numbers, while cement and steel-pipe plants run kiln air, cooling water and hydraulic lines on A105 weld necks. Factories in the industrial zones order Class 150 and 300 stainless for chemical and process water. Pipe manufacturers sometimes ask for flanges matched to their own pipe ends; state the outside diameter and wall thickness so the bore is machined to suit."
+      ],
+      "industries": [
+        "Shipbuilding",
+        "Cement and steel pipe",
+        "Industrial zone factories"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Haiphong"
+      ],
+      "port": "Haiphong Port on the Cấm River (sea freight); Cat Bi International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Can you ship flanges to Haiphong Port?",
+        "a": "Yes. Name the dock or terminal, consignee and Incoterm; the quote confirms the shipping basis."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 14 Class 300 flange?",
+        "a": "Per ASME B16.5 it is 585 mm across with a minimum thickness of 52.4 mm, and takes 20 studs of 1-1/8 in on a 514.4 mm bolt circle; the ring-joint version takes ring R61. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is an A105 Class 300 flange rated for at 100 °C?",
+        "a": "ASME B16.5 rates it 46.6 bar at 100 °C (material group 1.1), against 51.1 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   },
   "vietnam/vung-tau": {
     "tier": "3",
@@ -17872,15 +21384,44 @@ export const exportCitiesData = {
     "countrySlug": "vietnam",
     "citySlug": "vung-tau",
     "url": "/export/vietnam/vung-tau/",
-    "whyThisCity": "Vietnam's offshore oil & gas hub.",
-    "h1": "Flange Supplier in Vung Tau | Remax Forge & Fittings",
-    "metaTitle": "Flange Supplier Vung Tau | Remax Forge",
-    "metaDescription": "Forged flanges & pipe fittings supplied to Vung Tau, Vietnam. ASME/DIN specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
-    "keywords": "flange manufacturer serving vung tau; flange supplier vung tau; flange wholesaler vung tau; flange exporter to vung tau",
-    "standards": "ASME B16.5 / JIS",
-    "faqQ1": "Is there a minimum order quantity for export orders to Vung Tau?",
+    "h1": "Flange Supplier in Vung Tau, Vietnam",
+    "metaTitle": "Flange Supplier in Vung Tau, Vietnam | Remax Forge",
+    "metaDescription": "Flanges for Vung Tau's offshore support bases and coastal projects: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",
+    "keywords": "flange supplier vung tau; flange manufacturer for vung tau; flange price vung tau; flange exporter to vietnam",
+    "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Vietnam projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
     "faqQ3": "How can I get a flange price quote for a project in Vung Tau?",
-    "calculator": "Yes - flange weight calc"
+    "calculator": "Yes - flange weight calc",
+    "intro": "Remax Forge forges flanges in Mumbai for offshore service, marine and construction contractors in Vung Tau.",
+    "local": {
+      "region": "Ho Chi Minh City (Vũng Tàu ward, formerly Bà Rịa–Vũng Tàu)",
+      "paragraphs": [
+        "Vũng Tàu became a ward of Ho Chi Minh City on 16 June 2025, covering the historic downtown of the former city of Vũng Tàu in Bà Rịa–Vũng Tàu province, with 117,413 people at the end of 2024. It is the southernmost point of Ho Chi Minh City's mainland, at the Nghinh Phong cape once called Cap Saint-Jacques, about 95 km south-east of Saigon ward, and faces Gành Rái Bay and the South China Sea. Its beaches, lighthouse and the Christ of Vũng Tàu statue draw visitors.",
+        "Offshore support bases and marine fabricators along the coast use seawater-resistant duplex and F316L flanges on cooling and fire systems, and Class 600 to 1500 weld necks with ring-joint faces for topside and wellhead-area piping. Hotels and resorts on the beaches need Class 150 slip-ons for water and firewater. Salt spray is constant, so ask for flanges to be capped and wrapped for outdoor storage; the quote confirms the protection."
+      ],
+      "industries": [
+        "Offshore support and marine fabrication",
+        "Coastal construction",
+        "Hotels and resorts"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vũng_Tàu"
+      ],
+      "port": "Ports in the Vũng Tàu and Cái Mép area (sea freight); Tan Son Nhat International Airport for air cargo"
+    },
+    "faqs": [
+      {
+        "q": "Which flanges suit offshore work out of Vung Tau?",
+        "a": "Duplex F51 and F316L for seawater lines, and Class 600 to 1500 weld necks with ring-joint faces for high-pressure piping. Send the line class to confirm."
+      },
+      {
+        "q": "What are the main dimensions of an NPS 4 Class 1500 flange?",
+        "a": "Per ASME B16.5 it is 310 mm across with a minimum thickness of 54 mm, and takes 8 studs of 1-1/4 in on a 241.3 mm bolt circle; the ring-joint version takes ring R39. Check these against the mating flange before you order."
+      },
+      {
+        "q": "What pressure is a duplex F51 Class 300 flange rated for at 150 °C?",
+        "a": "ASME B16.5 rates it 45.9 bar at 150 °C (material group 2.8), against 51.7 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
+      }
+    ]
   }
 };

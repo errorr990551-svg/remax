@@ -51,6 +51,8 @@ jobs:
           
           # Generate a secure one-time secret token
           DEPLOY_TOKEN=$(openssl rand -hex 16)
+          # Public repo: later steps print their env in the logs, so hide the token there
+          echo "::add-mask::${DEPLOY_TOKEN}"
           echo "DEPLOY_TOKEN=${DEPLOY_TOKEN}" >> $GITHUB_ENV
           
           # Copy standalone PHP auto-extractor and inject secret token

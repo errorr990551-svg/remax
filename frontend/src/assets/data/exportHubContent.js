@@ -688,7 +688,7 @@ export const exportHubContent = {
       {
         h2: 'Refineries and upstream',
         paras: [
-          'Kuwait refines at Mina Al-Ahmadi and Mina Abdullah, operated by KNPC, and at Al-Zour, operated by KIPIC, which reached its full 615,000 barrels per day in late 2023. Together they lifted national refining capacity to about 1.4 million barrels per day. Upstream, the Burgan field and the other onshore fields in the north and west use high-class flanges on wellhead, gathering and injection lines.',
+          'Kuwait refines at Mina Al-Ahmadi, Mina Abdullah and Al-Zour; Al-Zour reached its full 615,000 barrels per day in late 2023. Together they lifted national refining capacity to about 1.4 million barrels per day. Upstream, the Burgan field and the other onshore fields in the north and west use high-class flanges on wellhead, gathering and injection lines.',
           'Most Kuwait cargo enters through Shuwaikh port (Kuwait City) or Shuaiba port, which serves the southern industrial area near the refineries.',
         ],
       },
@@ -702,22 +702,241 @@ export const exportHubContent = {
             ['Wellhead and gathering (ASME scope)', 'A105, A350 LF2, RTJ at Class 900 and above'],
             ['Sour service', 'NACE MR0175 / ISO 15156 when specified'],
             ['Seawater and firewater', 'Duplex F51, super duplex F53'],
-            ['Isolation during shutdowns', 'Spectacle blinds and spacers'],
+            ['Isolation during shutdowns', 'Spectacle blinds'],
           ],
         },
       },
     ],
     faqs: [
-      { q: 'Can you quote to a KOC or KNPC material specification?', a: 'Yes, we quote against the specification you send and list any deviations in the quotation. We do not claim KOC or KNPC vendor registration, so if the end user accepts only registered vendors, check with your contractor how the order must be routed before you place it.' },
-      { q: 'Are you on the KOC or KNPC approved vendor list?', a: 'We do not claim any Kuwaiti end-user approval. If your project has a vendor list, tell us at the RFQ stage and the quotation states whether we can supply against it.' },
+      { q: 'Can you quote to a Kuwaiti end-user material specification?', a: 'Yes, we quote against the specification you send and list any deviations in the quotation. We do not claim vendor registration with any Kuwaiti end user, so if the end user accepts only registered vendors, check with your contractor how the order must be routed before you place it.' },
+      { q: 'Are you on a Kuwaiti end-user approved vendor list?', a: 'We do not claim any Kuwaiti end-user approval. If your project has a vendor list, tell us at the RFQ stage and the quotation states whether we can supply against it.' },
       { q: 'Which port should I name for Kuwait delivery?', a: 'Shuwaikh port for Kuwait City and Shuaiba port for the southern industrial area, or your site address. Name the port and Incoterm in the RFQ.' },
       { q: 'Do you supply RTJ flanges for upstream lines?', a: 'Yes, ring type joint flanges to ASME B16.5 groove dimensions, in A105, A350 LF2 or the grade your specification gives.' },
-      { q: 'Can you supply spectacle blinds for a refinery turnaround?', a: 'Yes, spectacle blinds and spacers to ASME B16.48 or your drawing. Give the shutdown date in the RFQ.' },
+      { q: 'Can you supply spectacle blinds for a refinery turnaround?', a: 'Yes, spectacle blinds to ASME B16.48 or your drawing. Give the shutdown date in the RFQ.' },
     ],
     related: [['/products/flanges/spectacle-blind-flange/', 'Spectacle blind flanges'], ['/products/flanges/rtj-face-flange-manufacturer/', 'Ring type joint (RTJ) flanges']],
     sources: [
       'https://www.agbi.com/articles/kuwaits-al-zour-refinery-increases-capacity-by-50',
       'https://www.da.gov.kw/en/news/879-29_05_2024/',
+    ],
+  },
+
+  // Day 16: the four Gulf hubs. /export/united-arab-emirates/ is the supplier hub and
+  // /export/uae/ the import guide (the usa / united-states split, Q27).
+  bahrain: {
+    metaTitle: 'Flange Supplier in Bahrain | ASME B16.5 | Remax Forge',
+    metaDescription: 'Forged flanges for Bahrain refinery, gas, petrochemical, aluminium and shipyard buyers: ASME B16.5, A105, F316L, duplex. 3.1 MTC. Get a quote.',
+    h1: 'Flange Supplier & Exporter to Bahrain',
+    intro: "Bahrain's flange buyers are its refinery, gas and petrochemical plants, the aluminium works, the iron ore pelletising plant and the shipyard, and the contractors who maintain them. Specifications follow ASME B16.5 and B16.47 with ASTM grades. Remax Forge supplies weld neck, slip on, blind, socket weld, threaded and ring type joint (RTJ) flanges from its Mumbai works, each with an EN 10204 3.1 MTC.",
+    sections: [
+      {
+        h2: 'Refining, gas, petrochemicals and metals',
+        paras: [
+          "Bahrain's refinery was built in 1935, the first in the Gulf outside Iran, and Saudi Arabia supplies most of its crude by pipeline. A gas liquefaction plant runs on gas piped from Bahrain's own oil fields, and a petrochemical plant completed in 1985 makes ammonia, methanol and urea for export. Oil and gas extraction was still the third-largest sector of the economy in 2024.",
+          'Aluminium is the second most exported product, and the aluminium industry includes extrusion and rolling mills. Heavy industry also takes in an iron ore pelletising plant rated at 4 million tonnes a year and a shipbuilding and repair yard. Plants like these need flanges for maintenance, shutdowns and expansions: carbon steel weld neck and blind flanges for process and utility lines, stainless steel for chemical service and duplex for seawater cooling.',
+        ],
+      },
+      {
+        h2: 'Shipping to Bahrain: Khalifa Bin Salman Port and the causeway',
+        paras: [
+          "Sea freight lands at Khalifa Bin Salman Port in the Hidd industrial area of Muharraq, Bahrain's principal deep-water commercial port since it opened in April 2009 and reduced reliance on the older Mina Salman port. It has a container terminal with a quay of about 1,800 m, separate areas for general, bulk, breakbulk and Ro-Ro cargo, and bonded storage next to its customs and inspection facilities.",
+          "The port also has a road connection to the King Fahd Causeway, the 25 km link between Khobar in Saudi Arabia and Jasra in Bahrain, which is Bahrain's only land connection to the Arabian Peninsula. If the flanges are for a site in Saudi Arabia's Eastern Province, say in the RFQ whether they should be shipped to Bahrain and trucked over the causeway or shipped direct to a Saudi port, and the quotation states the freight basis for that route.",
+        ],
+      },
+      {
+        h2: 'Typical flanges by sector',
+        paras: ['The table shows the usual starting points by service. The quotation follows your line class or bill of materials, not this table.'],
+        table: {
+          head: ['Sector', 'Usual flanges and grades'],
+          rows: [
+            ['Refinery and gas plant', 'Weld neck and blind, A105, A182 F316L, F11/F22, Class 150–900'],
+            ['Ammonia, methanol and urea', 'A105; A350 LF2 where design temperature is below −29 °C; A182 F304L/F316L'],
+            ['Aluminium, pelletising and utilities', 'Carbon steel slip on and weld neck for water, air and gas lines, Class 150–300'],
+            ['Shipyard and seawater cooling', 'Duplex F51, super duplex F53 or 316L; blind flanges for test points'],
+            ['Sour service', 'NACE MR0175 / ISO 15156 hardness limits, when specified'],
+          ],
+        },
+      },
+      {
+        h2: 'Customs and documents',
+        paras: ['Bahrain is a member of the Gulf Cooperation Council, whose customs union has been fully operational since 1 January 2015. Ask your clearing agent to confirm the duty and any import requirement for HS heading 7307 before you order. We supply the commercial invoice, packing list, certificate of origin, bill of lading and EN 10204 3.1 MTC, with item descriptions that match your purchase order.'],
+      },
+    ],
+    faqs: [
+      { q: 'Which port should I name for delivery to Bahrain?', a: "Khalifa Bin Salman Port in Hidd, Bahrain's main gateway for container, general and Ro-Ro cargo, or your site address. Name the port and the Incoterm in the RFQ and the quotation states the freight basis." },
+      { q: 'Can flanges for an Eastern Province site in Saudi Arabia go through Bahrain?', a: 'Yes, if that is the route you choose. Khalifa Bin Salman Port has a road connection to the King Fahd Causeway to Khobar. Tell us the final site and who acts as importer in each country, and the quotation and shipping documents are made out for that route.' },
+      { q: 'Which flanges suit seawater cooling lines at a Bahrain plant?', a: 'Duplex F51 or super duplex F53 weld neck flanges, where chlorides and temperature are beyond what 316L handles. State the class, the facing and the pipe schedule so that the bore matches.' },
+      { q: 'Can you supply against a project vendor list or specification in Bahrain?', a: 'Tell us at the RFQ stage which specification or approved-manufacturer list applies. The quotation states what we can supply against it and lists any deviations. We do not claim approvals we do not hold.' },
+    ],
+    related: [['/export/saudi-arabia/', 'Flange supplier to Saudi Arabia'], ['/materials/duplex-2205-flanges/', 'Duplex 2205 (F51) flanges']],
+    sources: [
+      'https://en.wikipedia.org/wiki/Economy_of_Bahrain',
+      'https://en.wikipedia.org/wiki/Khalifa_Bin_Salman_Port',
+      'https://en.wikipedia.org/wiki/King_Fahd_Causeway',
+      'https://en.wikipedia.org/wiki/Gulf_Cooperation_Council',
+    ],
+  },
+
+  oman: {
+    metaTitle: 'Flange Supplier in Oman | ASME B16.5 | Remax Forge',
+    metaDescription: 'Forged flanges for Oman oil and gas, Sohar, Duqm and Salalah industry and desalination plants: ASME B16.5, A105, F316L, duplex. 3.1 MTC. Get a quote.',
+    h1: 'Flange Supplier & Exporter to Oman',
+    intro: 'Oman has produced oil since 1967. Its flange buyers range from the oil and gas fields of the interior to the port free zone at Sohar, the special economic zone at Duqm and the Port of Salalah, plus the gas-fired power and desalination plants. Specifications follow ASME B16.5 and B16.47 with ASTM grades. Remax Forge supplies weld neck, slip on, blind, socket weld, threaded and ring type joint (RTJ) flanges from Mumbai, each with an EN 10204 3.1 MTC.',
+    sections: [
+      {
+        h2: 'Oil, gas and the wider economy',
+        paras: ["Oil was discovered near Fahud, in the western desert, in 1964, and production began in 1967. Natural gas now increasingly fuels Oman's power generation and desalination. Gas processing, pipelines, power stations and desalination plants all use flanges, from carbon steel on gas lines to duplex on seawater intakes. Oman Vision 2040, launched in December 2020, focuses on diversifying the economy. Oman has been a member of the World Trade Organization since 2000 and is part of the GCC customs union, fully operational since 1 January 2015."],
+      },
+      {
+        h2: 'Sohar, Duqm and Salalah',
+        paras: [
+          'SOHAR Port and Freezone, in Liwa, is a deep-sea port with an adjacent free zone, planned around three industrial clusters: logistics, metals and petrochemicals. Construction of its petrochemical complex began in 2003, the free zone was established in 2010, and the port handles more than one million tonnes of cargo a week.',
+          'Duqm, about 550 km from Muscat, is the base of the Special Economic Zone at Duqm (SEZAD), which includes a 900-hectare refinery. In the south, the Port of Salalah, formerly known as Raysut, is the largest port in Oman and has operated since 1998, with a container terminal and a general cargo terminal. Name the port nearest your site, or the site address, with the Incoterm, and the quotation states the freight basis.',
+        ],
+      },
+      {
+        h2: 'Typical flanges for Omani service',
+        table: {
+          head: ['Service', 'Usual flanges and grades'],
+          rows: [
+            ['Oil and gas fields (ASME scope)', 'Weld neck and blind, A105, A350 LF2, RTJ at Class 900 and above'],
+            ['Sour service', 'NACE MR0175 / ISO 15156 hardness limits, when the order states it'],
+            ['Refinery and petrochemical plants', 'A105, A182 F304L/F316L, F11/F22, Class 150–900'],
+            ['Desalination and seawater intake', 'Duplex F51, super duplex F53; 316L where chloride levels allow'],
+            ['Metals and general industry', 'Carbon steel slip on and weld neck for water, air and fuel lines'],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      { q: 'Which Omani port should I name in the RFQ?', a: 'Sohar for the port free zone, Duqm for the special economic zone, Salalah in the south, or your site address. Name it with the Incoterm and the quotation states the freight basis.' },
+      { q: 'Which flanges suit desalination plant seawater lines?', a: 'Duplex F51 or super duplex F53, chosen by chloride level and temperature, with 316L only where your specification allows it. State the class, the facing and the pipe schedule for the bore.' },
+      { q: 'Can you supply ring type joint flanges for high-pressure field lines?', a: 'Yes. The ring grooves are machined to ASME B16.5 dimensions for the ring number on your data sheet, in A105, A350 LF2 or another grade your specification names.' },
+      { q: 'Can an inspector witness tests before the flanges leave for Oman?', a: 'Yes. Nominate the inspection agency with the order. Hydrostatic testing, UT, PMI and dimensional checks can then be witnessed at our Mumbai works, and the witnessed results are certified on EN 10204 3.2.' },
+    ],
+    related: [['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 (F53) flanges'], ['/products/flanges/rtj-face-flange-manufacturer/', 'Ring type joint (RTJ) flanges']],
+    sources: [
+      'https://en.wikipedia.org/wiki/Economy_of_Oman',
+      'https://en.wikipedia.org/wiki/SOHAR_Port_and_Freezone',
+      'https://en.wikipedia.org/wiki/Duqm',
+      'https://en.wikipedia.org/wiki/Port_of_Salalah',
+      'https://en.wikipedia.org/wiki/Gulf_Cooperation_Council',
+    ],
+  },
+
+  'united-arab-emirates': {
+    metaTitle: 'Flange Supplier to the United Arab Emirates | Remax Forge',
+    metaDescription: 'ASME B16.5 and B16.47 forged flanges for UAE refinery, petrochemical, bunkering and trading buyers in Abu Dhabi, Dubai, Sharjah and Fujairah. Get a quote.',
+    h1: 'Flange Supplier & Exporter to the United Arab Emirates',
+    intro: 'Flange buyers in the United Arab Emirates include the refinery and petrochemical complex at Ruwais and the industrial zones around Abu Dhabi, the businesses of the Jebel Ali Free Zone in Dubai, and the bunkering hub at Fujairah on the east coast. Specifications follow ASME B16.5 and B16.47 with ASTM grades. Remax Forge supplies weld neck, slip on, blind, socket weld, threaded, lap joint and ring type joint flanges from its Mumbai works, each with an EN 10204 3.1 MTC. If this is your first import from India, our UAE import guide covers duty, documents and inspection step by step.',
+    sections: [
+      {
+        h2: 'Main ports for flange cargo, by emirate',
+        paras: ['Name the port nearest your site, or the site address, with the Incoterm. The quotation states the freight basis.'],
+        table: {
+          head: ['Emirate', 'Port', 'What it offers'],
+          rows: [
+            ['Dubai', 'Jebel Ali', 'The largest man-made harbour and the biggest, busiest port in the Middle East, 35 km south-west of Dubai; opened in 1979, 67 berths, next to the Jebel Ali Free Zone'],
+            ['Abu Dhabi', 'Khalifa Port; Musaffah Port', "Abu Dhabi's container traffic moved from Zayed Port to Khalifa Port in December 2012, and the port links onshore to the Khalifa Industrial Zone (KIZAD). Musaffah Port is the dedicated port for the Musaffah industrial zone."],
+            ['Sharjah', 'Khor Fakkan', "Container terminal opened in 1979 in Sharjah's exclave on the Gulf of Oman, the only natural deep-sea port in the region"],
+            ['Fujairah', 'Port of Fujairah', 'The largest port on the east coast, on the Gulf of Oman, and the second-largest bunkering hub in the world'],
+          ],
+        },
+      },
+      {
+        h2: 'Where flanges are used in the UAE',
+        paras: [
+          "Petroleum and natural gas still play a central role in the UAE economy, especially in Abu Dhabi. Ruwais, the industrial city in Abu Dhabi's western region, is home to a large refinery and petrochemical complex. Musaffah, south-west of Abu Dhabi city, grew from an area of workshops, service and maintenance businesses into an industrial district, and the Khalifa Industrial Zone sits behind Khalifa Port. These plants and workshops order process flanges: carbon steel and chrome-moly weld neck flanges for refinery and steam lines, stainless steel for chemical service and duplex for seawater.",
+          'Dubai, with far smaller oil reserves, has diversified further and is the trading centre. The Jebel Ali Free Zone started operating in 1985 with 19 companies and by 2025 hosted more than 11,000 businesses from over 150 countries; about 1,500 Indian companies had a presence there in 2023. On the east coast, the Port of Fujairah is connected to the national rail line that runs west to Ruwais and the Saudi border near Ghuwaifat.',
+        ],
+      },
+      {
+        h2: 'Typical flanges and grades for UAE service',
+        table: {
+          head: ['Service', 'Usual flanges and grades'],
+          rows: [
+            ['Refining and petrochemicals', 'Weld neck, A105, A182 F316L, F11/F22/F91, Class 150–1500'],
+            ['Oil and gas production (ASME scope)', 'A105, A350 LF2, duplex F51, RTJ at Class 900 and above'],
+            ['Bunkering and fuel terminals', 'A105 weld neck, slip on and blind flanges, Class 150–300'],
+            ['Desalination and seawater', 'Duplex F51, super duplex F53, 316L where the specification allows'],
+            ['Large-bore cooling water and pipelines', 'ASME B16.47 Series A or Series B above NPS 24'],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      { q: 'Which UAE port should I name in the RFQ?', a: 'Jebel Ali for Dubai, Khalifa Port or Musaffah Port for Abu Dhabi, Khor Fakkan or Fujairah on the east coast, or your site address. Add the Incoterm and the quotation states the freight basis.' },
+      { q: 'Can you deliver to a company in the Jebel Ali Free Zone?', a: 'Yes. Give the free-zone company as consignee and the quotation and shipping documents are made out to it. Our UAE import guide covers the choice between free-zone and mainland delivery.' },
+      { q: 'Do you supply large-diameter flanges for UAE cooling water and pipeline work?', a: 'Yes, ASME B16.47 flanges above NPS 24, in Series A or Series B. State the series in the RFQ: the two have different bolt circles and thicknesses and do not interchange.' },
+      { q: 'Can you quote to an Abu Dhabi or Dubai project specification?', a: 'Yes. Send the specification or line class and we quote against it, listing any deviations. We do not claim end-user approvals, so raise any approved-manufacturer list at the RFQ stage.' },
+    ],
+    related: [['/export/uae/', 'Importing flanges from India to the UAE: step-by-step guide'], ['/standards/asme-b16-47/', 'ASME B16.47 Series A and B']],
+    sources: [
+      'https://en.wikipedia.org/wiki/Port_of_Jebel_Ali',
+      'https://en.wikipedia.org/wiki/Jebel_Ali_Free_Zone',
+      'https://en.wikipedia.org/wiki/Khalifa_Port',
+      'https://en.wikipedia.org/wiki/Mussafah',
+      'https://en.wikipedia.org/wiki/Khor_Fakkan',
+      'https://en.wikipedia.org/wiki/Port_of_Fujairah',
+      'https://en.wikipedia.org/wiki/Economy_of_the_United_Arab_Emirates',
+      'https://en.wikipedia.org/wiki/Ruwais_refinery',
+      'https://oxfordbusinessgroup.com/reports/uae-abu-dhabi/2020-report/economy/cluster-of-activity-with-expansion-of-its-petrochemicals-complex-ruwais-is-set-to-become-a-global-centre-for-downstream-industry',
+    ],
+  },
+
+  uae: {
+    country: 'UAE',
+    metaTitle: 'Import Flanges from India to the UAE | Remax Forge',
+    metaDescription: 'Buying forged flanges from India for UAE delivery: CEPA origin check, HS 7307, documents, inspection, free zone or mainland. Get a written quote.',
+    h1: 'Import Forged Flanges from India to the UAE',
+    intro: 'This page is for UAE buyers importing flanges directly from India for the first time. It follows the order as a purchasing team meets it: specification, duty and origin, documents, inspection and delivery. For ports, industries and the grades we supply, see our United Arab Emirates supplier page.',
+    sections: [
+      {
+        h2: 'Step 1: Send every supplier the same specification',
+        paras: ["Offers from different mills can only be compared if they quote the same item. For each line give the flange type, NPS and class (or DN and PN), facing, the bore or pipe schedule for weld neck flanges, the ASTM grade and the quantity. Attach the project's piping material specification if there is one: our quotation lists any point where we deviate from it."],
+      },
+      {
+        h2: 'Step 2: Check duty and preferential origin under CEPA',
+        paras: [
+          "The India–UAE Comprehensive Economic Partnership Agreement (CEPA) was signed on 18 February 2022 and entered into force on 1 May 2022. Whether your flanges get a preferential rate depends on the tariff line and on meeting the agreement's rules of origin. Flanges fall under HS heading 7307: subheading 7307.21 for stainless steel and 7307.91 for other steels such as carbon and alloy steel. The full tariff line beyond those six digits is confirmed by your broker.",
+          'Ask your customs broker for the duty on your exact tariff line, with and without the CEPA preference, before you compare an import offer with a local one. If the preference applies, tell us at order stage which certificate of origin your broker needs, so it is issued with the shipping documents.',
+        ],
+      },
+      {
+        h2: 'Step 3: List the documents on the purchase order',
+        list: [
+          'EN 10204 3.1 mill test certificate for every heat, with heat numbers that match the marking on the flanges; EN 10204 3.2 if your end user requires witnessed tests.',
+          'Certificate of origin (the CEPA certificate if your broker claims the preference), commercial invoice and packing list, all using the item descriptions and HS code from your purchase order.',
+          'Bill of lading consigned as your broker instructs: to the free-zone company or to the mainland importer.',
+          'Marking on each flange: manufacturer, material grade, class, size and heat number, so every flange can be traced to its MTC.',
+        ],
+      },
+      {
+        h2: 'Step 4: Agree inspection before the flanges leave Mumbai',
+        paras: ['Hydrostatic testing, ultrasonic testing (UT) and positive material identification (PMI) are done at our Mumbai works. If your end user wants them witnessed, nominate the third-party inspection agency with the purchase order and agree the inspection and test plan before production starts; witnessed results are then certified on EN 10204 3.2. If nobody witnesses the tests, our 3.1 MTC and test reports document them.'],
+      },
+      {
+        h2: 'Step 5: Choose free-zone or mainland delivery, then the Incoterm',
+        paras: [
+          'Decide who receives the goods before the order is placed. A company inside a free zone, such as the Jebel Ali Free Zone next to Jebel Ali port, and a mainland importer clear goods in different ways, so your broker confirms the route and the documents each one needs. The consignee on the bill of lading and the invoice must match that choice.',
+          'Then name the port (Jebel Ali, Khalifa Port, Khor Fakkan, Fujairah or another) or your site address, and the Incoterm. Freight, and who acts as importer of record, are confirmed in the written quotation; duty and clearance charges fall on the importer of record unless the contract says otherwise.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do flanges from India get a lower duty rate in the UAE under CEPA?', a: 'It depends on the tariff line. CEPA has been in force since 1 May 2022, and a preferential rate applies only where your line is covered and the flanges meet its rules of origin. Ask your customs broker for the rate on your line under HS heading 7307, and tell us at order stage if you need a CEPA certificate of origin.' },
+      { q: 'Which HS code applies to forged steel flanges?', a: 'HS 7307.21 covers flanges of stainless steel and 7307.91 covers flanges of other iron or steel, such as carbon and alloy steel. Your broker confirms the full UAE tariff line.' },
+      { q: 'Can an inspection agency appointed in the UAE witness tests in Mumbai?', a: 'Yes. Name the agency and send the inspection and test plan with the purchase order. Hydrostatic testing, UT, PMI and dimensional checks can then be witnessed before dispatch, and the results are certified on EN 10204 3.2.' },
+      { q: 'What should my purchase order state so that customs clearance and receiving inspection match?', a: 'The item descriptions and HS code you want on the invoice, the certificate type (EN 10204 3.1 or 3.2), the certificate of origin your broker needs, the consignee, and the marking you expect on each flange. We use the same descriptions on every document.' },
+    ],
+    related: [['/export/united-arab-emirates/', 'Flange supplier to the United Arab Emirates: ports, industries and grades'], ['/standards/asme-b16-5/', 'ASME B16.5 flange standard']],
+    sources: [
+      'https://www.moet.gov.ae/en/cepa_india',
+      'https://pib.gov.in/PressReleasePage.aspx?PRID=1821785',
+      'https://www.uktradeinfo.com/commodities/730721',
+      'https://blog.projectmaterials.com/quick-answers/epc/hs-code-flanges-gaskets/',
+      'https://en.wikipedia.org/wiki/Jebel_Ali_Free_Zone',
+      'https://en.wikipedia.org/wiki/Port_of_Jebel_Ali',
     ],
   },
 };
