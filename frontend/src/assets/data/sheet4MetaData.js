@@ -1035,7 +1035,8 @@ export const sheet4MetaData = {
   "/blogs/blind-flange-vs-spectacle-blind/": {
     "title": "Blind Flange vs Spectacle Blind: Which Isolation to Use",
     "description": "Blind flange vs spectacle blind compared: permanent end closure vs positive line isolation, turnaround safety and ASME B16.48 rules for each.",
-    "h1": "Blind Flange vs Spectacle Blind — Isolation Method Comparison"
+    "h1": "Blind Flange vs Spectacle Blind — Isolation Method Comparison",
+    "article": { "datePublished": "2025-10-10", "dateModified": "2026-12-22" }
   },
   "/blogs/blind-flange-vs-spectacle-blind": {
     "title": "Blind Flange vs Spectacle Blind — Isolation Method | Remax",

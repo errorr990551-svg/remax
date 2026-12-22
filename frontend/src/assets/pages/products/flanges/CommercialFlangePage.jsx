@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-import { Home, ChevronRight, CheckCircle2, ShieldCheck, ArrowRight, HelpCircle, FileText } from 'lucide-react';
+import { Home, ChevronRight, CheckCircle2, ShieldCheck, ArrowRight, HelpCircle, Play } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { newFlangePagesData } from '../../../data/newFlangePagesData.js';
 import { flangeApplicationContent, getCommercialFlangeFaqs } from '../../../data/flangeApplicationContent.js';
@@ -15,6 +15,7 @@ import {
   WhyChooseRemax, 
   HowToOrder 
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
+import SpectacleBlindVideo from '../../../components/products/flanges/SpectacleBlindVideo.jsx';
 
 const CommercialFlangePage = () => {
   const { pathname } = useLocation();
@@ -181,6 +182,12 @@ const CommercialFlangePage = () => {
                     {sec.list.map((li) => <li key={li} className="flex items-start gap-2 text-slate-700"><CheckCircle2 size={18} className="text-[#D71920] mt-0.5 shrink-0" />{li}</li>)}
                   </ul>
                 )}
+                {sec.videoLink && (
+                  <p>
+                    <a href={sec.videoLink[0]} className="inline-flex items-center gap-2 text-[#D71920] font-bold hover:underline"><Play size={16} fill="currentColor" aria-hidden="true" /> {sec.videoLink[1]}</a>
+                  </p>
+                )}
+                {sec.video && <div className="pt-4"><SpectacleBlindVideo stepsLink /></div>}
               </div>
             ))}
             {content.related && (

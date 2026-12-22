@@ -371,6 +371,7 @@ export const flangeProductContent = {
           'A closed valve can pass. Before people open a pig trap, enter a vessel or work on a compressor, most operators require positive isolation: a solid plate across the line. The spectacle blind (figure-8) does this with one part. One end is a solid blank, the other a ring spacer with the same bore as the pipe, joined by a web.',
           'Turning the blind round switches the line between open and isolated. Because the unused end hangs outside the flanges, anyone walking past can see the isolation status, which is why spectacle blinds are standard at battery limits, pig launchers and receivers, and equipment isolation points.',
         ],
+        videoLink: ['/products/flanges/spectacle-blind-flange/#procedure', 'Video: how to swing a spectacle blind (70 seconds)'],
       },
       {
         h2: 'Spectacle, paddle or spacer',

@@ -364,7 +364,7 @@ const Blind = () => {
               </div>
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 size={16} className="text-blue-600 shrink-0 mt-0.5" />
-                <span className="text-slate-700"><strong>Spectacle Blind</strong> = better for <strong>frequent open/close cycling</strong>. Stays permanently installed; rotated to switch.</span>
+                <span className="text-slate-700"><strong>Spectacle Blind</strong> = better for <strong>frequent open/close cycling</strong>. Stays permanently installed; rotated to switch. <Link to="/products/flanges/spectacle-blind-flange/#procedure" className="text-[#D71920] font-bold hover:underline">See how in a 70-second video</Link>.</span>
               </div>
             </div>
           </div>

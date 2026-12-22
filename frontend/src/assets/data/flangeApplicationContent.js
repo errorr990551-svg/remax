@@ -162,6 +162,7 @@ export const flangeApplicationContent = {
           'A closed valve is not positive isolation. Before work on a turbine, boiler, heater or fuel gas skid, maintenance procedures usually call for a physical blank in the line. A spectacle blind stays in the flanged joint permanently: one end is solid (line blanked), the other is a ring (line open). Turning it over switches the line between the two states, and the blind always shows which state the line is in.',
           'Typical locations are steam and feedwater branches to equipment taken out for maintenance, fuel gas supplies to gas turbines and boilers, chemical dosing connections and hydrotest break points.',
         ],
+        videoLink: ['/products/flanges/spectacle-blind-flange/#procedure', 'Video: how to swing a spectacle blind (70 seconds)'],
       },
       {
         h2: 'Spectacle blind, or paddle blank and spacer?',
@@ -216,6 +217,7 @@ export const flangeApplicationContent = {
           'Vessel and column entry, hot work near process lines and equipment handover all need the line physically blanked, not just valved off. Petrochemical sites install spectacle blinds at these points so that isolation can be applied and verified quickly at every shutdown. The visible solid or open end shows the line\'s status to anyone walking the unit.',
           'They are also placed at unit battery limits, so a single unit can be isolated while the rest of the complex keeps running, and at hydrotest break points where a section of new piping is tested before tie-in.',
         ],
+        videoLink: ['/products/flanges/spectacle-blind-flange/#procedure', 'Video: how to swing a spectacle blind (70 seconds)'],
       },
       {
         h2: 'Matching the blind to the line',
@@ -619,8 +621,10 @@ export const flangeApplicationContent = {
         "h2": "When a spectacle blind is the answer",
         "paras": [
           "Where a line must be isolated regularly for maintenance, catalyst changes or product switching, a spectacle blind stays in the line and is swung from the open ring to the solid blank. The handle of the turned figure-eight shows operators which side is in service. This gives positive isolation without removing a spool, which a closed valve alone does not.",
-          "In larger sizes the figure-eight becomes heavy, so the two halves are made as separate pieces: a paddle blank and a paddle spacer. They are installed and swapped the same way."
-        ]
+          "In larger sizes the figure-eight becomes heavy, so the two halves are made as separate pieces: a paddle blank and a paddle spacer. They are installed and swapped the same way.",
+          "The video shows how a spectacle blind is swung from open to closed before maintenance, and how to tell from outside which way it is set."
+        ],
+        "video": true
       },
       {
         "h2": "Rating and thickness",

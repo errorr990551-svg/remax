@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle } from 'lucide-react';
+import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle, Play } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { MaterialGradesTable, StandardsTable, FlangeFaceTypes, TestingInspection, DocumentsCertificates, SurfaceFinish, ExportMarkets, IndustriesApplications, WhyChooseRemax, HowToOrder, FlangeDimensionsTable, FlangeFAQs, RelatedFlanges } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
+import SpectacleBlindVideo from '../../../components/products/flanges/SpectacleBlindVideo.jsx';
 
 const TrustBar = () => (
   <div className="bg-[#0F172A] rounded-2xl px-6 py-4 mb-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
@@ -20,12 +21,15 @@ const SpectacleBlind = () => {
   const { openQuotePopup } = useQuotePopup();
   const scrollToSection = (id) => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
 
+  // Other pages link straight to a section (e.g. #procedure). ScrollToTop has just moved the page to the top, so go there again.
+  useEffect(() => { document.getElementById(window.location.hash.slice(1))?.scrollIntoView(); }, []);
+
   const navItems = [
     { label: "Overview", target: "overview" },
     { label: "Specifications", target: "specifications" },
     { label: "Material Grades", target: "materials" },
     { label: "Dimensions", target: "dimensions" },
-    { label: "Swinging Procedure", target: "procedure" },
+    { label: "How to Swing (Video)", target: "procedure" },
     { label: "Comparison", target: "comparison" },
     { label: "FAQ", target: "faq" }
   ];
@@ -64,11 +68,12 @@ const SpectacleBlind = () => {
     { label: "Lead Time", value: "7–21 days depending on size, class and material" },
   ];
 
+  // SAFETY: keep this order the same as in the video (SpectacleBlindVideo.jsx)
   const swingSteps = [
-    { title: "Isolate and make safe", desc: "Close the upstream and downstream valves, depressurise, drain and purge the line, and apply lockout / tagout under the work permit." },
-    { title: "Loosen the bolts", desc: "Remove all studs except the pivot stud through the web hole; slacken the remaining ones evenly." },
-    { title: "Spread the flanges", desc: "Open the joint with a flange spreader or jack screws just enough to clear the blind — do not lever on the gasket faces." },
-    { title: "Swing the figure-8", desc: "Rotate the blind 180° on the pivot stud so the required side (blind or spacer) sits in the line." },
+    { title: "Isolate and make safe", desc: "Close the upstream and downstream valves and apply lockout / tagout under the work permit. Then release the pressure, drain and purge the line, and check that the pressure reads zero." },
+    { title: "Loosen every stud", desc: "Slacken all the studs evenly, starting on the side away from you, so that anything still trapped comes out away from you. Do not take any stud out yet." },
+    { title: "Spread the flanges", desc: "Open the joint with a flange spreader or jack screws, just enough to clear the blind, and check that nothing is trapped inside. Do not lever on the gasket faces." },
+    { title: "Swing the figure-8", desc: "Leave the pivot stud in the web hole. Take out the other studs and the old gaskets, then rotate the blind 180° on the pivot stud so the side you need (blind or spacer) sits in the line." },
     { title: "Fit new gaskets", desc: "Install new gaskets on both faces. Spiral wound and ring joint gaskets must never be reused." },
     { title: "Re-bolt, torque and verify", desc: "Refit the studs, torque in a cross pattern to the specified value, leak test where required and update the blind register / tag." },
   ];
@@ -217,6 +222,9 @@ const SpectacleBlind = () => {
                   <p className="text-slate-600 text-sm">The figure-8 is swung through 180° so the solid disc sits between the flanges and the bore is fully closed. The spacer ring now hangs outside, so the position is easy to see.</p>
                 </div>
               </div>
+              <p className="mt-4">
+                <a href="#procedure" className="inline-flex items-center gap-2 text-[#D71920] font-bold hover:underline"><Play size={16} fill="currentColor" aria-hidden="true" /> Watch a blind being swung from open to closed (70 seconds)</a>
+              </p>
             </div>
             <div className="bg-slate-900 rounded-xl p-5">
               <p className="font-bold text-white text-sm mb-3">🛡️ WHY PLANTS SPECIFY SPECTACLE BLINDS</p>
@@ -414,9 +422,10 @@ const SpectacleBlind = () => {
         </div>
 
         {/* Swinging procedure */}
-        <div id="procedure" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
+        <div id="procedure" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12 scroll-mt-28">
           <h2 className="text-3xl font-extrabold text-[#0F172A] border-l-4 border-[#D71920] pl-3 mb-4">How to Swing a Spectacle Blind</h2>
-          <p className="text-slate-600 text-sm md:text-base font-medium mb-8">The typical sequence for changing a figure-8 blind from open to blind, or back. Always follow your site's work permit and isolation procedure.</p>
+          <p className="text-slate-600 text-sm md:text-base font-medium mb-8">The typical sequence for changing a figure-8 blind from open to blind, or back. Watch it in the video, or read the six steps below it. Always follow your site's work permit and isolation procedure.</p>
+          <div className="mb-10"><SpectacleBlindVideo /></div>
           <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {swingSteps.map((step, idx) => (
               <li key={idx} className="flex items-start gap-4 bg-slate-50 border border-slate-200 rounded-xl p-5">
