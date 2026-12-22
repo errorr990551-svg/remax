@@ -12,7 +12,8 @@ const serviceTable = [
   { service: 'Offshore platforms and FPSO', parts: 'Spectacle blinds, spades and spacers, weld neck flanges, socket weld fittings for utility lines', material: 'A350 LF2, A182 F316L, duplex and super duplex', url: '/products/flanges/spectacle-blind-flange/' },
 ];
 
-// Refinery units. Sources:
+// Refinery units. Checked against web search extracts of the pages below, not the full standards.
+// Sources:
 // Sulfidation onset ~260°C (500°F): https://inspectioneering.com/feature/mipi/dm/6
 // Low-silicon carbon steel (<0.10 wt% Si) and the CSB call for a 0.10% Si minimum:
 //   https://www.csb.gov/assets/1/17/Chevron_Final_Investigation_Report_2015-01-28.pdf
@@ -22,12 +23,18 @@ const serviceTable = [
 // API RP 945, Avoiding Environmental Cracking in Amine Units: https://standards.globalspec.com/std/14563443/rp-945
 // MR0103 / ISO 17945 vs MR0175 / ISO 15156: https://www.valvemagazine.com/articles/nace-mr0103-material-compliance
 //   https://fluidhandlingpro.com/news/difference-between-nace-mr0175-and-mr0103/
-// HF alkylation and Monel 400: see materialsData.js, monel-400-flanges
+// 5Cr / 9Cr sulfidation resistance: training deck based on API 571,
+//   https://www.slideshare.net/ssuser86189f/1698429352190pdf
+// HF residuals (Cu + Ni + Cr, usual target 0.15-0.20%) are refiners' practice, not confirmed as an API RP 751 limit:
+//   https://afpm.org/data-reports/technical-papers/qa-search/question-11-what-changes-have-refiners-made-metallurgy
+//   A105 flanges above 0.20%: https://www.ogj.com/home/article/17229926/inspection-program-evaluates-hf-alkylation-carbon-steel-piping
+//   200 HB weld limit: https://afpm.org/data-reports/technical-papers/qa-search/question-78-hf-alkylation-units-have-you-changed-your
+// Monel 400: see materialsData.js, monel-400-flanges
 const refineryRows = [
   { unit: 'Crude and vacuum units (hot sections)', attack: 'Sulfidation by the sulfur in the crude, from about 260°C (500°F) upward.', spec: '5Cr-½Mo (A182 F5 / A234 WP5) or 9Cr-1Mo (F9 / WP9) where carbon steel would thin too fast. Where carbon steel stays, ask for silicon-killed material with the silicon shown on the MTC: the 2012 Richmond refinery fire started in a crude unit pipe with 0.01% silicon, and A105 forgings are specified at 0.10-0.35% Si.', url: '/materials/alloy-steel-f11-f22-flanges/', link: 'Cr-Mo flanges' },
-  { unit: 'Hydrotreaters and hydrocrackers', attack: 'High-temperature hydrogen attack (HTHA) in hot, high-pressure hydrogen.', spec: 'A Cr-Mo grade chosen from the API RP 941 Nelson curves for the hydrogen partial pressure and temperature: 1¼Cr-½Mo (F11 / WP11) or 2¼Cr-1Mo (F22 / WP22). C-½Mo is now assessed on the carbon steel curve. Hot F22 lines often add a J-factor limit on the heat.', url: '/materials/alloy-steel-f11-f22-flanges/', link: 'F11 and F22 flanges' },
+  { unit: 'Hydrotreaters and hydrocrackers', attack: 'High-temperature hydrogen attack (HTHA) in hot, high-pressure hydrogen.', spec: 'A Cr-Mo grade chosen from the API RP 941 Nelson curves for the hydrogen partial pressure and temperature: 1¼Cr-½Mo (F11 / WP11) or 2¼Cr-1Mo (F22 / WP22). C-½Mo is now assessed on the carbon steel curve. Some F22 specifications also cap the J-factor, a screen for temper embrittlement.', url: '/materials/alloy-steel-f11-f22-flanges/', link: 'F11 and F22 flanges' },
   { unit: 'Amine treating and sour water', attack: 'Amine stress corrosion cracking and wet H2S cracking, mostly next to welds.', spec: 'Carbon steel (A105, A234 WPB) with post-weld heat treatment per API RP 945, and hardness limits per NACE MR0103 / ISO 17945, the refinery sour service standard.', url: '/products/flanges/sour-service-nace-flange/', link: 'Sour service flanges' },
-  { unit: 'HF alkylation', attack: 'Hydrofluoric acid corrosion.', spec: 'Carbon steel with the composition and hardness controls of API RP 751, and Monel 400 (ASTM B564, UNS N04400) flanges where the licensor specification calls for alloy 400.', url: '/materials/monel-400-flanges/', link: 'Monel 400 flanges' },
+  { unit: 'HF alkylation', attack: 'Hydrofluoric acid corrosion.', spec: 'Carbon steel with a cap on residual copper, nickel and chromium and a weld hardness limit, both from your specification. A forging can pass ASTM A105 and still carry more residuals than HF units usually accept, so write the cap on the RFQ. Monel 400 (ASTM B564, UNS N04400) flanges where the licensor specification calls for alloy 400.', url: '/materials/monel-400-flanges/', link: 'Monel 400 flanges' },
   { unit: 'Isolation points in every unit', attack: 'Positive isolation needed for vessel entry and turnaround work.', spec: 'Spectacle blinds, spades and spacers to ASME B16.48, in the same material and pressure class as the line.', url: '/products/flanges/spectacle-blind-flange/', link: 'Spectacle blinds' },
 ];
 
