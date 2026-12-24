@@ -31,9 +31,35 @@ function exportCitiesSplit() {
   }
 }
 
+// marketAreaData.js (132 Indian cities, 1.6 MB) and cityNotes/ (the researched ones) are served as one
+// chunk per city, so /vadodara/ downloads only Vadodara.
+const INDIA_FILE = path.resolve('src/assets/data/marketAreaData.js')
+const NOTES_FILE = path.resolve('src/assets/data/cityNotes/index.js')
+const C = 'virtual:india-cities/'
+function indiaCitiesSplit() {
+  return {
+    name: 'india-cities-split',
+    resolveId: (id) => (id.startsWith(C) ? '\0' + id : null),
+    async load(id) {
+      if (!id.startsWith('\0' + C)) return null
+      this.addWatchFile(INDIA_FILE)
+      this.addWatchFile(NOTES_FILE)
+      const [{ marketAreaData }, { cityNotes }] = await Promise.all([INDIA_FILE, NOTES_FILE].map((f) => import(pathToFileURL(f).href)))
+      const part = id.slice(C.length + 1)
+      if (part === 'loaders') {
+        return `export const cityLoaders = {${Object.keys(marketAreaData).map((c) => `${JSON.stringify(c)}: () => import(${JSON.stringify(C + 'city/' + c)})`).join(',')}};`
+      }
+      const c = part.replace(/^city\//, '')
+      const { schema = [], ...data } = marketAreaData[c] || {}
+      if (!data.city) throw new Error(`india-cities-split: unknown module ${id}`)
+      return `export default ${JSON.stringify({ ...data, schema: schema.filter((s) => s['@type'] === 'Service'), notes: cityNotes[c] || null })};`
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), exportCitiesSplit()],
+  plugins: [react(), exportCitiesSplit(), indiaCitiesSplit()],
   build: {
     target: 'es2020',
     cssCodeSplit: true,
@@ -45,9 +71,6 @@ export default defineConfig({
           // Rollup so they ship with the pages that use them instead of one sitewide vendor file.
           if (/node_modules\/(react|react-dom|scheduler|react-router|react-router-dom)\//.test(id)) {
             return 'vendor-react';
-          }
-          if (id.includes('marketAreaData.js')) {
-            return 'data-market-area';
           }
           if (id.includes('exportCitiesData.js')) {
             return 'data-export-cities';

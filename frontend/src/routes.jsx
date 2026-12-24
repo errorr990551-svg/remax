@@ -4,6 +4,7 @@ import { Route, Navigate } from 'react-router-dom';
 import { newFlangePagesData } from './assets/data/newFlangePagesData.js';
 import { lazyPage } from './lazyPage.jsx';
 import { loadExportCountry } from './assets/data/exportCities.js';
+import { loadIndiaCity } from './assets/data/indiaCities.js';
 
 // Every page is its own chunk so a visit only downloads the code (and data files) that page needs.
 const Home = lazyPage(() => import('./assets/pages/Home.jsx'));
@@ -105,7 +106,11 @@ const SocketWeldNipple = lazyPage(() => import('./assets/pages/products/socketWe
 const SocketWeldBushing = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldBushing.jsx'));
 const SocketWeldPlug = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldPlug.jsx'));
 const MarketArea = lazyPage(() => import('./assets/pages/MarketArea.jsx'));
-const CityPage = lazyPage(() => import('./assets/pages/CityPage.jsx'));
+// The city's own data is loaded with the page chunk, so the first render never suspends.
+const CityPage = lazyPage((p) => Promise.all([
+  import('./assets/pages/CityPage.jsx'),
+  p?.cityName && loadIndiaCity(p.cityName.toLowerCase()),
+]).then(([m]) => m));
 const CityPageStrategy = lazyPage(() => import('./assets/pages/CityPageStrategy.jsx'));
 const StateHubPage = lazyPage(() => import('./assets/pages/StateHubPage.jsx'));
 const IndiaStateHub = lazyPage(() => import('./assets/pages/IndiaStateHub.jsx'));

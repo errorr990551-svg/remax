@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight, CheckCircle2, Copy, Check } from 'lucide-react';
 import { useQuotePopup } from '../../context/QuotePopupContext.jsx';
 import usePageSchema, { faqSchema } from './usePageSchema.js';
+import { unit } from './richText.js';
 
 // Shared layout for the buyer guides: the answer first, then the tables, what to write on the
 // order, common questions and the sources. Titles and dates live in data/sheet4MetaData.js.
@@ -11,9 +12,6 @@ import usePageSchema, { faqSchema } from './usePageSchema.js';
 export const A = ({ to, children }) => (
   <Link to={to} className="font-semibold text-[#B3141A] underline underline-offset-2 hover:text-[#0F172A]">{children}</Link>
 );
-
-// Keeps a number and its unit on the same line ("60 °C", "8 mm").
-const unit = (x) => (typeof x === 'string' ? x.replace(/(\d) (°C|mm|in|MPa|ksi|kg|lb|bar)(?![\w-])/g, '$1\u00a0$2') : x);
 
 export const P = ({ children }) => <p className="max-w-3xl">{React.Children.map(children, unit)}</p>;
 
@@ -131,9 +129,10 @@ export const OrderText = ({ product, text, label = 'Put this in the quote form' 
  * faqs: [{ q, a, more?: [path, label] }]   related: [[path, name, note?]]
  * sources: [[url, name, what it was used for]]   checked: ['2026-12-23', '23 December 2026']
  * notice: optional small print under the sources, such as a trademark line
+ * schemas: optional extra JSON-LD for this page (the FAQPage block is added here)
  */
-const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related, sources, checked, closing, notice }) => {
-  usePageSchema([faqSchema(faqs)]);
+const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related, sources, checked, closing, notice, schemas = [] }) => {
+  usePageSchema([...schemas, faqSchema(faqs)]);
   // Other pages link to a section (such as #check). ScrollToTop has just moved the page to the top, so go there again.
   useEffect(() => { document.getElementById(window.location.hash.slice(1))?.scrollIntoView(); }, []);
   return (

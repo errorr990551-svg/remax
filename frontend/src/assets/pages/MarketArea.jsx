@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import MetaTags from '../components/common/MetaTags.jsx';
-import { marketAreaData } from '../data/marketAreaData.js';
 
 const MarketArea = () => {
   const states = [

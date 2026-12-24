@@ -1,41 +1,32 @@
 import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { ArrowRight, ShieldCheck, Globe, Settings, Clock, CheckCircle2, Factory, Award, Truck, PenTool, ChevronLeft, ChevronRight, HelpCircle, ChevronDown, ChevronUp, Home } from 'lucide-react';
+import { ArrowRight, Globe, CheckCircle2, Factory, Award, Truck, PenTool, ChevronRight, ChevronDown, Home } from 'lucide-react';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
 import { useProductMenu } from '../context/ProductMenuContext.jsx';
 import MetaTags from '../components/common/MetaTags.jsx';
 import NotFound from './NotFound.jsx';
-import { marketAreaData } from '../data/marketAreaData.js';
+import { getIndiaCity } from '../data/indiaCities.js';
 import { INDIA_STATES } from '../data/indiaStates.js';
 import usePageSchema, { faqSchema } from '../components/common/usePageSchema.js';
 import FlangeRfqBlock from '../components/common/FlangeRfqBlock.jsx';
+import ClientLogos from '../components/common/ClientLogos.jsx';
+import CityGuide from './CityGuide.jsx';
 
-const CityPage = () => {
-  const { cityName } = useParams();
+// City layout for towns without researched notes. The researched ones use CityGuide.jsx.
+const CityTemplate = ({ slug: lowercaseCity, data }) => {
   const { openQuotePopup } = useQuotePopup();
   const { openProductMenu } = useProductMenu();
-  
-  const lowercaseCity = cityName?.toLowerCase();
-  
-  // Resolve key to support flat lookup
-  const data = marketAreaData[lowercaseCity];
-
   const [openFaqIndex, setOpenFaqIndex] = useState(null);
 
   // Service + FAQPage schema for this city (breadcrumbs come from SEOManager)
-  const serviceSchema = (data?.schema || []).find((schema) => schema['@type'] === 'Service');
-  usePageSchema(data ? [
-    ...(serviceSchema ? [{ ...serviceSchema, url: `https://remaxforge.com/${lowercaseCity}/` }] : []),
+  usePageSchema([
+    ...data.schema.map((s) => ({ ...s, url: `https://remaxforge.com/${lowercaseCity}/` })),
     ...(data.faqs?.length ? [faqSchema(data.faqs)] : []),
-  ] : []);
+  ]);
 
   const toggleFaq = (index) => {
     setOpenFaqIndex(openFaqIndex === index ? null : index);
   };
-
-  if (!lowercaseCity || !data) {
-    return <NotFound />;
-  }
 
   // State of this city, for the breadcrumb (links to the state hub where one exists)
   const cityState = INDIA_STATES.find((st) => st.cities.some((c) => c.path === `/${lowercaseCity}/`));
@@ -43,32 +34,6 @@ const CityPage = () => {
   // Route and road transit time come from the city's logistics note
   const route = data.logistics?.match(/Route:\s*([^.]+?)\.\s/)?.[1];
   const transitDays = Number(data.logistics?.match(/≈\s*(\d+(?:\.\d+)?)\s*day/)?.[1]);
-
-  const clientLogos = [
-    "/images/1.webp", "/images/3.webp", "/images/4.webp", "/images/5.webp", "/images/6.webp", "/images/8.webp", "/images/9.webp", "/images/10.webp", "/images/11.svg", "/images/12.webp", "/images/13.webp", "/images/14.webp", "/images/15.webp", "/images/16.webp", "/images/17.webp", "/images/19.webp", "/images/c2.webp", "/images/Adani_2012_logo.webp", "/images/air-products-logo.webp", "/images/Arcelor_Mittal.svg.webp", "/images/BHEL_logo.svg.webp", "/images/bhilosa.webp", "/images/deccan.webp", "/images/deepak-chem-tech.webp", "/images/DESMET.jpg.webp", "/images/gardner-denver.webp", "/images/gnfc.webp", "/images/godrej-logo.jpg.webp", "/images/gujrat-state-fertilizers.webp", "/images/Hindustan-Petroleum.webp", "/images/indian-oil.jpg.webp", "/images/isrro.jpg.webp", "/images/jindal-steel.webp", "/images/jsw.webp", "/images/larsen.webp", "/images/linde.webp", "/images/nrl-og-logo.webp", "/images/ongc.webp", "/images/paharpur.webp", "/images/pidilite-logo.jpg.webp", "/images/Praj.jpg.webp", "/images/Shree_Renuka_Sugars.jpg.webp", "/images/tata-steel.jpg.webp", "/images/thyssenkurpp.webp", "/images/upl.webp", "/images/wipro-logo-300x300.webp"
-  ];
-
-  const getClientAltText = (logoPath) => {
-    const filename = logoPath.split('/').pop().split('.')[0];
-    let name = filename
-      .replace(/[-_]logo/gi, '')
-      .replace(/_\d+/g, '')
-      .replace(/-\d+x\d+/g, '')
-      .replace(/[_-]/g, ' ');
-    name = name.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-    
-    if (name === "Bhel") return "BHEL";
-    if (name === "Isrro") return "ISRO";
-    if (name === "Gnfc") return "GNFC";
-    if (name === "Ongc") return "ONGC";
-    if (name === "Upl") return "UPL";
-    if (name === "Jsw") return "JSW";
-    
-    if (/^\d+$/.test(name)) {
-      return "Industrial Partner";
-    }
-    return name;
-  };
 
   return (
     <div className="w-full font-sans">
@@ -79,21 +44,6 @@ const CityPage = () => {
         canonical={`https://remaxforge.com/${lowercaseCity}/`}
         robots="index, follow"
       />
-      <style>
-        {`
-          @keyframes infinite-scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-          }
-          .animate-infinite-scroll {
-            animation: infinite-scroll 35s linear infinite;
-          }
-          .animate-infinite-scroll:hover {
-            animation-play-state: paused;
-          }
-        `}
-      </style>
-
       {/* Hero Section */}
       <div className="relative w-full min-h-[600px] md:h-[700px] flex items-center pt-24 md:pt-0">
         <div 
@@ -514,40 +464,12 @@ const CityPage = () => {
         </div>
       </div>
 
-      {/* Clients Infinite Scroll */}
       <div className="pt-32 pb-24 bg-white border-t border-slate-100 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-14 text-center">
           <h2 className="text-3xl md:text-4xl font-extrabold text-[#0F172A] mb-4">Our Clients</h2>
           <div className="h-1 w-20 mx-auto rounded bg-[#D71920]"></div>
         </div>
-        <div className="relative w-full overflow-hidden">
-          <div className="flex w-max animate-infinite-scroll">
-            <div className="flex gap-20 px-12 items-center">
-              {clientLogos.map((logo, index) => (
-                <div key={`logo-1-${index}`} className="flex-shrink-0 w-36 h-24 flex items-center justify-center">
-                  <img 
-                    src={logo} 
-                    alt={`${getClientAltText(logo)} logo`} 
-                    loading="lazy" 
-                    className="max-w-full max-h-full object-contain filter grayscale hover:grayscale-0 transition-all duration-300" 
-                  />
-                </div>
-              ))}
-            </div>
-            <div className="flex gap-20 px-12 items-center">
-              {clientLogos.map((logo, index) => (
-                <div key={`logo-2-${index}`} className="flex-shrink-0 w-36 h-24 flex items-center justify-center">
-                  <img 
-                    src={logo} 
-                    alt={`${getClientAltText(logo)} logo`} 
-                    loading="lazy" 
-                    className="max-w-full max-h-full object-contain filter grayscale hover:grayscale-0 transition-all duration-300" 
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+        <ClientLogos />
       </div>
 
       {/* FAQ Section */}
@@ -612,6 +534,13 @@ const CityPage = () => {
       )}
     </div>
   );
+};
+
+const CityPage = () => {
+  const slug = useParams().cityName?.toLowerCase();
+  const data = slug ? getIndiaCity(slug) : null;
+  if (!data) return <NotFound />;
+  return data.notes ? <CityGuide slug={slug} data={data} /> : <CityTemplate slug={slug} data={data} />;
 };
 
 export default CityPage;
