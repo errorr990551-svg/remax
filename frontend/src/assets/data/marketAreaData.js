@@ -37076,8 +37076,8 @@ export const marketAreaData = {
             "url": "/products/forged-fittings/"
           },
           {
-            "name": "Hardox Plate",
-            "url": "/product-details/hardox-plate/"
+            "name": "Hardox Plate for Delhi NCR",
+            "url": "/product-details/hardox-plate-delhi-ncr/"
           }
         ]
       }

@@ -628,7 +628,7 @@ const ORDER_DETAILS = {
     ],
   },
   plate: {
-    intro: 'Give the details below for each plate and you get a written quote the first time, without a round of questions. Attach the drawing if you need cut pieces.',
+    intro: 'Give the details below for each plate and you get a written quote the first time, without a round of questions. If you need cut pieces, write the sizes in the form, then email the drawing to the address it shows you.',
     steps: [
       "Grade, and if only one brand or mill is accepted",
       "Thickness in mm or inches",

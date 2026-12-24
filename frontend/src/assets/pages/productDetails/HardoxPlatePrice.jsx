@@ -159,6 +159,8 @@ const related = [
   ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500', 'When the cheaper plate is good enough.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'Which grade to price.'],
   ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (Strenx) vs Hardox', 'If the part carries load as well.'],
+  ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, delivery to Faridabad and the rest of NCR.'],
+  ['/product-details/hardox-plate-uae/', 'Hardox plate for the UAE', 'Which sizes fit a container, duty and papers.'],
   ['/tech-info/weight-chart/', 'Steel weight formulas', 'Pipe, bar, sheet and other shapes.'],
   ['/product-details/boiler-quality-plate/', 'Boiler quality plate', 'Plate for boilers and pressure vessels.'],
 ];

@@ -1,5 +1,5 @@
 // Draws the diagrams for the buyer guides, from the same data as the tables on the pages.
-// Run: node content-plan/diagrams/guides.mjs   (writes frontend/public/images/guides/*.webp)
+// Run: node content-plan/diagrams/guides.mjs [name ...]   (writes frontend/public/images/guides/*.webp; no name = all)
 // 1200 x 900 with big labels, so they still read at phone width. No contact details (CLAUDE.md).
 import { createRequire } from 'module';
 import fs from 'fs';
@@ -111,16 +111,43 @@ const trace = T(40, 84, 'One heat number, three places', 50, { a: 'start', w: 70
   + card(40, 'Mill certificate 3.1', [['Heat 4C217', 1], ['Grade A105N'], ['Chemistry, strength']])
   + card(660, 'Packing list', [['Heat 4C217', 1], ['Crate 3 of 12'], ['NPS 6, 40 pcs']]) + site;
 
+// 8. Plate widths against the 2.6 m vehicle limit, seen from behind the trailer
+const mx = (m) => 600 + m * 300;
+const plate = (y, w, c, label) => T(600, y - 20, label, 44, { w: 700 }) + R(mx(-w / 2), y, w * 300, 30, c, { rx: 3 });
+const tyre = (x) => R(x, 690, 74, 128, NAVY, { rx: 16 }) + R(x + 20, 722, 34, 64, STEEL, { rx: 8 });
+const width = T(600, 66, 'How wide a plate can go by road', 50, { w: 800 }) + T(600, 124, 'Red lines: 2.6 m, the widest a vehicle may be', 40, { c: GREY })
+  + [-1.3, 1.3].map((m) => L(mx(m), 154, mx(m), 818, RED, 5, '16 12')).join('')
+  + plate(232, 2, BLUE, '2 m plate: fits') + plate(362, 2.5, BLUE, '2.5 m plate: fits') + plate(492, 3.35, RED, '3.35 m plate: needs a permit')
+  + R(mx(-1.25), 604, 750, 40, STEEL, { s: LINE, sw: 4, rx: 4 }) + R(430, 648, 340, 34, '#94A3B8', { s: LINE, sw: 4 }) + R(300, 738, 600, 26, '#64748B')
+  + [262, 344, 782, 864].map(tyre).join('') + R(mx(-1.25) + 14, 613, 44, 22, RED, { rx: 3 }) + R(mx(1.25) - 58, 613, 44, 22, RED, { rx: 3 })
+  + L(60, 820, 1140, 820, LINE, 4) + site;
+
+// 9. A 20 ft container, full by weight: end view of the door, then the length
+const ex = 60, ey = 610, m1 = 200; // door opening 2.34 x 2.292 m, floor at y = 610
+const LEN = (m) => 60 + m * 160;
+const crate = T(40, 66, 'A 20 ft container fills up by weight', 50, { a: 'start', w: 800 })
+  + R(ex - 14, ey - 2.4 * m1 - 14, 2.34 * m1 + 28, 2.4 * m1 + 28, '#94A3B8', { s: LINE, sw: 4, rx: 6 }) + R(ex, ey - 2.292 * m1, 2.34 * m1, 2.292 * m1, '#fff', { s: LINE, sw: 4 })
+  + T(ex + 234, 330, 'Empty space', 46, { c: GREY })
+  + [0.35, 1.17, 1.99].map((m) => R(ex + m * m1 - 14, ey - 20, 28, 18, '#A16207')).join('') + R(ex + 34, ey - 80, 400, 60, BLUE, { rx: 3 })
+  + T(ex + 234, ey - 100, '30 cm of plate', 44, { w: 700 })
+  + T(580, 190, 'Door: 2.34 m wide', 46, { a: 'start', w: 800 }) + T(580, 248, '2 m plate goes in', 42, { a: 'start' }) + T(580, 304, '2.5 m plate does not', 42, { a: 'start' })
+  + T(580, 412, 'Limit: 28.13 tonnes', 46, { a: 'start', w: 800 }) + T(580, 470, '30 plates of 10 mm,', 42, { a: 'start' }) + T(580, 526, '2 m × 5.8 m, reach it', 42, { a: 'start' })
+  + R(LEN(0), 656, 5.9 * 160, 148, '#fff', { s: LINE, sw: 4 }) + T(LEN(0), 858, 'Inside length: 5.9 m', 44, { a: 'start', w: 800 })
+  + R(LEN(0) + 4, 672, 5.8 * 160 - 4, 52, BLUE, { rx: 3 }) + T(LEN(0) + 24, 712, '5.8 m plate: fits', 38, { a: 'start', w: 700, c: '#fff' })
+  + R(LEN(0) + 4, 736, 5.9 * 160 - 6, 52, '#94A3B8') + R(LEN(5.9), 736, 16, 52, RED) + T(LEN(0) + 24, 776, '6 m plate: too long', 38, { a: 'start', w: 700 })
+  + T(LEN(6) + 14, 776, '10 cm', 38, { a: 'start', w: 700 }) + site;
+
 const DRAW = {
   'raised-face-vs-flat-face-flange': rfff, 'asme-b16-47-series-a-vs-series-b': series, 'hardox-vs-ar400-ar450-ar500-hardness': hard,
   'strenx-chassis-hardox-body-tipper': tipper, 'dn65-pn16-4-hole-vs-8-hole-flange': dn65, 'duplex-f51-vs-316l-flange-pressure-rating': rating,
-  'flange-marking-heat-number-traceability': trace,
+  'flange-marking-heat-number-traceability': trace, 'plate-width-by-road-india': width, 'hardox-plate-20-ft-container-weight-limit': crate,
 };
+const only = process.argv.slice(2);
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
 const cdp = await page.context().newCDPSession(page);
 fs.mkdirSync(OUT, { recursive: true });
-for (const [name, svg] of Object.entries(DRAW)) {
+for (const [name, svg] of Object.entries(DRAW).filter(([n]) => !only.length || only.includes(n))) {
   await page.setContent(`<body style="margin:0;background:#fff"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" style="display:block;font-family:Inter,Arial,sans-serif">${svg}</svg></body>`);
   // Anything drawn outside the picture, or labels that run into each other, is a mistake: say so
   const bad = await page.evaluate(() => {

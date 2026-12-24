@@ -1514,6 +1514,38 @@ export const sheet4MetaData = {
       }
     ]
   },
+  "/product-details/hardox-plate-delhi-ncr/": {
+    "title": "Hardox Plate Supplier for Delhi NCR & Faridabad | Remax",
+    "description": "SSAB Hardox 400, 450, 500 and 600 plate for Faridabad, Gurugram, Noida, Ghaziabad and Delhi. Grades by job, truck rules, cutting and a written quote.",
+    "h1": "Hardox Plate Supplier for Delhi NCR and Faridabad",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    "guide": true,
+    "crumbs": [
+      {
+        "name": "Hardox Plate",
+        "path": "/product-details/hardox-plate/"
+      }
+    ]
+  },
+  "/product-details/hardox-plate-uae/": {
+    "title": "Hardox Plate Supplier to the UAE: Sizes, Duty, Papers",
+    "description": "SSAB Hardox plate shipped from Mumbai to the UAE. See which sizes fit a container, the 5% duty and the papers to ask for, then get a written quote.",
+    "h1": "Hardox Plate Supplier to the UAE, Shipped from India",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    "guide": true,
+    "crumbs": [
+      {
+        "name": "Hardox Plate",
+        "path": "/product-details/hardox-plate/"
+      }
+    ]
+  },
   "/blogs/hardox-vs-ar400/": {
     "title": "Hardox vs AR400, AR450 and AR500: Which Plate to Buy",
     "description": "AR400 can come from any mill. Hardox is SSAB’s brand. Compare hardness, wear life, bending and welding, see Hardox 450 vs 500, and copy the order wording.",

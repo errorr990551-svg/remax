@@ -272,13 +272,15 @@ export const pageGuides = {
         ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500, and how to check genuine plate'],
         ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs Hardox 450'],
         ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (now Strenx) vs Hardox'],
+        ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR and Faridabad: grades by job, delivery and truck rules'],
+        ['/product-details/hardox-plate-uae/', 'Hardox plate for the UAE: container sizes, duty and papers'],
       ] },
     ],
   },
   '/contact/': {
     sections: [
       { h2: 'What to include in your enquiry', paras: [
-        'A flange enquiry can be quoted in one reply when it carries the details below. Copy them from your purchase requisition or line list, or attach the drawing or bill of materials to the message.'],
+        'A flange enquiry can be quoted in one reply when it carries the details below. Copy them from your purchase requisition or line list. The form has no attachment box, so email a drawing or bill of materials to the address you see after sending it.'],
         list: [
           'Flange type: weld neck, slip-on, blind, socket weld, threaded, lap joint or spectacle blind',
           'Standard and size: ASME B16.5 (NPS ½"–24") or ASME B16.47 for larger sizes, or your drawing for a custom flange',
@@ -296,7 +298,7 @@ export const pageGuides = {
     ],
     faqs: [
       { q: 'Do I need a drawing to get a flange quote?', a: 'Not for standard flanges. The type, size, class, facing, material and quantity are enough. A drawing is needed only for a custom or non-standard flange.' },
-      { q: 'Can I send one enquiry for several flange types?', a: 'Yes. List each item on its own line, or attach your bill of materials, and every line is priced on the same quotation.' },
+      { q: 'Can I send one enquiry for several flange types?', a: 'Yes. List each item on its own line, and every line is priced on the same quotation. If the bill of materials is long, send the form first and then email the file to the address it shows you.' },
       { q: 'Which certificate comes with the flanges?', a: 'An EN 10204 3.1 mill test certificate as standard, traced by heat number to each flange. An EN 10204 3.2 certificate can be quoted on request.' },
     ],
   },
