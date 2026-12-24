@@ -34,7 +34,7 @@ Each fact is taken from the live site source. Add a new fact only with a source.
 ## Writing about Hardox (SSAB's trademark rules, checked 2026-12-24)
 
 - Use the name only for real SSAB plate. Never write "Hardox type", "Hardox-like" or "Hardox equivalent" about our plate.
-- Follow it with what it is ("Hardox plate", "Hardox wear plate"). We supply plate, cut or whole, not "Hardox liners".
+- Follow it with what it is ("Hardox plate", "Hardox wear plate"). We supply plate, not "Hardox liners". Cutting is not confirmed by the owner, so do not offer it.
 - Never list it as a flange or fitting material: no flange standard includes it.
 - Keep the line "Hardox® is a trademark of the SSAB group of companies." on the Hardox pages.
 - No Hardox or SSAB logo without SSAB's written permission.
@@ -45,8 +45,11 @@ Each fact is taken from the live site source. Add a new fact only with a source.
   Change them there: the sizes page, its checker, its table and its drawing all read from it.
 - Those are the sizes SSAB makes. Never word them as our stock. The mill's order minimums (2.5, 3.5 and 4 tonnes of one size,
   a whole coil of sheet) are SSAB's rules, not our minimum order.
-- We supply Hardox 400, 450, 500 and 600 plate. The owner has not said if they supply Hardox **sheet** (thin sizes from a coil),
-  500 Tuf, 550, HiTemp or round bar: the pages say "the quote will say if we can supply it".
+- **Not confirmed by the owner** (asked in the brief of 8 December 2026, "Buy Hardox Plates Online in India"): which grades we
+  supply, sheet, round bar, cutting and how, minimum order, payment terms, how long a quote is valid, delivery to any pin code in
+  India, plate numbers on the packing list, third-party inspection, whether the 30-minute quote holds at night and on Sundays, and
+  SSAB dealer status. Don't state any of these about Hardox. Write "the quote will say if we can supply it". Confirmed since then:
+  the plate is made by SSAB with SSAB's certificate, and it goes to Delhi NCR.
 - The body builders on the Hardox 450 page (KH-Kipper, Joper, Fuhrmann) are SSAB's customers. Never suggest that they are ours.
 - Yield strength and impact energy of Hardox 400 to 600 are typical values. SSAB guarantees hardness, thickness, flatness and
   bending. Only Hardox 500 Tuf has a guaranteed impact value.

@@ -13,6 +13,7 @@ const QUOTE = {
   product: 'Hardox plate for Delhi NCR',
   message: 'Grade: Hardox __. Thickness __ mm, size __ × __ mm, quantity __. Full plates or cut to drawing: __. Bolt holes: yes / no. Used for: __. Site (city, and inside or outside Delhi): __. Crane or forklift at site: __ tonnes. Needed by: __.',
   label: 'Get a quote for NCR delivery',
+  note: 'The quote comes in writing, with the delivery date on it.',
 };
 
 const ORDER = `Hardox 500 plate, 12 mm, cut to drawing with bolt holes: 24 pieces
@@ -43,7 +44,7 @@ const sections = [
             ['Hot-mix (asphalt) plants', 'Hot sand and stone', '500 Tuf to 600 for liner plates'],
             ['Skips, waste containers and rubble recycling', 'Broken concrete with steel in it, and scrap', '500 Tuf for the floor and sides, 500 to 600 inside shredders'],
           ]}
-          note="From SSAB’s guides for quarries, road building, cement plants, buckets and recycling. Treat them as a starting point, because rock size and impact matter too. We supply 400, 450, 500 and 600. If you want 500 Tuf or 550, name it on the form and the quote will say if we can supply it."
+          note="From SSAB’s guides for quarries, road building, cement plants, buckets and recycling. Treat them as a starting point, because rock size and impact matter too. Name the grade on the form, and the quote will say if we can supply it."
         />
         <Ticks
           items={[
@@ -194,7 +195,7 @@ const faqs = [
   { q: 'Which places in NCR do you deliver to?', a: 'Delhi and the NCR towns around it. In Haryana: Faridabad, Ballabgarh, Palwal, Gurugram, Manesar, Rewari, Jhajjar, Rohtak, Sonipat, Panipat, Charkhi Dadri and Narnaul. In Uttar Pradesh: Noida, Greater Noida, Ghaziabad, Hapur and Meerut. In Rajasthan: Bhiwadi and Alwar.', more: ['/market-area/', 'See the places we deliver to outside NCR'] },
   { q: 'Which Hardox grade is best for stone crusher liners?', a: 'For hoppers, feeders and chutes in quarries, SSAB suggests Hardox 500 Tuf, 550 or 600. Use 600 where stone slides, and a tougher grade where it drops. The jaw plates and cone liners inside the crusher are normally cast manganese steel, not plate.' },
   { q: 'Can I order one plate or a few cut pieces?', a: 'Send the exact size and quantity, even for one plate, and the quote will say if a minimum applies. Freight from Mumbai is a bigger share of a small order, so put nearby sites on one order if you can.' },
-  { q: 'What does Hardox plate cost in Delhi NCR?', a: 'Plate is priced by weight, and then cutting, freight from Mumbai and GST are added. The rate changes with the grade, thickness and quantity. Send your list and you get a written price within 30 minutes of sending the form.', more: ['/product-details/hardox-plate-price/', 'See the weight chart and what moves the price'] },
+  { q: 'What does Hardox plate cost in Delhi NCR?', a: 'Plate is priced by weight, and then cutting, freight from Mumbai and GST are added. The rate changes with the grade, thickness and quantity. Send your list and you get a written price.', more: ['/product-details/hardox-plate-price/', 'See the weight chart and what moves the price'] },
   { q: 'Does the new Delhi truck rule stop deliveries?', a: 'No. It only changes which truck can be used. A goods vehicle registered outside Delhi must be BS-VI, CNG, LNG or electric to enter the city. Say if your site is inside Delhi, so that the right truck is booked.' },
 ];
 
@@ -239,7 +240,7 @@ const HardoxPlateDelhiNcr = () => (
     crumbs={[['/product-details/hardox-plate/', 'Hardox Plate']]}
     crumb="Delhi NCR"
     h1="Hardox Plate Supplier for Delhi NCR and Faridabad"
-    answer="Remax supplies SSAB Hardox 400, 450, 500 and 600 plate to Faridabad, Gurugram, Noida, Ghaziabad, Delhi and the rest of NCR. It goes by road from Mumbai, as full plates or cut to your drawing, with SSAB’s certificate. If you run a stone crusher, get your liners in before November: pollution orders have stopped NCR’s crushers four times since November 2025."
+    answer="Remax supplies SSAB Hardox plate to Faridabad, Gurugram, Noida, Ghaziabad, Delhi and the rest of NCR. It goes by road from Mumbai with SSAB’s certificate. If you run a stone crusher, get your liners in before November: pollution orders have stopped NCR’s crushers four times since November 2025."
     quote={QUOTE}
     sections={sections}
     faqs={faqs}

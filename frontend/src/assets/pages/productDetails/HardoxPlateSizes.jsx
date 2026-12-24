@@ -15,6 +15,7 @@ const flat = (grade, t) => checkSize(grade, t, 1000, 2000).forms.find((f) => f.f
 
 const QUOTE = {
   product: 'Hardox plate in my size',
+  note: 'The quote comes in writing, with the delivery date on it.',
   message: 'Grade: Hardox __. Thickness __ mm, width __ mm, length __ mm, quantity __. Plate or sheet: __. Full plates or cut to drawing: __. Can the size change a little: yes / no. Used for: __. Delivery place: __. Needed by: __.',
   label: 'Send your Hardox size',
 };
@@ -71,7 +72,7 @@ const sections = [
           alt={`Bar chart of the Hardox thickness range by grade. ${GRADES.map((g) => `${g}: ${checkSize(g, 1, 1, 1).range.join(' to ')} mm`).join('. ')}.`}
           caption="From the thinnest sheet to the thickest plate in each grade."
         />
-        <P>We supply Hardox 400, 450, 500 and 600. If you want 500 Tuf or 550, name it on the form and the quote will say if we can supply it. For one grade in detail, see <A to="/product-details/hardox-450-plate/">Hardox 450 plate</A>.</P>
+        <P>This is what SSAB makes. Name the grade and size on the form, and the quote will say if we can supply it. For one grade in detail, see <A to="/product-details/hardox-450-plate/">Hardox 450 plate</A>.</P>
       </>
     ),
   },
@@ -218,7 +219,7 @@ const faqs = [
 ];
 
 const related = [
-  ['/product-details/hardox-plate/', 'Hardox plate', 'The grades we supply, and how to check that plate is genuine.'],
+  ['/product-details/hardox-plate/', 'Hardox plate', 'Grades compared, and how to check that plate is genuine.'],
   ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'Hardness, impact test, sheet, bending and welding.'],
   ['/product-details/hardox-plate-price/', 'Hardox plate price', 'Weight chart, calculator and what moves the rate.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'Hardness, bending and wear life compared.'],

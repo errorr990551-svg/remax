@@ -108,8 +108,8 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/product-details/hardox-plate/": {
-    "title": "Buy SSAB Hardox 400, 450 & 500 Plate in India | Remax",
-    "description": "Hardox 400, 450, 500 and 600 wear plate made by SSAB and sent with SSAB’s certificate. Full plates or cut to size. Get a written quote in 30 minutes.",
+    "title": "Buy SSAB Hardox Plate in India: 400 vs 450 vs 500 | Remax",
+    "description": "Hardox wear plate made by SSAB, sent from Mumbai with SSAB’s certificate. Compare 400, 450, 500 and 600, check that plate is genuine and get a quote.",
     "h1": "Hardox Plate Supplier in India",
     "product": {
       "name": "Hardox Wear Plate 400, 450, 500 and 600",
@@ -1516,7 +1516,7 @@ export const sheet4MetaData = {
   },
   "/product-details/hardox-plate-delhi-ncr/": {
     "title": "Hardox Plate Supplier for Delhi NCR & Faridabad | Remax",
-    "description": "SSAB Hardox 400, 450, 500 and 600 plate for Faridabad, Gurugram, Noida, Ghaziabad and Delhi. Grades by job, truck rules, cutting and a written quote.",
+    "description": "SSAB Hardox plate for Faridabad, Gurugram, Noida, Ghaziabad and Delhi. Which grade for which job, truck rules, checks on arrival and a written quote.",
     "h1": "Hardox Plate Supplier for Delhi NCR and Faridabad",
     "article": {
       "datePublished": "2026-12-24",
@@ -1531,8 +1531,8 @@ export const sheet4MetaData = {
     ]
   },
   "/product-details/hardox-450-plate/": {
-    "title": "Hardox 450 Plate Supplier in India | Hardness & Sizes",
-    "description": "SSAB Hardox 450 plate, 3.2 to 160 mm and 425 to 475 HBW, full or cut to size. Charpy, preheat, bend radius and thin sheet data. Get a written quote.",
+    "title": "Hardox 450 Plate in India: Hardness, Sizes & Welding",
+    "description": "SSAB Hardox 450 plate: 425 to 475 HBW, 3.2 to 160 mm thick. Hardness by thickness, impact test, preheat, bend radius, thin sheet and what to order.",
     "h1": "Hardox 450 Plate Supplier in India",
     "article": {
       "datePublished": "2026-12-24",

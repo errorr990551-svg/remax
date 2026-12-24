@@ -2,7 +2,6 @@ import React from 'react';
 import { ArrowRight, CheckCircle2, ChevronRight, Home, Download } from 'lucide-react';
 import { useQuotePopup } from '../../context/QuotePopupContext';
 import { 
-  WhyChooseRemax, 
   HowToOrder,
   FlangeFAQs
 } from '../../components/products/flanges/FlangeCommonContent.jsx';
@@ -10,16 +9,17 @@ import PageGuide from '../../components/common/PageGuide.jsx';
 
 // The owner confirmed on 24 December 2026 that the Hardox plate they supply is made by SSAB.
 // They have not said they are an SSAB dealer or certified supplier, so the page must not say or suggest it.
+// Also not confirmed (see FACTS.md): which grades they supply, cutting, minimum order, inspection, and delivery to any pin code.
 // SSAB's trademark rules: never "Hardox type", "Hardox-like" or "Hardox equivalent" for our plate, and keep the trademark line.
 const HardoxPlateSupplierinIndia = () => {
   const { openQuotePopup } = useQuotePopup();
 
   const specsRows = [
-    { label: "Grades", value: "Hardox 400, Hardox 450, Hardox 500, Hardox 600" },
-    { label: "Typical Hardness", value: "370–430 HBW (Hardox 400) | 425–475 HBW (Hardox 450) | 470–530 (Hardox 500)" },
-    { label: "Thickness Range", value: "3.2 mm to 160 mm (depends on grade)" },
-    { label: "Fabrication", value: "Weldable with low hydrogen electrodes; preheating required for heavy plates" },
-    { label: "Cutting Options", value: "CNC Plasma, Oxy-Fuel profiling, and Laser cutting available" },
+    { label: "Hardness", value: "370 to 430 HBW (Hardox 400), 425 to 475 HBW (450), 470 to 530 HBW (500) and 570 to 640 HBW (600)" },
+    { label: "Plate thickness SSAB makes", value: "4 to 130 mm (Hardox 400), 3.2 to 160 mm (450), 4 to 103 mm (500) and 6 to 65 mm (600)" },
+    { label: "Welding", value: "Use low-hydrogen filler. The preheat depends on the grade and the thickness." },
+    { label: "Cutting", value: "Laser, plasma, gas or water jet. If you need cut pieces, send the sizes, and the quote will say if we can supply them cut." },
+    { label: "Which grades we supply", value: "Name the grade and thickness on the form. The quote will say if we can supply it." },
   ];
 
   return (
@@ -38,7 +38,7 @@ const HardoxPlateSupplierinIndia = () => {
             Hardox Plate Supplier in India
           </h1>
           <p className="mt-4 max-w-3xl text-base md:text-lg leading-relaxed text-slate-200">
-            Hardox 400, 450, 500 and 600 wear plate, made by SSAB and supplied with SSAB&rsquo;s certificate. Full plates or cut to size.
+            Hardox wear plate made by SSAB, supplied from Mumbai with SSAB&rsquo;s certificate. Compare 400, 450, 500 and 600 below, then send your size for a written quote.
           </p>
         </div>
       </div>
@@ -131,9 +131,6 @@ const HardoxPlateSupplierinIndia = () => {
             </table>
           </div>
         </div>
-
-        {/* Why Choose Us */}
-        <WhyChooseRemax />
 
         {/* How to Order */}
         <HowToOrder item="plate" />

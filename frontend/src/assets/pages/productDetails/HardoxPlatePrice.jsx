@@ -12,6 +12,7 @@ const kg = (x) => x.toLocaleString('en-US', { maximumFractionDigits: 1 });
 
 const QUOTE = {
   product: 'Hardox plate price',
+  note: 'The quote comes in writing, with the delivery date on it.',
   message: 'Grade: Hardox __ only / any mill in the same hardness range. Thickness __ mm, plate size __ × __ mm, quantity __. Full plates or cut to drawing: __. Certificate: mill certificate with heat number. Delivery place: __. Needed by: __.',
   label: 'Get a written plate price',
 };
@@ -148,7 +149,7 @@ const sections = [
 ];
 
 const faqs = [
-  { q: 'What is the price of Hardox plate per kg?', a: 'It changes with the grade, thickness, quantity and stock, so any figure on a web page is soon out of date. Send the grade, size and quantity, and you get a written price within 30 minutes of sending the form.' },
+  { q: 'What is the price of Hardox plate per kg?', a: 'It changes with the grade, thickness, quantity and stock, so any figure on a web page is soon out of date. Send the grade, size and quantity, and you get a written price.' },
   { q: 'How do I calculate the weight of a Hardox plate?', a: 'Multiply thickness in mm by width in metres, by length in metres, by 7.85. A 10 mm plate of 2 m × 6 m weighs 942 kg.' },
   { q: 'Is Hardox 500 more expensive than Hardox 400?', a: 'Harder grades usually cost more per kg. They can still cost less over time if they last longer. Compare the full cost of one lining, divided by the months or tonnes it lasts.' },
   { q: 'Is there a minimum order for Hardox plate?', a: 'It depends on the grade, the thickness and whether you want full plates or cut pieces. Give the exact size and quantity, and the quote will say if a minimum applies.' },

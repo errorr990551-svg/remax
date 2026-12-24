@@ -9,6 +9,7 @@ const QUOTE = {
   product: 'Hardox and Strenx (Weldox) plate',
   message: 'Wear plate: Hardox __ , thickness __ mm, size __ × __ mm, quantity __. Structural plate: Strenx / Weldox __ , thickness __ mm, size __ × __ mm, quantity __. Used for: __. Delivery place: __.',
   label: 'Get a plate quote',
+  note: 'The quote comes in writing, with the delivery date on it.',
 };
 
 const ORDER = `Structural plate: Strenx 700 E (old name Weldox 700 E), S690QL

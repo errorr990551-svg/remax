@@ -65,8 +65,7 @@ const HardoxSizeCheck = () => {
               good && Math.min(w, l) > 2600 && 'This is wider than 2.6\u00a0m, the limit for a vehicle in India. It needs a special permit on the road, or it can be cut first.',
               v.grade === '450' && t > 80 && 'Over 80\u00a0mm thick, SSAB prefers to make Hardox 450 in a width of 1,650\u00a0mm.',
               t < 2.5 && 'Under 2.5\u00a0mm SSAB guarantees the tensile strength, not the hardness.',
-              c.ask && `We supply Hardox 400, 450, 500 and 600. The quote will say if we can supply ${v.grade}.`,
-              'This shows what SSAB makes, not what is ready to send. The mill may still say no to a very wide or long plate, because the limit changes with the thickness.',
+              'This shows what SSAB makes, not what is ready to send. The quote will say if we can supply it. The mill may still say no to a very wide or long plate, because the limit changes with the thickness.',
             ]} />
           </div>
         )}

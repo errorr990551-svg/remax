@@ -10,6 +10,7 @@ const QUOTE = {
   product: 'Wear plate: Hardox or AR400 / AR450 / AR500',
   message: 'Grade: Hardox 400 / 450 / 500 only, or any mill in the same hardness range: __. Thickness __ mm, size __ × __ mm, quantity __ plates. Cut to size: yes / no. Used for: __. Delivery place: __.',
   label: 'Get a wear plate quote',
+  note: 'The quote comes in writing, with the delivery date on it.',
 };
 
 const ORDER = `Wear plate, 450 grade

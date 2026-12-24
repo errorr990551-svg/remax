@@ -13,6 +13,7 @@ const QUOTE = {
   product: 'Hardox 450 plate',
   message: 'Hardox 450, thickness __ mm, size __ × __ mm, quantity __. Plate or sheet: __. Full plates or cut to drawing: __. Holes or bends: __. Used for: __. Impact test: yes / no. Delivery place: __. Needed by: __.',
   label: 'Get a Hardox 450 quote',
+  note: 'The quote comes in writing, with the delivery date on it.',
 };
 
 const ORDER = `Hardox 450 plate, 8 mm × 2000 mm × 6000 mm: 10 plates (about ${kg(plateKg(8, 2000, 6000) * 10)} kg)
@@ -223,7 +224,7 @@ const sections = [
             ['Is a tipper body where every kilo counts', 'Hardox 500 Tuf', 'SSAB estimates that 5 mm lasts at least as long as 6 mm of Hardox 450, at about 17% less weight.'],
             ['Works above 250°C', 'Hardox HiTemp', 'SSAB makes it for heat. Hardox 450 would go soft.'],
           ]}
-          note="We supply Hardox 400, 450, 500 and 600. If you want 500 Tuf or HiTemp, name it on the form and the quote will say if we can supply it."
+          note="Name the grade you want on the form, and the quote will say if we can supply it."
         />
         <P>Still deciding? <A to="/blogs/hardox-400-vs-450/">Compare Hardox 400 and 450</A> in detail.</P>
       </>
@@ -231,14 +232,14 @@ const sections = [
   },
   {
     id: 'order',
-    title: 'How to buy Hardox 450 from Remax',
+    title: 'How to order Hardox 450',
     body: (
       <>
         <Ticks
           items={[
-            <><strong>What you get.</strong> Hardox 450 made by SSAB, with SSAB&rsquo;s certificate.</>,
-            <><strong>Full plates or cut pieces.</strong> Send a list of sizes, or a drawing with the holes marked.</>,
-            <><strong>A written quote within 30 minutes</strong> of sending the form. The delivery date is confirmed in writing on it.</>,
+            <><strong>Genuine plate.</strong> The Hardox plate we supply is made by SSAB and comes with SSAB&rsquo;s certificate.</>,
+            <><strong>Full plates or cut pieces.</strong> Say which you want. For pieces, list the sizes and holes, and the quote will say if we can supply them cut.</>,
+            <><strong>A written quote.</strong> It says what we can supply and when, with the delivery date in writing.</>,
             <><strong>Large or repeat orders.</strong> Send the full quantity. If you want it in several deliveries, say so, and the quote will say if we can do it.</>,
           ]}
         />
@@ -267,12 +268,12 @@ const faqs = [
   { q: 'Can Hardox 450 be welded without preheat?', a: 'Yes, in normal conditions, if each plate in the joint is 25 mm or thinner. From 25.1 to 40 mm SSAB asks for 125°C, and above 40 mm for 150°C. Add 25°C in damp air or below 5°C.' },
   { q: 'What temperature can Hardox 450 take?', a: 'Up to 250°C. Above that it loses hardness, and the hardness does not come back when it cools. This covers hot loads as well as heating it in the workshop.' },
   { q: 'What is the difference between Hardox 450 sheet and plate?', a: 'Sheet is cut from a coil. It is 0.8 to 8 mm thick and up to 1,650 mm wide. Plate is 3.2 to 160 mm thick and up to 3,350 mm wide. From 3.2 to 8 mm SSAB makes both. At those thicknesses the sheet is flatter, so say which one you want.' },
-  { q: 'Can I buy Hardox 450 cut to size?', a: 'Yes. Send a drawing, or a list with the thickness, sizes, holes and quantity. We supply full plates and cut pieces, with SSAB’s certificate. Ask for the plate number on every piece.' },
-  { q: 'What is the price of Hardox 450 plate?', a: 'It is priced by weight, and the rate changes with the thickness, quantity and cutting. Send the size and quantity, and you get a written price within 30 minutes of sending the form.', more: ['/product-details/hardox-plate-price/', 'See the weight chart and what moves the price'] },
+  { q: 'Can I buy Hardox 450 cut to size?', a: 'Hardox 450 can be cut by laser, plasma, gas or water jet. Send a list with the thickness, sizes, holes and quantity, and the quote will say if we can supply it cut. Ask for the plate number on every piece.' },
+  { q: 'What is the price of Hardox 450 plate?', a: 'It is priced by weight, and the rate changes with the thickness, quantity and cutting. Send the size and quantity, and you get a written price.', more: ['/product-details/hardox-plate-price/', 'See the weight chart and what moves the price'] },
 ];
 
 const related = [
-  ['/product-details/hardox-plate/', 'Hardox plate', 'The grades we supply, and how to check that plate is genuine.'],
+  ['/product-details/hardox-plate/', 'Hardox plate', 'Grades compared, and how to check that plate is genuine.'],
   ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes', 'Size checker, thickness and flatness limits.'],
   ['/product-details/hardox-plate-price/', 'Hardox plate price', 'Weight chart, calculator and what moves the rate.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'Hardness, bending and wear life compared.'],
@@ -306,8 +307,8 @@ const Hardox450Plate = () => (
   <BuyerGuide
     crumbs={[['/product-details/hardox-plate/', 'Hardox Plate']]}
     crumb="Hardox 450"
-    h1="Hardox 450 Plate Supplier in India"
-    answer="Hardox 450 is wear plate made by SSAB, with a hardness of 425 to 475 Brinell (HBW). It comes as plate from 3.2 to 160 mm and as sheet from 0.8 mm. Plate up to 25 mm can be welded without preheat in normal conditions. Remax supplies it from Mumbai, as full plates or cut to your drawing, with SSAB’s certificate."
+    h1="Hardox 450 Plate in India: Hardness, Sizes and Welding"
+    answer="Hardox 450 is wear plate made by SSAB, with a hardness of 425 to 475 Brinell (HBW). It comes as plate from 3.2 to 160 mm and as sheet from 0.8 mm. Plate up to 25 mm can be welded without preheat in normal conditions. Remax supplies SSAB Hardox plate from Mumbai with SSAB’s certificate. Send your size, and the quote will say what we can supply."
     quote={QUOTE}
     sections={sections}
     faqs={faqs}

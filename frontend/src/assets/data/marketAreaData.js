@@ -124,11 +124,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Visakhapatnam?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Visakhapatnam?",
-        "a": "For plants like RINL Vizag Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like RINL Vizag Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What is the realistic delivery time to Visakhapatnam?",
@@ -207,7 +207,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Visakhapatnam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -215,7 +215,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Visakhapatnam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like RINL Vizag Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like RINL Vizag Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -1058,13 +1058,13 @@ export const marketAreaData = {
           "reason": "100% material traceability and certified testing on every order."
         },
         {
-          "feature": "Grades: A105, Hardox 400/450",
+          "feature": "Grades: A105, Hardox wear plate",
           "reason": "Available in SS, Carbon, and Alloy steel grades."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Kurnool",
-    "introParagraph": "Supplying Kurnool means understanding Cement & mineral processing, Orvakal mega industrial hub, solar park BOP works. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Orvakal Industrial Node (APIIC) — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Kurnool means understanding Cement & mineral processing, Orvakal mega industrial hub, solar park BOP works. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Orvakal Industrial Node (APIIC) — A105, Hardox wear plate, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "logistics": "Route: NH44 via Pune–Hyderabad. Ex-stock dispatch 24–48 h from Mumbai; road freight ≈ 3 days to Kurnool. Custom forgings: 7–15 working days. Packing: seaworthy crates/pallets with rust-preventive coating. Docs: invoice, packing list, 3.1 MTC, test reports, IBR documentation where applicable.",
     "sectors": [
       {
@@ -1136,11 +1136,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Kurnool source from Remax Forge?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox wear plate. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply wear-resistant plate and fittings for Kurnool's cement and mineral units?",
-        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
+        "a": "Yes. For crushing, chute and liner applications we supply Hardox plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
       },
       {
         "q": "How long does delivery to Kurnool actually take?",
@@ -1215,7 +1215,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Kurnool source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox wear plate. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -1223,7 +1223,7 @@ export const marketAreaData = {
             "name": "Do you supply wear-resistant plate and fittings for Kurnool's cement and mineral units?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
+              "text": "Yes. For crushing, chute and liner applications we supply Hardox plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
             }
           },
           {
@@ -5876,11 +5876,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Raipur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Raipur?",
-        "a": "For plants like Sponge iron & steel rolling cluster (250+ units) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like Sponge iron & steel rolling cluster (250+ units) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What lead time should Raipur buyers plan for?",
@@ -5963,7 +5963,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Raipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -5971,7 +5971,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Raipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like Sponge iron & steel rolling cluster (250+ units) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like Sponge iron & steel rolling cluster (250+ units) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -6202,11 +6202,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Bhilai?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Bhilai?",
-        "a": "For plants like SAIL Bhilai Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like SAIL Bhilai Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What is the realistic delivery time to Bhilai?",
@@ -6289,7 +6289,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Bhilai?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -6297,7 +6297,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Bhilai?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like SAIL Bhilai Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like SAIL Bhilai Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -6445,7 +6445,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Auxiliary steam & drains",
@@ -6764,7 +6764,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         }
       ]
     },
@@ -10625,11 +10625,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Jamshedpur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Jamshedpur?",
-        "a": "For plants like Tata Steel we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like Tata Steel we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What lead time should Jamshedpur buyers plan for?",
@@ -10712,7 +10712,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Jamshedpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -10720,7 +10720,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Jamshedpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like Tata Steel we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like Tata Steel we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -10868,7 +10868,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Urea & carbamate lines",
@@ -11513,7 +11513,7 @@ export const marketAreaData = {
         },
         {
           "service": "Slurry, ash & chutes",
-          "spec": "Hardox 400 / 450 wear plate and liners, cut to size"
+          "spec": "Hardox wear plate"
         }
       ]
     },
@@ -11588,11 +11588,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Bokaro?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Bokaro?",
-        "a": "For plants like SAIL Bokaro Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like SAIL Bokaro Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What lead time should Bokaro buyers plan for?",
@@ -11683,7 +11683,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Bokaro?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -11691,7 +11691,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Bokaro?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like SAIL Bokaro Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like SAIL Bokaro Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -20053,7 +20053,7 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, Hardox 400/450",
+          "feature": "Grades: A105, Hardox wear plate",
           "reason": "Carbon, alloy, stainless and duplex grades supplied with an EN 10204 3.1 MTC."
         }
       ]
@@ -20432,7 +20432,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         }
       ]
     },
@@ -20491,11 +20491,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Nongpoh?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Nongpoh?",
-        "a": "For plants like Ferro alloys we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like Ferro alloys we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What is the realistic delivery time to Nongpoh?",
@@ -20578,7 +20578,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Nongpoh?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -20586,7 +20586,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Nongpoh?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like Ferro alloys we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like Ferro alloys we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -21296,7 +21296,7 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, Hardox 400/450",
+          "feature": "Grades: A105, Hardox wear plate",
           "reason": "Carbon, alloy, stainless and duplex grades supplied with an EN 10204 3.1 MTC."
         }
       ]
@@ -24933,7 +24933,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         }
       ]
     },
@@ -25008,11 +25008,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Sambalpur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Sambalpur?",
-        "a": "For plants like Hindalco Hirakud smelter & power we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like Hindalco Hirakud smelter & power we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What lead time should Sambalpur buyers plan for?",
@@ -25095,7 +25095,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Sambalpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -25103,7 +25103,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Sambalpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like Hindalco Hirakud smelter & power we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like Hindalco Hirakud smelter & power we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -25259,7 +25259,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         }
       ]
     },
@@ -25334,11 +25334,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Rourkela?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Rourkela?",
-        "a": "For plants like SAIL Rourkela Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like SAIL Rourkela Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What is the realistic delivery time to Rourkela?",
@@ -25421,7 +25421,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Rourkela?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -25429,7 +25429,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Rourkela?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like SAIL Rourkela Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like SAIL Rourkela Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -25657,11 +25657,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Berhampur source from Remax Forge?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Berhampur?",
-        "a": "For plants like Tata Steel SEZ Gopalpur we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like Tata Steel SEZ Gopalpur we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "How long does delivery to Berhampur actually take?",
@@ -25740,7 +25740,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Berhampur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -25748,7 +25748,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Berhampur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like Tata Steel SEZ Gopalpur we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like Tata Steel SEZ Gopalpur we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -28135,7 +28135,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         }
       ]
     },
@@ -28392,13 +28392,13 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, Hardox 400/450",
+          "feature": "Grades: A105, Hardox wear plate",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Ajmer",
-    "introParagraph": "Supplying Ajmer means understanding Marble processing, cement belt (Beawar–Nasirabad), railway workshop. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Makhupura & Palra industrial areas — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Ajmer means understanding Marble processing, cement belt (Beawar–Nasirabad), railway workshop. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Makhupura & Palra industrial areas — A105, Hardox wear plate, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "localGuide": {
       "heading": "Flange Supply for Ajmer's Mining, Fabrication and Food & Agro Units",
       "paragraphs": [
@@ -28445,7 +28445,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Structural & heavy fabrication",
@@ -28528,11 +28528,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Ajmer source from Remax Forge?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox wear plate. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply wear-resistant plate and fittings for Ajmer's cement and mineral units?",
-        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
+        "a": "Yes. For crushing, chute and liner applications we supply Hardox plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
       },
       {
         "q": "How long does delivery to Ajmer actually take?",
@@ -28611,7 +28611,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Ajmer source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox wear plate. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -28619,7 +28619,7 @@ export const marketAreaData = {
             "name": "Do you supply wear-resistant plate and fittings for Ajmer's cement and mineral units?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
+              "text": "Yes. For crushing, chute and liner applications we supply Hardox plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
             }
           },
           {
@@ -29743,7 +29743,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Machine & test-rig piping",
@@ -29822,11 +29822,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Udaipur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Udaipur?",
-        "a": "For plants like Hindustan Zinc smelting complex we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like Hindustan Zinc smelting complex we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What lead time should Udaipur buyers plan for?",
@@ -29909,7 +29909,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Udaipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -29917,7 +29917,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Udaipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like Hindustan Zinc smelting complex we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like Hindustan Zinc smelting complex we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -31561,7 +31561,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Boiler & steam headers",
@@ -31640,11 +31640,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Salem?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Salem?",
-        "a": "For plants like SAIL Salem Steel Plant (stainless) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like SAIL Salem Steel Plant (stainless) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "What lead time should Salem buyers plan for?",
@@ -31727,7 +31727,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Salem?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -31735,7 +31735,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Salem?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like SAIL Salem Steel Plant (stainless) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like SAIL Salem Steel Plant (stainless) we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {
@@ -32212,7 +32212,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Machine & test-rig piping",
@@ -34063,13 +34063,13 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, Hardox 400/450",
+          "feature": "Grades: A105, Hardox wear plate",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Khammam",
-    "introParagraph": "Supplying Khammam means understanding Granite processing, agro, Sattupalli coal belt fringe. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Khammam industrial units — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Khammam means understanding Granite processing, agro, Sattupalli coal belt fringe. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Khammam industrial units — A105, Hardox wear plate, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "localGuide": {
       "heading": "Flanges & Fittings for Khammam: Mining, Food & Agro and Power Industry",
       "paragraphs": [
@@ -34113,7 +34113,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Boiler & steam headers",
@@ -34196,11 +34196,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Khammam source from Remax Forge?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox wear plate. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply wear-resistant plate and fittings for Khammam's cement and mineral units?",
-        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
+        "a": "Yes. For crushing, chute and liner applications we supply Hardox plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
       },
       {
         "q": "How long does delivery to Khammam actually take?",
@@ -34279,7 +34279,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Khammam source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox wear plate. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -34287,7 +34287,7 @@ export const marketAreaData = {
             "name": "Do you supply wear-resistant plate and fittings for Khammam's cement and mineral units?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
+              "text": "Yes. For crushing, chute and liner applications we supply Hardox plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
             }
           },
           {
@@ -34431,7 +34431,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         },
         {
           "service": "Urea & carbamate lines",
@@ -38284,7 +38284,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Hardox wear plate, cut to size"
+          "spec": "Hardox wear plate"
         }
       ]
     },
@@ -39988,11 +39988,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Durgapur source from Remax Forge?",
-        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Durgapur?",
-        "a": "For plants like SAIL Durgapur Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+        "a": "For plants like SAIL Durgapur Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
       },
       {
         "q": "How long does delivery to Durgapur actually take?",
@@ -40075,7 +40075,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Durgapur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox wear plate. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -40083,7 +40083,7 @@ export const marketAreaData = {
             "name": "Which materials suit plant utility and slag-line service in Durgapur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For plants like SAIL Durgapur Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox 400/450 plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
+              "text": "For plants like SAIL Durgapur Steel Plant we recommend A105 slip-on and blind flanges for water, air and steam utilities, with Hardox wear plate for abrasion zones such as chutes and liners. Every lot ships with EN 10204 3.1 MTC and hardness certificates where wear plate is involved."
             }
           },
           {

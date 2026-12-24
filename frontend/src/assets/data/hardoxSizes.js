@@ -33,7 +33,7 @@ export const HARDOX = {
     sheet: { min: 2, max: 7, w: 1600, flat: [[2.49, 6], [7, 3]] },
     hbw: [[51, '475 to 505']],
     preheat: [[16, 0], [25.4, 75], [35, 125], [38.1, 150]],
-    ask: true, // not one of the grades the owner confirmed: the quote says if we can supply it
+    ask: true, // rarer grade: the checker does not suggest it in place of another one
   },
   550: {
     plate: { min: 8, max: 65, w: 2900, l: 14630, flat: CLASS_D },
