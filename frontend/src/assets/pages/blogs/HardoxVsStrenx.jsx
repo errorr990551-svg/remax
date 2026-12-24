@@ -177,12 +177,14 @@ const faqs = [
   { q: 'Is Hardox stronger than Weldox?', a: 'It is harder. Hardox 450 has a typical yield strength of about 1250 MPa, which is above Weldox 700. But Hardox strength is typical and not guaranteed, while Weldox (Strenx) is sold with a guaranteed minimum. For load-carrying parts, the guaranteed figure is the one that counts.' },
   { q: 'What is the equivalent of Weldox 700?', a: 'The European grade name is S690QL for 700 E and S690QL1 for 700 F. Other mills make plate to those grades. Compare the yield strength, the impact test temperature and the thickness limits before you accept one.' },
   { q: 'Can Hardox be welded to Strenx?', a: 'Yes, it is common in tippers and buckets. The preheat and the filler have to suit both steels, so get a welding procedure written for that joint and thickness.' },
-  { q: 'Which is better for a tipper body?', a: 'Hardox 450 is the usual choice for the body, because the load slides over it. Strenx 700 or 960 is used for the chassis and subframe under it.' },
+  { q: 'Which is better for a tipper body?', a: 'Hardox 450 is the usual choice for the body, because the load slides over it. Strenx 700 or 960 is used for the chassis and subframe under it.', more: ['/product-details/hardox-450-plate/#thickness', 'See the thicknesses body builders use'] },
 ];
 
 const related = [
   ['/product-details/hardox-plate/', 'Hardox plate', 'Grades, sizes and how to ask for a quote.'],
   ['/product-details/hardox-plate-price/', 'Hardox plate price', 'Plate weights, and how to compare two offers.'],
+  ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'Hardness, impact test, sheet, bending and welding.'],
+  ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes', 'Size checker, thickness and flatness limits.'],
   ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500', 'Branded wear plate against plate from any mill.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'Hardness, bending and welding compared.'],
   ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, delivery to Faridabad and the rest of NCR.'],

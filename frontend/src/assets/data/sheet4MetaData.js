@@ -1530,6 +1530,38 @@ export const sheet4MetaData = {
       }
     ]
   },
+  "/product-details/hardox-450-plate/": {
+    "title": "Hardox 450 Plate Supplier in India | Hardness & Sizes",
+    "description": "SSAB Hardox 450 plate, 3.2 to 160 mm and 425 to 475 HBW, full or cut to size. Charpy, preheat, bend radius and thin sheet data. Get a written quote.",
+    "h1": "Hardox 450 Plate Supplier in India",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    "guide": true,
+    "crumbs": [
+      {
+        "name": "Hardox Plate",
+        "path": "/product-details/hardox-plate/"
+      }
+    ]
+  },
+  "/product-details/hardox-plate-sizes/": {
+    "title": "Hardox Plate Sizes: Thickness, Width, Flatness Chart",
+    "description": "Check any Hardox size, from 0.8 mm sheet to 160 mm plate. Thickness range by grade, width, flatness, tolerance and mill minimums. Get a written quote.",
+    "h1": "Hardox Plate Sizes: Thickness, Width and Flatness",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    "guide": true,
+    "crumbs": [
+      {
+        "name": "Hardox Plate",
+        "path": "/product-details/hardox-plate/"
+      }
+    ]
+  },
   "/blogs/hardox-vs-ar400/": {
     "title": "Hardox vs AR400, AR450 and AR500: Which Plate to Buy",
     "description": "AR400 can come from any mill. Hardox is SSAB’s brand. Compare hardness, wear life, bending and welding, see Hardox 450 vs 500, and copy the order wording.",

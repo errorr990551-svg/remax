@@ -41,6 +41,15 @@ Each fact is taken from the live site source. Add a new fact only with a source.
 - Source: https://www.ssab.com/en/brands-and-products/hardox/trademark
 - SSAB says Hardox is only available from SSAB and the suppliers it has certified, names one distributor for India, and has
   web pages and adverts that misuse the name taken down (press release, 27 May 2025). Keep the purchase papers and SSAB certificates.
+- Sizes, hardness, thickness and flatness limits live in one place, `frontend/src/assets/data/hardoxSizes.js` (checked 2026-12-24).
+  Change them there: the sizes page, its checker, its table and its drawing all read from it.
+- Those are the sizes SSAB makes. Never word them as our stock. The mill's order minimums (2.5, 3.5 and 4 tonnes of one size,
+  a whole coil of sheet) are SSAB's rules, not our minimum order.
+- We supply Hardox 400, 450, 500 and 600 plate. The owner has not said if they supply Hardox **sheet** (thin sizes from a coil),
+  500 Tuf, 550, HiTemp or round bar: the pages say "the quote will say if we can supply it".
+- The body builders on the Hardox 450 page (KH-Kipper, Joper, Fuhrmann) are SSAB's customers. Never suggest that they are ours.
+- Yield strength and impact energy of Hardox 400 to 600 are typical values. SSAB guarantees hardness, thickness, flatness and
+  bending. Only Hardox 500 Tuf has a guaranteed impact value.
 - SSAB sells Hardox itself in the UAE (its own centre in Hamriyah Free Zone, Sharjah) and opened a centre of its own in the
   Mumbai area in March 2026 (https://www.ssab.com/en/news/2026/03/ssab-opens-new-steel-service-center-in-mumbai). Say that
   honestly where it helps the buyer. Never suggest we are part of SSAB, and never print SSAB's contact details.

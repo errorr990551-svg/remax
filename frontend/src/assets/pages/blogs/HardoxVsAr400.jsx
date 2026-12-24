@@ -209,6 +209,8 @@ const faqs = [
 const related = [
   ['/product-details/hardox-plate/', 'Hardox plate', 'Grades, sizes and how to ask for a quote.'],
   ['/product-details/hardox-plate-price/', 'Hardox plate price', 'What moves the price, plate weights and an offer calculator.'],
+  ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'Hardness, impact test, sheet, bending and welding.'],
+  ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes', 'Size checker, thickness and flatness limits.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'The two grades most buyers choose between.'],
   ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (Strenx) vs Hardox', 'Structural steel against wear steel.'],
   ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, delivery to Faridabad and the rest of NCR.'],

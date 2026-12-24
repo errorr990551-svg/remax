@@ -89,6 +89,7 @@ const sections = [
             <><strong>Full plates</strong> give the lowest rate per kg. One 10 mm plate of 2 m × 6 m is already close to a tonne.</>,
             <><strong>Cut pieces</strong> suit repairs. You pay for the pieces, the cutting and often the leftover. Ask who keeps the offcut.</>,
             <><strong>Larger orders</strong> are worth splitting into deliveries, so that you get the volume rate without filling your yard.</>,
+            <><strong>Sizes rolled for you</strong> have a minimum at the mill. For plate up to 60&nbsp;mm thick, SSAB starts at 2.5&nbsp;tonnes of one size. <A to="/product-details/hardox-plate-sizes/#stock">See the mill&rsquo;s rules</A>.</>,
           ]}
         />
         <P>Send the exact size and quantity you need, even if it is one plate, and ask if a minimum applies.</P>
@@ -156,6 +157,8 @@ const faqs = [
 
 const related = [
   ['/product-details/hardox-plate/', 'Hardox plate', 'Grades, sizes and technical data.'],
+  ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'Hardness, impact test, sheet, bending and welding.'],
+  ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes', 'Size checker, thickness and flatness limits.'],
   ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500', 'When the cheaper plate is good enough.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'Which grade to price.'],
   ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (Strenx) vs Hardox', 'If the part carries load as well.'],

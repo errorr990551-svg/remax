@@ -47,7 +47,7 @@ const sections = [
         />
         <Ticks
           items={[
-            <><strong>Not sure? Start with 450.</strong> It is the usual choice for parts that are bent, welded or hit. <A to="/blogs/hardox-400-vs-450/">See 450 against 400</A>.</>,
+            <><strong>Not sure? Start with 450.</strong> It is the usual choice for parts that are bent, welded or hit. <A to="/blogs/hardox-400-vs-450/">See 450 against 400</A>, or <A to="/product-details/hardox-450-plate/">all the data for 450</A>.</>,
             <><strong>500 and 600</strong> suit plates that are bolted on and mostly scraped. The harder the plate, the less it likes heavy blows.</>,
             <><strong>400</strong> is the easiest to bend and machine. It suits mining and quarry parts with lighter wear.</>,
             <><strong>Jaw plates and cone liners are a different material.</strong> They are normally cast manganese steel. Order plate for the hoppers, feeders and chutes around the crusher.</>,
@@ -131,7 +131,7 @@ const sections = [
           note="Delhi also has no-entry hours for trucks on many roads. If your site is inside Delhi, tell us the hours for your road."
         />
         <H3>How wide can the plate be?</H3>
-        <P>A vehicle in India may be up to 2.6&nbsp;m wide, so plates of 2&nbsp;m and 2.5&nbsp;m travel flat on an ordinary trailer. SSAB makes Hardox up to 3.35&nbsp;m wide. A plate that wide needs a special permit on the road, so it is simpler to have it cut first.</P>
+        <P>A vehicle in India may be up to 2.6&nbsp;m wide, so plates of 2&nbsp;m and 2.5&nbsp;m travel flat on an ordinary trailer. SSAB makes Hardox up to 3.35&nbsp;m wide. A plate that wide needs a special permit on the road, so it is simpler to have it cut first. You can <A to="/product-details/hardox-plate-sizes/#check">check any Hardox size here</A>.</P>
         <Fig
           src="/images/guides/plate-width-by-road-india.webp"
           alt="Trailer seen from behind with the 2.6 m vehicle width limit marked. A 2 m plate and a 2.5 m plate fit inside the limit. A 3.35 m plate is wider and needs a permit."
@@ -201,6 +201,8 @@ const faqs = [
 const related = [
   ['/product-details/hardox-plate/', 'Hardox plate', 'Grades, thickness range and cutting.'],
   ['/product-details/hardox-plate-price/', 'Hardox plate price', 'Weight chart, calculator and what moves the rate.'],
+  ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'Hardness, impact test, sheet, bending and welding.'],
+  ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes', 'Size checker, thickness and flatness limits.'],
   ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500', 'When a cheaper plate will do, and how to spot a fake.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'The two grades most buyers choose between.'],
   ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (Strenx) vs Hardox', 'For tipper frames and other parts that carry load.'],

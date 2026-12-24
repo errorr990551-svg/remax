@@ -268,6 +268,8 @@ export const pageGuides = {
       { h2: 'Where it is used', paras: [
         'Dump truck bodies, excavator buckets and cutting edges, crusher and hopper liners, chutes, conveyor transfer points, cement and mining equipment, and recycling machinery. Send the application, thickness and plate size or cutting drawing with the RFQ.'] },
       { h2: 'Before you order Hardox', links: [
+        ['/product-details/hardox-450-plate/', 'Hardox 450 plate: hardness, impact test, thin sheet and bend radius'],
+        ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes: check your size, thickness and flatness limits'],
         ['/product-details/hardox-plate-price/', 'Hardox plate price: weight chart and what sets the rate'],
         ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500, and how to check genuine plate'],
         ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs Hardox 450'],

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, CheckCircle2, Copy, Check } from 'lucide-react';
 import { useQuotePopup } from '../../context/QuotePopupContext.jsx';
@@ -27,14 +27,15 @@ export const Tbl = ({ label, head, rows, note }) => (
       <table className="w-full text-left text-[15px] leading-snug">
         <caption className="sr-only">{label}</caption>
         <thead className="bg-[#0F172A] text-white">
-          <tr>{head.map((h, i) => <th key={i} scope="col" className="px-3 py-3 font-semibold align-bottom min-w-[7.5rem]">{h}</th>)}</tr>
+          {/* Up to three columns must fit a 360 px phone; wider tables scroll, and the hint above says so. */}
+          <tr>{head.map((h, i) => <th key={i} scope="col" className={`px-2.5 sm:px-3 py-3 font-semibold align-bottom ${head.length > 3 ? 'min-w-[7.5rem]' : 'min-w-[5.5rem] sm:min-w-[7.5rem]'}`}>{h}</th>)}</tr>
         </thead>
         <tbody>
           {rows.map((r, i) => (
             <tr key={i} className={`border-t border-slate-200 align-top ${i % 2 ? 'bg-slate-50' : 'bg-white'}`}>
               {r.map((c, j) => (j === 0
-                ? <th key={j} scope="row" className="px-3 py-2.5 font-semibold text-[#0F172A]">{unit(c)}</th>
-                : <td key={j} className="px-3 py-2.5 text-slate-700">{unit(c)}</td>))}
+                ? <th key={j} scope="row" className="px-2.5 sm:px-3 py-2.5 font-semibold text-[#0F172A]">{unit(c)}</th>
+                : <td key={j} className="px-2.5 sm:px-3 py-2.5 text-slate-700">{unit(c)}</td>))}
             </tr>
           ))}
         </tbody>
@@ -133,6 +134,8 @@ export const OrderText = ({ product, text, label = 'Put this in the quote form' 
  */
 const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related, sources, checked, closing, notice }) => {
   usePageSchema([faqSchema(faqs)]);
+  // Other pages link to a section (such as #check). ScrollToTop has just moved the page to the top, so go there again.
+  useEffect(() => { document.getElementById(window.location.hash.slice(1))?.scrollIntoView(); }, []);
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <header className="bg-[#0F172A] text-white">

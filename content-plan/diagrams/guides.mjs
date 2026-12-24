@@ -8,6 +8,7 @@ import { fileURLToPath } from 'url';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const { B47, EN, PT } = await import(`${ROOT}/frontend/src/assets/data/flangeTools.js`);
+const { GRADES, checkSize } = await import(`${ROOT}/frontend/src/assets/data/hardoxSizes.js`);
 const OUT = `${ROOT}/frontend/public/images/guides`;
 
 const NAVY = '#0F172A', GREY = '#475569', RED = '#D71920', BLUE = '#1D4ED8', STEEL = '#CBD5E1', LINE = '#334155', GRID = '#E2E8F0';
@@ -137,10 +138,42 @@ const crate = T(40, 66, 'A 20 ft container fills up by weight', 50, { a: 'start'
   + R(LEN(0) + 4, 736, 5.9 * 160 - 6, 52, '#94A3B8') + R(LEN(5.9), 736, 16, 52, RED) + T(LEN(0) + 24, 776, '6 m plate: too long', 38, { a: 'start', w: 700 })
   + T(LEN(6) + 14, 776, '10 cm', 38, { a: 'start', w: 700 }) + site;
 
+// 10. Flatness: the gap under a 1 m straight edge, Hardox against the general standard (10 px per mm of gap)
+const bow = (y, mm, c, a, b) => {
+  const d = mm * 20; // control point: the curve dips half as far, so mm * 10
+  return R(110, y - 34, 980, 34, '#94A3B8', { s: LINE, sw: 3 }) + T(600, y - 7, '1 m straight edge', 28, { w: 700 })
+    + `<path d="M 110 ${y} Q 600 ${y + d} 1090 ${y} L 1090 ${y + 44} Q 600 ${y + d + 44} 110 ${y + 44} Z" fill="${c}"/>`
+    + L(600, y + 3, 600, y + mm * 10 - 2, NAVY, 5)
+    + T(600, y + mm * 10 + 104, a, 46, { w: 800 }) + T(600, y + mm * 10 + 156, b, 40, { c: GREY });
+};
+const flat = T(600, 72, 'How flat is a 10 mm plate?', 54, { w: 800 }) + T(600, 126, 'Largest gap allowed under a 1 m straight edge', 40, { c: GREY })
+  + bow(206, checkSize('450', 10, 2000, 6000).forms[0].flat, RED, 'Hardox 400, 450 or 500: 4 mm', 'SSAB’s own limit')
+  + bow(520, 10, BLUE, 'Other wear plate: often 10 mm', 'EN 10029 class N, high-strength steel')
+  + T(40, 880, 'Gaps drawn larger than life', 26, { a: 'start', c: GREY }) + site;
+
+// 11. Thickness range by grade, thinnest sheet to thickest plate
+const TX = (t) => 330 + t * 4.9;
+const range = T(40, 70, 'Hardox thickness range by grade', 52, { a: 'start', w: 800 })
+  + [0, 50, 100, 150].map((t) => L(TX(t), 110, TX(t), 800, GRID, 3) + T(TX(t), 842, `${t} mm`, 34, { c: GREY })).join('')
+  + GRADES.map((g, i) => {
+    const [a, b] = checkSize(g, 1, 1, 1).range, y = 118 + i * 114;
+    return T(40, y + 74, g, 50, { a: 'start', w: 800 }) + R(TX(a) + 2, y + 2, 290, 44, '#fff')
+      + T(TX(a) + 4, y + 38, `${a} to ${b} mm`, 40, { a: 'start', w: 700 }) + R(TX(a), y + 52, TX(b) - TX(a), 36, RED, { rx: 4 });
+  }).join('') + T(1160, 884, 'remaxforge.com', 26, { a: 'end', c: GREY });
+
+// 12. Hardox 450 in a tipper body: one maker's thicknesses, as published by SSAB. Seen from behind.
+const tip450 = T(600, 72, 'Hardox 450 in a tipper body', 54, { w: 800 }) + T(600, 126, 'Thicknesses one body maker uses', 40, { c: GREY })
+  + '<path d="M 210 330 Q 330 250 430 290 Q 540 200 640 275 Q 760 215 860 290 Q 930 275 990 330 Z" fill="#A8A29E"/>'
+  + `<path d="M 130 330 L 1070 330 L 1010 640 L 190 640 Z" fill="${RED}" stroke="#7F1D1D" stroke-width="4"/>`
+  + R(190, 640, 820, 46, NAVY, { rx: 4 })
+  + T(600, 480, 'Sides: 4 to 8 mm', 66, { c: '#fff', w: 800 }) + T(600, 545, 'the load slides past them', 42, { c: '#fff' })
+  + T(600, 762, 'Floor: 6 to 10 mm', 66, { w: 800 }) + T(600, 820, 'the whole load slides over it on every tip', 40, { c: GREY }) + site;
+
 const DRAW = {
   'raised-face-vs-flat-face-flange': rfff, 'asme-b16-47-series-a-vs-series-b': series, 'hardox-vs-ar400-ar450-ar500-hardness': hard,
   'strenx-chassis-hardox-body-tipper': tipper, 'dn65-pn16-4-hole-vs-8-hole-flange': dn65, 'duplex-f51-vs-316l-flange-pressure-rating': rating,
   'flange-marking-heat-number-traceability': trace, 'plate-width-by-road-india': width, 'hardox-plate-20-ft-container-weight-limit': crate,
+  'hardox-plate-flatness-check': flat, 'hardox-thickness-range-by-grade': range, 'hardox-450-tipper-body-thickness': tip450,
 };
 const only = process.argv.slice(2);
 const browser = await chromium.launch();
