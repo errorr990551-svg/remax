@@ -650,282 +650,282 @@ export const sheet4MetaData = {
   "/products/flanges/blind-flange-for-marine/": {
     "title": "Blind Flange for Marine | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for marine service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Marine Industry"
+    "h1": "Blind Flanges for Ships and Marine Piping"
   },
   "/products/flanges/blind-flange-for-marine": {
     "title": "Blind Flange for Marine | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for marine service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Marine Industry"
+    "h1": "Blind Flanges for Ships and Marine Piping"
   },
   "/products/flanges/blind-flange-for-mining/": {
     "title": "Blind Flange for Mining | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for mining service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Mining Industry"
+    "h1": "Blind Flanges for Mines and Slurry Lines"
   },
   "/products/flanges/blind-flange-for-mining": {
     "title": "Blind Flange for Mining | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for mining service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Mining Industry"
+    "h1": "Blind Flanges for Mines and Slurry Lines"
   },
   "/products/flanges/blind-flange-for-pharmaceutical/": {
     "title": "Blind Flange for Pharmaceutical | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for pharmaceutical service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Pharmaceutical Industry"
+    "h1": "Blind Flanges for Pharmaceutical Plants"
   },
   "/products/flanges/blind-flange-for-pharmaceutical": {
     "title": "Blind Flange for Pharmaceutical | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for pharmaceutical service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Pharmaceutical Industry"
+    "h1": "Blind Flanges for Pharmaceutical Plants"
   },
   "/products/flanges/blind-flange-for-water-infrastructure/": {
     "title": "Blind Flange for Water Pipelines | Remax Forge",
     "description": "Blind flanges for water mains, treatment plants and desalination: ASME B16.5/B16.47, EN 1092-1, flat or raised face, A105, SS316L, duplex. 3.1 MTC. Get a quote.",
-    "h1": "Blind Flange for Water Infrastructure Industry"
+    "h1": "Blind Flanges for Water Mains and Pump Houses"
   },
   "/products/flanges/blind-flange-for-water-infrastructure": {
     "title": "Blind Flange for Water Pipelines | Remax Forge",
     "description": "Blind flanges for water mains, treatment plants and desalination: ASME B16.5/B16.47, EN 1092-1, flat or raised face, A105, SS316L, duplex. 3.1 MTC. Get a quote.",
-    "h1": "Blind Flange for Water Infrastructure Industry"
+    "h1": "Blind Flanges for Water Mains and Pump Houses"
   },
   "/products/flanges/blind-flange-for-oil-and-gas/": {
     "title": "Blind Flange for Oil & Gas | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Oil & Gas Industry"
+    "h1": "Blind Flanges for Oil and Gas"
   },
   "/products/flanges/blind-flange-for-oil-and-gas": {
     "title": "Blind Flange for Oil & Gas | ASME B16.5 BLRF | Remax",
     "description": "Forged blind flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Blind Flange for Oil & Gas Industry"
+    "h1": "Blind Flanges for Oil and Gas"
   },
   "/products/flanges/weld-neck-flange-for-oil-and-gas/": {
     "title": "Weld Neck Flange for Oil & Gas | ASME B16.5 WNRF | Remax",
     "description": "Forged weld neck flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Weld Neck Flange for Oil & Gas Industry"
+    "h1": "Weld Neck Flanges for Oil and Gas"
   },
   "/products/flanges/weld-neck-flange-for-oil-and-gas": {
     "title": "Weld Neck Flange for Oil & Gas | ASME B16.5 WNRF | Remax",
     "description": "Forged weld neck flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Weld Neck Flange for Oil & Gas Industry"
+    "h1": "Weld Neck Flanges for Oil and Gas"
   },
   "/products/flanges/weld-neck-flange-for-power-generation/": {
     "title": "Weld Neck Flange for Power Plants | F22, F91 | Remax Forge",
     "description": "Weld neck flanges for power plant piping: ASME B16.5/B16.47, Class 150–2500, ASTM A105, A182 F11/F22/F91 for steam service. EN 10204 3.1 MTC. Get a quote.",
-    "h1": "Weld Neck Flange for Power Generation Industry"
+    "h1": "Weld Neck Flanges for Power Plants"
   },
   "/products/flanges/weld-neck-flange-for-power-generation": {
     "title": "Weld Neck Flange for Power Plants | F22, F91 | Remax Forge",
     "description": "Weld neck flanges for power plant piping: ASME B16.5/B16.47, Class 150–2500, ASTM A105, A182 F11/F22/F91 for steam service. EN 10204 3.1 MTC. Get a quote.",
-    "h1": "Weld Neck Flange for Power Generation Industry"
+    "h1": "Weld Neck Flanges for Power Plants"
   },
   "/products/flanges/weld-neck-flange-for-petrochemical/": {
     "title": "Weld Neck Flange for Petrochemical Plants | Remax Forge",
     "description": "Buy weld neck flanges for petrochemical piping: ASME B16.5/B16.47, Class 150–2500, A105, LF2, F304/F316L, F321, F11/F22. EN 10204 3.1 MTC. Get a quote.",
-    "h1": "Weld Neck Flange for Petrochemical Industry"
+    "h1": "Weld Neck Flanges for Petrochemical Plants"
   },
   "/products/flanges/weld-neck-flange-for-petrochemical": {
     "title": "Weld Neck Flange for Petrochemical Plants | Remax Forge",
     "description": "Buy weld neck flanges for petrochemical piping: ASME B16.5/B16.47, Class 150–2500, A105, LF2, F304/F316L, F321, F11/F22. EN 10204 3.1 MTC. Get a quote.",
-    "h1": "Weld Neck Flange for Petrochemical Industry"
+    "h1": "Weld Neck Flanges for Petrochemical Plants"
   },
   "/products/flanges/weld-neck-flange-for-marine/": {
     "title": "Weld Neck Flange for Marine | ASME B16.5 WNRF | Remax",
     "description": "Forged weld neck flanges for marine service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Weld Neck Flange for Marine Industry"
+    "h1": "Weld Neck Flanges for Ships and Marine Piping"
   },
   "/products/flanges/weld-neck-flange-for-marine": {
     "title": "Weld Neck Flange for Marine | ASME B16.5 WNRF | Remax",
     "description": "Forged weld neck flanges for marine service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Weld Neck Flange for Marine Industry"
+    "h1": "Weld Neck Flanges for Ships and Marine Piping"
   },
   "/products/flanges/slip-on-flange-for-water-infrastructure/": {
     "title": "Slip-On Flange for Water Infrastructure | ASME B16.5 | Remax",
     "description": "Forged slip-on flanges for water infrastructure service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Slip-On Flange for Water Infrastructure Industry"
+    "h1": "Slip-On Flanges for Water Supply and Treatment"
   },
   "/products/flanges/slip-on-flange-for-water-infrastructure": {
     "title": "Slip-On Flange for Water Infrastructure | ASME B16.5 | Remax",
     "description": "Forged slip-on flanges for water infrastructure service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Slip-On Flange for Water Infrastructure Industry"
+    "h1": "Slip-On Flanges for Water Supply and Treatment"
   },
   "/products/flanges/slip-on-flange-for-power-generation/": {
     "title": "Slip-On Flange for Power Generation | ASME B16.5 | Remax",
     "description": "Forged slip-on flanges for power generation service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Slip-On Flange for Power Generation Industry"
+    "h1": "Slip-On Flanges for Power Plant Water and Air Lines"
   },
   "/products/flanges/slip-on-flange-for-power-generation": {
     "title": "Slip-On Flange for Power Generation | ASME B16.5 | Remax",
     "description": "Forged slip-on flanges for power generation service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Slip-On Flange for Power Generation Industry"
+    "h1": "Slip-On Flanges for Power Plant Water and Air Lines"
   },
   "/products/flanges/slip-on-flange-for-oil-and-gas/": {
     "title": "Slip-On Flange for Oil & Gas | ASME B16.5 SORF | Remax",
     "description": "Forged slip-on flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Slip-On Flange for Oil & Gas Industry"
+    "h1": "Slip-On Flanges for Oil and Gas Utilities"
   },
   "/products/flanges/slip-on-flange-for-oil-and-gas": {
     "title": "Slip-On Flange for Oil & Gas | ASME B16.5 SORF | Remax",
     "description": "Forged slip-on flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Slip-On Flange for Oil & Gas Industry"
+    "h1": "Slip-On Flanges for Oil and Gas Utilities"
   },
   "/products/flanges/socket-weld-flange-for-oil-and-gas/": {
     "title": "Socket Weld Flange for Oil & Gas | ASME B16.5 SWRF | Remax",
     "description": "Forged socket weld flanges engineered for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Socket Weld Flange for Oil & Gas Industry"
+    "h1": "Socket Weld Flanges for Oil and Gas"
   },
   "/products/flanges/socket-weld-flange-for-oil-and-gas": {
     "title": "Socket Weld Flange for Oil & Gas | ASME B16.5 SWRF | Remax",
     "description": "Forged socket weld flanges engineered for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Socket Weld Flange for Oil & Gas Industry"
+    "h1": "Socket Weld Flanges for Oil and Gas"
   },
   "/products/flanges/socket-weld-flange-for-chemical-processing/": {
     "title": "Socket Weld Flange for Chemical Processing | ASME B16.5",
     "description": "Forged socket weld flanges engineered for chemical processing service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Socket Weld Flange for Chemical Processing Industry"
+    "h1": "Socket Weld Flanges for Chemical Plants"
   },
   "/products/flanges/socket-weld-flange-for-chemical-processing": {
     "title": "Socket Weld Flange for Chemical Processing | ASME B16.5",
     "description": "Forged socket weld flanges engineered for chemical processing service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Socket Weld Flange for Chemical Processing Industry"
+    "h1": "Socket Weld Flanges for Chemical Plants"
   },
   "/products/flanges/threaded-flange-for-water-infrastructure/": {
     "title": "Threaded Flange for Water Lines | NPT / BSP | Remax Forge",
     "description": "Threaded (screwed) flanges for galvanised and small-bore water piping: ASME B16.5, NPT per ASME B1.20.1, A105, SS304/316. EN 10204 3.1 MTC. Get a quote.",
-    "h1": "Threaded Flange for Water Infrastructure Industry"
+    "h1": "Threaded Flanges for Water and Fire Lines"
   },
   "/products/flanges/threaded-flange-for-water-infrastructure": {
     "title": "Threaded Flange for Water Lines | NPT / BSP | Remax Forge",
     "description": "Threaded (screwed) flanges for galvanised and small-bore water piping: ASME B16.5, NPT per ASME B1.20.1, A105, SS304/316. EN 10204 3.1 MTC. Get a quote.",
-    "h1": "Threaded Flange for Water Infrastructure Industry"
+    "h1": "Threaded Flanges for Water and Fire Lines"
   },
   "/products/flanges/threaded-flange-for-general-industrial/": {
     "title": "Threaded Flange for General Industrial | ASME B16.5 THRF",
     "description": "Forged threaded flanges engineered for general industrial service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Threaded Flange for General Industrial Industry"
+    "h1": "Threaded Flanges for Plant Utilities and Machinery"
   },
   "/products/flanges/threaded-flange-for-general-industrial": {
     "title": "Threaded Flange for General Industrial | ASME B16.5 THRF",
     "description": "Forged threaded flanges engineered for general industrial service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Threaded Flange for General Industrial Industry"
+    "h1": "Threaded Flanges for Plant Utilities and Machinery"
   },
   "/products/flanges/lap-joint-flange-for-oil-and-gas/": {
     "title": "Lap Joint Flange for Oil & Gas | ASME B16.5 LJRF | Remax",
     "description": "Forged lap joint flanges engineered for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Lap Joint Flange for Oil & Gas Industry"
+    "h1": "Lap Joint Flanges for Oil and Gas"
   },
   "/products/flanges/lap-joint-flange-for-oil-and-gas": {
     "title": "Lap Joint Flange for Oil & Gas | ASME B16.5 LJRF | Remax",
     "description": "Forged lap joint flanges engineered for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Lap Joint Flange for Oil & Gas Industry"
+    "h1": "Lap Joint Flanges for Oil and Gas"
   },
   "/products/flanges/lap-joint-flange-for-petrochemical/": {
     "title": "Lap Joint Flange for Petrochemical Piping | Remax Forge",
     "description": "Lap joint flanges with stub ends for petrochemical piping: carbon steel backing flange, alloy stub end. ASME B16.5, Class 150–600, 3.1 MTC. Get a quote.",
-    "h1": "Lap Joint Flange for Petrochemical Industry"
+    "h1": "Lap Joint Flanges for Petrochemical Plants"
   },
   "/products/flanges/lap-joint-flange-for-petrochemical": {
     "title": "Lap Joint Flange for Petrochemical Piping | Remax Forge",
     "description": "Lap joint flanges with stub ends for petrochemical piping: carbon steel backing flange, alloy stub end. ASME B16.5, Class 150–600, 3.1 MTC. Get a quote.",
-    "h1": "Lap Joint Flange for Petrochemical Industry"
+    "h1": "Lap Joint Flanges for Petrochemical Plants"
   },
   "/products/flanges/spectacle-blind-flange-for-oil-and-gas/": {
     "title": "Spectacle Blind Flange for Oil & Gas | ASME B16.5 | Remax",
     "description": "Forged spectacle blind flanges engineered for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Spectacle Blind Flange for Oil & Gas Industry"
+    "h1": "Spectacle Blinds for Oil and Gas"
   },
   "/products/flanges/spectacle-blind-flange-for-oil-and-gas": {
     "title": "Spectacle Blind Flange for Oil & Gas | ASME B16.5 | Remax",
     "description": "Forged spectacle blind flanges engineered for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Spectacle Blind Flange for Oil & Gas Industry"
+    "h1": "Spectacle Blinds for Oil and Gas"
   },
   "/products/flanges/spectacle-blind-flange-for-petrochemical/": {
     "title": "Spectacle Blind for Petrochemical Plants | Remax Forge",
     "description": "Spectacle blinds, paddle blanks and spacers for petrochemical isolation and turnarounds. ASME B16.48, Class 150–2500, RF/RTJ, A105, LF2, NACE. Get a quote.",
-    "h1": "Spectacle Blind Flange for Petrochemical Industry"
+    "h1": "Spectacle Blinds for Petrochemical Plants"
   },
   "/products/flanges/spectacle-blind-flange-for-petrochemical": {
     "title": "Spectacle Blind for Petrochemical Plants | Remax Forge",
     "description": "Spectacle blinds, paddle blanks and spacers for petrochemical isolation and turnarounds. ASME B16.48, Class 150–2500, RF/RTJ, A105, LF2, NACE. Get a quote.",
-    "h1": "Spectacle Blind Flange for Petrochemical Industry"
+    "h1": "Spectacle Blinds for Petrochemical Plants"
   },
   "/products/flanges/spectacle-blind-flange-for-power-generation/": {
     "title": "Spectacle Blind for Power Plants | ASME B16.48 | Remax",
     "description": "Spectacle blinds, paddle blanks and spacers for power plant isolation, to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.",
-    "h1": "Spectacle Blind Flange for Power Generation Industry"
+    "h1": "Spectacle Blinds for Power Plants"
   },
   "/products/flanges/spectacle-blind-flange-for-power-generation": {
     "title": "Spectacle Blind for Power Plants | ASME B16.48 | Remax",
     "description": "Spectacle blinds, paddle blanks and spacers for power plant isolation, to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.",
-    "h1": "Spectacle Blind Flange for Power Generation Industry"
+    "h1": "Spectacle Blinds for Power Plants"
   },
   "/products/flanges/rtj-flange-ring-type-joint-for-oil-and-gas/": {
     "title": "RTJ Flange (Ring Type Joint) for Oil & Gas | ASME B16.5",
     "description": "Forged RTJ (ring type joint) flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "RTJ Flange (Ring Type Joint) for Oil & Gas Industry"
+    "h1": "RTJ Flanges for Oil and Gas Lines"
   },
   "/products/flanges/rtj-flange-ring-type-joint-for-oil-and-gas": {
     "title": "RTJ Flange (Ring Type Joint) for Oil & Gas | ASME B16.5",
     "description": "Forged RTJ (ring type joint) flanges for oil & gas service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "RTJ Flange (Ring Type Joint) for Oil & Gas Industry"
+    "h1": "RTJ Flanges for Oil and Gas Lines"
   },
   "/products/flanges/rtj-flange-ring-type-joint-for-petrochemical/": {
     "title": "RTJ Flange (Ring Type Joint) for Petrochemical | Remax",
     "description": "Forged RTJ (ring type joint) flanges for petrochemical service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "RTJ Flange (Ring Type Joint) for Petrochemical Industry"
+    "h1": "RTJ Flanges for Refineries and Petrochemical Plants"
   },
   "/products/flanges/rtj-flange-ring-type-joint-for-petrochemical": {
     "title": "RTJ Flange (Ring Type Joint) for Petrochemical | Remax",
     "description": "Forged RTJ (ring type joint) flanges for petrochemical service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "RTJ Flange (Ring Type Joint) for Petrochemical Industry"
+    "h1": "RTJ Flanges for Refineries and Petrochemical Plants"
   },
   "/products/flanges/socket-weld-flange-for-power-generation/": {
     "title": "Socket Weld Flange for Power Plants | Remax Forge",
     "description": "Socket weld flanges for small-bore power plant lines: drains, vents, instrument lines. ASME B16.5, A105, F11, F22, F91, F316L. 3.1 MTC. Get a quote.",
-    "h1": "Socket Weld Flange for Power Generation Industry"
+    "h1": "Socket Weld Flanges for Power Plants"
   },
   "/products/flanges/socket-weld-flange-for-power-generation": {
     "title": "Socket Weld Flange for Power Plants | Remax Forge",
     "description": "Socket weld flanges for small-bore power plant lines: drains, vents, instrument lines. ASME B16.5, A105, F11, F22, F91, F316L. 3.1 MTC. Get a quote.",
-    "h1": "Socket Weld Flange for Power Generation Industry"
+    "h1": "Socket Weld Flanges for Power Plants"
   },
   "/products/flanges/lap-joint-flange-for-water-infrastructure/": {
     "title": "Lap Joint Flange for Water Pipelines | Remax Forge",
     "description": "Lap joint flanges for water treatment and desalination piping: carbon steel backing flange with SS316L or duplex stub end. ASME B16.5 / EN 1092-1. Get a quote.",
-    "h1": "Lap Joint Flange for Water Infrastructure Industry"
+    "h1": "Lap Joint Flanges for Water and Desalination Plants"
   },
   "/products/flanges/lap-joint-flange-for-water-infrastructure": {
     "title": "Lap Joint Flange for Water Pipelines | Remax Forge",
     "description": "Lap joint flanges for water treatment and desalination piping: carbon steel backing flange with SS316L or duplex stub end. ASME B16.5 / EN 1092-1. Get a quote.",
-    "h1": "Lap Joint Flange for Water Infrastructure Industry"
+    "h1": "Lap Joint Flanges for Water and Desalination Plants"
   },
   "/products/flanges/threaded-flange-for-marine/": {
     "title": "Threaded Flange for Marine | ASME B16.5 THRF | Remax",
     "description": "Forged threaded flanges engineered for marine service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Threaded Flange for Marine Industry"
+    "h1": "Threaded Flanges for Ships and Boats"
   },
   "/products/flanges/threaded-flange-for-marine": {
     "title": "Threaded Flange for Marine | ASME B16.5 THRF | Remax",
     "description": "Forged threaded flanges engineered for marine service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
-    "h1": "Threaded Flange for Marine Industry"
+    "h1": "Threaded Flanges for Ships and Boats"
   },
   "/products/flanges/flanges-manufacturer-mumbai/": {
     "title": "Flanges Manufacturer in Mumbai | ASME B16.5 | Remax Forge",
     "description": "Forged WN, SO, blind, SW, threaded & LJ flanges from our Mumbai works. ASME B16.5, EN 10204 3.1 mill certs, 3rd-party inspection.",
-    "h1": "Flanges Manufacturer in Mumbai"
+    "h1": "Flange Manufacturer in Mumbai"
   },
   "/products/flanges/flanges-manufacturer-mumbai": {
     "title": "Flanges Manufacturer in Mumbai | ASME B16.5 | Remax Forge",
     "description": "Forged WN, SO, blind, SW, threaded & LJ flanges from our Mumbai works. ASME B16.5, EN 10204 3.1 mill certs, 3rd-party inspection.",
-    "h1": "Flanges Manufacturer in Mumbai"
+    "h1": "Flange Manufacturer in Mumbai"
   },
   "/products/flanges/flanges-manufacturer-rajkot/": {
     "title": "Flanges Manufacturer in Rajkot | ASME B16.5 | Remax Forge",
     "description": "Forged flanges supplied to Rajkot from our Mumbai works. ASME B16.5, EN 10204 3.1 mill certs, 3rd-party inspection on request.",
-    "h1": "Flanges Manufacturer in Rajkot"
+    "h1": "Flanges for Rajkot and Saurashtra, Made in Mumbai"
   },
   "/products/flanges/flanges-manufacturer-rajkot": {
     "title": "Flanges Manufacturer in Rajkot | ASME B16.5 | Remax Forge",
     "description": "Forged flanges supplied to Rajkot from our Mumbai works. ASME B16.5, EN 10204 3.1 mill certs, 3rd-party inspection on request.",
-    "h1": "Flanges Manufacturer in Rajkot"
+    "h1": "Flanges for Rajkot and Saurashtra, Made in Mumbai"
   },
   "/products/flanges/weld-neck-flange-manufacturer-mumbai/": {
     "title": "Weld Neck Flange Manufacturer in Mumbai | ASME B16.5 | Remax",
@@ -950,143 +950,143 @@ export const sheet4MetaData = {
   "/products/flanges/ss316-weld-neck-flange-manufacturer/": {
     "title": "SS316 Weld Neck Flange Manufacturer | ASME B16.5 | Remax",
     "description": "Forged weld neck flanges in SS316 / SS316L. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
-    "h1": "SS316 Weld Neck Flange Manufacturer"
+    "h1": "SS 316 and 316L Weld Neck Flanges"
   },
   "/products/flanges/ss316-weld-neck-flange-manufacturer": {
     "title": "SS316 Weld Neck Flange Manufacturer | ASME B16.5 | Remax",
     "description": "Forged weld neck flanges in SS316 / SS316L. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
-    "h1": "SS316 Weld Neck Flange Manufacturer"
+    "h1": "SS 316 and 316L Weld Neck Flanges"
   },
   "/products/flanges/duplex-blind-flange-manufacturer/": {
     "title": "Duplex 2205 Blind Flange Manufacturer | ASME B16.5 | Remax",
     "description": "Forged blind flanges in Duplex 2205 / Super Duplex 2507. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry.",
-    "h1": "Duplex 2205 Blind Flange Manufacturer"
+    "h1": "Duplex and Super Duplex Blind Flanges"
   },
   "/products/flanges/duplex-blind-flange-manufacturer": {
     "title": "Duplex 2205 Blind Flange Manufacturer | ASME B16.5 | Remax",
     "description": "Forged blind flanges in Duplex 2205 / Super Duplex 2507. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry.",
-    "h1": "Duplex 2205 Blind Flange Manufacturer"
+    "h1": "Duplex and Super Duplex Blind Flanges"
   },
   "/products/flanges/carbon-slip-on-flange-manufacturer/": {
     "title": "Carbon Steel A105 Slip-On Flange Manufacturer | ASME | Remax",
     "description": "Forged slip-on flanges in Carbon Steel A105. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
-    "h1": "Carbon Steel A105 Slip-On Flange Manufacturer"
+    "h1": "Carbon Steel A105 Slip-On Flanges"
   },
   "/products/flanges/carbon-slip-on-flange-manufacturer": {
     "title": "Carbon Steel A105 Slip-On Flange Manufacturer | ASME | Remax",
     "description": "Forged slip-on flanges in Carbon Steel A105. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
-    "h1": "Carbon Steel A105 Slip-On Flange Manufacturer"
+    "h1": "Carbon Steel A105 Slip-On Flanges"
   },
   "/products/flanges/alloy-weld-neck-flange-manufacturer/": {
     "title": "Alloy Steel F11 Weld Neck Flange Manufacturer | ASME | Remax",
     "description": "Forged weld neck flanges in Alloy Steel F11/F22. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry.",
-    "h1": "Alloy Steel F11 Weld Neck Flange Manufacturer"
+    "h1": "Alloy Steel Weld Neck Flanges: F5, F9, F11, F22 and F91"
   },
   "/products/flanges/alloy-weld-neck-flange-manufacturer": {
     "title": "Alloy Steel F11 Weld Neck Flange Manufacturer | ASME | Remax",
     "description": "Forged weld neck flanges in Alloy Steel F11/F22. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry.",
-    "h1": "Alloy Steel F11 Weld Neck Flange Manufacturer"
+    "h1": "Alloy Steel Weld Neck Flanges: F5, F9, F11, F22 and F91"
   },
   "/products/flanges/nickel-blind-flange-manufacturer/": {
     "title": "Nickel Alloy (Inconel) Blind Flange Manufacturer | ASME",
     "description": "Forged blind flanges in Nickel Alloy (Inconel/Monel/Hastelloy). Full chemical & mechanical traceability per EN 10204 3.1.",
-    "h1": "Nickel Alloy (Inconel) Blind Flange Manufacturer"
+    "h1": "Nickel Alloy Blind Flanges: 625, C276 and Monel 400"
   },
   "/products/flanges/nickel-blind-flange-manufacturer": {
     "title": "Nickel Alloy (Inconel) Blind Flange Manufacturer | ASME",
     "description": "Forged blind flanges in Nickel Alloy (Inconel/Monel/Hastelloy). Full chemical & mechanical traceability per EN 10204 3.1.",
-    "h1": "Nickel Alloy (Inconel) Blind Flange Manufacturer"
+    "h1": "Nickel Alloy Blind Flanges: 625, C276 and Monel 400"
   },
   "/products/flanges/ss304-slip-on-flange-manufacturer/": {
     "title": "SS304 Slip-On Flange Manufacturer | ASME B16.5 | Remax",
     "description": "Forged slip-on flanges in SS304 / SS304L. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
-    "h1": "SS304 Slip-On Flange Manufacturer"
+    "h1": "SS 304 and 304L Slip-On Flanges"
   },
   "/products/flanges/ss304-slip-on-flange-manufacturer": {
     "title": "SS304 Slip-On Flange Manufacturer | ASME B16.5 | Remax",
     "description": "Forged slip-on flanges in SS304 / SS304L. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
-    "h1": "SS304 Slip-On Flange Manufacturer"
+    "h1": "SS 304 and 304L Slip-On Flanges"
   },
   "/products/flanges/high-pressure-flange-manufacturer/": {
     "title": "Class 900/1500/2500 High-Pressure Flanges | Remax",
     "description": "Class 900, 1500 & 2500 flanges in carbon, stainless, duplex & alloy steel. ASME B16.5 / B16.47, EN 10204 3.1 MTC, UT & PMI on request.",
-    "h1": "Class 900/1500/2500 High-Pressure Flanges"
+    "h1": "High-Pressure Flanges: Class 900, 1500 and 2500"
   },
   "/products/flanges/high-pressure-flange-manufacturer": {
     "title": "Class 900/1500/2500 High-Pressure Flanges | Remax",
     "description": "Class 900, 1500 & 2500 flanges in carbon, stainless, duplex & alloy steel. ASME B16.5 / B16.47, EN 10204 3.1 MTC, UT & PMI on request.",
-    "h1": "Class 900/1500/2500 High-Pressure Flanges"
+    "h1": "High-Pressure Flanges: Class 900, 1500 and 2500"
   },
   "/products/flanges/rtj-face-flange-manufacturer/": {
     "title": "RTJ Face Flange Manufacturer | Ring Type Joint | Remax",
     "description": "RTJ face flanges (WN, blind and more) in CS, SS, duplex & alloy steel. ASME B16.5 ring-groove dimensions, EN 10204 3.1 MTC.",
-    "h1": "Ring Type Joint (RTJ) Face Flanges — all types"
+    "h1": "RTJ Flanges: Ring Type Joint Face"
   },
   "/products/flanges/rtj-face-flange-manufacturer": {
     "title": "RTJ Face Flange Manufacturer | Ring Type Joint | Remax",
     "description": "RTJ face flanges (WN, blind and more) in CS, SS, duplex & alloy steel. ASME B16.5 ring-groove dimensions, EN 10204 3.1 MTC.",
-    "h1": "Ring Type Joint (RTJ) Face Flanges — all types"
+    "h1": "RTJ Flanges: Ring Type Joint Face"
   },
   "/products/flanges/class-150-flange-supplier/": {
     "title": "Class 150 General Utility Flanges | Remax Forge & Fittings",
     "description": "Class 150 flanges in carbon, stainless, duplex & alloy steel. ASME B16.5 dimensions, EN 10204 3.1 MTC, PMI & hydro testing on request.",
-    "h1": "Class 150 General Utility Flanges"
+    "h1": "Class 150 Flanges to ASME B16.5"
   },
   "/products/flanges/class-150-flange-supplier": {
     "title": "Class 150 General Utility Flanges | Remax Forge & Fittings",
     "description": "Class 150 flanges in carbon, stainless, duplex & alloy steel. ASME B16.5 dimensions, EN 10204 3.1 MTC, PMI & hydro testing on request.",
-    "h1": "Class 150 General Utility Flanges"
+    "h1": "Class 150 Flanges to ASME B16.5"
   },
   "/blogs/rtj-vs-raised-face-flange/": {
     "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
     "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
-    "h1": "RTJ vs Raised Face (RF) Flange — Which to Specify"
+    "h1": "RTJ or Raised Face Flange: Which One Do You Need?"
   },
   "/blogs/rtj-vs-raised-face-flange": {
     "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
     "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
-    "h1": "RTJ vs Raised Face (RF) Flange — Which to Specify"
+    "h1": "RTJ or Raised Face Flange: Which One Do You Need?"
   },
   "/blogs/blind-flange-vs-spectacle-blind/": {
     "title": "Blind Flange vs Spectacle Blind: Which Isolation to Use",
     "description": "Blind flange vs spectacle blind compared: permanent end closure vs positive line isolation, turnaround safety and ASME B16.48 rules for each.",
-    "h1": "Blind Flange vs Spectacle Blind — Isolation Method Comparison",
+    "h1": "Blind Flange or Spectacle Blind?",
     "article": { "datePublished": "2025-10-10", "dateModified": "2026-12-23" }
   },
   "/blogs/blind-flange-vs-spectacle-blind": {
     "title": "Blind Flange vs Spectacle Blind — Isolation Method | Remax",
     "description": "Blind flange vs spectacle blind comparison. Permanent end closure vs positive line isolation for piping maintenance, turnaround safety, and ASME B16.48 rules.",
-    "h1": "Blind Flange vs Spectacle Blind — Isolation Method Comparison"
+    "h1": "Blind Flange or Spectacle Blind?"
   },
   "/blogs/class-150-vs-class-300-flange/": {
     "title": "Class 150 vs Class 300 Flange — What Changes | Remax Forge",
     "description": "Class 150 vs Class 300 flanges compared: pressure-temperature ratings, wall thickness, bolt count, weight and cost per ASME B16.5, and when to specify each.",
-    "h1": "Class 150 vs Class 300 Flange — What Changes"
+    "h1": "Class 150 or Class 300 Flange?"
   },
   "/blogs/class-150-vs-class-300-flange": {
     "title": "Class 150 vs Class 300 Flange — What Changes | Remax Forge",
     "description": "Class 150 vs Class 300 flanges compared: pressure-temperature ratings, wall thickness, bolt count, weight and cost per ASME B16.5, and when to specify each.",
-    "h1": "Class 150 vs Class 300 Flange — What Changes"
+    "h1": "Class 150 or Class 300 Flange?"
   },
   "/blogs/socket-weld-vs-threaded-flange/": {
     "title": "Socket Weld vs Threaded Flange — Strength & Application",
     "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and NPS limits per ASME B16.5, and which suits high-pressure, vibrating or flammable service.",
-    "h1": "Socket Weld vs Threaded Flange — Strength & Application"
+    "h1": "Socket Weld or Threaded Flange?"
   },
   "/blogs/socket-weld-vs-threaded-flange": {
     "title": "Socket Weld vs Threaded Flange — Strength & Application",
     "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and NPS limits per ASME B16.5, and which suits high-pressure, vibrating or flammable service.",
-    "h1": "Socket Weld vs Threaded Flange — Strength & Application"
+    "h1": "Socket Weld or Threaded Flange?"
   },
   "/blogs/lap-joint-vs-weld-neck-flange/": {
     "title": "Lap Joint vs Weld Neck Flange — When to Choose Each | Remax",
     "description": "Lap joint vs weld neck flange engineering guide. Stub end mating, cost savings with carbon steel backing on exotic alloy pipe, and bolt alignment ease.",
-    "h1": "Lap Joint vs Weld Neck Flange — When to Choose Each"
+    "h1": "Lap Joint or Weld Neck Flange?"
   },
   "/blogs/lap-joint-vs-weld-neck-flange": {
     "title": "Lap Joint vs Weld Neck Flange — When to Choose Each | Remax",
     "description": "Lap joint vs weld neck flange engineering guide. Stub end mating, cost savings with carbon steel backing on exotic alloy pipe, and bolt alignment ease.",
-    "h1": "Lap Joint vs Weld Neck Flange — When to Choose Each"
+    "h1": "Lap Joint or Weld Neck Flange?"
   },
   "/blogs/weld-neck-vs-slip-on-flange/": {
     "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
@@ -1101,72 +1101,72 @@ export const sheet4MetaData = {
   "/blogs/blind-flange-vs-blank-flange/": {
     "title": "Blind Flange vs Blank Flange — Is There a Difference | Remax",
     "description": "Blind flange vs blank flange terminology explained. ASME B16.5 bolted blind discs vs paddle blanks / spade blinds, testing methods, and piping specs.",
-    "h1": "Blind Flange vs Blank Flange — Is There a Difference"
+    "h1": "Blind Flange or Blank Flange: Is It the Same Part?"
   },
   "/blogs/blind-flange-vs-blank-flange": {
     "title": "Blind Flange vs Blank Flange — Is There a Difference | Remax",
     "description": "Blind flange vs blank flange terminology explained. ASME B16.5 bolted blind discs vs paddle blanks / spade blinds, testing methods, and piping specs.",
-    "h1": "Blind Flange vs Blank Flange — Is There a Difference"
+    "h1": "Blind Flange or Blank Flange: Is It the Same Part?"
   },
   "/products/flanges/non-porous-lined-blind-flange/": {
     "title": "Non-Porous & Lined Blind Flanges for Corrosive Duty | Remax",
     "description": "Non-Porous & Lined Blind Flanges for Corrosive Service. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "Non-Porous & Lined Blind Flanges for Corrosive Service"
+    "h1": "Non-Porous and Lined Blind Flanges for Corrosive Lines"
   },
   "/products/flanges/non-porous-lined-blind-flange": {
     "title": "Non-Porous & Lined Blind Flanges for Corrosive Duty | Remax",
     "description": "Non-Porous & Lined Blind Flanges for Corrosive Service. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "Non-Porous & Lined Blind Flanges for Corrosive Service"
+    "h1": "Non-Porous and Lined Blind Flanges for Corrosive Lines"
   },
   "/products/flanges/sour-service-nace-flange/": {
     "title": "Sour Service (NACE / H2S) Forged Flanges | Remax",
     "description": "Sour Service (NACE / H2S) Forged Flanges. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "Sour Service (NACE / H2S) Forged Flanges"
+    "h1": "NACE Flanges for Sour (H2S) Service"
   },
   "/products/flanges/sour-service-nace-flange": {
     "title": "Sour Service (NACE / H2S) Forged Flanges | Remax",
     "description": "Sour Service (NACE / H2S) Forged Flanges. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "Sour Service (NACE / H2S) Forged Flanges"
+    "h1": "NACE Flanges for Sour (H2S) Service"
   },
   "/products/flanges/custom-special-flange-manufacturer/": {
     "title": "Custom Flange Manufacturer | Made to Drawing | Remax",
     "description": "Custom and special forged flanges machined to your drawing in Mumbai: special drilling, facing and thickness. EN 10204 3.1 MTC. Get a written quote.",
-    "h1": "Custom & Special Flanges — Machined to Your Drawing"
+    "h1": "Custom and Special Flanges Made to Your Drawing"
   },
   "/products/flanges/custom-special-flange-manufacturer": {
     "title": "Custom Flange Manufacturer | Made to Drawing | Remax",
     "description": "Custom and special forged flanges machined to your drawing in Mumbai: special drilling, facing and thickness. EN 10204 3.1 MTC. Get a written quote.",
-    "h1": "Custom & Special Flanges — Machined to Your Drawing"
+    "h1": "Custom and Special Flanges Made to Your Drawing"
   },
   "/products/flanges/subsea-offshore-flange-manufacturer/": {
     "title": "Flanges for Subsea & Offshore Piping | Remax",
     "description": "Flanges for Subsea & Offshore Piping. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "Flanges for Subsea & Offshore Piping"
+    "h1": "Flanges for Offshore Platforms, FPSOs and Subsea Piping"
   },
   "/products/flanges/subsea-offshore-flange-manufacturer": {
     "title": "Flanges for Subsea & Offshore Piping | Remax",
     "description": "Flanges for Subsea & Offshore Piping. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "Flanges for Subsea & Offshore Piping"
+    "h1": "Flanges for Offshore Platforms, FPSOs and Subsea Piping"
   },
   "/about/iso-9001-certified-flange-manufacturer/": {
     "title": "ISO 9001:2015 Certified Flange Manufacturer, Mumbai | Remax",
     "description": "Buying flanges in bulk? See what our ISO 9001:2015 quality system covers: EN 10204 3.1 MTC, PMI and UT, ASME B16.5/B16.47. Send an RFQ, get a written quote in 30 minutes.",
-    "h1": "ISO 9001 Certified Forged Flange Manufacturing & Bulk Orders"
+    "h1": "ISO 9001 Certified Flange Manufacturer in Mumbai"
   },
   "/about/iso-9001-certified-flange-manufacturer": {
     "title": "ISO 9001 Certified Flanges for Bulk Orders | Remax Forge",
     "description": "Source ISO 9001 certified forged flanges for bulk orders and industrial procurement. Quality-assured steel forging manufacturer.",
-    "h1": "ISO 9001 Certified Forged Flange Manufacturing & Bulk Orders"
+    "h1": "ISO 9001 Certified Flange Manufacturer in Mumbai"
   },
   "/products/flanges/high-temperature-cryogenic-flange/": {
     "title": "High-Temperature & Cryogenic Service Flanges | Remax",
     "description": "High-Temperature & Cryogenic Service Flanges. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "High-Temperature & Cryogenic Service Flanges"
+    "h1": "Flanges for High Temperature and Cryogenic Service"
   },
   "/products/flanges/high-temperature-cryogenic-flange": {
     "title": "High-Temperature & Cryogenic Service Flanges | Remax",
     "description": "High-Temperature & Cryogenic Service Flanges. ASME B16.5 compliant, EN 10204 3.1 MTC, tested in Mumbai. Get a written quote.",
-    "h1": "High-Temperature & Cryogenic Service Flanges"
+    "h1": "Flanges for High Temperature and Cryogenic Service"
   },
   "/products/flanges/": {
     "title": "Forged Flanges Manufacturer India | ASME B16.5 & B16.47",

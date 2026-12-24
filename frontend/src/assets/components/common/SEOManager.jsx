@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { sheet4MetaData } from '../../data/sheet4MetaData.js';
 import { newFlangePagesData } from '../../data/newFlangePagesData.js';
-import { getCommercialFlangeFaqs } from '../../data/flangeApplicationContent.js';
 import { marketAreaMeta } from '../../data/marketAreaMeta.js';
 import { INDIA_STATES } from '../../data/indiaStates.js';
 import flangeFaqs from '../../data/flange_faqs.json';
@@ -205,7 +204,7 @@ const SEOManager = () => {
       }
       schemas.push(productSchema);
 
-      const rawFaqs = flangeFaqs[productSlug] || getCommercialFlangeFaqs(canonicalPath, (newFlangePagesData[canonicalPath] || newFlangePagesData[pathname] || {}).faqs);
+      const rawFaqs = flangeFaqs[productSlug]; // CommercialFlangePage pages emit their own through BuyerGuide
       // Fitting pages emit their visible FAQs via FittingBuyerGuide; these would be a second, invisible FAQPage.
       if (rawFaqs && rawFaqs.length > 0 && !/^\/products\/(buttweld|socket-weld)-fittings\//.test(canonicalPath)) {
         schemas.push({

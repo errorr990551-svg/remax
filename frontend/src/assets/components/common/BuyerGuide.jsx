@@ -128,7 +128,7 @@ export const OrderText = ({ product, text, label = 'Put this in the quote form' 
  * answer: the short answer shown under the heading
  * quote: { product, message, label, note }
  * sections: [{ id, title, body }]
- * faqs: [{ q, a, more?: [path, label] }]   related: [[path, name, note]]
+ * faqs: [{ q, a, more?: [path, label] }]   related: [[path, name, note?]]
  * sources: [[url, name, what it was used for]]   checked: ['2026-12-23', '23 December 2026']
  * notice: optional small print under the sources, such as a trademark line
  */
@@ -206,7 +206,7 @@ const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related,
               {related.map(([to, name, note]) => (
                 <li key={to}>
                   <A to={to}>{name}</A>
-                  <p className="text-[15px] text-slate-600">{note}</p>
+                  {note && <p className="text-[15px] text-slate-600">{note}</p>}
                 </li>
               ))}
             </ul>

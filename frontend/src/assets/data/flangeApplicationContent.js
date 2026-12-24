@@ -1111,11 +1111,3 @@ export const flangeApplicationContent = {
   },
   ...flangeProductContent,
 };
-
-// FAQs for a commercial flange page: written FAQs if present, otherwise drop the
-// placeholder FAQs whose answer just repeats the question.
-export const getCommercialFlangeFaqs = (path, fallback = []) => {
-  const written = flangeApplicationContent[path]?.faqs;
-  if (written) return written;
-  return (fallback || []).filter((f) => f.a && f.q && !f.a.startsWith(f.q));
-};
