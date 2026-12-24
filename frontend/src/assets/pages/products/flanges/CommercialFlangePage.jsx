@@ -104,6 +104,7 @@ const CommercialFlangePage = () => {
                 >
                   Submit Bulk RFQ <ArrowRight size={14} />
                 </button>
+                <a href="/products/flanges/bulk-flange-orders/" className="shrink-0 text-sm font-bold text-white underline underline-offset-4 hover:text-slate-200">Build a flange list</a>
               </div>
             </div>
           )}

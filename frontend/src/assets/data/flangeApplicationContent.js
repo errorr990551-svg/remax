@@ -1092,6 +1092,10 @@ export const flangeApplicationContent = {
     ],
     "related": [
       [
+        "/products/flanges/bulk-flange-orders/",
+        "Bulk flange orders: list builder and enquiry template"
+      ],
+      [
         "/certification/",
         "Certification"
       ],

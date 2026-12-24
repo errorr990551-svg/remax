@@ -69,7 +69,7 @@ const AsmeB165VsB1647 = () => {
                   Covers large diameter steel flanges from <strong>NPS 26 through NPS 60</strong> (DN 650 through DN 1500).
                 </p>
                 <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Ratings: Class 75#, 150#, 300#, 400#, 600#, and 900# (Series B limited to Class 75-300 in sizes &gt;36")</li>
+                  <li>Ratings: Class 75#, 150#, 300#, 400#, 600#, and 900# (Class 75 is in Series B only)</li>
                   <li>Flange Types: Restricted solely to <strong>Weld Neck and Blind Flanges</strong></li>
                 </ul>
               </div>
@@ -79,7 +79,7 @@ const AsmeB165VsB1647 = () => {
               2. Series A vs. Series B: Which Large-Diameter Standard to Specify?
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              ASME B16.47 absorbed two previously competing industry standards, designating them as Series A and Series B. They are <strong>dimensionally incompatible</strong> and cannot be bolted together:
+              ASME B16.47 absorbed two previously competing industry standards, designating them as Series A and Series B. In Class 150 and 300 they <strong>do not bolt together</strong>. In Class 400, 600 and 900 the two series share the same dimensions from NPS 38 upwards:
             </p>
             <div className="overflow-x-auto my-6 not-prose">
               <table className="w-full text-sm text-left border border-slate-200 rounded-lg overflow-hidden">
@@ -97,14 +97,14 @@ const AsmeB165VsB1647 = () => {
                     <td className="p-3 text-slate-700">API 605 (Refinery / Compact Standard)</td>
                   </tr>
                   <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">Flange Weight & Thickness</td>
+                    <td className="p-3 font-semibold text-slate-800">Flange Weight & Thickness (Class 150)</td>
                     <td className="p-3 font-bold text-slate-900">Heavier, thicker hub and body</td>
                     <td className="p-3 text-slate-700">Lighter, thinner, more compact</td>
                   </tr>
                   <tr className="bg-white">
                     <td className="p-3 font-semibold text-slate-800">Bolting Pattern</td>
-                    <td className="p-3 text-slate-700">Fewer, larger diameter bolts</td>
-                    <td className="p-3 text-slate-700">More numerous, smaller diameter bolts</td>
+                    <td className="p-3 text-slate-700">Fewer bolts in most sizes. Larger bolts in Class 150</td>
+                    <td className="p-3 text-slate-700">More bolts in most sizes. Smaller bolts in Class 150</td>
                   </tr>
                   <tr className="bg-slate-50">
                     <td className="p-3 font-semibold text-slate-800">External Bending Resistance</td>
@@ -124,7 +124,7 @@ const AsmeB165VsB1647 = () => {
               3. Procurement Warning: Series Mismatch
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              The single biggest RFQ error in large bore piping is requesting an "ASME B16.47 NPS 36 Class 300 flange" without designating <strong>Series A or Series B</strong>. Because their bolt hole circles, bolt diameters, and overall outside diameters do not match, valve manufacturers and pipe fabricators cannot mate them in the field without costly on-site re-machining.
+              The single biggest RFQ error in large bore piping is requesting an "ASME B16.47 NPS 36 Class 300 flange" without designating <strong>Series A or Series B</strong>. Because their bolt hole circles, bolt diameters, and overall outside diameters do not match, the flanges cannot be bolted together on site. See the bolt circles and bolt sizes side by side in <Link to="/blogs/asme-b16-47-series-a-vs-series-b/" className="text-[#D71920] font-semibold underline underline-offset-2">Series A vs Series B: sizes, bolts and fit</Link>.
             </p>
 
             <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
@@ -134,7 +134,7 @@ const AsmeB165VsB1647 = () => {
               <div className="border border-slate-200 rounded-xl p-5 bg-white">
                 <h3 className="font-bold text-slate-900 mb-2">Can you buy Slip-On or Socket Weld flanges in ASME B16.47?</h3>
                 <p className="text-sm text-slate-600">
-                  No. ASME B16.47 strictly standardizes only <strong>Weld Neck</strong> and <strong>Blind</strong> flanges. At nominal diameters of 26" to 60", slip-on or socket-weld joints cannot provide adequate fatigue resistance against pipeline flexure and internal pressure loads.
+                  No. ASME B16.47 strictly standardizes only <strong>Weld Neck</strong> and <strong>Blind</strong> flanges. Large slip-on flanges are made to other standards, such as AWWA C207 for water pipe, or to a drawing.
                 </p>
               </div>
               <div className="border border-slate-200 rounded-xl p-5 bg-white">

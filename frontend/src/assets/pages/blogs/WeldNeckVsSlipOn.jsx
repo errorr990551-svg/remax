@@ -132,7 +132,7 @@ const WeldNeckVsSlipOn = () => {
                 <strong>Welding Labor & Consumables:</strong> A slip-on flange requires <em>two fillet welds</em> (inner bore fillet and outer hub fillet). A weld neck flange requires only <em>one butt weld</em>. In larger pipe sizes (DN 200 / 8" and above), the double fillet welding labor frequently wipes out the initial material savings.
               </li>
               <li>
-                <strong>Fit-up & Alignment:</strong> Slip-on flanges require less precision in pipe cutting since the pipe slides inside. Weld neck flanges require precise beveling and pipe squareness to ensure uniform root opening (2-3 mm) per AWS D1.1.
+                <strong>Fit-up & Alignment:</strong> Slip-on flanges require less precision in pipe cutting since the pipe slides inside. Weld neck flanges require precise beveling and pipe squareness to give an even root opening, often 2 to 3 mm. The welding procedure (WPS) sets the exact gap.
               </li>
             </ul>
 

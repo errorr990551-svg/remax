@@ -153,19 +153,23 @@ const StandardsCommonContent = ({ standard }) => {
           <div className="space-y-3">
             <h3 className="text-base font-bold text-slate-900">Facing Finishes & Gasket Compatibility</h3>
             <p>
-              Under {standard.name}, flange sealing face finishes are critical to leak-free joint integrity. Raised Face (RF) and Flat Face (FF) flanges are machined with a serrated concentric or serrated spiral finish having an average surface roughness between 125 µin and 250 µin (3.2 µm to 6.3 µm Ra), creating an ideal gripping surface for spiral wound or non-asbestos sheet gaskets.
+              {standard.slug.startsWith('asme')
+                ? 'Raised face (RF) and flat face (FF) flanges are machined with a concentric or spiral serrated finish of 125 to 250 µin (3.2 to 6.3 µm Ra). The grooves help to hold spiral wound and sheet gaskets in place.'
+                : ['en-1092-1', 'din-2501'].includes(standard.slug)
+                  ? 'EN 1092-1 gives flat faces (Type A) and standard raised faces (Type B1) a turned finish of 3.2 to 12.5 µm Ra. Type B2 is a finer raised face of 0.8 to 3.2 µm Ra. State the facing type on the order.'
+                  : 'The face finish has to suit the gasket. If your gasket maker or pipe specification asks for a certain finish, write it on the order in µm Ra.'}
             </p>
             <p>
-              For severe cyclic service or high-pressure hydrocarbons, Ring Type Joint (RTJ) grooves are precision CNC-machined to ASME B16.20 standards. Groove surfaces are finished to a mirror-smooth 63 µin (1.6 µm Ra) max roughness to ensure tight metallic sealing against octagonal or oval ring gaskets.
+              Ring type joint (RTJ) grooves are cut to the dimensions in ASME B16.5 or B16.47, for oval or octagonal ring gaskets made to ASME B16.20. The groove walls are finished to 63 µin (1.6 µm Ra) or smoother, so that the metal ring can seal.
             </p>
           </div>
           <div className="space-y-3">
             <h3 className="text-base font-bold text-slate-900">Standard Marking & Traceability Requirements</h3>
             <p>
-              Compliance with {standard.name} requires permanent identification legibly stamped on the outer rim of every flange: manufacturer trademark (&quot;REMAX&quot;), governing standard, nominal pipe size (NPS or DN), pressure rating class (e.g. 150#, 300#, 600#), ASTM/ASME material specification and grade (e.g. A105, F316L), schedule/wall thickness, and unique heat batch number.
+              Each flange is marked on its rim with the maker&rsquo;s mark (&quot;REMAX&quot;), the standard, the size (NPS or DN), the pressure rating (for example Class 300 or PN 16), the material grade (for example A105, F316L or P250GH) and the heat number. Weld neck flanges also carry the pipe schedule or wall thickness.
             </p>
             <p>
-              All markings correlate 1:1 with the accompanying EN 10204 Type 3.1 Mill Test Certificate (MTC), providing verified traceability back to the initial steel melting ladle and forging ingot.
+              The heat number on the flange matches the one on the EN 10204 3.1 certificate, so you can trace each flange back to the steel it was made from.
             </p>
           </div>
         </div>

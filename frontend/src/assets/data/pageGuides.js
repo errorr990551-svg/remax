@@ -3,7 +3,7 @@ export const pageGuides = {
   '/products/forged-fittings/': {
     sections: [
       { h2: 'What forged fittings are', paras: [
-        'Forged fittings are small-bore pipe fittings shaped from forged bar or forgings and then machined, so the metal has a continuous grain flow and none of the porosity a casting can contain. They are made to ASME B16.11 in two families: socket weld fittings in Class 3000, 6000 and 9000, and threaded fittings in Class 2000, 3000 and 6000, in nominal sizes from 1/8 to 4 inch.',
+        'Forged fittings are small-bore pipe fittings shaped by forging and then machined, so the metal has a continuous grain flow and none of the porosity a casting can contain. They are made to ASME B16.11 in two families: socket weld fittings in Class 3000, 6000 and 9000, and threaded fittings in Class 2000, 3000 and 6000, in nominal sizes from 1/8 to 4 inch.',
         'Related standards cover the items B16.11 does not: MSS SP-79 for socket weld reducer inserts, MSS SP-83 for unions, MSS SP-95 for swage nipples and bull plugs, MSS SP-97 for integrally reinforced branch outlets, and BS 3799 on projects that follow British practice. The range covers elbows, tees, crosses, couplings, unions, caps, plugs, bushings, reducer inserts, nipples and laterals.'] },
       { h2: 'Forged fittings in stock grades and special grades', table: { head: ['Service', 'Typical forged fitting grade'], rows: [
         ['General process, steam and utility lines', 'ASTM A105 carbon steel'],
@@ -17,7 +17,8 @@ export const pageGuides = {
         'Name the material grade exactly, including L grades and any NACE MR0175 / ISO 15156 requirement for sour service.',
         'State the thread standard for threaded items (NPT to ASME B1.20.1 unless noted).',
         'Give the quantity per line and the certificate type: EN 10204 3.1, or 3.2 with your inspection agency.',
-        'Add the delivery destination; export orders ship with commercial invoice, packing list, certificate of origin, mill test certificates and bill of lading.'] },
+        'Add the delivery destination; export orders ship with commercial invoice, packing list, certificate of origin, mill test certificates and bill of lading.'],
+        links: [['/blogs/forged-vs-wrought-fittings/', 'Forged vs wrought fittings: which one to order'], ['/products/buttweld-fittings/', 'Butt weld fittings for larger pipe']] },
     ],
     faqs: [
       { q: 'Are forged fittings better than cast fittings?', a: 'For pressure piping, yes in most cases: forging closes internal voids and aligns the grain, so forged fittings have consistent strength and no porosity. That is why ASME B16.11 fittings are made from forgings, bars, seamless pipe or tubular products, not castings.' },
@@ -194,7 +195,7 @@ export const pageGuides = {
       { h2: 'Tolerances and what to put on an RFQ', paras: [
         'Flange standards set tolerances on outside diameter, thickness, bore and bolt circle. Tables give nominal values, so a measured flange will not always match to the millimetre. When matching existing equipment, send measured values or a drawing with the RFQ, plus the standard, class and face type if known, and the dimensions are confirmed before machining.'] },
       { h2: 'Turning the dimension chart into a purchase order', list: [
-        'Name the flange standard: ASME B16.5 up to 24 inch, or ASME B16.47 Series A or Series B above it. Series A and Series B flanges of the same size have different outside diameters and bolting, so they are not interchangeable.',
+        'Name the flange standard: ASME B16.5 up to 24 inch, or ASME B16.47 Series A or Series B above it. In Class 150 and 300, Series A and Series B flanges of the same size have different outside diameters and bolting, so they are not interchangeable.',
         'Give flange type, nominal size, class and facing (RF, FF or RTJ), and for weld neck flanges the bore or the pipe schedule.',
         'If the flange must mate with an existing flange on site, send the measured outside diameter, bolt circle diameter and the number and size of bolt holes; they are compared with the standard before quoting.',
         'State the material grade and certificate type on each line.'] },
@@ -247,20 +248,26 @@ export const pageGuides = {
   '/product-details/hardox-plate/': {
     sections: [
       { h2: 'What Hardox plate is', paras: [
-        'Hardox is SSAB\'s brand of quenched and tempered abrasion-resistant steel plate. The plate is hardened through its thickness, so wear resistance stays consistent as the surface wears away. Grades are named after their nominal Brinell hardness.'] },
+        'Hardox is SSAB\'s brand of quenched and tempered abrasion-resistant steel plate. The plate is hardened through its thickness, so it keeps most of its wear resistance as the surface wears away. Grades are named after their nominal Brinell hardness.'] },
       { h2: 'Choosing between Hardox 400, 450 and 500', table: { head: ['Hardox grade', 'Hardness (HBW)', 'Typical choice'], rows: [
         ['Hardox 400', '370 to 430', 'Wear with impact; easier bending and machining'],
         ['Hardox 450', '425 to 475', 'Balanced wear life and workability; the most common grade'],
         ['Hardox 500', '470 to 530', 'Heavy sliding abrasion where longer life outweighs harder fabrication'],
       ] } },
       { h2: 'Fabrication guidance', list: [
-        'Welding: use low-hydrogen consumables and follow preheat rules based on combined plate thickness and grade.',
+        'Welding: use low-hydrogen consumables. SSAB sets the preheat by grade and by the thickness of a single plate; if the two plates differ, go by the thicker one.',
         'Do not exceed the maximum interpass temperature, or the heat-affected zone can soften.',
         'Thermal cutting can soften edges and, on thick plate, cause cracking; preheating before cutting is advised on heavy sections.',
         'Bending radius depends on grade and thickness; harder grades need larger radii and stronger press brakes.',
         'Ask for the SSAB inspection certificate, which identifies the plate and its heat.'] },
       { h2: 'Where it is used', paras: [
         'Dump truck bodies, excavator buckets and cutting edges, crusher and hopper liners, chutes, conveyor transfer points, cement and mining equipment, and recycling machinery. Send the application, thickness and plate size or cutting drawing with the RFQ.'] },
+      { h2: 'Before you order Hardox', links: [
+        ['/product-details/hardox-plate-price/', 'Hardox plate price: weight chart and what sets the rate'],
+        ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500, and how to check genuine plate'],
+        ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs Hardox 450'],
+        ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (now Strenx) vs Hardox'],
+      ] },
     ],
   },
   '/contact/': {
@@ -309,7 +316,15 @@ export const pageGuides = {
     ],
   },
   '/products/flanges/': {
-    sections: [],
+    sections: [
+      { h2: 'Compare before you order', links: [
+        ['/blogs/raised-face-vs-flat-face-flange/', 'Raised face or flat face: which one to order'],
+        ['/blogs/class-150-vs-class-300-flange/', 'Class 150 vs Class 300'],
+        ['/blogs/asme-b16-47-series-a-vs-series-b/', 'ASME B16.47 Series A vs Series B, for NPS 26 and above'],
+        ['/blogs/din-2633-vs-en-1092-1/', 'DIN 2633 vs EN 1092-1: will the flanges fit?'],
+        ['/blogs/duplex-vs-316-stainless-steel/', 'Duplex 2205 vs 316L stainless steel'],
+      ] },
+    ],
     faqs: [
       { q: 'Which flange type should I choose?', a: 'Weld neck for high pressure, high temperature, cyclic or fully radiographed service; slip-on for low-pressure general service; socket weld or threaded for small bore; lap joint with a stub end where bolt holes must be aligned or the backing flange can be a cheaper material; blind flanges and spectacle blinds to close or isolate a line. Your piping specification usually fixes the choice.' },
       { q: 'Which flange material grade should I use?', a: 'Match the flange to the pipe material and the service: ASTM A105 carbon steel for general service, A350 LF2 for low temperature, A182 F304/F316 stainless for corrosion resistance, F11, F22 or F91 alloy steel for high temperature, and duplex or super duplex for chlorides and seawater. Each grade has its own page under Materials.' },
@@ -408,7 +423,7 @@ export const pageGuides = {
     {
       "h2": "Putting the result on a purchase order",
       "list": [
-        "Standard, and above NPS 24 the B16.47 series: Series A and Series B flanges of the same size and class do not bolt together.",
+        "Standard, and above NPS 24 the B16.47 series: in Class 150 and 300, Series A and Series B flanges of the same size do not bolt together.",
         "Flange type, NPS, class and facing (RF, FF, or RTJ with the ring number).",
         "For weld neck flanges, the pipe schedule or bore, so the flange bore matches the pipe.",
         "Material grade, certificate type and quantity on each line. The Quote this flange button fills in the spec you selected."
@@ -764,7 +779,7 @@ export const pageGuides = {
     },
     {
       "q": "Do B16.47 Series A and Series B flanges mate?",
-      "a": "No. At the same size and class the bolt circles differ in every size, and most sizes also differ in the number of bolts: at NPS 26 Class 150, Series A has 24 bolts and Series B has 36."
+      "a": "Not in Class 150 or 300. The bolt circles differ in every size, and most sizes also differ in the number of bolts: at NPS 26 Class 150, Series A has 24 bolts and Series B has 36. In Class 400, 600 and 900 the two series share the same dimensions from NPS 38 upwards."
     },
     {
       "q": "Can I bolt a raised face flange to a flat face flange?",

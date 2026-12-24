@@ -21,7 +21,7 @@ const PipeDimensions = () => {
     { nps: '3"', odMm: 88.9, odInch: 3.500, sch10: 3.05, sch40: 5.49, sch80: 7.62, sch160: 11.13, xxs: 15.24 },
     { nps: '4"', odMm: 114.3, odInch: 4.500, sch10: 3.05, sch40: 6.02, sch80: 8.56, sch160: 13.49, xxs: 17.12 },
     { nps: '6"', odMm: 168.3, odInch: 6.625, sch10: 3.40, sch40: 7.11, sch80: 10.97, sch160: 18.26, xxs: 21.95 },
-    { nps: '8"', odMm: 219.1, odInch: 8.625, sch10: 3.76, sch40: 8.18, sch80: 12.70, sch160: 22.23, xxs: 22.23 },
+    { nps: '8"', odMm: 219.1, odInch: 8.625, sch10: 3.76, sch40: 8.18, sch80: 12.70, sch160: 23.01, xxs: 22.23 },
     { nps: '10"', odMm: 273.1, odInch: 10.750, sch10: 4.19, sch40: 9.27, sch80: 15.09, sch160: 28.58, xxs: 25.40 },
     { nps: '12"', odMm: 323.8, odInch: 12.750, sch10: 4.57, sch40: 10.31, sch80: 17.48, sch160: 33.32, xxs: 25.40 },
     { nps: '14"', odMm: 355.6, odInch: 14.000, sch10: 6.35, sch40: 11.13, sch80: 19.05, sch160: 35.71, xxs: '—' },
@@ -45,7 +45,7 @@ const PipeDimensions = () => {
             Steel Pipe Dimensions & Schedule Wall Thickness Chart
           </h1>
           <p className="text-slate-600 text-sm leading-relaxed mb-6">
-            Comprehensive reference chart for Nominal Pipe Size (NPS 1/8" to 24"), Outer Diameter (OD in mm & inches), and nominal wall thickness across Schedule 10, Sch 40/STD, Sch 80/XH, Sch 160, and XXS.
+            Comprehensive reference chart for Nominal Pipe Size (NPS 1/8" to 24"), Outer Diameter (OD in mm & inches), and nominal wall thickness for Schedule 10, 40, 80, 160 and XXS. STD is the same as Sch 40 up to NPS 10, and XS is the same as Sch 80 up to NPS 8.
           </p>
 
           <div className="flex flex-wrap gap-4 items-center justify-between">
@@ -81,8 +81,8 @@ const PipeDimensions = () => {
                   <th className="p-4 font-bold">Outside Dia (mm)</th>
                   <th className="p-4 font-bold">Outside Dia (inch)</th>
                   <th className="p-4 font-bold">Sch 10 (mm)</th>
-                  <th className="p-4 font-bold bg-red-950/40 text-red-300">Sch 40 / STD (mm)</th>
-                  <th className="p-4 font-bold bg-slate-800 text-slate-200">Sch 80 / XH (mm)</th>
+                  <th className="p-4 font-bold bg-red-950/40 text-red-300">Sch 40 (mm)</th>
+                  <th className="p-4 font-bold bg-slate-800 text-slate-200">Sch 80 (mm)</th>
                   <th className="p-4 font-bold">Sch 160 (mm)</th>
                   <th className="p-4 font-bold">XXS (mm)</th>
                 </tr>

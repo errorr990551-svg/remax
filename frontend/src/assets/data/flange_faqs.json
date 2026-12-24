@@ -48,7 +48,7 @@
     },
     {
       "question": "What is the difference between ASME B16.5 and B16.47 weld neck flanges?",
-      "answer": "ASME B16.5 covers NPS ½ to 24 in Classes 150 to 2500. ASME B16.47 covers large diameter flanges from NPS 26 to 60 in two series that are not interchangeable: Series A (formerly MSS SP-44, heavier) and Series B (formerly API 605, more compact)."
+      "answer": "ASME B16.5 covers NPS ½ to 24 in Classes 150 to 2500. ASME B16.47 covers large diameter flanges from NPS 26 to 60 in two series: Series A (formerly MSS SP-44) and Series B (formerly API 605). In Class 150 and 300 the two do not bolt together, so name the series on your order."
     },
     {
       "question": "What do WNRF, WNFF and WNRTJ mean?",
@@ -424,15 +424,15 @@
   "forged-fittings": [
     {
       "question": "What is the difference between Class 3000 and Class 6000 forged fittings?",
-      "answer": "Class 3000 is rated for use with SCH80 pipe; Class 6000 for SCH160 pipe — higher wall = higher pressure capacity."
+      "answer": "Class 6000 is thicker and takes more pressure. ASME B16.11 matches the class to the pipe. For socket weld fittings, Class 3000 goes with Sch 80 and Class 6000 with Sch 160. For threaded fittings, Class 3000 goes with Sch 160 and Class 6000 with XXS."
     },
     {
       "question": "Are forged fittings stronger than cast fittings?",
-      "answer": "Yes — forging aligns grain structure in the direction of stress, eliminating cast porosity and yielding 25–30% higher impact strength."
+      "answer": "In most pressure piping, yes. Forging closes internal voids and lines up the grain, so there is no casting porosity. That gives better toughness and more consistent strength."
     },
     {
       "question": "What is the maximum temperature for A182 F11 forged fittings?",
-      "answer": "593°C (1100°F) per ASME B16.11 / ASME B31.1."
+      "answer": "About 590°C for long-term use. ASME B16.5 permits F11 Class 2 above that but does not recommend it for prolonged service. Its pressure rating falls quickly above 500°C, so give the design temperature with your enquiry."
     },
     {
       "question": "Do you provide NACE MR0175 compliant fittings for sour service?",
@@ -450,7 +450,7 @@
     },
     {
       "question": "What is the socket depth for a 2\" Class 3000 SW elbow?",
-      "answer": "Typically 22mm (0.88\") per B16.11 — confirm from dimension table."
+      "answer": "At least 16 mm (0.62\") per ASME B16.11."
     },
     {
       "question": "Can socket weld elbows be used for high-temperature steam?",
@@ -508,19 +508,19 @@
   "hardox-plate": [
     {
       "question": "What is the difference between Hardox 450 and Hardox 500?",
-      "answer": "Hardox 450 has 425–475 HBW hardness; Hardox 500 has 470–530 HBW — higher hardness = better wear resistance but slightly less impact toughness."
+      "answer": "Hardox 450 is 425 to 475 HBW and Hardox 500 is 470 to 530 HBW up to 32 mm thick. Hardox 500 resists sliding wear better. Hardox 450 bends more easily, needs less preheat and is the safer choice where there are hard knocks."
     },
     {
-      "question": "Does Hardox plate require pre-heating before welding?",
-      "answer": "Yes — pre-heat requirement depends on grade and thickness; typically 75°C for Hardox 450 at 20mm; refer to SSAB pre-heat table."
+      "question": "Does Hardox plate need preheating before welding?",
+      "answer": "It depends on the grade and the thickness of a single plate. SSAB asks for no preheat on Hardox 400 up to 20 mm, Hardox 450 up to 25 mm and Hardox 500 up to 13 mm. Thicker plates need 75°C to 200°C. Add 25°C in damp air or below 5°C."
     },
     {
       "question": "What is the difference between Hardox and generic AR400/AR500 plate?",
-      "answer": "Hardox has tighter hardness tolerance (±25 HBW), guaranteed through-thickness hardness, Charpy impact certified at -40°C, and controlled PCM for better weldability."
+      "answer": "AR400 and AR500 are general names that any mill can use, and there is no single standard behind them. Hardox is SSAB’s brand, with published hardness ranges, for example 370 to 430 HBW for Hardox 400. If you accept AR plate, ask for the mill’s name and the hardness on the certificate."
     },
     {
-      "question": "What is the maximum thickness available for Hardox 450 in India?",
-      "answer": "Up to 103mm — confirm availability at time of order."
+      "question": "What is the maximum thickness of Hardox 450?",
+      "answer": "SSAB makes Hardox 450 plate from 3.2 to 160 mm. What can be supplied in India at a given time is less than that, so send the thickness and size you need."
     },
     {
       "question": "Can you cut and profile Hardox plates to size?",

@@ -461,7 +461,7 @@ export const exportCitiesData = {
       },
       {
         "q": "Do you supply ASME B16.47 large-diameter flanges for Mecca projects?",
-        "a": "Yes. ASME B16.47 covers NPS 26 to 60. Series A follows the MSS SP-44 pattern and Series B the API 605 pattern; they do not bolt to each other, so state the series on the RFQ."
+        "a": "Yes. ASME B16.47 covers NPS 26 to 60. Series A follows the MSS SP-44 pattern and Series B the API 605 pattern; in Class 150 and 300 they do not bolt to each other, so state the series on the RFQ."
       }
     ]
   },
@@ -3358,7 +3358,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What is the difference between B16.47 Series A and Series B?",
-        "a": "Both cover NPS 26 to 60. Series A flanges are heavier, with fewer but larger bolts; Series B flanges are lighter and more compact. They are drilled differently and do not bolt together, so match the series to the valves or existing flanges on the line."
+        "a": "Both cover NPS 26 to 60. In Class 150, Series A flanges are heavier, with fewer but larger bolts; Series B flanges are lighter and more compact. In Class 150 and 300 the two are drilled differently and do not bolt together, so match the series to the valves or existing flanges on the line."
       },
       {
         "q": "Which grade is used for treated water lines?",
@@ -3674,7 +3674,7 @@ export const exportCitiesData = {
       "region": "Eastern Province (Qatif Governorate)",
       "paragraphs": [
         "Qatif is a governorate and city on the Gulf coast of the Eastern Province, reaching from Ras Tanura and Jubail in the north to Dammam in the south, with 559,442 residents in 2022. It is one of the oldest settlements in the Arabian Peninsula, with a history going back to 3500 BC, and its name derives from words for harvest or grain. SABIC is the largest employer, others work in the refineries of Ras Tanura, the petrochemical companies of Jubail and engineering companies in Dhahran, and Qatif Fish Market is described as the largest in the Middle East. King Abdulaziz Port in Dammam is about 20 km away in a straight line.",
-        "With Jubail, Ras Tanura and Dammam close by, a Qatif RFQ can be for plant work as easily as for town utilities. Give the line class, facing and bore for each weld neck, and flag any lines that need sour-service hardness control or 3.2 certification. Flanges from NPS 1/2 to 24 follow ASME B16.5; larger sizes up to NPS 60 follow B16.47 Series A or B, which are drilled differently and are not interchangeable."
+        "With Jubail, Ras Tanura and Dammam close by, a Qatif RFQ can be for plant work as easily as for town utilities. Give the line class, facing and bore for each weld neck, and flag any lines that need sour-service hardness control or 3.2 certification. Flanges from NPS 1/2 to 24 follow ASME B16.5; larger sizes up to NPS 60 follow B16.47 Series A or B. In Class 150 and 300 the two are drilled differently and are not interchangeable."
       ],
       "industries": [
         "Pipe spool fabricators",
@@ -6699,7 +6699,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "Do you make large-diameter flanges above NPS 24?",
-        "a": "Yes, to ASME B16.47, NPS 26 to 60. Series A and Series B have different bolt circles and do not mate, so give the series of the valve or pipe flange each one meets."
+        "a": "Yes, to ASME B16.47, NPS 26 to 60. In Class 150 and 300, Series A and Series B have different bolt circles and do not mate, so give the series of the valve or pipe flange each one meets."
       },
       {
         "q": "What should the RFQ say about unloading large flanges at a mountain site?",
@@ -6944,7 +6944,7 @@ export const exportCitiesData = {
       },
       {
         "q": "Do you make ASME B16.47 flanges for Doha district cooling headers?",
-        "a": "Yes, NPS 26 to 60. Series A and Series B have different bolt circles and do not mate, so give the series of the valve or pump flange each one meets."
+        "a": "Yes, NPS 26 to 60. In Class 150 and 300, Series A and Series B have different bolt circles and do not mate, so give the series of the valve or pump flange each one meets."
       }
     ]
   },
@@ -15296,7 +15296,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "Do you supply flanges larger than NPS 24 for Muscat projects?",
-        "a": "Yes. Above NPS 24 we work to ASME B16.47 Series A or B; state which series on the RFQ, because the two do not mate."
+        "a": "Yes. Above NPS 24 we work to ASME B16.47 Series A or B; state which series on the RFQ, because in Class 150 and 300 the two do not mate."
       },
       {
         "q": "What are the main dimensions of an NPS 5 Class 300 flange?",

@@ -59,8 +59,8 @@ const FlangeFaceTypesGuide = () => {
                   The most widely used facing in process plants. The gasket surface is elevated above the bolting circle face:
                 </p>
                 <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li><strong>Class 150# and 300#:</strong> 1/16 inch (1.6 mm) raised face height.</li>
-                  <li><strong>Class 400# through 2500#:</strong> 1/4 inch (6.4 mm) raised face height.</li>
+                  <li><strong>Class 150# and 300#:</strong> 1/16 inch (2 mm) raised face height.</li>
+                  <li><strong>Class 400# through 2500#:</strong> 1/4 inch (7 mm) raised face height.</li>
                   <li><strong>Sealing Mechanism:</strong> Concentrates bolt load onto a smaller gasket area, creating high sealing stress without excessive bolt torque.</li>
                 </ul>
               </div>
@@ -73,7 +73,7 @@ const FlangeFaceTypesGuide = () => {
                   The entire mating surface lies in the same plane as the bolting circle. Uses full-face gaskets:
                 </p>
                 <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Mandatory when mating with cast iron (ASTM A126), bronze valves, plastic (PVC/FRP), or fiberglass equipment nozzles.</li>
+                  <li>The usual choice when bolting to flat-faced cast iron, bronze, plastic (PVC) or fibreglass (FRP) equipment. Follow the equipment maker's instructions.</li>
                   <li>Prevents excessive bending moment caused when tightening raised face flanges against brittle cast iron.</li>
                 </ul>
               </div>
@@ -87,7 +87,7 @@ const FlangeFaceTypesGuide = () => {
                 </p>
                 <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
                   <li>Standard in high-pressure oil & gas exploration (Class 900#, 1500#, and 2500#).</li>
-                  <li>Metallic ring deforms into the groove under intense bolt load, providing a reliable metal-to-metal seal up to 1000°C.</li>
+                  <li>The metal ring deforms into the groove under bolt load and makes a metal-to-metal seal. The temperature limit comes from the ring, bolt and flange materials.</li>
                 </ul>
               </div>
 
@@ -130,7 +130,7 @@ const FlangeFaceTypesGuide = () => {
               <div className="border border-slate-200 rounded-xl p-5 bg-white">
                 <h3 className="font-bold text-slate-900 mb-2">Can you bolt a Flat Face flange to a Raised Face flange?</h3>
                 <p className="text-sm text-slate-600">
-                  Engineering codes strongly advise against it when the flat face component is cast iron or bronze, as the cantilever bending stress induced by the 1/16" gap can crack the cast iron flange. If unavoidable, the raised face must be machined off or a full-face spacer ring used.
+                  Engineering codes strongly advise against it when the flat face component is cast iron or bronze, as the cantilever bending stress induced by the 1/16" gap can crack the cast iron flange. The usual answer is to machine the raised face off the steel flange and fit a full-face gasket. See <Link to="/blogs/raised-face-vs-flat-face-flange/" className="text-[#D71920] font-semibold underline underline-offset-2">raised face vs flat face: which one to order</Link>.
                 </p>
               </div>
               <div className="border border-slate-200 rounded-xl p-5 bg-white">

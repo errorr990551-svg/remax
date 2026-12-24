@@ -61,7 +61,7 @@ const BoilerQualityPlateSupplierinIndia = () => {
                 <div>
                   <h3 className="font-bold text-slate-900 text-lg">ISO 9001:2015 Quality standards</h3>
                   <p className="text-slate-500 text-sm leading-relaxed mt-1 font-medium">
-                    Strict mechanical and testing logs are validated for each forging batch before dispatch.
+                    Certificates and test results are checked against the heat number before dispatch.
                   </p>
                 </div>
               </div>
@@ -119,7 +119,7 @@ const BoilerQualityPlateSupplierinIndia = () => {
         <WhyChooseRemax />
 
         {/* How to Order */}
-        <HowToOrder />
+        <HowToOrder item="plate" />
 
         {/* Dynamic FAQ Accordion */}
         <div id="faq" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
@@ -127,7 +127,7 @@ const BoilerQualityPlateSupplierinIndia = () => {
             Frequently Asked Questions
           </h2>
           <p className="text-slate-600 text-sm md:text-base font-medium mb-8">
-            Browse answers to common piping and forged components questions. Contact our technical team for custom configurations.
+            Short answers to common questions about boiler quality plate. If yours is not here, send it with your enquiry.
           </p>
           <FlangeFAQs slug="boiler-quality-plate" />
         </div>

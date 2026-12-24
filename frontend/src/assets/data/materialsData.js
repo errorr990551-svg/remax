@@ -433,6 +433,10 @@ export const materialsData = {
     ],
     "relatedLinks": [
       {
+        "title": "Duplex 2205 vs 316L: Which to Buy",
+        "url": "/blogs/duplex-vs-316-stainless-steel/"
+      },
+      {
         "title": "Stainless Steel Grades Explained (304 vs 316 vs Duplex)",
         "url": "/blogs/stainless-steel-grades-explained/"
       },
@@ -605,13 +609,11 @@ export const materialsData = {
     "chemicalComposition": [
       {
         "element": "Chromium (Cr)",
-        "a105": "22.0 - 23.0%",
-        "lf2": "22.0 - 23.0%"
+        "a105": "F51: 21.0 - 23.0%. F60: 22.0 - 23.0%"
       },
       {
         "element": "Molybdenum (Mo)",
-        "a105": "3.00 - 3.50%",
-        "lf2": "3.00 - 3.50%"
+        "a105": "F51: 2.5 - 3.5%. F60: 3.0 - 3.5%"
       },
       {
         "element": "Nickel (Ni)",
@@ -620,8 +622,7 @@ export const materialsData = {
       },
       {
         "element": "Nitrogen (N)",
-        "a105": "0.14 - 0.20%",
-        "lf2": "0.14 - 0.20%"
+        "a105": "F51: 0.08 - 0.20%. F60: 0.14 - 0.20%"
       }
     ],
     "mechanicalProperties": [
@@ -642,8 +643,7 @@ export const materialsData = {
       },
       {
         "property": "PREN",
-        "a105": "≥ 34",
-        "lf2": "≥ 34"
+        "a105": "F60: 34 or more. F51 can be lower, so state a minimum PREN if you need one"
       }
     ],
     "ptRatings": [
@@ -665,7 +665,7 @@ export const materialsData = {
     "faqs": [
       {
         "q": "What is the maximum operating temperature for Duplex 2205?",
-        "a": "Duplex 2205 is limited to 315°C (600°F). Sustained operation above 300-315°C leads to embrittlement due to 475°C phase precipitation and sigma phase formation."
+        "a": "Duplex 2205 is limited to 315°C (600°F). Long service above about 300°C makes the ferrite brittle. This is called 475°C embrittlement. Sigma phase is a different problem: it forms at roughly 600 to 1000°C, during poor heat treatment or welding."
       },
       {
         "q": "Can duplex 2205 flanges be welded to 316L pipe?",
@@ -681,6 +681,10 @@ export const materialsData = {
       }
     ],
     "relatedLinks": [
+      {
+        "title": "Duplex 2205 vs 316L: Which to Buy",
+        "url": "/blogs/duplex-vs-316-stainless-steel/"
+      },
       {
         "title": "Stainless Steel Grades Explained (304 vs 316 vs Duplex)",
         "url": "/blogs/stainless-steel-grades-explained/"

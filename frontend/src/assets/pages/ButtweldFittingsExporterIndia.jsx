@@ -196,7 +196,7 @@ const ButtweldFittingsExporterinIndia = () => {
         <WhyChooseRemax />
 
         {/* How to Order */}
-        <HowToOrder />
+        <HowToOrder item="fitting" />
 
         {/* Dynamic FAQ Accordion */}
         <div id="faq" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">

@@ -49,6 +49,15 @@ const MtcEN10204Guide = lazyPage(() => import('./assets/pages/blogs/MtcEN10204Gu
 const IbrFittingsGuide = lazyPage(() => import('./assets/pages/blogs/IbrFittingsGuide.jsx'));
 const DuplexVsSuperDuplex = lazyPage(() => import('./assets/pages/blogs/DuplexVsSuperDuplex.jsx'));
 const FlangeFaceTypesGuide = lazyPage(() => import('./assets/pages/blogs/FlangeFaceTypesGuide.jsx'));
+const BulkFlangeOrders = lazyPage(() => import('./assets/pages/BulkFlangeOrders.jsx'));
+const HardoxPlatePrice = lazyPage(() => import('./assets/pages/productDetails/HardoxPlatePrice.jsx'));
+const HardoxVsAr400 = lazyPage(() => import('./assets/pages/blogs/HardoxVsAr400.jsx'));
+const HardoxVsStrenx = lazyPage(() => import('./assets/pages/blogs/HardoxVsStrenx.jsx'));
+const RaisedVsFlatFace = lazyPage(() => import('./assets/pages/blogs/RaisedVsFlatFace.jsx'));
+const SeriesAVsSeriesB = lazyPage(() => import('./assets/pages/blogs/SeriesAVsSeriesB.jsx'));
+const DinVsEn = lazyPage(() => import('./assets/pages/blogs/DinVsEn.jsx'));
+const DuplexVs316 = lazyPage(() => import('./assets/pages/blogs/DuplexVs316.jsx'));
+const ForgedVsWrought = lazyPage(() => import('./assets/pages/blogs/ForgedVsWrought.jsx'));
 const OilGasLanding = lazyPage(() => import('./assets/pages/OilGasLanding.jsx'));
 const PipeDimensions = lazyPage(() => import('./assets/pages/tech-info/PipeDimensions.jsx'));
 const ExportUAE = lazyPage(() => import('./assets/pages/ExportUAE.jsx'));
@@ -299,6 +308,8 @@ export const appRoutes = (
     <Route path='/product-details/boiler-quality-plate/' element={<BoilerQualityPlate />} />
     <Route path='/product-details/hardox-plate' element={<HardoxPlate />} />
     <Route path='/product-details/hardox-plate/' element={<HardoxPlate />} />
+    <Route path='/product-details/hardox-plate-price' element={<HardoxPlatePrice />} />
+    <Route path='/product-details/hardox-plate-price/' element={<HardoxPlatePrice />} />
     <Route path='/pipe-fittings-manufacturer-india' element={<PipeFittingsManufacturerIndia />} />
     <Route path='/pipe-fittings-manufacturer-india/' element={<PipeFittingsManufacturerIndia />} />
     <Route path='/buttweld-fittings-exporter-india' element={<ButtweldFittingsExporterIndia />} />
@@ -338,6 +349,20 @@ export const appRoutes = (
     <Route path='/blogs/duplex-vs-super-duplex/' element={<DuplexVsSuperDuplex />} />
     <Route path='/blogs/flange-face-types' element={<FlangeFaceTypesGuide />} />
     <Route path='/blogs/flange-face-types/' element={<FlangeFaceTypesGuide />} />
+    <Route path='/blogs/hardox-vs-ar400' element={<HardoxVsAr400 />} />
+    <Route path='/blogs/hardox-vs-ar400/' element={<HardoxVsAr400 />} />
+    <Route path='/blogs/hardox-vs-weldox-strenx' element={<HardoxVsStrenx />} />
+    <Route path='/blogs/hardox-vs-weldox-strenx/' element={<HardoxVsStrenx />} />
+    <Route path='/blogs/raised-face-vs-flat-face-flange' element={<RaisedVsFlatFace />} />
+    <Route path='/blogs/raised-face-vs-flat-face-flange/' element={<RaisedVsFlatFace />} />
+    <Route path='/blogs/asme-b16-47-series-a-vs-series-b' element={<SeriesAVsSeriesB />} />
+    <Route path='/blogs/asme-b16-47-series-a-vs-series-b/' element={<SeriesAVsSeriesB />} />
+    <Route path='/blogs/din-2633-vs-en-1092-1' element={<DinVsEn />} />
+    <Route path='/blogs/din-2633-vs-en-1092-1/' element={<DinVsEn />} />
+    <Route path='/blogs/duplex-vs-316-stainless-steel' element={<DuplexVs316 />} />
+    <Route path='/blogs/duplex-vs-316-stainless-steel/' element={<DuplexVs316 />} />
+    <Route path='/blogs/forged-vs-wrought-fittings' element={<ForgedVsWrought />} />
+    <Route path='/blogs/forged-vs-wrought-fittings/' element={<ForgedVsWrought />} />
 
     {/* Tech Info */}
     <Route path='/tech-info/chemical-composition' element={<ChemicalComposition />} />
@@ -378,6 +403,8 @@ export const appRoutes = (
     <Route path='/products/flanges/lap-joint-flange/' element={<LapJoint />} />
     <Route path='/products/flanges/long-weld-neck-flange' element={<LongWeldNeck />} />
     <Route path='/products/flanges/long-weld-neck-flange/' element={<LongWeldNeck />} />
+    <Route path='/products/flanges/bulk-flange-orders' element={<BulkFlangeOrders />} />
+    <Route path='/products/flanges/bulk-flange-orders/' element={<BulkFlangeOrders />} />
     <Route path='/products/flanges/spectacle-blind-flange' element={<SpectacleBlind />} />
     <Route path='/products/flanges/spectacle-blind-flange/' element={<SpectacleBlind />} />
 

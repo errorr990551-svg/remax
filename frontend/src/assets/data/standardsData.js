@@ -186,29 +186,33 @@ export const standardsData = {
         "seriesB": "API 605"
       },
       {
-        "feature": "Flange Thickness",
-        "seriesA": "Thicker & heavier",
-        "seriesB": "Thinner & lighter"
+        "feature": "Flange thickness (Class 150)",
+        "seriesA": "Thicker and heavier",
+        "seriesB": "Thinner and lighter"
       },
       {
-        "feature": "Bolt Circle & Bolt Size",
-        "seriesA": "Fewer, larger diameter bolts",
-        "seriesB": "More, smaller diameter bolts"
+        "feature": "Bolts (Class 150 and 300)",
+        "seriesA": "Fewer bolts in most sizes. Larger bolts in Class 150",
+        "seriesB": "More bolts in most sizes. Smaller bolts in Class 150"
       },
       {
-        "feature": "Pipeline Weight Impact",
-        "seriesA": "Higher weight, high bending rigidity",
-        "seriesB": "Compact design, lower weight"
+        "feature": "NPS 38 and larger, Class 400 to 900",
+        "seriesA": "Same dimensions as Series B",
+        "seriesB": "Same dimensions as Series A"
       }
     ],
-    "overview": "ASME B16.47 governs large-diameter steel flanges from NPS 26 through NPS 60. It incorporates two distinct series: Series A (derived from MSS SP-44) for heavy-duty industrial piping, and Series B (derived from API 605) for compact pipeline applications.",
+    "overview": "ASME B16.47 governs large-diameter steel flanges from NPS 26 through NPS 60. It has two sets of dimensions: Series A, taken from the pipeline standard MSS SP-44, and Series B, taken from API 605. In Class 150, Series A is the heavier flange and Series B the lighter one.",
     "faqs": [
       {
         "q": "Are ASME B16.47 Series A and Series B flanges interchangeable?",
-        "a": "No. Series A and Series B flanges have completely different bolt circle diameters, bolt hole quantities, flange thicknesses, and outer diameters. They cannot mate with each other."
+        "a": "Not in Class 150 or 300: the bolt circles and bolt holes don't match. In Class 400, 600 and 900, the two series have the same dimensions from NPS 38 upwards. Always name the series on the order."
       }
     ],
     "relatedLinks": [
+      {
+        "title": "Series A vs Series B: sizes and bolts",
+        "url": "/blogs/asme-b16-47-series-a-vs-series-b/"
+      },
       {
         "title": "ASME B16.5 Standard",
         "url": "/standards/asme-b16-5/"
@@ -258,7 +262,7 @@ export const standardsData = {
       {
         "title": "EN 1092-1 Flange Types and Their DIN Equivalents",
         "body": [
-          "Most RFQs still arrive with a DIN number. The EN 1092-1 type that replaces it keeps the same mating dimensions, so the flange bolts to existing pipework: Type 05 blind replaces DIN 2527, Type 01 plate slip-on replaces DIN 2573 / 2576, Type 11 weld neck replaces DIN 2631 to 2635 (for example DIN 2633 PN 16 becomes EN 1092-1 Type 11 PN 16), and Type 13 hubbed threaded replaces DIN 2566.",
+          "Most RFQs still arrive with a DIN number. The EN 1092-1 type that replaces it keeps the same mating dimensions, so the flange bolts to existing pipework. The exception is DN 65 PN 16, which often had 4 bolt holes under DIN and has 8 under EN 1092-1. Type 05 blind replaces DIN 2527, Type 01 plate slip-on replaces DIN 2573 / 2576, Type 11 weld neck replaces DIN 2631 to 2635 (for example DIN 2633 PN 16 becomes EN 1092-1 Type 11 PN 16), and Type 13 hubbed threaded replaces DIN 2566.",
           "Type 02 loose plate flanges fit over a separate weld-on collar, the European counterpart of a lap joint flange and stub end. Type 12 is a hubbed slip-on flange for welding."
         ]
       },
@@ -346,11 +350,11 @@ export const standardsData = {
     "faqs": [
       {
         "q": "What is the difference between EN 1092-1 Facing B1 and B2?",
-        "a": "B1 is standard raised face roughness (Ra 3.2 to 12.5 µm) for PN 2.5 to PN 40. B2 is fine turned surface finish (Ra 0.8 to 3.2 µm) required for higher pressure PN ratings (PN 63 and above)."
+        "a": "B1 is standard raised face roughness (Ra 3.2 to 12.5 µm) for PN 2.5 to PN 40. B2 is a finer turned finish (Ra 0.8 to 3.2 µm), usually agreed for PN 63 and above."
       },
       {
         "q": "Which EN 1092-1 type replaces DIN 2633?",
-        "a": "DIN 2633 is a PN 16 weld neck flange. Its EN 1092-1 replacement is a Type 11 weld neck flange in PN 16, which has the same mating dimensions."
+        "a": "DIN 2633 is a PN 16 weld neck flange. Its EN 1092-1 replacement is a Type 11 weld neck flange in PN 16. It bolts to the old flange, except at DN 65, where many DIN flanges have 4 bolt holes and EN 1092-1 has 8."
       },
       {
         "q": "What material is used for carbon steel EN 1092-1 flanges?",
@@ -358,6 +362,10 @@ export const standardsData = {
       }
     ],
     "relatedLinks": [
+      {
+        "title": "DIN 2633 vs EN 1092-1: will they fit?",
+        "url": "/blogs/din-2633-vs-en-1092-1/"
+      },
       {
         "title": "DIN 2501 Standard",
         "url": "/standards/din-2501/"
@@ -452,7 +460,7 @@ export const standardsData = {
         "title": "PN Ratings and Drilling: What to Check",
         "body": [
           "The PN number is the nominal pressure in bar at the reference temperature; the allowable pressure falls as temperature rises, so always check the pressure–temperature table for your material group.",
-          "PN 10 and PN 16 flanges share the same drilling up to DN 150. From DN 200 upward the bolt-hole count differs, so a PN 10 flange will not bolt to a PN 16 flange of the same size. When you replace a DIN flange with an EN 1092-1 flange, the bolt pattern matches but flange thickness and hub length may differ slightly, which matters where space or stud length is fixed."
+          "PN 10 and PN 16 flanges share the same drilling up to DN 150. From DN 200 upward the bolt-hole count differs, so a PN 10 flange will not bolt to a PN 16 flange of the same size. When you replace a DIN flange with an EN 1092-1 flange, the bolt pattern matches, except at DN 65 PN 16, where many DIN flanges have 4 bolt holes and EN 1092-1 has 8. Flange thickness and hub length may differ slightly, which matters where space or stud length is fixed."
         ]
       },
       {
@@ -466,7 +474,7 @@ export const standardsData = {
     "faqs": [
       {
         "q": "Can an EN 1092-1 flange bolt directly to an existing DIN 2501 flange?",
-        "a": "Yes. For DN 10 through DN 600, EN 1092-1 maintains identical bolt circle diameters, bolt hole counts, and pitch dimensions as legacy DIN 2501."
+        "a": "Yes in nearly every size, because EN 1092-1 kept the DIN mating dimensions. Check DN 65 PN 16 first: many DIN flanges have 4 bolt holes there, and EN 1092-1 has 8 unless 4 is agreed."
       },
       {
         "q": "Is DIN 2501 still a valid standard?",
@@ -482,6 +490,10 @@ export const standardsData = {
       }
     ],
     "relatedLinks": [
+      {
+        "title": "DIN 2633 vs EN 1092-1: will they fit?",
+        "url": "/blogs/din-2633-vs-en-1092-1/"
+      },
       {
         "title": "EN 1092-1 Standard",
         "url": "/standards/en-1092-1/"

@@ -23,10 +23,10 @@ const coreFlanges = [
     spec: 'Class 150 - 2500 | ½" to 60" | ASME B16.5 / B16.47'
   },
   {
-    name: 'Slip-On Flange (SORF / SOFT)',
+    name: 'Slip-On Flange (SORF / SOFF)',
     url: '/products/flanges/slip-on-flange/',
     desc: 'Cost-effective flange slipped over the pipe and welded inside and out. Ideal for low/medium pressure systems.',
-    spec: 'Class 150 - 1500 | ½" to 60" | ASME B16.5'
+    spec: 'Class 150 - 1500 | ½" to 24" ASME B16.5 | Larger to order'
   },
   {
     name: 'Blind Flange (BLRF / BLRTJ)',
@@ -38,7 +38,7 @@ const coreFlanges = [
     name: 'Socket Weld Flange (SWRF)',
     url: '/products/flanges/socket-weld-flange/',
     desc: 'Bored flange with a socket recess for smooth-bore internal fluid flow in small-diameter high-pressure piping.',
-    spec: 'Class 150 - 1500 | ½" to 4" | ASME B16.5'
+    spec: 'Class 150 - 1500 | ½" to 3" | ASME B16.5'
   },
   {
     name: 'Threaded Flange (THRF / NPT)',
@@ -56,7 +56,7 @@ const coreFlanges = [
     name: 'Spectacle Blind Flange (8-Blind / Spec Blind)',
     url: '/products/flanges/spectacle-blind-flange/',
     desc: 'Figure-8 positive line isolation device (solid plate + open spacer ring) for quick cycling between open and blind state.',
-    spec: 'Class 150 - 2500 | ½" to 60" | ASME B16.48'
+    spec: 'Class 150 - 2500 | ½" to 24" ASME B16.48 | Larger to drawing'
   },
   {
     name: 'Long Weld Neck Flange (LWN)',
@@ -126,6 +126,17 @@ const FlangesCategoryHub = () => {
               </div>
             ))}
           </div>
+        </div>
+
+        {/* Bulk orders */}
+        <div className="mb-16 rounded-2xl bg-[#0F172A] p-8 text-white md:flex md:items-center md:justify-between md:gap-8">
+          <div>
+            <h2 className="text-2xl font-bold mb-2">Buying flanges in bulk?</h2>
+            <p className="max-w-2xl text-slate-200">Build your list by type, size, class and material. See the weight as you go, then send the whole list for one written quote.</p>
+          </div>
+          <a href="/products/flanges/bulk-flange-orders/" className="mt-6 inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#D71920] px-6 py-3 font-bold text-white hover:bg-[#b5141a] md:mt-0">
+            Build a bulk flange order <ArrowRight size={16} aria-hidden="true" />
+          </a>
         </div>
 
         {/* Specialized / Commercial Flange Solutions */}

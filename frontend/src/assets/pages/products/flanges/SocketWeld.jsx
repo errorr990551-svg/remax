@@ -19,8 +19,8 @@ const SocketWeld = () => {
   ];
 
   const advantages = [
-    { icon: "🔒", title: "Smooth Internal Bore", desc: "Pipe end is fully contained in the socket; no gap or step inside the bore — excellent flow characteristics." },
-    { icon: "⚡", title: "High Pressure Rated", desc: "Used in Class 3000# and 6000# (forged ratings) for small bore — higher pressure than Slip-On of same size." },
+    { icon: "🔒", title: "Smooth Internal Bore", desc: "The flange bore matches the inside of the pipe, so there is no step to disturb the flow." },
+    { icon: "⚡", title: "Listed up to Class 1500", desc: "ASME B16.5 lists it from Class 150 to 1500. The pressure rating comes from the class and the material, as for any other flange type." },
     { icon: "🔧", title: "One Weld Only", desc: "Single external fillet weld is simpler than Slip-On (which requires two welds — inside and outside)." },
     { icon: "📐", title: "Self-Aligning", desc: "Pipe bottoms out in the socket, ensuring concentricity and proper positioning before tack welding." },
     { icon: "🏗️", title: "Compact Design", desc: "Low profile makes it suitable for tight spaces and congested piping areas." },
@@ -50,9 +50,9 @@ const SocketWeld = () => {
     { label: "Product Names", value: "Socket Weld Flange, SW Flange, SWRF, SWFF, Socket Flange" },
     { label: "Primary Size Range", value: "½\" (15 NB) to 3\" (80 NB) — standard socket weld range" },
     { label: "Extended Range", value: "Up to 4\" available; beyond 3\" consider Weld Neck instead" },
-    { label: "Pressure Classes", value: "150#, 300#, 600#, 900#, 1500#, 2500# (ASME B16.5); Forged Class 3000#, 6000# (ASME B16.11)" },
+    { label: "Pressure Classes", value: "150#, 300#, 400#, 600#, 900# and 1500# (ASME B16.5; 900# and 1500# only up to 2½\")" },
     { label: "Face Types", value: "RF (most common), FF; RTJ generally not used at these small sizes" },
-    { label: "Standards", value: "ASME B16.5, ASME B16.11 (Forged Fittings), ASME B31.3 (Process Piping)" },
+    { label: "Standards", value: "ASME B16.5 (flange), ASME B31.3 (Process Piping)" },
     { label: "Mandatory Gap", value: "1.6mm gap at pipe bottom before welding (ASME B31.3 / B31.1 requirement)" },
     { label: "Crevice Note", value: "Not recommended for highly corrosive or sanitary service — crevice at socket bottom" },
     { label: "MTC", value: "EN 10204 3.1 standard; 3.2 on request" },
@@ -62,7 +62,7 @@ const SocketWeld = () => {
   const comparisonData = [
     { feature: "Weld Joints Required", sw: "1 external fillet weld", wn: "1 butt weld (full penetration)", slipOn: "2 fillet welds (inside + outside)" },
     { feature: "Primary Size Range", sw: "½\" to 3\" (small bore)", wn: "½\" to 60\" (all sizes)", slipOn: "½\" to 48\" (all sizes)" },
-    { feature: "Pressure Rating (small bore)", sw: "Highest (3000# / 6000# forged)", wn: "Highest per class", slipOn: "Lowest" },
+    { feature: "Classes in ASME B16.5", sw: "150 to 1500", wn: "150 to 2500", slipOn: "150 to 1500" },
     { feature: "Radiography (RT)", sw: "Not feasible (fillet weld)", wn: "Yes — 100% RT capable", slipOn: "Not feasible" },
     { feature: "Crevice Risk", sw: "Yes — socket bottom", wn: "None — butt weld", slipOn: "Minor — inner bead gap" },
     { feature: "Cryogenic Service", sw: "NOT recommended", wn: "Yes (recommended)", slipOn: "Not recommended" },
@@ -227,7 +227,7 @@ const SocketWeld = () => {
         {/* Standards */}
         <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
           <h2 className="text-3xl font-extrabold text-[#0F172A] border-l-4 border-[#D71920] pl-3 mb-4">Socket Weld Flange Standards & Specifications</h2>
-          <p className="text-slate-600 mb-8 text-sm md:text-base font-medium">Manufactured per ASME B16.5, B16.11, ASME B31.3, DIN, EN, JIS, and BS standards:</p>
+          <p className="text-slate-600 mb-8 text-sm md:text-base font-medium">Manufactured per ASME B16.5, DIN, EN, JIS and BS standards, for piping to codes such as ASME B31.3:</p>
           <StandardsTable />
         </div>
 
@@ -235,7 +235,7 @@ const SocketWeld = () => {
         <div id="dimensions" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
           <h2 className="text-3xl font-extrabold text-[#0F172A] border-l-4 border-[#D71920] pl-3 mb-4">ASME B16.5 Socket Weld Flange Dimensions Table</h2>
           <p className="text-slate-600 mb-2 text-sm md:text-base font-medium">Class 150# dimensions including socket bore and socket depth. Dimensions per ASME B16.5. Weights are approximate for Carbon Steel A105:</p>
-          <p className="text-xs text-slate-500 italic mb-8">Note: Socket bore = Pipe OD + 1.2–1.5mm clearance. Contact us for Class 3000# / 6000# per ASME B16.11.</p>
+          <p className="text-xs text-slate-500 italic mb-8">Note: Socket bore = Pipe OD + 1.2–1.5mm clearance. Class 3000 and 6000 are ratings for <a href="/products/socket-weld-fittings/" className="text-[#D71920] font-semibold hover:underline">socket weld fittings</a> to ASME B16.11, not for flanges.</p>
           <FlangeDimensionsTable slug="socket-weld-flange" altText="ASME B16.5 Socket Weld Flange dimensions chart" />
         </div>
 

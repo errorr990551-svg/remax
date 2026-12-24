@@ -178,7 +178,7 @@ export const sheet4MetaData = {
   },
   "/products/flanges/socket-weld-flange/": {
     "title": "Socket Weld Flange Manufacturer | ASME B16.5 SW | Remax",
-    "description": "ASME B16.5 socket weld (SW) flanges, Class 150-2500, in carbon, stainless and duplex steel. EN 10204 3.1 MTC, PMI tested. Get a written quote.",
+    "description": "ASME B16.5 socket weld (SW) flanges, Class 150-1500, in carbon, stainless and duplex steel. EN 10204 3.1 MTC, PMI tested. Get a written quote.",
     "h1": "Socket Weld Flange Manufacturer (SWRF)",
     "priority": "P1"
   },
@@ -321,13 +321,15 @@ export const sheet4MetaData = {
     "title": "Butt Weld Fittings: Types, B16.9 Standards & Grades Explained",
     "description": "Elbows, tees, reducers and caps on one page: ASME B16.9 vs MSS SP-75, A234 WPB vs A403 vs A420, schedules and bevel prep, explained in plain words.",
     "h1": "The Complete Guide to Butt Weld Pipe Fittings",
-    "priority": "P1"
+    "priority": "P1",
+    "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/forged-vs-cast-fittings/": {
     "title": "Forged vs Cast Fittings: Strength, Standards & When to Use",
     "description": "Forged vs cast pipe fittings compared: grain flow, defects, pressure ratings (ASME B16.11 3000#/6000#), standards and which to specify for your service.",
     "h1": "Forged vs Cast Fittings: Full Comparison",
-    "priority": "P2"
+    "priority": "P2",
+    "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/alloy-steel-power-gen-guide/": {
     "title": "Alloy Steel Fittings for Power Plants: F11, F22, P91 Guide",
@@ -1402,7 +1404,8 @@ export const sheet4MetaData = {
   "/blogs/duplex-vs-super-duplex/": {
     "title": "Duplex vs Super Duplex Stainless Steel Guide | Remax",
     "description": "Duplex 2205 vs Super Duplex 2507 comparison. PREN numbers, pitting resistance, yield strength, seawater corrosion, and offshore piping specification.",
-    "h1": "Duplex vs. Super Duplex Stainless Steel: PREN, Strength & Corrosion"
+    "h1": "Duplex vs. Super Duplex Stainless Steel: PREN, Strength & Corrosion",
+    "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/duplex-vs-super-duplex": {
     "title": "Duplex vs Super Duplex Stainless Steel Guide | Remax",
@@ -1442,7 +1445,8 @@ export const sheet4MetaData = {
   "/blogs/flange-face-types/": {
     "title": "Flange Face Types: RF, FF, RTJ & T&G Guide | Remax Forge",
     "description": "Guide to flange facing types: Raised Face (RF), Flat Face (FF), Ring Type Joint (RTJ), and Tongue & Groove. Gasket compatibility and surface finish rules.",
-    "h1": "Flange Face Types Explained: RF, FF, RTJ & Tongue-and-Groove"
+    "h1": "Flange Face Types Explained: RF, FF, RTJ & Tongue-and-Groove",
+    "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/flange-face-types": {
     "title": "Flange Face Types: RF, FF, RTJ & T&G Guide | Remax Forge",
@@ -1452,7 +1456,8 @@ export const sheet4MetaData = {
   "/blogs/asme-b16-5-vs-b16-47/": {
     "title": "ASME B16.5 vs B16.47: Size, Class & Series Differences",
     "description": "ASME B16.5 vs B16.47 compared: NPS 24 vs NPS 60 size limits, Series A vs Series B, bolting and when a drawing needs which standard.",
-    "h1": "ASME B16.5 vs. ASME B16.47: Complete Standards Comparison"
+    "h1": "ASME B16.5 vs. ASME B16.47: Complete Standards Comparison",
+    "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/asme-b16-5-vs-b16-47": {
     "title": "ASME B16.5 vs B16.47 Flange Standard Guide | Remax Forge",
@@ -1462,11 +1467,101 @@ export const sheet4MetaData = {
   "/blogs/hardox-400-vs-450/": {
     "title": "Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax",
     "description": "Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life.",
-    "h1": "Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison"
+    "h1": "Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison",
+    "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/hardox-400-vs-450": {
     "title": "Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax",
     "description": "Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life.",
     "h1": "Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison"
+  },
+  "/products/flanges/bulk-flange-orders/": {
+    "title": "Bulk Flange Orders & Wholesale: List Builder and RFQ",
+    "description": "Build a flange list by type, size, class and material, see its weight, and send it for one written quote. RFQ template, testing, packing and import notes.",
+    "h1": "Bulk Flange Orders: Build Your List, Get One Quote",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    "guide": true
+  },
+  "/product-details/hardox-plate-price/": {
+    "title": "Hardox Plate Price: Weight Chart, Cost and Quote Check",
+    "description": "How Hardox plate is priced: weight chart and calculator, what moves the rate, minimum order, and a tool to compare two offers. Get a written price.",
+    "h1": "Hardox Plate Price: How It Is Worked Out",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    "guide": true,
+    "crumbs": [
+      {
+        "name": "Hardox Plate",
+        "path": "/product-details/hardox-plate/"
+      }
+    ]
+  },
+  "/blogs/hardox-vs-ar400/": {
+    "title": "Hardox vs AR400, AR450 and AR500: Which Plate to Buy",
+    "description": "AR400 can come from any mill. Hardox is SSAB’s brand. Compare hardness, wear life, bending and welding, see Hardox 450 vs 500, and copy the order wording.",
+    "h1": "Hardox vs AR400, AR450 and AR500: Which Plate to Buy",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    }
+  },
+  "/blogs/hardox-vs-weldox-strenx/": {
+    "title": "Weldox vs Hardox: Strenx Grades, Uses and Welding",
+    "description": "Weldox is now Strenx, structural steel for loads. Hardox is wear steel for scraping and impact. See grades, preheat, old names and which part needs which.",
+    "h1": "Weldox (Strenx) vs Hardox: Which Steel for Which Part",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    }
+  },
+  "/blogs/raised-face-vs-flat-face-flange/": {
+    "title": "Raised Face vs Flat Face Flange: When to Use Each",
+    "description": "Raised face for steel, flat face for cast iron and plastic. See step height, gaskets, raised face size chart, and if an RF flange can bolt to a flat one.",
+    "h1": "Raised Face vs Flat Face Flange: Which One to Order",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    }
+  },
+  "/blogs/asme-b16-47-series-a-vs-series-b/": {
+    "title": "ASME B16.47 Series A vs Series B: Sizes and Bolt Charts",
+    "description": "Class 150 and 300 charts for NPS 26 to 60. Series A and B don’t bolt together in these classes. See how to tell which one you have and how to order it.",
+    "h1": "ASME B16.47 Series A vs Series B: Sizes, Bolts and Fit",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    }
+  },
+  "/blogs/din-2633-vs-en-1092-1/": {
+    "title": "DIN 2633 vs EN 1092-1: Do They Fit? PN 16 Flange Chart",
+    "description": "EN 1092-1 Type 11 replaced DIN 2633. They bolt together except at DN 65 PN 16 (4 or 8 holes). See DIN to EN numbers, PN 10 and 16 sizes, and order wording.",
+    "h1": "DIN 2633 vs EN 1092-1: Will the Flanges Fit?",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    }
+  },
+  "/blogs/duplex-vs-316-stainless-steel/": {
+    "title": "Duplex vs 316 Stainless Steel: Strength, Rating and Cost",
+    "description": "Duplex 2205 has over twice the yield strength of 316L and resists chlorides better. Compare flange ratings, temperature limits, and when it costs less.",
+    "h1": "Duplex 2205 vs 316L Stainless Steel: Which to Buy",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    }
+  },
+  "/blogs/forged-vs-wrought-fittings/": {
+    "title": "Forged vs Wrought Fittings: B16.11 vs B16.9 Explained",
+    "description": "Forged fittings are socket weld or threaded, ordered by class. Wrought fittings are butt weld, ordered by schedule. See class, schedule and material tables.",
+    "h1": "Forged vs Wrought Fittings: Which One to Order",
+    "article": {
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    }
   }
 };

@@ -586,21 +586,67 @@ export const WhyChooseRemax = () => {
 /* ----------------------------------------------------
    10. How to Order
    ---------------------------------------------------- */
-export const HowToOrder = () => {
+// What to put on the enquiry, by product
+const ORDER_DETAILS = {
+  flange: {
+    intro: 'Give the details below for each flange and you get a written quote the first time, without a round of questions. Add the total quantity, and say if you need special testing or a coating.',
+    steps: [
+      "Flange Type (e.g. Weld Neck, Slip On, Blind, etc.)",
+      "Size — NPS (Nominal Pipe Size) in inches (e.g. 2\", 4\", 10\")",
+      "Pressure Class (e.g. 150#, 300#, 600#, 900#, 1500#, 2500#)",
+      "Material Grade (e.g. ASTM A105, A182 F316L, A182 F51)",
+      "Facing Type (RF / FF / RTJ / T&G / M&F)",
+      "Quantity required",
+      "Standard / Specification (ASME B16.5, DIN, JIS, etc.)",
+      "Any special requirements (NACE, low-temp, PMI, 3rd party inspection, surface coating)"
+    ],
+  },
+  fitting: {
+    intro: 'Give the details below for each fitting and you get a written quote the first time, without a round of questions. Put each size and type on its own line.',
+    steps: [
+      "Fitting type (e.g. 90° long radius elbow, equal tee, coupling, union)",
+      "Pipe size (NPS), and both sizes for reducing tees and reducers",
+      "End type: butt weld, socket weld or threaded (NPT)",
+      "Pipe schedule for butt weld, or Class 3000 / 6000 / 9000 for forged fittings",
+      "Material grade (e.g. ASTM A105, A234 WPB, A403 WP316L)",
+      "Quantity required",
+      "Standard (ASME B16.9 or ASME B16.11)",
+      "Any special requirements (NACE, low-temp, PMI, 3rd party inspection)"
+    ],
+  },
+  pipe: {
+    intro: 'Give the details below for each pipe size and you get a written quote the first time, without a round of questions.',
+    steps: [
+      "Pipe specification and grade (e.g. ASTM A335 P11, P22, P91)",
+      "Size (NPS or outside diameter)",
+      "Schedule or wall thickness",
+      "Seamless or welded",
+      "Length per piece, and plain or bevelled ends",
+      "Total quantity in metres or tonnes",
+      "Heat treatment and any extra tests",
+      "Certificate type (EN 10204 3.1 or 3.2) and delivery place"
+    ],
+  },
+  plate: {
+    intro: 'Give the details below for each plate and you get a written quote the first time, without a round of questions. Attach the drawing if you need cut pieces.',
+    steps: [
+      "Grade, and if only one brand or mill is accepted",
+      "Thickness in mm or inches",
+      "Plate width and length, or a cutting drawing",
+      "Number of plates or pieces",
+      "What the plate will be used for",
+      "Cutting, bevelling or drilling needed",
+      "Certificate and any extra tests",
+      "Delivery place and date needed"
+    ],
+  },
+};
+
+export const HowToOrder = ({ item = 'flange' }) => {
   const { isUnlocked, openQuotePopup } = useQuotePopup();
   // Site rule: contact details only after the quote/contact form has been submitted
   const contact = isUnlocked ? getContactDetails() : null;
-
-  const steps = [
-    "Flange Type (e.g. Weld Neck, Slip On, Blind, etc.)",
-    "Size — NPS (Nominal Pipe Size) in inches (e.g. 2\", 4\", 10\")",
-    "Pressure Class (e.g. 150#, 300#, 600#, 900#, 1500#, 2500#)",
-    "Material Grade (e.g. ASTM A105, A182 F316L, A182 F51)",
-    "Facing Type (RF / FF / RTJ / T&G / M&F)",
-    "Quantity required",
-    "Standard / Specification (ASME B16.5, DIN, JIS, etc.)",
-    "Any special requirements (NACE, low-temp, PMI, 3rd party inspection, surface coating)"
-  ];
+  const { intro, steps } = ORDER_DETAILS[item];
 
   return (
     <div className="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden mb-12">
@@ -615,8 +661,13 @@ export const HowToOrder = () => {
               How to Order
             </h2>
             <p className="text-slate-600 text-sm mt-4 leading-relaxed font-medium">
-              Ordering high-quality forged flanges from Remax is straightforward. To ensure our engineering team provides you with a precise and competitive quote, please specify the exact flange type, nominal pipe size (NPS), pressure class rating, material grade, and facing configuration. Let us know your total quantity requirements and if you require any specialized testing or custom coatings. Contact us via email or phone.
+              {intro}
             </p>
+            {item === 'flange' && (
+              <p className="text-sm mt-3 font-medium">
+                <Link to="/products/flanges/bulk-flange-orders/" className="text-[#D71920] font-bold underline underline-offset-2 hover:text-slate-900">Ordering several sizes or a large quantity? Build your flange list</Link>
+              </p>
+            )}
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

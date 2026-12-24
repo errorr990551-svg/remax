@@ -14,7 +14,7 @@ const HardoxPlateSupplierinIndia = () => {
   const specsRows = [
     { label: "Grades", value: "Hardox 400, Hardox 450, Hardox 500, Hardox 600" },
     { label: "Typical Hardness", value: "370–430 HBW (Hardox 400) | 425–475 HBW (Hardox 450) | 470–530 (Hardox 500)" },
-    { label: "Thickness Range", value: "4mm to 160mm (depends on grade)" },
+    { label: "Thickness Range", value: "3.2 mm to 160 mm (depends on grade)" },
     { label: "Fabrication", value: "Weldable with low hydrogen electrodes; preheating required for heavy plates" },
     { label: "Cutting Options", value: "CNC Plasma, Oxy-Fuel profiling, and Laser cutting available" },
   ];
@@ -61,7 +61,7 @@ const HardoxPlateSupplierinIndia = () => {
                 <div>
                   <h3 className="font-bold text-slate-900 text-lg">ISO 9001:2015 Quality standards</h3>
                   <p className="text-slate-500 text-sm leading-relaxed mt-1 font-medium">
-                    Strict mechanical and testing logs are validated for each forging batch before dispatch.
+                    Certificates and test results are checked against the heat number before dispatch.
                   </p>
                 </div>
               </div>
@@ -119,7 +119,7 @@ const HardoxPlateSupplierinIndia = () => {
         <WhyChooseRemax />
 
         {/* How to Order */}
-        <HowToOrder />
+        <HowToOrder item="plate" />
 
         {/* Dynamic FAQ Accordion */}
         <div id="faq" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
@@ -127,7 +127,7 @@ const HardoxPlateSupplierinIndia = () => {
             Frequently Asked Questions
           </h2>
           <p className="text-slate-600 text-sm md:text-base font-medium mb-8">
-            Browse answers to common piping and forged components questions. Contact our technical team for custom configurations.
+            Short answers to common questions about Hardox plate. If yours is not here, send it with your enquiry.
           </p>
           <FlangeFAQs slug="hardox-plate" />
         </div>

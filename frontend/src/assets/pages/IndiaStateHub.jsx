@@ -35,7 +35,7 @@ const IndiaStateHub = ({ slug }) => {
   };
 
   return (
-    <main className="w-full bg-slate-50 text-slate-800">
+    <main className="w-full pt-24 bg-slate-50 text-slate-800">
       <div className="bg-slate-100 border-b border-slate-200">
         <nav aria-label="Breadcrumb" className="max-w-6xl mx-auto px-4 py-3">
           <ol className="flex items-center gap-2 text-xs text-slate-600 flex-wrap">

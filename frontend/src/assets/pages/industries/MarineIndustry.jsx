@@ -7,7 +7,7 @@ const MarineIndustry = () => {
   if (!industry) return <div className="p-8 text-center text-slate-600">Industry sector loading...</div>;
 
   return (
-    <div className="min-h-screen bg-slate-50 py-8 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-slate-50 pt-28 pb-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto space-y-8">
         <header className="bg-slate-900 text-white p-6 md:p-10 rounded-2xl shadow-xl border-l-8 border-[#D71920]">
           <span className="text-xs font-bold uppercase tracking-wider text-[#D71920] block mb-2">Industry Application Guide</span>

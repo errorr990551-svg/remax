@@ -777,7 +777,7 @@ export const flangeProductContent = {
     ],
     faqs: [
       { q: 'Why does a weld neck flange need the pipe schedule?', a: 'The flange bore must match the pipe inside diameter, and that changes with schedule. Without it the butt weld root will not line up.' },
-      { q: 'What is the difference between B16.47 Series A and Series B?', a: 'Both cover NPS 26" to 60". Series A flanges are heavier, and Series B flanges are lighter with smaller bolts and a different bolt circle. They are not interchangeable.' },
+      { q: 'What is the difference between B16.47 Series A and Series B?', a: 'Both cover NPS 26" to 60". In Class 150, Series A is the heavier flange and Series B is lighter with smaller bolts. In Class 150 and 300 the bolt circles differ, so the two do not bolt together.' },
       { q: 'Which weld neck materials do Mumbai refineries order?', a: 'Commonly A105 and A350 LF2 carbon steel, F11, F22 and F91 chrome-moly for hot sections, and F316L or duplex for corrosive streams, with NACE MR0175 hardness control for sour service.' },
       { q: 'Do you make long weld neck flanges?', a: 'Yes. Long weld neck flanges are made for vessel nozzles and instrument connections, to the barrel length and bore on the order.' },
     ],

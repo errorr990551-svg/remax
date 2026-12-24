@@ -286,6 +286,7 @@ const ButtWeldFittingsCategory = () => {
               </p>
               <ul className="mt-5 space-y-2 text-sm">
                 <li><Link to="/blogs/butt-weld-fittings-guide/" className="text-slate-200 hover:text-white inline-flex items-center gap-2"><CheckCircle2 size={16} className="text-[#D71920]" /> Butt weld fittings guide</Link></li>
+                <li><Link to="/blogs/forged-vs-wrought-fittings/" className="text-slate-200 hover:text-white inline-flex items-center gap-2"><CheckCircle2 size={16} className="text-[#D71920]" /> Forged vs wrought fittings: which one to order</Link></li>
                 <li><Link to="/products/flanges/weld-neck-flange/" className="text-slate-200 hover:text-white inline-flex items-center gap-2"><CheckCircle2 size={16} className="text-[#D71920]" /> Weld neck flanges for the same lines</Link></li>
                 <li><Link to="/products/flanges/" className="text-slate-200 hover:text-white inline-flex items-center gap-2"><CheckCircle2 size={16} className="text-[#D71920]" /> All flange types</Link></li>
               </ul>
@@ -301,7 +302,7 @@ const ButtWeldFittingsCategory = () => {
 
         <WhyChooseRemax />
 
-        <HowToOrder />
+        <HowToOrder item="fitting" />
 
         {/* FAQs */}
         <section id="faq" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">

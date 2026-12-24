@@ -127,7 +127,7 @@ const ButtWeldFittingsGuide = () => {
             </p>
             <ul className="list-disc pl-6 mb-6 space-y-2 marker:text-[#D71920]">
               <li><strong>Equal tee:</strong> All outlets the same size. The most commonly stocked type.</li>
-              <li><strong>Reducing tee:</strong> The branch outlet is a smaller nominal size than the run. Rather than stocking every combination, many suppliers offer equal tees and install reducing pipe-to-pipe reducers in the branch, though this adds a weld. For smooth flow, a properly sized forged reducing tee is preferable.</li>
+              <li><strong>Reducing tee:</strong> The branch outlet is a smaller nominal size than the run. Rather than stocking every combination, many suppliers offer equal tees and install reducing pipe-to-pipe reducers in the branch, though this adds a weld. A one-piece reducing tee avoids that extra weld.</li>
             </ul>
 
             <h3 className="text-xl font-bold text-[#D71920] mb-3">Reducers</h3>
@@ -135,7 +135,7 @@ const ButtWeldFittingsGuide = () => {
               Reducers transition between two different pipe nominal diameters. They are classified as:
             </p>
             <ul className="list-disc pl-6 mb-6 space-y-2 marker:text-[#D71920]">
-              <li><strong>Concentric reducers:</strong> The centerlines of both ends are coaxial. Used where the pipe is horizontal and centreline continuity is important.</li>
+              <li><strong>Concentric reducers:</strong> The centerlines of both ends are coaxial. Used mostly in vertical lines, and wherever the centreline has to stay the same.</li>
               <li><strong>Eccentric reducers:</strong> One side is flat, and the other tapers. Used where the pipe bottom (or top) must remain level — critical in pump suction piping to prevent air pockets (flat side up) or liquid pockets (flat side down).</li>
             </ul>
 
@@ -158,12 +158,12 @@ const ButtWeldFittingsGuide = () => {
             
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">ASME B16.9 — Factory-Made Wrought Butt-Welding Fittings</h3>
             <p className="leading-relaxed mb-6">
-              ASME B16.9 is the primary dimensional standard for butt-weld fittings in North American and international process piping. It covers NPS 1/2 through NPS 48 (DN 15 through DN 1200), all standard fitting types (elbows, tees, reducers, caps, stub ends, returns), dimensional requirements including end-to-end dimensions, bevel angles, and tolerances. Pressure ratings are referenced to pipe ratings under applicable design code.
+              ASME B16.9 is the primary dimensional standard for butt-weld fittings in North American and international process piping. It covers NPS 1/2 through NPS 48 (DN 15 through DN 1200), all standard fitting types (elbows, tees, reducers, caps, stub ends, returns), dimensional requirements including end-to-end dimensions, bevel angles, and tolerances. Pressure ratings are referenced to pipe ratings under applicable design code. Small-bore lines usually use socket weld or threaded fittings instead: see <Link to="/blogs/forged-vs-wrought-fittings/" className="text-[#D71920] font-semibold underline underline-offset-2">forged vs wrought fittings</Link>.
             </p>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Other Standards</h3>
             <ul className="list-disc pl-6 mb-6 space-y-2 marker:text-[#D71920]">
-              <li><strong>ASME B16.28:</strong> Short Radius Elbows and Returns that fall outside the scope of B16.9.</li>
+              <li><strong>ASME B16.28:</strong> The old standard for short radius elbows and returns. It has been withdrawn, and these fittings are now in ASME B16.9.</li>
               <li><strong>MSS SP-43:</strong> Wrought Stainless Steel Butt-Welding Fittings for lightweight schedule 5S and 10S walls.</li>
               <li><strong>EN 10253:</strong> For steel butt-welding pipe fittings in metric dimensions (European Standard).</li>
             </ul>
@@ -179,7 +179,7 @@ const ButtWeldFittingsGuide = () => {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
-                  <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium">Carbon steel</td><td className="py-3 px-4">ASTM A234</td><td className="py-3 px-4">WPB (standard), WPC, WP1, WP11, WP22, WP91</td></tr>
+                  <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium">Carbon and alloy steel</td><td className="py-3 px-4">ASTM A234</td><td className="py-3 px-4">WPB (standard), WPC, WP1, WP11, WP22, WP91</td></tr>
                   <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium">Stainless steel</td><td className="py-3 px-4">ASTM A403</td><td className="py-3 px-4">WP304/304L, WP316/316L, WP321, WP347</td></tr>
                   <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium">Low-temp CS</td><td className="py-3 px-4">ASTM A420</td><td className="py-3 px-4">WPL6 (to -50°F), WPL3 (to -150°F)</td></tr>
                   <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium">High-yield (Pipeline)</td><td className="py-3 px-4">ASTM A860</td><td className="py-3 px-4">WPHY 42, 52, 60, 65, 70</td></tr>
@@ -191,23 +191,23 @@ const ButtWeldFittingsGuide = () => {
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Seamless vs. Welded Fittings</h3>
             <p className="leading-relaxed mb-10">
-              B16.9 fittings can be manufactured from seamless or welded product. The designation on the MTC indicates which: "S" prefix (e.g., WPB-S) for seamless and "W" prefix (e.g., WPB-W) for welded (contains a longitudinal weld). For critical services, high-pressure applications, and most oil & gas specifications, seamless-quality fittings are required.
+              B16.9 fittings can be manufactured from seamless or welded product. The letter after the grade shows which: S for seamless (for example WP316L-S) and W for welded (for example WPB-W), which has a weld seam along its length. Many high-pressure and oil and gas specifications ask for seamless, so state it on the order.
             </p>
 
             {/* Image 3: Hot induction bending machine */}
             <div className="mb-10 rounded-xl overflow-hidden shadow-sm">
               <img loading="lazy" decoding="async" 
                 src="/images/b5-3.jpeg" 
-                alt="hot induction bending process used for manufacturing butt-weld pipe elbows and fittings" 
+                alt="Elbow being formed by pushing heated pipe over a mandrel" 
                 className="w-full h-auto"
               />
             </div>
 
             <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Manufacturing Processes — How Butt-Weld Fittings Are Made</h2>
             
-            <h3 className="text-xl font-bold text-[#0F172A] mb-3">Hot Induction Bending (for Elbows)</h3>
+            <h3 className="text-xl font-bold text-[#0F172A] mb-3">Hot Forming Over a Mandrel (for Elbows)</h3>
             <p className="leading-relaxed mb-6">
-              The most common method for manufacturing butt-weld elbows from 1/2" to approximately 12". A length of seamless pipe is pushed through an induction heating coil while being bent around a mandrel or form. The result is a smooth, consistent elbow with uniform wall thickness. Post-bend heat treatment restores the microstructure after the forming operation.
+              A common method for seamless butt weld elbows. A cut length of pipe is heated, often by an induction coil, and pushed over a shaped mandrel that bends and expands it at the same time. This keeps the wall close to even around the bend. Heat treatment follows where the grade needs it.
             </p>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Other Processes</h3>
@@ -226,29 +226,29 @@ const ButtWeldFittingsGuide = () => {
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Preheat and Post-Weld Heat Treatment (PWHT)</h3>
             <p className="leading-relaxed mb-4">
-              Preheat is required for carbon and alloy steels to prevent hydrogen cracking. PWHT is required for carbon and alloy steel above certain wall thicknesses or for specific alloy grades to relieve residual stresses and soften the HAZ.
+              Preheat is normally needed on alloy steel, and on thicker or higher-carbon carbon steel, to prevent hydrogen cracking. PWHT is required for carbon and alloy steel above certain wall thicknesses or for specific alloy grades to relieve residual stresses and soften the HAZ.
             </p>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Weld Examination & Non-Destructive Testing (ASME B31.3)</h3>
             <ul className="list-disc pl-6 mb-6 space-y-2 marker:text-[#D71920]">
               <li><strong>Normal fluid service:</strong> 5% random radiography (RT) or ultrasonic testing (UT)</li>
-              <li><strong>Category D fluid service:</strong> 100% visual inspection (VT)</li>
+              <li><strong>Category D fluid service:</strong> visual examination (VT)</li>
               <li><strong>Severe cyclic service:</strong> 100% radiography / volumetric examination</li>
               <li><strong>High-pressure service:</strong> 100% RT/UT plus surface examination (MT/PT)</li>
             </ul>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Visual Inspection Standards for Butt-Welded Joint Penetration</h3>
             <p className="leading-relaxed mb-4">
-              Per ASME B31.3 Table 341.3.2 and AWS D1.1, visual inspection (VT) is mandatory for every single butt-weld joint before any volumetric NDT:
+              ASME B31.3 Table 341.3.2 gives the acceptance limits for process piping. These are the points an inspector looks at. The exact limits depend on the fluid service, the code edition and your project specification:
             </p>
             <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 mb-6">
               <h4 className="font-bold text-[#0F172A] text-sm mb-3 uppercase tracking-wide">Key Acceptance Criteria for Joint Penetration & Fusion:</h4>
               <ul className="list-disc pl-5 text-sm space-y-2 text-slate-700">
-                <li><strong>Complete Joint Penetration:</strong> Full penetration of the root pass with uniform root bead reinforcement (maximum 1.5 mm to 3 mm reinforcement depending on wall thickness). Zero lack of penetration (LOP) allowed in Normal or Severe Cyclic service.</li>
+                <li><strong>Complete Joint Penetration:</strong> Full penetration of the root pass with an even root bead. The height of the bead is limited by the wall thickness. Severe cyclic service allows no lack of penetration, and many project specifications apply that to every weld.</li>
                 <li><strong>Zero Lack of Fusion (LOF):</strong> Complete coalescence between weld metal and base metal fitting/pipe bevels throughout all passes.</li>
-                <li><strong>Root Concavity (Suck-back):</strong> Total joint thickness including root concavity must not fall below the nominal pipe wall thickness (t). Maximum concavity depth must not exceed 1 mm.</li>
+                <li><strong>Root Concavity (Suck-back):</strong> Total joint thickness including root concavity must not fall below the nominal pipe wall thickness (t).</li>
                 <li><strong>Undercut Limits:</strong> Undercutting adjacent to the weld cap must not exceed 1.0 mm or 1/4 nominal wall thickness (whichever is smaller).</li>
-                <li><strong>Internal Hi-Lo Misalignment:</strong> Maximum internal offset between fitting bevel and pipe bore should not exceed 1.6 mm (1/16") to avoid stress concentration.</li>
+                <li><strong>Internal Hi-Lo Misalignment:</strong> The offset between the fitting bevel and the pipe bore is commonly limited to 1.6 mm (1/16").</li>
               </ul>
             </div>
 

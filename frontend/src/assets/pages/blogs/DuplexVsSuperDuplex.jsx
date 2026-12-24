@@ -60,7 +60,7 @@ const DuplexVsSuperDuplex = () => {
                 <strong>Duplex 2205 (F51 / F60):</strong> Typically achieves a PREN between <strong>34 and 36</strong>. Outstanding resistance in brackish water, moderate chloride streams, and sour crude.
               </li>
               <li>
-                <strong>Super Duplex 2507 (F53 / F55):</strong> Strictly guaranteed to achieve a <strong>PREN ≥ 40 or 42</strong>. Mandatory for warm, raw seawater piping and subsea manifolds where chlorination or stagnation accelerates pitting.
+                <strong>Super Duplex 2507 (F53 / F55):</strong> Normally supplied with a <strong>PREN of 40 or more</strong>. Often specified for warm raw seawater and subsea manifolds, where chlorination or stagnant water speeds up pitting.
               </li>
             </ul>
 
@@ -84,17 +84,17 @@ const DuplexVsSuperDuplex = () => {
                   </tr>
                   <tr className="bg-slate-50">
                     <td className="p-3 font-semibold text-slate-800">Chromium (Cr) %</td>
-                    <td className="p-3 text-slate-700">22.0 – 23.0%</td>
+                    <td className="p-3 text-slate-700">F51: 21.0 – 23.0%. F60: 22.0 – 23.0%</td>
                     <td className="p-3 text-slate-700">24.0 – 26.0%</td>
                   </tr>
                   <tr className="bg-white">
                     <td className="p-3 font-semibold text-slate-800">Molybdenum (Mo) %</td>
-                    <td className="p-3 text-slate-700">3.0 – 3.5%</td>
+                    <td className="p-3 text-slate-700">F51: 2.5 – 3.5%. F60: 3.0 – 3.5%</td>
                     <td className="p-3 text-slate-700">3.0 – 5.0%</td>
                   </tr>
                   <tr className="bg-slate-50">
                     <td className="p-3 font-semibold text-slate-800">Nitrogen (N) %</td>
-                    <td className="p-3 text-slate-700">0.14 – 0.20%</td>
+                    <td className="p-3 text-slate-700">F51: 0.08 – 0.20%. F60: 0.14 – 0.20%</td>
                     <td className="p-3 text-slate-700">0.24 – 0.32%</td>
                   </tr>
                   <tr className="bg-white">
@@ -105,7 +105,7 @@ const DuplexVsSuperDuplex = () => {
                   <tr className="bg-slate-50">
                     <td className="p-3 font-semibold text-slate-800">Min Tensile Strength</td>
                     <td className="p-3 text-slate-700">620 MPa (90 ksi)</td>
-                    <td className="p-3 text-slate-700">750 MPa (116 ksi)</td>
+                    <td className="p-3 text-slate-700">800 MPa (116 ksi)</td>
                   </tr>
                 </tbody>
               </table>
@@ -115,7 +115,7 @@ const DuplexVsSuperDuplex = () => {
               3. Weight Savings Advantage
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              Because Super Duplex 2507 has over double the yield strength of conventional 316L (550 MPa vs. 205 MPa), piping designers can specify thinner pipe walls (e.g., Schedule 10S or 40S instead of Schedule 80S). On offshore topside platforms, this wall-thinning effect can reduce topside piping tonnage by 30% to 50%, resulting in millions of dollars in structural support savings.
+              Super duplex 2507 has about three times the minimum yield strength of 316L (550 MPa against 170 MPa), and standard duplex has over two and a half times. Where pressure sets the wall thickness, the pipe can be thinner and lighter. The saving depends on the design code, the temperature and the schedules you can buy, so have the wall thickness calculated before you compare costs.
             </p>
 
             <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
@@ -127,7 +127,7 @@ const DuplexVsSuperDuplex = () => {
                   <CheckCircle2 className="text-emerald-600 w-5 h-5" /> Choose Duplex 2205 when:
                 </h4>
                 <p className="text-sm text-slate-600">
-                  Chlorides are below 10,000 ppm at moderate temperatures; sour gas pipelines with H2S under NACE MR0175; wastewater treatment lines; and chemical processing equipment where budget does not justify premium super duplex pricing.
+                  Chloride levels and temperature are moderate; sour gas pipelines with H2S under NACE MR0175; wastewater treatment lines; and chemical processing equipment where budget does not justify premium super duplex pricing.
                 </p>
               </div>
 
@@ -136,7 +136,7 @@ const DuplexVsSuperDuplex = () => {
                   <CheckCircle2 className="text-blue-600 w-5 h-5" /> Choose Super Duplex 2507 when:
                 </h4>
                 <p className="text-sm text-slate-600">
-                  Direct seawater exposure (intakes, ballast lines, high-pressure RO desalination membranes); subsea oil & gas umbilicals and manifolds; hot aggressive organic acids; and systems requiring Norsok M-650 qualification.
+                  Direct seawater exposure (intakes, ballast lines, high-pressure piping in RO desalination plants); subsea oil & gas umbilicals and manifolds; hot aggressive organic acids; and systems requiring Norsok M-650 qualification.
                 </p>
               </div>
             </div>
@@ -148,7 +148,13 @@ const DuplexVsSuperDuplex = () => {
               <div className="border border-slate-200 rounded-xl p-5 bg-white">
                 <h3 className="font-bold text-slate-900 mb-2">What is the upper temperature limit for duplex stainless steel?</h3>
                 <p className="text-sm text-slate-600">
-                  Both Duplex 2205 and Super Duplex 2507 are restricted to maximum operating temperatures of 250°C to 280°C (approx. 500°F). Sustained exposure beyond 300°C causes 475°C embrittlement, where intermetallic sigma and chi phases precipitate, severely reducing impact toughness.
+                  ASME B16.5 lists duplex and super duplex flanges up to 315°C (600°F), and many project specifications stop lower, at 250 to 280°C. Long service above about 300°C makes the ferrite brittle, which is called 475°C embrittlement. Sigma phase is a separate problem that forms at roughly 600 to 1000°C, for example during poor welding or heat treatment.
+                </p>
+              </div>
+              <div className="border border-slate-200 rounded-xl p-5 bg-white">
+                <h3 className="font-bold text-slate-900 mb-2">Is duplex worth it if I use 316L today?</h3>
+                <p className="text-sm text-slate-600">
+                  Often, where chlorides and heat are cracking or pitting 316L, or where the extra strength lets you use a thinner wall. Compare the two in <Link to="/blogs/duplex-vs-316-stainless-steel/" className="text-[#D71920] font-semibold underline underline-offset-2">duplex 2205 vs 316L: which to buy</Link>.
                 </p>
               </div>
               <div className="border border-slate-200 rounded-xl p-5 bg-white">

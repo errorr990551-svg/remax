@@ -111,7 +111,7 @@ const CityPageStrategy = ({ forcedKey }) => {
   const sharedCta = pageData.shared_sections?.['14.0'] || pageData.shared_sections?.['14'] || {};
 
   return (
-    <main className="w-full bg-slate-50 font-sans text-slate-800">
+    <main className="w-full pt-24 bg-slate-50 font-sans text-slate-800">
       <style>
         {`
           @keyframes infinite-scroll {

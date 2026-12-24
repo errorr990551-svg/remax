@@ -89,7 +89,7 @@ const SlipOn = () => {
   const specsRows = [
     { label: "Product Names", value: "Slip On Flange, SO Flange, SORF, SOFF, Hubbed Flange" },
     { label: "Size Range", value: "½\" (15 NB) to 48\" (1200 NB); larger on custom order" },
-    { label: "Pressure Classes", value: "150#, 300#, 400#, 600#, 900#, 1500#, 2500# (ASME B16.5); PN6, PN10, PN16, PN25, PN40, PN64 (DIN/EN)" },
+    { label: "Pressure Classes", value: "150#, 300#, 400#, 600#, 900# and 1500# (ASME B16.5; 1500# only up to 2½\"); PN6, PN10, PN16, PN25, PN40, PN64 (DIN/EN)" },
     { label: "Face Types", value: "RF (Raised Face), FF (Flat Face), RTJ (Ring Type Joint), T&G (Tongue & Groove), M&F (Male & Female)" },
     { label: "Standards", value: "ANSI/ASME B16.5, B16.47 Series A & B, BS 4504, BS 10 Table D/E, EN 1092-1, DIN 86029, JIS B2220, MSS SP-44, AWWA C207, GOST, API 605" },
     { label: "Material Forms", value: "Forged (with hub) or Fabricated from plate (no hub)" },

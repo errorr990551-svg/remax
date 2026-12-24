@@ -43,7 +43,7 @@ const ForgedVsCast = () => {
           <div className="mb-10 rounded-xl overflow-hidden shadow-md max-w-2xl mx-auto">
             <img 
               src="/images/b4.jpeg" 
-              alt="forged vs cast fittings comparison showing grain structure strength and durability differences" 
+              alt="Red-hot steel being forged in a die under a press" 
               className="w-full h-auto"
             />
           </div>
@@ -65,7 +65,7 @@ const ForgedVsCast = () => {
             <div className="mb-8 rounded-xl overflow-hidden shadow-sm">
               <img loading="lazy" decoding="async" 
                 src="/images/b3.jpeg" 
-                alt="metal casting process with molten steel poured into mold showing porosity and defects" 
+                alt="Grain flow compared in a cast part, a machined part and a forged part" 
                 className="w-full h-auto"
               />
             </div>
@@ -94,7 +94,7 @@ const ForgedVsCast = () => {
               In a well-designed forging die, the grain flow follows the contour of the fitting. This means that stress concentrations — which in service occur at threads, shoulders, and bore changes — are oriented along the grain boundaries, not across them. The practical effect is substantially higher resistance to fracture, fatigue, and impact loading compared to a fitting where grain structure is random.
             </p>
             <p className="text-slate-600 leading-relaxed mb-10">
-              This is not a theoretical benefit. ASTM standards for forged fittings explicitly recognize these properties, which is why they permit higher allowable stresses than equivalent cast products in many pressure-temperature tables under ASME B31.3 and ASME Section VIII.
+              The piping code reflects this. ASME B31.3 applies a casting quality factor to steel castings, normally 0.80 unless extra examination raises it. Forgings carry no such reduction.
             </p>
 
 
@@ -102,7 +102,7 @@ const ForgedVsCast = () => {
             <div className="mb-8 mt-12 rounded-xl overflow-hidden shadow-sm">
               <img loading="lazy" decoding="async" 
                 src="/images/b2.jpeg" 
-                alt="steel billet hot forging process showing grain flow alignment in forged metal fittings" 
+                alt="Foundry ladle and moulds with molten metal during casting" 
                 className="w-full h-auto"
               />
             </div>
@@ -134,7 +134,7 @@ const ForgedVsCast = () => {
             <div className="mb-8 mt-12 rounded-xl overflow-hidden shadow-sm">
               <img loading="lazy" decoding="async" 
                 src="/images/b1.jpeg" 
-                alt="industrial hot forging process of high-pressure steel pipe fittings in manufacturing plant" 
+                alt="Dense forged metal beside cast metal with voids between the grains" 
                 className="w-full h-auto"
               />
             </div>
@@ -145,8 +145,8 @@ const ForgedVsCast = () => {
 
             <h3 className="text-xl font-bold mb-2 text-[#D71920]">Mechanical Strength</h3>
             <p className="text-slate-600 leading-relaxed mb-4">
-              Forged fittings consistently outperform cast fittings in tensile strength, yield strength, and impact toughness — particularly at sub-zero temperatures. The ASTM A105 carbon steel forged fitting specification requires a minimum Charpy impact value at low temperatures that many cast fittings cannot match.<br/>
-              For high-pressure applications such as wellhead equipment, hydraulic systems, or steam headers operating above 600 psig, forged fittings are typically mandatory under process safety management standards.
+              On paper the minimum strength can be the same: forged ASTM A105 and cast ASTM A216 WCB both ask for 485 MPa tensile and 250 MPa yield. The difference is consistency. Forging closes voids, so toughness varies less from one fitting to the next.<br/>
+              For sub-zero lines, order ASTM A350 LF2, which is impact tested. ASTM A105 has no impact test as standard. Many company piping specifications also call for forged fittings on small-bore, high-pressure lines.
             </p>
 
             <h3 className="text-xl font-bold mb-2 text-[#D71920]">Fatigue Resistance</h3>
@@ -156,8 +156,8 @@ const ForgedVsCast = () => {
 
             <h3 className="text-xl font-bold mb-2 text-[#D71920]">Pressure-Temperature Ratings</h3>
             <p className="text-slate-600 leading-relaxed mb-4">
-              ASME B16.11 (Forged Fittings, Socket-Welding and Threaded) provides pressure ratings based on pipe schedule and class (3000#, 6000#, 9000# for threaded; 3000# and 6000# for socket-weld). These ratings assume forged manufacture.<br/>
-              ASME B16.3 covers malleable iron threaded fittings, and ASME B16.4 covers gray iron — both inherently lower-pressure applications. Stainless and alloy steel cast fittings fall under MSS SP-43 and related standards, which carry lower allowable stresses.<br/>
+              ASME B16.11 (Forged Fittings, Socket-Welding and Threaded) matches each fitting class to a pipe schedule: Class 2000, 3000 and 6000 for threaded fittings, and Class 3000, 6000 and 9000 for socket weld.<br/>
+              ASME B16.3 covers malleable iron threaded fittings, and ASME B16.4 covers gray iron — both inherently lower-pressure applications. Cast stainless fittings for low-pressure lines are often made to MSS SP-114, Class 150.<br/>
               In practical terms, a 2-inch 3000# forged stainless steel socket-weld elbow can handle pressures and temperatures that a cast equivalent of the same nominal wall cannot.
             </p>
 
@@ -210,15 +210,15 @@ const ForgedVsCast = () => {
                   <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium text-[#D71920]">ASTM A216 (WCB, WCC)</td><td className="py-3 px-4 text-slate-600 text-sm">Carbon steel castings for high-temperature service</td></tr>
                   <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium text-[#D71920]">ASTM A351 (CF8, CF8M)</td><td className="py-3 px-4 text-slate-600 text-sm">Austenitic stainless steel castings</td></tr>
                   <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium text-[#D71920]">ASTM A352</td><td className="py-3 px-4 text-slate-600 text-sm">Ferritic and martensitic steel castings for low-temperature service</td></tr>
-                  <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium text-[#D71920]">ASME B16.9</td><td className="py-3 px-4 text-slate-600 text-sm">Factory-made wrought butt-welding fittings (note: wrought, not necessarily forged)</td></tr>
-                  <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium text-[#D71920]">MSS SP-43</td><td className="py-3 px-4 text-slate-600 text-sm">Wrought and fabricated butt-welding fittings for low-pressure, corrosive service</td></tr>
+                  <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium text-[#D71920]">ASME B16.3 / B16.4</td><td className="py-3 px-4 text-slate-600 text-sm">Malleable iron (B16.3) and gray iron (B16.4) threaded fittings</td></tr>
+                  <tr className="hover:bg-slate-50"><td className="py-3 px-4 font-medium text-[#D71920]">MSS SP-114</td><td className="py-3 px-4 text-slate-600 text-sm">Corrosion-resistant threaded and socket weld fittings, with cast fittings in Class 150</td></tr>
                 </tbody>
               </table>
             </div>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">ASME B31.3 Process Piping — The Governing Code</h3>
             <p className="text-slate-600 leading-relaxed mb-10">
-              Most process plant piping is designed under ASME B31.3. This code allows the designer to use published pressure-temperature ratings from the applicable fitting standard, or to calculate custom ratings. Forged fittings, by virtue of higher allowable stresses, provide more headroom in these calculations, allowing the same fitting to serve in more demanding service conditions.
+              Most process plant piping is designed under ASME B31.3. This code allows the designer to use published pressure-temperature ratings from the applicable fitting standard, or to calculate custom ratings. Forgings are not reduced by a casting quality factor, so they leave more headroom in these calculations.
             </p>
 
             {/* Section: Application Guide */}
@@ -234,14 +234,14 @@ const ForgedVsCast = () => {
               <li><strong>Cyclic loading or vibration:</strong> Compressor piping, pump discharge headers, or any system subject to water hammer or pulsation</li>
               <li><strong>Toxic or flammable fluid service:</strong> Where leak tightness is a safety imperative under regulatory frameworks (OSHA PSM, ATEX, PED)</li>
               <li><strong>Small diameter, high-integrity connections:</strong> 1/4" to 4" instrument impulse lines, sample systems, chemical injection points</li>
-              <li><strong>Subsea and offshore topside piping:</strong> Weight limitations and reliability requirements mandate forged components</li>
-              <li><strong>Nuclear and power generation systems:</strong> ASME Section III requirements effectively require forged fittings for primary circuit applications</li>
+              <li><strong>Subsea and offshore topside piping:</strong> Where low weight and reliability matter most</li>
+              <li><strong>Nuclear and power generation systems:</strong> Where the design code or the owner’s specification asks for forgings</li>
             </ul>
 
             <h3 className="text-lg font-bold text-[#0F172A] mb-3">Cast Fittings Are Appropriate When:</h3>
             <ul className="list-disc pl-6 mb-10 space-y-2 text-slate-600 marker:text-[#D71920]">
               <li><strong>Lower pressure, non-critical service:</strong> Cooling water, fire water, HVAC, and general utility systems where operating pressures are well within the fitting's rated capacity</li>
-              <li><strong>Large diameter and complex geometries:</strong> Above 4-6 inches, forging dies become very expensive, and investment or sand casting can produce complex shapes more economically</li>
+              <li><strong>Large diameter and complex geometries:</strong> Above 4-6 inches, forging dies become very expensive, and investment or sand casting can produce complex shapes more economically. For welded steel lines of this size, butt weld fittings are the usual choice: see <Link to="/blogs/forged-vs-wrought-fittings/" className="text-[#D71920] font-semibold underline underline-offset-2">forged vs wrought fittings</Link></li>
               <li><strong>Valve bodies and complex internals:</strong> Casting allows for internal passages and body geometries that are impractical to forge</li>
               <li><strong>Economies of scale for standard ratings:</strong> In low-risk utility service, ASTM A216 WCB cast fittings are a cost-effective and perfectly adequate choice</li>
             </ul>

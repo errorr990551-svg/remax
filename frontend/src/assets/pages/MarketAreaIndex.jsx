@@ -30,7 +30,7 @@ const MarketAreaIndex = () => {
   const states = INDIA_STATES;
 
   return (
-    <main className="w-full bg-slate-50 font-sans text-slate-800">
+    <main className="w-full pt-24 bg-slate-50 font-sans text-slate-800">
       
       {/* 1.0 Breadcrumb */}
       <div className="bg-slate-100 border-b border-slate-200">

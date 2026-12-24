@@ -6,6 +6,62 @@ import MetaTags from '../components/common/MetaTags.jsx';
 const Blogs = () => {
   const blogs = [
     {
+      id: 'raised-face-vs-flat-face-flange',
+      title: 'Raised Face vs Flat Face Flange: Which One to Order',
+      excerpt: 'Raised face for steel, flat face for cast iron and plastic. Gaskets, step heights, a size chart, and what happens when the two are bolted together.',
+      image: '/images/guides/raised-face-vs-flat-face-flange.webp',
+      date: 'Flange Comparison',
+      author: 'Remax Forge & Fittings',
+    },
+    {
+      id: 'asme-b16-47-series-a-vs-series-b',
+      title: 'ASME B16.47 Series A vs Series B: Sizes, Bolts and Fit',
+      excerpt: 'Class 150 and 300 charts for NPS 26 to 60, how to tell which series you have, and what to write on the order.',
+      image: '/images/guides/asme-b16-47-series-a-vs-series-b.webp',
+      date: 'Flange Comparison',
+      author: 'Remax Forge & Fittings',
+    },
+    {
+      id: 'din-2633-vs-en-1092-1',
+      title: 'DIN 2633 vs EN 1092-1: Will the Flanges Fit?',
+      excerpt: 'DIN to EN flange numbers, PN 10 and PN 16 sizes, and the one size where the bolt holes often don’t match.',
+      image: '/images/guides/dn65-pn16-4-hole-vs-8-hole-flange.webp',
+      date: 'Flange Standards',
+      author: 'Remax Forge & Fittings',
+    },
+    {
+      id: 'duplex-vs-316-stainless-steel',
+      title: 'Duplex 2205 vs 316L Stainless Steel: Which to Buy',
+      excerpt: 'Strength, chloride resistance, temperature limits and flange ratings side by side, and when duplex costs less overall.',
+      image: '/images/guides/duplex-f51-vs-316l-flange-pressure-rating.webp',
+      date: 'Materials',
+      author: 'Remax Forge & Fittings',
+    },
+    {
+      id: 'hardox-vs-ar400',
+      title: 'Hardox vs AR400, AR450 and AR500: Which Plate to Buy',
+      excerpt: 'What the names mean, when cheaper AR plate is good enough, and how to check that Hardox plate is genuine.',
+      image: '/images/guides/hardox-vs-ar400-ar450-ar500-hardness.webp',
+      date: 'Wear Steels',
+      author: 'Remax Forge & Fittings',
+    },
+    {
+      id: 'hardox-vs-weldox-strenx',
+      title: 'Weldox (Strenx) vs Hardox: Which Steel for Which Part',
+      excerpt: 'Weldox is now Strenx. It carries load, while Hardox resists wear. See which part needs which steel.',
+      image: '/images/guides/strenx-chassis-hardox-body-tipper.webp',
+      date: 'Wear Steels',
+      author: 'Remax Forge & Fittings',
+    },
+    {
+      id: 'forged-vs-wrought-fittings',
+      title: 'Forged vs Wrought Fittings: Which One to Order',
+      excerpt: 'Socket weld and threaded fittings to B16.11, or butt weld fittings to B16.9. Class, schedule and material tables.',
+      image: '/images/but-weld-fittings.jpeg',
+      date: 'Fittings',
+      author: 'Remax Forge & Fittings',
+    },
+    {
       id: 'pipe-flanges-guide',
       title: 'The Complete Guide to Pipe Flanges: Types, Standards, Materials, and Selection',
       excerpt: 'Comprehensive pipe flanges guide covering materials, types, sour service stainless forged flanges, and standard pressure classes for industrial use.',
@@ -157,7 +213,7 @@ const Blogs = () => {
                 <img 
                   src={blog.image} 
                   alt={blog.title} 
-                  className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                  className={`w-full h-full ${blog.image.startsWith('/images/guides/') ? 'object-contain bg-white' : 'object-cover'} transform group-hover:scale-105 transition-transform duration-500`}
                 />
               </Link>
               <div className="p-6 flex flex-col flex-grow">

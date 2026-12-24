@@ -180,7 +180,7 @@ const SEOManager = () => {
       schemas.push(localBusinessSchema);
       schemas.push(makeBreadcrumbs([breadcrumbsHome, ...(cityStateCrumbs(canonicalPath) || []), { name: formatName(parts[0]), path: canonicalPath }]));
 
-    } else if ((canonicalPath.startsWith('/product-details/') || canonicalPath.startsWith('/products/')) && !hubNames[canonicalPath]) {
+    } else if ((canonicalPath.startsWith('/product-details/') || canonicalPath.startsWith('/products/')) && !hubNames[canonicalPath] && !pageMeta.guide) {
       const productSlug = parts[parts.length - 1] || '';
       const productName = pageMeta.product?.name || pageMeta.h1 || formatName(productSlug);
 
@@ -225,7 +225,8 @@ const SEOManager = () => {
         { name: productName, path: canonicalPath }
       ]));
 
-    } else if (canonicalPath.startsWith('/blogs/') && parts.length > 1) {
+    } else if ((canonicalPath.startsWith('/blogs/') && parts.length > 1) || pageMeta.guide) {
+      // pageMeta.guide: a buyer guide that lives under a product (bulk orders, plate price), not a product itself
       type = 'article';
 
       const articleSchema = {
@@ -242,7 +243,7 @@ const SEOManager = () => {
       schemas.push(articleSchema);
       schemas.push(makeBreadcrumbs([
         breadcrumbsHome,
-        ...hubCrumbs(canonicalPath),
+        ...(pageMeta.crumbs || hubCrumbs(canonicalPath)),
         { name: pageMeta.h1 || title, path: canonicalPath }
       ]));
 

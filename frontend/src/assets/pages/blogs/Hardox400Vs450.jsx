@@ -41,7 +41,7 @@ const Hardox400Vs450 = () => {
           
           <div className="prose prose-slate max-w-none">
             <p className="text-lg text-slate-700 leading-relaxed font-medium mb-6">
-              In heavy mining, quarrying, cement manufacturing, and material handling applications, equipment components face continuous gouging, scraping, and sliding abrasion. <strong>Hardox 400</strong> and <strong>Hardox 450</strong> are the two most prominent quenched and tempered abrasion-resistant (AR) steels globally. While separated by an apparent difference of just 50 Brinell hardness points, their mechanical performance, service longevity, and fabrication behaviors differ significantly.
+              In heavy mining, quarrying, cement manufacturing, and material handling applications, equipment components face continuous gouging, scraping, and sliding abrasion. <strong>Hardox 400</strong> and <strong>Hardox 450</strong> are two quenched and tempered wear steels made by SSAB. They are only 50 Brinell points apart, but that is enough to change how long a part lasts and how it bends and welds.
             </p>
 
             <TrustBar className="my-8" />
@@ -50,19 +50,19 @@ const Hardox400Vs450 = () => {
               1. Hardness & Service Life: The Extra 50 HBW Advantage
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              Wear life does not scale linearly with hardness—it scales exponentially under abrasive sliding conditions. Hardox 450 provides an average of <strong>50% longer wear life</strong> than Hardox 400 in pure sliding abrasion:
+              Harder plate normally lasts longer in sliding wear. In a cost example SSAB published for quarry linings, plate at 450 HBW lasted about <strong>40% longer</strong> than plate at 400 HBW. Your own gain depends on the material, its size and how it moves, so use that figure as a guide only:
             </p>
             <div className="grid md:grid-cols-2 gap-6 my-6 not-prose">
               <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-xs font-bold text-[#D71920] uppercase block mb-1">General All-Round Wear Plate</span>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">Hardox 400</h3>
                 <p className="text-sm text-slate-600 mb-3">
-                  Delivers a nominal hardness of <strong>400 HBW (range 370–430 HBW)</strong>. Outstanding bendability, weldability, and structural strength.
+                  Delivers a nominal hardness of <strong>400 HBW (range 370–430 HBW)</strong>. The easier of the two to bend and machine.
                 </p>
                 <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Yield Strength: ~1000 MPa (145 ksi)</li>
-                  <li>Tensile Strength: 1250 MPa (181 ksi)</li>
-                  <li>Can serve simultaneously as a structural load-bearing member</li>
+                  <li>Typical yield strength: 1100 MPa (160 ksi)</li>
+                  <li>Plate from 4 to 130 mm thick</li>
+                  <li>No preheat needed for welding up to 20 mm</li>
                 </ul>
               </div>
 
@@ -70,12 +70,12 @@ const Hardox400Vs450 = () => {
                 <span className="text-xs font-bold text-[#D71920] uppercase block mb-1">High-Endurance Wear Steel</span>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">Hardox 450</h3>
                 <p className="text-sm text-slate-600 mb-3">
-                  Delivers a nominal hardness of <strong>450 HBW (range 425–475 HBW)</strong>. The industry benchmark for dump truck bodies and excavator buckets.
+                  Delivers a nominal hardness of <strong>450 HBW (range 425–475 HBW)</strong>. A common choice for tipper bodies and excavator buckets.
                 </p>
                 <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Yield Strength: ~1200 MPa (174 ksi)</li>
-                  <li>Tensile Strength: 1400–1600 MPa (203–232 ksi)</li>
-                  <li>Enables significant payload weight reduction</li>
+                  <li>Typical yield strength: 1250 MPa (181 ksi)</li>
+                  <li>Plate from 3.2 to 160 mm thick</li>
+                  <li>No preheat needed for welding up to 25 mm</li>
                 </ul>
               </div>
             </div>
@@ -101,22 +101,22 @@ const Hardox400Vs450 = () => {
                   <tr className="bg-slate-50">
                     <td className="p-3 font-semibold text-slate-800">Carbon (C) % max</td>
                     <td className="p-3 text-slate-700">0.32%</td>
-                    <td className="p-3 text-slate-700">0.26% (Modern low-carbon metallurgy)</td>
+                    <td className="p-3 text-slate-700">0.26%</td>
                   </tr>
                   <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Typical Carbon Equivalent (CET)</td>
-                    <td className="p-3 text-slate-700">0.28 – 0.38</td>
-                    <td className="p-3 text-slate-700">0.29 – 0.37</td>
+                    <td className="p-3 font-semibold text-slate-800">Preheat for welding (thickness of a single plate)</td>
+                    <td className="p-3 text-slate-700">None up to 20 mm, 75°C up to 45 mm</td>
+                    <td className="p-3 text-slate-700">None up to 25 mm, 125°C up to 40 mm</td>
                   </tr>
                   <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">Charpy-V Impact Energy (-40°C)</td>
+                    <td className="p-3 font-semibold text-slate-800">Typical impact energy at -40°C</td>
                     <td className="p-3 font-bold text-emerald-700">45 Joules (33 ft-lbs)</td>
-                    <td className="p-3 font-bold text-emerald-700">40 Joules (30 ft-lbs)</td>
+                    <td className="p-3 font-bold text-emerald-700">50 Joules (37 ft-lbs)</td>
                   </tr>
                   <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Minimum Punch Radius (Bending)</td>
-                    <td className="p-3 text-slate-700">3.0 x Plate Thickness (t)</td>
-                    <td className="p-3 text-slate-700">4.0 x Plate Thickness (t)</td>
+                    <td className="p-3 font-semibold text-slate-800">Minimum punch radius, plate 8 mm to under 20 mm (t = thickness)</td>
+                    <td className="p-3 text-slate-700">3.0 × t across the rolling direction, 4.0 × t along it</td>
+                    <td className="p-3 text-slate-700">3.5 × t across the rolling direction, 4.5 × t along it</td>
                   </tr>
                 </tbody>
               </table>
@@ -126,7 +126,10 @@ const Hardox400Vs450 = () => {
               3. Weight Savings Through Down-Gauging
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              Because Hardox 450 has roughly 20% higher yield strength and greater wear endurance than Hardox 400, engineers designing tipper truck bodies and concrete mixer drums frequently substitute an 8 mm Hardox 400 plate with a 6 mm Hardox 450 plate. This <strong>25% weight reduction</strong> cuts empty vehicle tare weight, boosts payload capacity, and reduces diesel consumption over hundreds of thousands of haul cycles.
+              Hardox 450 has about 14% higher typical yield strength than Hardox 400 and wears more slowly, so some tipper bodies and mixer drums use a thinner plate. Going from 8 mm to 6 mm takes <strong>25% off the plate weight</strong>, and that weight can be carried as load instead. Ask the body builder to check denting and wear life before you go thinner.
+            </p>
+            <p className="text-slate-600 leading-relaxed mb-4">
+              If the grade is settled, the next questions are brand and cost. Read <Link to="/blogs/hardox-vs-ar400/" className="text-[#D71920] font-semibold underline underline-offset-2">Hardox vs AR400, AR450 and AR500</Link> before you accept plate from another mill, and <Link to="/product-details/hardox-plate-price/" className="text-[#D71920] font-semibold underline underline-offset-2">how Hardox plate is priced</Link> before you compare quotes.
             </p>
 
             <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
@@ -149,9 +152,9 @@ const Hardox400Vs450 = () => {
 
             {/* CTAs */}
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">
-              <h3 className="text-2xl font-bold mb-3">Sourcing Certified Wear & Boiler Plates</h3>
+              <h3 className="text-2xl font-bold mb-3">Get a Quote for Wear Plate or Boiler Plate</h3>
               <p className="text-slate-300 text-sm max-w-xl mx-auto mb-6">
-                Remax Forge supplies genuine, fully certified abrasion-resistant wear plates and boiler quality plates cut to custom profiles with complete mill test certificates.
+                Send the grade, thickness, size and quantity, or a cutting drawing. Say if only one brand will do, and ask for the mill to be named on the quote.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link to="/product-details/hardox-plate/" className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">

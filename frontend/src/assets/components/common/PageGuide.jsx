@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { CheckCircle2 } from 'lucide-react';
 import { pageGuides } from '../../data/pageGuides.js';
 import { PageSchema, faqSchema } from './usePageSchema.js';
@@ -25,6 +26,11 @@ const PageGuide = ({ path, bare = false, withFaqSchema = true }) => {
           {sec.list && (
             <ul className="space-y-2">
               {sec.list.map((li) => <li key={li} className="flex items-start gap-2 text-slate-700"><CheckCircle2 size={18} className="text-[#D71920] mt-0.5 shrink-0" />{li}</li>)}
+            </ul>
+          )}
+          {sec.links && (
+            <ul className="space-y-2">
+              {sec.links.map(([to, label]) => <li key={to}><Link to={to} className="font-semibold text-[#B3141A] underline underline-offset-2 hover:text-[#0F172A]">{label}</Link></li>)}
             </ul>
           )}
         </div>
