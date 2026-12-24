@@ -212,7 +212,6 @@ const related = [
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'The two grades most buyers choose between.'],
   ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (Strenx) vs Hardox', 'Structural steel against wear steel.'],
   ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, delivery to Faridabad and the rest of NCR.'],
-  ['/product-details/hardox-plate-uae/', 'Hardox plate for the UAE', 'Which sizes fit a container, duty and papers.'],
   ['/product-details/boiler-quality-plate/', 'Boiler quality plate', 'Pressure vessel plate, for parts that hold pressure.'],
   ['/blogs/mtc-en10204-explained/', 'EN 10204 certificates', 'What a 3.1 and a 3.2 certificate prove.'],
 ];

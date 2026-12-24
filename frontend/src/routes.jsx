@@ -52,7 +52,6 @@ const FlangeFaceTypesGuide = lazyPage(() => import('./assets/pages/blogs/FlangeF
 const BulkFlangeOrders = lazyPage(() => import('./assets/pages/BulkFlangeOrders.jsx'));
 const HardoxPlatePrice = lazyPage(() => import('./assets/pages/productDetails/HardoxPlatePrice.jsx'));
 const HardoxPlateDelhiNcr = lazyPage(() => import('./assets/pages/productDetails/HardoxPlateDelhiNcr.jsx'));
-const HardoxPlateUae = lazyPage(() => import('./assets/pages/productDetails/HardoxPlateUae.jsx'));
 const HardoxVsAr400 = lazyPage(() => import('./assets/pages/blogs/HardoxVsAr400.jsx'));
 const HardoxVsStrenx = lazyPage(() => import('./assets/pages/blogs/HardoxVsStrenx.jsx'));
 const RaisedVsFlatFace = lazyPage(() => import('./assets/pages/blogs/RaisedVsFlatFace.jsx'));
@@ -314,8 +313,6 @@ export const appRoutes = (
     <Route path='/product-details/hardox-plate-price/' element={<HardoxPlatePrice />} />
     <Route path='/product-details/hardox-plate-delhi-ncr' element={<HardoxPlateDelhiNcr />} />
     <Route path='/product-details/hardox-plate-delhi-ncr/' element={<HardoxPlateDelhiNcr />} />
-    <Route path='/product-details/hardox-plate-uae' element={<HardoxPlateUae />} />
-    <Route path='/product-details/hardox-plate-uae/' element={<HardoxPlateUae />} />
     <Route path='/pipe-fittings-manufacturer-india' element={<PipeFittingsManufacturerIndia />} />
     <Route path='/pipe-fittings-manufacturer-india/' element={<PipeFittingsManufacturerIndia />} />
     <Route path='/buttweld-fittings-exporter-india' element={<ButtweldFittingsExporterIndia />} />

@@ -186,7 +186,6 @@ const related = [
   ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500', 'Branded wear plate against plate from any mill.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'Hardness, bending and welding compared.'],
   ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, delivery to Faridabad and the rest of NCR.'],
-  ['/product-details/hardox-plate-uae/', 'Hardox plate for the UAE', 'Which sizes fit a container, duty and papers.'],
   ['/product-details/boiler-quality-plate/', 'Boiler quality plate', 'For boilers and pressure vessels, not for wear.'],
   ['/blogs/mtc-en10204-explained/', 'EN 10204 certificates', 'What to ask for with structural plate.'],
 ];

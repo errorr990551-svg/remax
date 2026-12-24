@@ -256,7 +256,6 @@ const ExportCityPage = () => {
                 <li><Link to="/standards/asme-b16-5/" className="text-red-700 hover:underline">ASME B16.5 flange standard</Link></li>
                 <li><Link to="/standards/asme-b16-47/" className="text-red-700 hover:underline">ASME B16.47 large-diameter flanges</Link></li>
                 <li><Link to="/products/flanges/sour-service-nace-flange/" className="text-red-700 hover:underline">NACE MR0175 sour service flanges</Link></li>
-                {cityData.countrySlug === 'united-arab-emirates' && <li><Link to="/product-details/hardox-plate-uae/" className="text-red-700 hover:underline">Hardox wear plate for the UAE</Link></li>}
                 <li><Link to="/certification/" className="text-red-700 hover:underline">Certificates</Link></li>
               </ul>
             </div>

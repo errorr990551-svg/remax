@@ -870,7 +870,7 @@ export const exportHubContent = {
       { q: 'Do you supply large-diameter flanges for UAE cooling water and pipeline work?', a: 'Yes, ASME B16.47 flanges above NPS 24, in Series A or Series B. State the series in the RFQ: the two have different bolt circles and thicknesses and do not interchange.' },
       { q: 'Can you quote to an Abu Dhabi or Dubai project specification?', a: 'Yes. Send the specification or line class and we quote against it, listing any deviations. We do not claim end-user approvals, so raise any approved-manufacturer list at the RFQ stage.' },
     ],
-    related: [['/export/uae/', 'Importing flanges from India to the UAE: step-by-step guide'], ['/standards/asme-b16-47/', 'ASME B16.47 Series A and B'], ['/product-details/hardox-plate-uae/', 'Hardox wear plate for the UAE: container sizes, duty and papers']],
+    related: [['/export/uae/', 'Importing flanges from India to the UAE: step-by-step guide'], ['/standards/asme-b16-47/', 'ASME B16.47 Series A and B']],
     sources: [
       'https://en.wikipedia.org/wiki/Port_of_Jebel_Ali',
       'https://en.wikipedia.org/wiki/Jebel_Ali_Free_Zone',
@@ -929,7 +929,7 @@ export const exportHubContent = {
       { q: 'Can an inspection agency appointed in the UAE witness tests in Mumbai?', a: 'Yes. Name the agency and send the inspection and test plan with the purchase order. Hydrostatic testing, UT, PMI and dimensional checks can then be witnessed before dispatch, and the results are certified on EN 10204 3.2.' },
       { q: 'What should my purchase order state so that customs clearance and receiving inspection match?', a: 'The item descriptions and HS code you want on the invoice, the certificate type (EN 10204 3.1 or 3.2), the certificate of origin your broker needs, the consignee, and the marking you expect on each flange. We use the same descriptions on every document.' },
     ],
-    related: [['/export/united-arab-emirates/', 'Flange supplier to the United Arab Emirates: ports, industries and grades'], ['/standards/asme-b16-5/', 'ASME B16.5 flange standard'], ['/product-details/hardox-plate-uae/', 'Importing Hardox wear plate from India to the UAE']],
+    related: [['/export/united-arab-emirates/', 'Flange supplier to the United Arab Emirates: ports, industries and grades'], ['/standards/asme-b16-5/', 'ASME B16.5 flange standard']],
     sources: [
       'https://www.moet.gov.ae/en/cepa_india',
       'https://pib.gov.in/PressReleasePage.aspx?PRID=1821785',

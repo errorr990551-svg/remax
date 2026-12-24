@@ -273,7 +273,6 @@ export const pageGuides = {
         ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs Hardox 450'],
         ['/blogs/hardox-vs-weldox-strenx/', 'Weldox (now Strenx) vs Hardox'],
         ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR and Faridabad: grades by job, delivery and truck rules'],
-        ['/product-details/hardox-plate-uae/', 'Hardox plate for the UAE: container sizes, duty and papers'],
       ] },
     ],
   },
