@@ -14,7 +14,7 @@ Each fact is taken from the live site source. Add a new fact only with a source.
 | Inspection: hydrostatic testing, UT, PMI | `ExportCityPage.jsx` FAQ |
 | Ex-stock dispatch 24–48 hours (owner's existing claim; confirmation pending) | `ExportCityPage.jsx` FAQ |
 | Hardox plate: the Hardox plate we supply is made by SSAB and comes with SSAB's certificate (owner-confirmed 2026-12-24, in the words "We supply SSAB Hardox", answering "Do you supply genuine Hardox plate made by SSAB, with SSAB's certificate?") | `HardoxPlate.jsx`, `flange_faqs.json` |
-| Hardox plate goes from Mumbai to Delhi NCR (Faridabad included) and ships to the UAE (owner chose "Write both pages" on 2026-12-24 after being told the pages only make sense if they deliver Hardox there) | `HardoxPlateDelhiNcr.jsx`, `HardoxPlateUae.jsx` |
+| Hardox plate goes from Mumbai to Delhi NCR (Faridabad included) and ships to the UAE (owner chose "Write both pages" on 2026-12-24 after being told the pages only make sense if they deliver Hardox there; the UAE page is held until their Hardox supplier agrees) | `HardoxPlateDelhiNcr.jsx` (`HardoxPlateUae.jsx` is held, see PROGRESS.md) |
 | Flange types, sizes, classes and materials: use only what the product pages in `src/assets/data/productsData.js`, `newFlangePagesData.js` and `materialsData.js` already state | data files |
 
 ## Do not state (unverified or in conflict)
