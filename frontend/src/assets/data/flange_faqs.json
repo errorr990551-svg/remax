@@ -507,6 +507,10 @@
   ],
   "hardox-plate": [
     {
+      "question": "Is your Hardox plate made by SSAB?",
+      "answer": "Yes. The Hardox plate we supply is made by SSAB and comes with SSAB’s certificate. The plate number on the certificate matches the number marked on the plate, so you can check it when it arrives."
+    },
+    {
       "question": "What is the difference between Hardox 450 and Hardox 500?",
       "answer": "Hardox 450 is 425 to 475 HBW and Hardox 500 is 470 to 530 HBW up to 32 mm thick. Hardox 500 resists sliding wear better. Hardox 450 bends more easily, needs less preheat and is the safer choice where there are hard knocks."
     },

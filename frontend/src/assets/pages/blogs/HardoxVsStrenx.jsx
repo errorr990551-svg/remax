@@ -1,7 +1,9 @@
 import React from 'react';
 import BuyerGuide, { A, P, Tbl, Ticks, Choose, Callout, Fig, OrderText } from '../../components/common/BuyerGuide.jsx';
 
-// All figures are SSAB's. No claim is made about where Remax's plate comes from (owner to confirm).
+// All figures are SSAB's. The owner confirmed on 24 December 2026 that the Hardox plate they supply is made by
+// SSAB. That covers Hardox only: they have not said whose structural plate they supply, or that they are an SSAB
+// dealer or certified supplier, so don't say or suggest either.
 
 const QUOTE = {
   product: 'Hardox and Strenx (Weldox) plate',
@@ -209,7 +211,8 @@ const HardoxVsStrenx = () => (
     related={related}
     sources={sources}
     checked={['2026-12-24', '24 December 2026']}
-    closing={{ title: 'Need Hardox or Strenx plate?', text: 'Send each grade with its thickness, plate size and quantity, and tell us what the part does. Ask us to name the mill and grade on every line of the quote.' }}
+    closing={{ title: 'Need Hardox or Strenx plate?', text: 'The Hardox plate we supply is made by SSAB and comes with SSAB’s certificate. For structural plate, say if S690QL from another mill will do, and ask us to name the mill on the quote. Send each grade with its thickness, plate size and quantity, and tell us what the part does.' }}
+    notice="Hardox® and Strenx® are trademarks of the SSAB group of companies."
   />
 );
 

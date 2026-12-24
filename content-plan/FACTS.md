@@ -13,6 +13,7 @@ Each fact is taken from the live site source. Add a new fact only with a source.
 | Export documents: Certificate of Origin, commercial invoice, packing list, MTC, bill of lading | `ExportCityPage.jsx` FAQ |
 | Inspection: hydrostatic testing, UT, PMI | `ExportCityPage.jsx` FAQ |
 | Ex-stock dispatch 24–48 hours (owner's existing claim; confirmation pending) | `ExportCityPage.jsx` FAQ |
+| Hardox plate: the Hardox plate we supply is made by SSAB and comes with SSAB's certificate (owner-confirmed 2026-12-24, in the words "We supply SSAB Hardox", answering "Do you supply genuine Hardox plate made by SSAB, with SSAB's certificate?") | `HardoxPlate.jsx`, `flange_faqs.json` |
 | Flange types, sizes, classes and materials: use only what the product pages in `src/assets/data/productsData.js`, `newFlangePagesData.js` and `materialsData.js` already state | data files |
 
 ## Do not state (unverified or in conflict)
@@ -22,7 +23,20 @@ Each fact is taken from the live site source. Add a new fact only with a source.
 - "45+ countries" (`AboutUs.jsx:12`): no supporting list. Don't repeat it.
 - Sea transit days, MOQ, prices, stock tonnage, named customers or projects.
 - Vendor approvals or registrations (Aramco, ADNOC, KOC, QatarEnergy, PDO, ...), PED, API 6A, NORSOK.
+- SSAB dealer, distributor, "certified supplier" or Hardox Wearparts status: the owner has not said they have it, and
+  SSAB forbids suggesting it when it isn't so. The Hardox fact above does not cover Strenx, Raex or AR plate.
 - Any contact detail (CLAUDE.md contact gate).
 
 - Quote turnaround (owner-confirmed 2026-11-27): written quote within 30 minutes of the form being submitted.
 - Form incentive (requested 2026-11-27, test): free Amazon gift card on every qualified RFQ (product, grade, size, quantity; one per company). Funded by the requester if the owner does not. Card value not yet set.
+
+## Writing about Hardox (SSAB's trademark rules, checked 2026-12-24)
+
+- Use the name only for real SSAB plate. Never write "Hardox type", "Hardox-like" or "Hardox equivalent" about our plate.
+- Follow it with what it is ("Hardox plate", "Hardox wear plate"). We supply plate, cut or whole, not "Hardox liners".
+- Never list it as a flange or fitting material: no flange standard includes it.
+- Keep the line "Hardox® is a trademark of the SSAB group of companies." on the Hardox pages.
+- No Hardox or SSAB logo without SSAB's written permission.
+- Source: https://www.ssab.com/en/brands-and-products/hardox/trademark
+- SSAB says Hardox is only available from SSAB and the suppliers it has certified, names one distributor for India, and has
+  web pages and adverts that misuse the name taken down (press release, 27 May 2025). Keep the purchase papers and SSAB certificates.

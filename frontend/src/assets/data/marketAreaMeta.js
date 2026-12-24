@@ -438,7 +438,7 @@ export const marketAreaMeta = {
   },
   "khammam": {
     "title": "Flange Manufacturer & Supplier for Khammam | Remax Forge",
-    "description": "Flanges & forged fittings for Khammam's cement & mining and food & agro units: A105, Hardox 400/450, ASME B16.5, EN 10204 3.1 MTC."
+    "description": "Flanges, forged fittings and Hardox plate for Khammam's cement, mining and food units: A105, ASME B16.5, EN 10204 3.1 MTC."
   },
   "ramagundam": {
     "title": "Flange Manufacturer & Supplier for Ramagundam | Remax Forge",

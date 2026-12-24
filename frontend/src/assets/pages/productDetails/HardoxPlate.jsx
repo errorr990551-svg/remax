@@ -8,6 +8,9 @@ import {
 } from '../../components/products/flanges/FlangeCommonContent.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
 
+// The owner confirmed on 24 December 2026 that the Hardox plate they supply is made by SSAB.
+// They have not said they are an SSAB dealer or certified supplier, so the page must not say or suggest it.
+// SSAB's trademark rules: never "Hardox type", "Hardox-like" or "Hardox equivalent" for our plate, and keep the trademark line.
 const HardoxPlateSupplierinIndia = () => {
   const { openQuotePopup } = useQuotePopup();
 
@@ -34,6 +37,9 @@ const HardoxPlateSupplierinIndia = () => {
           <h1 className="text-2xl md:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">
             Hardox Plate Supplier in India
           </h1>
+          <p className="mt-4 max-w-3xl text-base md:text-lg leading-relaxed text-slate-200">
+            Hardox 400, 450, 500 and 600 wear plate, made by SSAB and supplied with SSAB&rsquo;s certificate. Full plates or cut to size.
+          </p>
         </div>
       </div>
 
@@ -43,7 +49,7 @@ const HardoxPlateSupplierinIndia = () => {
           <div className="rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-white h-[400px] flex items-center justify-center relative group">
             <img 
               src="/images/hardox-plate.webp" 
-              alt="Hardox Plate Supplier in India standard specifications and materials" 
+              alt="Stack of red-primed wear plate with white lettering painted in rows across the top" 
               className="w-full h-full object-contain p-8 group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></div>
@@ -54,6 +60,17 @@ const HardoxPlateSupplierinIndia = () => {
               Key Details
             </h2>
             <div className="space-y-6">
+              <div className="flex gap-4">
+                <div className="mt-1 bg-red-50/50 p-2 rounded-full h-fit">
+                  <CheckCircle2 size={24} className="text-[#D71920]" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-slate-900 text-lg">Made by SSAB</h3>
+                  <p className="text-slate-500 text-sm leading-relaxed mt-1 font-medium">
+                    The plate number on SSAB&rsquo;s certificate matches the number marked on the plate, so you can check it when it arrives.
+                  </p>
+                </div>
+              </div>
               <div className="flex gap-4">
                 <div className="mt-1 bg-red-50/50 p-2 rounded-full h-fit">
                   <CheckCircle2 size={24} className="text-[#D71920]" />
@@ -131,6 +148,8 @@ const HardoxPlateSupplierinIndia = () => {
           </p>
           <FlangeFAQs slug="hardox-plate" />
         </div>
+
+        <p className="text-sm text-slate-600">Hardox&reg; is a trademark of the SSAB group of companies.</p>
       </div>
     </div>
   );

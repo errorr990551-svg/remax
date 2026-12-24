@@ -248,7 +248,7 @@ export const pageGuides = {
   '/product-details/hardox-plate/': {
     sections: [
       { h2: 'What Hardox plate is', paras: [
-        'Hardox is SSAB\'s brand of quenched and tempered abrasion-resistant steel plate. The plate is hardened through its thickness, so it keeps most of its wear resistance as the surface wears away. Grades are named after their nominal Brinell hardness.'] },
+        'Hardox is SSAB\'s brand of quenched and tempered abrasion-resistant steel plate, and only SSAB makes it. The plate is hardened through its thickness, so it keeps most of its wear resistance as the surface wears away. Grades are named after their nominal Brinell hardness.'] },
       { h2: 'Choosing between Hardox 400, 450 and 500', table: { head: ['Hardox grade', 'Hardness (HBW)', 'Typical choice'], rows: [
         ['Hardox 400', '370 to 430', 'Wear with impact; easier bending and machining'],
         ['Hardox 450', '425 to 475', 'Balanced wear life and workability; the most common grade'],
@@ -258,8 +258,13 @@ export const pageGuides = {
         'Welding: use low-hydrogen consumables. SSAB sets the preheat by grade and by the thickness of a single plate; if the two plates differ, go by the thicker one.',
         'Do not exceed the maximum interpass temperature, or the heat-affected zone can soften.',
         'Thermal cutting can soften edges and, on thick plate, cause cracking; preheating before cutting is advised on heavy sections.',
-        'Bending radius depends on grade and thickness; harder grades need larger radii and stronger press brakes.',
-        'Ask for the SSAB inspection certificate, which identifies the plate and its heat.'] },
+        'Bending radius depends on grade and thickness; harder grades need larger radii and stronger press brakes.'] },
+      { h2: 'How to check that Hardox plate is genuine', paras: [
+        'In 2025 SSAB warned that fake plate was being sold in India under the Hardox name. Do these checks when the plate arrives, whoever you buy from.'], list: [
+        'The stamp: SSAB stamps the grade and a plate number into the steel. Plate of 5 mm or less is marked in ink or paint instead.',
+        'The paint: primed Hardox is normally red, with SSAB and the grade painted in rows across the top. Paint alone proves nothing, because anyone can copy it.',
+        'The certificate: it should come from SSAB and show the same plate number as the plate.',
+        'Cut pieces: the stamp can stay on the leftover steel, so write on the order that every piece must be marked with the plate number.'] },
       { h2: 'Where it is used', paras: [
         'Dump truck bodies, excavator buckets and cutting edges, crusher and hopper liners, chutes, conveyor transfer points, cement and mining equipment, and recycling machinery. Send the application, thickness and plate size or cutting drawing with the RFQ.'] },
       { h2: 'Before you order Hardox', links: [

@@ -154,7 +154,7 @@ const Hardox400Vs450 = () => {
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">
               <h3 className="text-2xl font-bold mb-3">Get a Quote for Wear Plate or Boiler Plate</h3>
               <p className="text-slate-300 text-sm max-w-xl mx-auto mb-6">
-                Send the grade, thickness, size and quantity, or a cutting drawing. Say if only one brand will do, and ask for the mill to be named on the quote.
+                The Hardox plate we supply is made by SSAB and comes with SSAB&rsquo;s certificate. Send the grade, thickness, size and quantity, or a cutting drawing.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link to="/product-details/hardox-plate/" className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
@@ -168,6 +168,7 @@ const Hardox400Vs450 = () => {
                 </Link>
               </div>
             </div>
+            <p className="mt-6 text-sm text-slate-600">Hardox&reg; is a trademark of the SSAB group of companies.</p>
 
           </div>
         </div>

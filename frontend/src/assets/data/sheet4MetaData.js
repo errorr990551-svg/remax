@@ -108,9 +108,22 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/product-details/hardox-plate/": {
-    "title": "Hardox 400 vs 450 vs 500 Plate: Which Grade to Buy? | Remax",
-    "description": "Compare Hardox 400, 450 and 500 wear plate by hardness (HBW), pick the right grade for your wear, then cut and weld it right. Cut-to-size with MTC. Written quote in 30 minutes.",
-    "h1": "Hardox Wear Plate Supplier - Hardox 400, 450, 500",
+    "title": "Buy SSAB Hardox 400, 450 & 500 Plate in India | Remax",
+    "description": "Hardox 400, 450, 500 and 600 wear plate made by SSAB and sent with SSAB’s certificate. Full plates or cut to size. Get a written quote in 30 minutes.",
+    "h1": "Hardox Plate Supplier in India",
+    "product": {
+      "name": "Hardox Wear Plate 400, 450, 500 and 600",
+      "category": "Wear-Resistant Steel Plate",
+      "brand": { "@type": "Brand", "name": "Hardox" },
+      "manufacturer": { "@type": "Organization", "name": "SSAB", "url": "https://www.ssab.com/" },
+      "material": "Quenched and tempered abrasion-resistant steel",
+      "additionalProperty": [
+        { "name": "Grades", "value": "Hardox 400, Hardox 450, Hardox 500, Hardox 600" },
+        { "name": "Hardness (HBW)", "value": "370 to 430 (Hardox 400), 425 to 475 (Hardox 450), 470 to 530 (Hardox 500)" },
+        { "name": "Plate thickness", "value": "3.2 to 160 mm, depending on grade" },
+        { "name": "Certification", "value": "SSAB certificate, EN 10204 3.1" }
+      ]
+    },
     "priority": "P0"
   },
   "/products/flanges/spectacle-blind-flange/": {
@@ -1487,7 +1500,7 @@ export const sheet4MetaData = {
   },
   "/product-details/hardox-plate-price/": {
     "title": "Hardox Plate Price: Weight Chart, Cost and Quote Check",
-    "description": "How Hardox plate is priced: weight chart and calculator, what moves the rate, minimum order, and a tool to compare two offers. Get a written price.",
+    "description": "How Hardox plate is priced: weight chart and calculator, what moves the rate, minimum order, and a tool to compare offers. Written price for SSAB plate.",
     "h1": "Hardox Plate Price: How It Is Worked Out",
     "article": {
       "datePublished": "2026-12-24",

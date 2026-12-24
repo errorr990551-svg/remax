@@ -2,8 +2,9 @@ import React from 'react';
 import BuyerGuide, { A, P, H3, Tbl, Ticks, Steps, Choose, Callout, Fig, OrderText } from '../../components/common/BuyerGuide.jsx';
 
 // Hardox figures: SSAB data sheets. AR400/450/500 ranges: data sheets of Steel Warehouse, Leeco Steel
-// and AA Steel, plus NLMK Quard (sellers: not named on the page). The owner has not confirmed where
-// their Hardox plate comes from, so the page makes no sourcing claim and asks buyers to ask for the mill.
+// and AA Steel, plus NLMK Quard (sellers: not named on the page). The owner confirmed on 24 December 2026
+// that the Hardox plate they supply is made by SSAB. They have not said they are an SSAB dealer or
+// certified supplier, or whose AR plate they supply, so don't say or suggest either.
 
 const QUOTE = {
   product: 'Wear plate: Hardox or AR400 / AR450 / AR500',
@@ -182,14 +183,15 @@ const sections = [
       <>
         <Steps
           items={[
-            'Find the marking on the plate. Hardox carries the grade and an ID number.',
+            'Find the marking on the plate. SSAB stamps the grade and a plate number into Hardox. Plate of 5 mm or less is marked in ink or paint instead.',
             'Match that number to the certificate. It should name the mill, the heat and the measured hardness.',
+            'Don’t go by colour. Primed Hardox is normally red with SSAB and the grade painted across the top, but anyone can copy paint.',
             'If you test hardness yourself, grind first. SSAB measures on a surface milled 0.5 to 3 mm below the skin, so a reading on raw plate can mislead you.',
             'If anything doesn’t match, send photos and the certificate to the mill before you cut the plate.',
           ]}
         />
         <Callout title="Fake plate is a real problem in India">
-          <p>In 2025 SSAB warned about plate sold in India under the Hardox name with false certificates. Ask every seller, including us, to put the mill&rsquo;s name on the quotation.</p>
+          <p>In 2025 SSAB warned about plate sold in India under the Hardox name with false certificates. Ask every seller to put the mill&rsquo;s name on the quotation. The Hardox plate we supply is made by SSAB and comes with SSAB&rsquo;s certificate, so check ours the same way.</p>
         </Callout>
       </>
     ),
@@ -198,7 +200,7 @@ const sections = [
 
 const faqs = [
   { q: 'Is Hardox the same as AR400?', a: 'No. Hardox 400 sits inside the AR400 hardness range, but AR400 is a general name any mill can use and Hardox is SSAB’s brand. SSAB publishes limits for hardness, thickness, flatness and bending. For other AR400 plate you need the data sheet of the mill that made it.' },
-  { q: 'What is the Hardox equivalent of AR400, AR450 and AR500?', a: 'By hardness, Hardox 400, Hardox 450 and Hardox 500. Equal hardness does not mean equal wear life, bending or welding, so check those on the data sheet if they matter for your part.' },
+  { q: 'Which Hardox grade matches AR400, AR450 and AR500?', a: 'By hardness, Hardox 400, Hardox 450 and Hardox 500. Equal hardness does not mean equal wear life, bending or welding, so check those on the data sheet if they matter for your part.' },
   { q: 'Is AR500 harder than Hardox 450?', a: 'Usually. AR500 is roughly 450 to 540 HBW and Hardox 450 is 425 to 475 HBW, so the ranges overlap a little. The harder plate wears more slowly against sliding rock, but it is harder to bend and needs preheat from a smaller thickness.' },
   { q: 'Can AR400 plate be welded without preheat?', a: 'Often, in thin plate. SSAB’s table shows no preheat for Hardox 400 up to 20 mm, Hardox 450 up to 25 mm and Hardox 500 up to 13 mm. Those limits are for Hardox. For another mill’s AR400, use that mill’s welding guide.' },
   { q: 'Can AR400 or Hardox be used as structural steel?', a: 'Not where a structural code applies. SSAB says it does not guarantee yield or tensile strength for Hardox. Load-carrying parts are normally made from a structural steel such as Strenx.', more: ['/blogs/hardox-vs-weldox-strenx/', 'Compare Hardox with Strenx (Weldox)'] },
@@ -220,6 +222,7 @@ const sources = [
   ['https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature', 'SSAB, Recommended preheating temperature', 'Thickness limits for welding without preheat.'],
   ['https://www.ssab.com/en/brands-and-products/hardox/guarantee/thickness-flatness-bending', 'SSAB, Thickness, flatness and bending', 'Bend radius by grade and thickness.'],
   ['https://www.ssab.com/en/support/how-to-design/wear-design/wear-design/introduction-to-wear/hardox-grades', 'SSAB, Hardox grades', 'No guaranteed yield or tensile strength for Hardox.'],
+  ['https://www.ssab.com/en-us/-/media/files/en/hardox/155--en--hardox-guarantees--v4--2024.pdf?m=20241024110822', 'SSAB, Hardox Guarantees (PDF)', 'How Hardox plate is stamped, painted and certified.'],
   ['https://qt.nlmk.com/quard/', 'NLMK, Quard', 'Quard hardness ranges.'],
   ['https://www.kicherer.de/fileadmin/user_upload/bilder/pdf/RAEX_UEBERSICHT_STAEHLE.pdf', 'Raex overview (German)', 'Raex hardness ranges.'],
   ['https://www.prnewswire.com/in/news-releases/steelmaker-ssab-the-manufacturer-of-hardox-wear-plate-cracks-down-on-trademark-infringement-in-india-302458958.html', 'SSAB press release, 27 May 2025', 'The warning about fake plate and certificates in India.'],
@@ -237,7 +240,8 @@ const HardoxVsAr400 = () => (
     related={related}
     sources={sources}
     checked={['2026-12-24', '24 December 2026']}
-    closing={{ title: 'Need wear plate?', text: 'Send the grade, thickness, plate size and quantity, and say if only one brand will do. Ask us to name the mill and grade on every line of the quote.' }}
+    closing={{ title: 'Need wear plate?', text: 'The Hardox plate we supply is made by SSAB and comes with SSAB’s certificate. Send the grade, thickness, plate size and quantity. If AR plate from another mill will do, say so and ask us to name the mill.' }}
+    notice="Hardox® is a trademark of the SSAB group of companies."
   />
 );
 

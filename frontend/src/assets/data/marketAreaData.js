@@ -42,7 +42,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -124,7 +124,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Visakhapatnam?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Visakhapatnam?",
@@ -207,7 +207,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Visakhapatnam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Visakhapatnam in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and oil & gas (refining) — including units around Autonagar — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -380,7 +380,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Vijayawada source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Vijayawada?",
@@ -463,7 +463,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Vijayawada source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -1064,7 +1064,7 @@ export const marketAreaData = {
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Kurnool",
-    "introParagraph": "Supplying Kurnool means understanding Cement & mineral processing, Orvakal mega industrial hub, solar park BOP works. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Orvakal Industrial Node (APIIC) — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Kurnool means understanding Cement & mineral processing, Orvakal mega industrial hub, solar park BOP works. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Orvakal Industrial Node (APIIC) — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "logistics": "Route: NH44 via Pune–Hyderabad. Ex-stock dispatch 24–48 h from Mumbai; road freight ≈ 3 days to Kurnool. Custom forgings: 7–15 working days. Packing: seaworthy crates/pallets with rust-preventive coating. Docs: invoice, packing list, 3.1 MTC, test reports, IBR documentation where applicable.",
     "sectors": [
       {
@@ -1136,11 +1136,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Kurnool source from Remax Forge?",
-        "a": "We deliver Hardox Plates, Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, Hardox 400/450, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply wear-resistant plate and fittings for Kurnool's cement and mineral units?",
-        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate with hardness certificates, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
+        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
       },
       {
         "q": "How long does delivery to Kurnool actually take?",
@@ -1215,7 +1215,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Kurnool source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Hardox Plates, Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, Hardox 400/450, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Kurnool in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and power & boilers — including units around Orvakal Industrial Node (APIIC) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -1223,7 +1223,7 @@ export const marketAreaData = {
             "name": "Do you supply wear-resistant plate and fittings for Kurnool's cement and mineral units?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate with hardness certificates, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
+              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Kurnool belt receive 3.1 MTCs with every dispatch."
             }
           },
           {
@@ -1820,7 +1820,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Pasighat source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Pasighat in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around East Siang district HQ — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Pasighat in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around East Siang district HQ — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Pasighat?",
@@ -1899,7 +1899,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Pasighat source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Pasighat in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around East Siang district HQ — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Pasighat in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around East Siang district HQ — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -2064,7 +2064,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Tawang?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Tawang in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and aerospace & defence — including units around High-altitude district HQ; BRO & hydel project sites — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Tawang in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and aerospace & defence — including units around High-altitude district HQ; BRO & hydel project sites — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Tawang?",
@@ -2143,7 +2143,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Tawang?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Tawang in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and aerospace & defence — including units around High-altitude district HQ; BRO & hydel project sites — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Tawang in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and aerospace & defence — including units around High-altitude district HQ; BRO & hydel project sites — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -2292,7 +2292,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Ziro?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Ziro in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Lower Subansiri district HQ — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Ziro in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Lower Subansiri district HQ — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Ziro?",
@@ -2371,7 +2371,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Ziro?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Ziro in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Lower Subansiri district HQ — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Ziro in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Lower Subansiri district HQ — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -2593,7 +2593,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Guwahati source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Guwahati in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and oil & gas (upstream) — including units around Amingaon & Bamunimaidan industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Guwahati in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and oil & gas (upstream) — including units around Amingaon & Bamunimaidan industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Guwahati projects?",
@@ -2680,7 +2680,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Guwahati source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Guwahati in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and oil & gas (upstream) — including units around Amingaon & Bamunimaidan industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Guwahati in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and oil & gas (upstream) — including units around Amingaon & Bamunimaidan industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -4925,7 +4925,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Bhagalpur?",
-        "a": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Bhagalpur in SS 304, A105, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from textiles & process and power & boilers — including units around Barari industrial estate; NTPC Kahalgaon nearby — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Bhagalpur in SS 304, A105, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from textiles & process and power & boilers — including units around Barari industrial estate; NTPC Kahalgaon nearby — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "What do textile and process houses in Bhagalpur order for steam and thermic fluid lines?",
@@ -5008,7 +5008,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Bhagalpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Bhagalpur in SS 304, A105, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from textiles & process and power & boilers — including units around Barari industrial estate; NTPC Kahalgaon nearby — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Bhagalpur in SS 304, A105, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from textiles & process and power & boilers — including units around Barari industrial estate; NTPC Kahalgaon nearby — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -5730,7 +5730,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~3-day delivery via NH53 via Nagpur",
@@ -5793,7 +5793,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Boiler & steam headers",
@@ -5810,7 +5810,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -5876,7 +5876,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Raipur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Raipur?",
@@ -5963,7 +5963,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Raipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Raipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Urla — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -6055,7 +6055,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~3-day delivery via NH53 via Nagpur",
@@ -6119,7 +6119,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Machine & test-rig piping",
@@ -6136,7 +6136,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -6202,7 +6202,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Bhilai?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Bhilai?",
@@ -6289,7 +6289,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Bhilai?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bhilai in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and railways & heavy fabrication — including units around Bhilai industrial estate — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -6402,7 +6402,7 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flanges & Fittings for Bilaspur: Mining, Power and Fabrication Industry",
       "paragraphs": [
-        "Bilaspur's demand for flanges and fittings comes mainly from SECL coal operations, NTPC Sipat super thermal (~25 km), SECR railway zone. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Rail and fabrication units buy A105 flanges and couplings for air-brake and hydraulic lines, plus heavy plate and forged fittings for structural assemblies.",
+        "Bilaspur's demand for flanges and fittings comes mainly from SECL coal operations, NTPC Sipat super thermal (~25 km), SECR railway zone. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Rail and fabrication units buy A105 flanges and couplings for air-brake and hydraulic lines, plus heavy plate and forged fittings for structural assemblies.",
         "Stock items for Bilaspur are dispatched from Mumbai in 24–48 hours and reach site by road in about 4 days (NH130 via Raipur). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Raipur, Bhilai, Korba and Durg, so mixed orders for plants in the region can be planned together."
       ],
@@ -6445,7 +6445,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Auxiliary steam & drains",
@@ -6528,7 +6528,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Bilaspur source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Bilaspur?",
@@ -6611,7 +6611,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Bilaspur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -6760,11 +6760,11 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         }
       ]
     },
@@ -6789,7 +6789,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -6839,7 +6839,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Korba?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Korba?",
@@ -6926,7 +6926,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Korba?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -7083,7 +7083,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Boiler & steam headers",
@@ -7112,7 +7112,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -8010,7 +8010,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Steam headers",
@@ -8039,7 +8039,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -8742,7 +8742,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Vadodara?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Vadodara in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and petrochemical & chemical — including units around GIDC Makarpura — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Vadodara in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and petrochemical & chemical — including units around GIDC Makarpura — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Vadodara projects?",
@@ -8837,7 +8837,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Vadodara?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Vadodara in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and petrochemical & chemical — including units around GIDC Makarpura — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Vadodara in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and petrochemical & chemical — including units around GIDC Makarpura — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -9065,7 +9065,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Shimla?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Shimla in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around State capital; hydel project offices — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Shimla in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around State capital; hydel project offices — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Shimla?",
@@ -9148,7 +9148,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Shimla?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Shimla in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around State capital; hydel project offices — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Shimla in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around State capital; hydel project offices — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -9376,7 +9376,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Dharamshala source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Dharamshala in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Kangra district units — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Dharamshala in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Kangra district units — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Dharamshala?",
@@ -9459,7 +9459,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Dharamshala source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Dharamshala in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Kangra district units — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Dharamshala in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around Kangra district units — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -9988,7 +9988,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Mandi?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Mandi in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around Hydel project belt (Larji — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Mandi in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around Hydel project belt (Larji — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Mandi?",
@@ -10071,7 +10071,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Mandi?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Mandi in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around Hydel project belt (Larji — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Mandi in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around Hydel project belt (Larji — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -10478,7 +10478,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~4-day delivery via NH53+NH18 via Nagpur–Raipur",
@@ -10542,7 +10542,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Machine & test-rig piping",
@@ -10559,7 +10559,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -10625,7 +10625,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Jamshedpur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Jamshedpur?",
@@ -10712,7 +10712,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Jamshedpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Jamshedpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and engineering & auto — including units around Adityapur industrial area (AIADA) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -10825,7 +10825,7 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flanges & Fittings for Dhanbad: Mining, Fertilizer and Power Industry",
       "paragraphs": [
-        "Dhanbad's demand for flanges and fittings comes mainly from BCCL coal & washeries, HURL Sindri fertilizer plant (revived). Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers.",
+        "Dhanbad's demand for flanges and fittings comes mainly from BCCL coal & washeries, HURL Sindri fertilizer plant (revived). Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers.",
         "Stock items for Dhanbad are dispatched from Mumbai in 24–48 hours and reach site by road in about 5 days (NH19 via Varanasi). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Jamshedpur, Ranchi, Bokaro and Deoghar, so mixed orders for plants in the region can be planned together."
       ],
@@ -10868,7 +10868,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Urea & carbamate lines",
@@ -10951,7 +10951,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Dhanbad?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Dhanbad in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from fertilizers and power & boilers — including units around BCCL coalfield belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Dhanbad in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from fertilizers and power & boilers — including units around BCCL coalfield belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which grades work for ammonia and urea service in Dhanbad?",
@@ -11034,7 +11034,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Dhanbad?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Dhanbad in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from fertilizers and power & boilers — including units around BCCL coalfield belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Dhanbad in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from fertilizers and power & boilers — including units around BCCL coalfield belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -11189,7 +11189,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         }
       ]
     },
@@ -11230,7 +11230,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -11443,7 +11443,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~5-day delivery via NH19 via Varanasi",
@@ -11522,7 +11522,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -11588,7 +11588,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Bokaro?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Bokaro?",
@@ -11683,7 +11683,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Bokaro?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Bokaro in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Bokaro industrial area — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -13192,7 +13192,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Mangaluru source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mangaluru in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around Baikampady industrial area — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mangaluru in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around Baikampady industrial area — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Mangaluru projects?",
@@ -13279,7 +13279,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Mangaluru source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mangaluru in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around Baikampady industrial area — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mangaluru in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around Baikampady industrial area — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -14734,7 +14734,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Kochi?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Kochi in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around Ambalamugal (BPCL-KR belt) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Kochi in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around Ambalamugal (BPCL-KR belt) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Kochi projects?",
@@ -14821,7 +14821,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Kochi?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Kochi in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around Ambalamugal (BPCL-KR belt) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Kochi in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around Ambalamugal (BPCL-KR belt) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -16371,7 +16371,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Bhopal?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Bhopal?",
@@ -16458,7 +16458,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Bhopal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -17020,7 +17020,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Mumbai source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mumbai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around MIDC Andheri — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mumbai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around MIDC Andheri — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Mumbai projects?",
@@ -17107,7 +17107,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Mumbai source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mumbai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around MIDC Andheri — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Mumbai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and ports & marine — including units around MIDC Andheri — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -17345,7 +17345,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Nagpur?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Nagpur?",
@@ -17432,7 +17432,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Nagpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -19875,7 +19875,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Churachandpur source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Churachandpur in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around District HQ units — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Churachandpur in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around District HQ units — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Churachandpur?",
@@ -19958,7 +19958,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Churachandpur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Churachandpur in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around District HQ units — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Churachandpur in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and agro & food processing — including units around District HQ units — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -20134,7 +20134,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Hardox 400/450, Class 150–2500, for cement & mining piping in Cherrapunji.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Class 150–2500, for cement & mining piping in Cherrapunji.",
         "alt": "Industrial Flanges supplied to Cherrapunji by Remax Forge"
       },
       {
@@ -20371,7 +20371,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~7-day delivery via NH6 via Guwahati (~60 km from Guwahati)",
@@ -20392,7 +20392,7 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Nongpoh's Steel and Mining Units",
       "paragraphs": [
-        "Nongpoh's demand for flanges and fittings comes mainly from Ferro alloys, cement & steel re-rolling units at Byrnihat. Steel and metals plants order heavy A105 flanges, blind flanges and wear-resistant plate for furnace gas, cooling water, slag and oxygen lines. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners.",
+        "Nongpoh's demand for flanges and fittings comes mainly from Ferro alloys, cement & steel re-rolling units at Byrnihat. Steel and metals plants order heavy A105 flanges, blind flanges and wear-resistant plate for furnace gas, cooling water, slag and oxygen lines. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners.",
         "Orders for Nongpoh leave our Mumbai stock within 24–48 hours and travel by road on NH6 via Guwahati (~60 km from Guwahati), so material is usually on site in about 7 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. We use the same route to serve Cherrapunji, Shillong, Tura and Williamnagar, so mixed orders for plants in the region can be planned together."
       ],
@@ -20428,11 +20428,11 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         }
       ]
     },
@@ -20441,7 +20441,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -20491,7 +20491,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Nongpoh?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Nongpoh?",
@@ -20578,7 +20578,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Nongpoh?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Nongpoh in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Byrnihat industrial area (EPIP) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -21377,7 +21377,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Hardox 400/450, Class 150–2500, for cement & mining piping in Williamnagar.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Class 150–2500, for cement & mining piping in Williamnagar.",
         "alt": "Industrial Flanges supplied to Williamnagar by Remax Forge"
       },
       {
@@ -24864,7 +24864,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~4-day delivery via NH53 via Nagpur–Raipur",
@@ -24925,7 +24925,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Auxiliary steam & drains",
@@ -24933,7 +24933,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         }
       ]
     },
@@ -24942,7 +24942,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -25008,7 +25008,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Sambalpur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Sambalpur?",
@@ -25095,7 +25095,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Sambalpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Sambalpur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Hirakud industrial belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -25187,7 +25187,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~4-day delivery via NH53 via Raipur (~1,300 km)",
@@ -25251,7 +25251,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Urea & carbamate lines",
@@ -25259,7 +25259,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         }
       ]
     },
@@ -25268,7 +25268,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -25334,7 +25334,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Rourkela?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Rourkela?",
@@ -25421,7 +25421,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Rourkela?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Rourkela in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and fertilizers — including units around Kalunga & Mandiakudar industrial estates — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -25513,7 +25513,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~5-day delivery via NH16 via Visakhapatnam",
@@ -25574,7 +25574,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Chloride-bearing service",
@@ -25591,7 +25591,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -25657,7 +25657,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Berhampur source from Remax Forge?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Berhampur?",
@@ -25740,7 +25740,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Berhampur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Berhampur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and ports & marine — including units around Gopalpur industrial park zone — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -25824,7 +25824,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~5-day delivery via NH16 via Visakhapatnam",
@@ -25884,7 +25884,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Machine & test-rig piping",
@@ -25897,7 +25897,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -26260,7 +26260,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Bhubaneswar?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bhubaneswar in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Mancheswar & Chandaka industrial estates — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bhubaneswar in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Mancheswar & Chandaka industrial estates — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Bhubaneswar projects?",
@@ -26347,7 +26347,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Bhubaneswar?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bhubaneswar in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Mancheswar & Chandaka industrial estates — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bhubaneswar in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Mancheswar & Chandaka industrial estates — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -26586,7 +26586,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Bathinda source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bathinda in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around HMEL refinery zone — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bathinda in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around HMEL refinery zone — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Bathinda projects?",
@@ -26673,7 +26673,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Bathinda source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bathinda in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around HMEL refinery zone — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Bathinda in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and fertilizers — including units around HMEL refinery zone — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -28084,7 +28084,7 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flanges & Fittings for Bikaner: Textile, Food & Agro and Mining Industry",
       "paragraphs": [
-        "Bikaner's demand for flanges and fittings comes mainly from Ceramics, wool processing, agro & papad-bhujia cluster. Spinning, dyeing and finishing units need stainless slip-on flanges, threaded couplings and steam-line fittings, mostly in small and medium bore. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners.",
+        "Bikaner's demand for flanges and fittings comes mainly from Ceramics, wool processing, agro & papad-bhujia cluster. Spinning, dyeing and finishing units need stainless slip-on flanges, threaded couplings and steam-line fittings, mostly in small and medium bore. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners.",
         "Stock items for Bikaner are dispatched from Mumbai in 24–48 hours and reach site by road in about 3 days (NH48+NH62 via Jaipur). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. We use the same route to serve Ajmer, Kota, Jodhpur and Jaipur, so mixed orders for plants in the region can be planned together."
       ],
@@ -28135,7 +28135,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         }
       ]
     },
@@ -28398,7 +28398,7 @@ export const marketAreaData = {
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Ajmer",
-    "introParagraph": "Supplying Ajmer means understanding Marble processing, cement belt (Beawar–Nasirabad), railway workshop. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Makhupura & Palra industrial areas — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Ajmer means understanding Marble processing, cement belt (Beawar–Nasirabad), railway workshop. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Makhupura & Palra industrial areas — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "localGuide": {
       "heading": "Flange Supply for Ajmer's Mining, Fabrication and Food & Agro Units",
       "paragraphs": [
@@ -28445,7 +28445,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Structural & heavy fabrication",
@@ -28511,7 +28511,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Hardox 400/450, Class 150–2500, for cement & mining piping in Ajmer.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Class 150–2500, for cement & mining piping in Ajmer.",
         "alt": "Industrial Flanges supplied to Ajmer by Remax Forge"
       },
       {
@@ -28528,11 +28528,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Ajmer source from Remax Forge?",
-        "a": "We deliver Hardox Plates, Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, Hardox 400/450, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply wear-resistant plate and fittings for Ajmer's cement and mineral units?",
-        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate with hardness certificates, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
+        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
       },
       {
         "q": "How long does delivery to Ajmer actually take?",
@@ -28611,7 +28611,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Ajmer source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Hardox Plates, Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, Hardox 400/450, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Ajmer in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and railways & heavy fabrication — including units around Makhupura & Palra industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -28619,7 +28619,7 @@ export const marketAreaData = {
             "name": "Do you supply wear-resistant plate and fittings for Ajmer's cement and mineral units?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate with hardness certificates, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
+              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Ajmer belt receive 3.1 MTCs with every dispatch."
             }
           },
           {
@@ -28846,7 +28846,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Kota?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Kota in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from fertilizers and power & boilers — including units around Indraprastha industrial area — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Kota in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from fertilizers and power & boilers — including units around Indraprastha industrial area — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which grades work for ammonia and urea service in Kota?",
@@ -28933,7 +28933,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Kota?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Kota in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from fertilizers and power & boilers — including units around Indraprastha industrial area — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Tees and Slip On Flanges to Kota in SS 316L, Alloy 20, Duplex, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from fertilizers and power & boilers — including units around Indraprastha industrial area — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -29097,7 +29097,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Machine & test-rig piping",
@@ -29126,7 +29126,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -29675,7 +29675,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~2-day delivery via NH48 direct (~750 km)",
@@ -29696,7 +29696,7 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Udaipur's Steel, Mining and Engineering Units",
       "paragraphs": [
-        "Udaipur's demand for flanges and fittings comes mainly from Hindustan Zinc smelting complex, marble & mineral processing, tourism infra. Steel and metals plants order heavy A105 flanges, blind flanges and wear-resistant plate for furnace gas, cooling water, slag and oxygen lines. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316.",
+        "Udaipur's demand for flanges and fittings comes mainly from Hindustan Zinc smelting complex, marble & mineral processing, tourism infra. Steel and metals plants order heavy A105 flanges, blind flanges and wear-resistant plate for furnace gas, cooling water, slag and oxygen lines. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316.",
         "Orders for Udaipur leave our Mumbai stock within 24–48 hours and travel by road on NH48 direct (~750 km), so material is usually on site in about 2 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. We use the same route to serve Bikaner, Ajmer, Kota and Jodhpur, so mixed orders for plants in the region can be planned together."
       ],
@@ -29739,11 +29739,11 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Machine & test-rig piping",
@@ -29756,7 +29756,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -29822,7 +29822,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Udaipur?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Udaipur?",
@@ -29909,7 +29909,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Udaipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Udaipur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around Madri & Sukher industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -30125,7 +30125,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Mangan?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Mangan in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around North Sikkim; Teesta hydel belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Mangan in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around North Sikkim; Teesta hydel belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Mangan?",
@@ -30208,7 +30208,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Mangan?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Mangan in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around North Sikkim; Teesta hydel belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Mangan in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and public utilities & water — including units around North Sikkim; Teesta hydel belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -31493,7 +31493,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~3-day delivery via NH48 via Bengaluru (~1,180 km)",
@@ -31557,11 +31557,11 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Boiler & steam headers",
@@ -31574,7 +31574,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -31640,7 +31640,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Salem?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Salem?",
@@ -31727,7 +31727,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Salem?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Salem in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and cement & mining — including units around SIPCOT Salem — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -31965,7 +31965,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Tiruchirappalli?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Tiruchirappalli?",
@@ -32052,7 +32052,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Tiruchirappalli?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -32165,7 +32165,7 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Madurai's Food & Agro, Mining and Engineering Units",
       "paragraphs": [
-        "Madurai's demand for flanges and fittings comes mainly from Rubber & tyre processing, granite, agro machinery. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316.",
+        "Madurai's demand for flanges and fittings comes mainly from Rubber & tyre processing, granite, agro machinery. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316.",
         "Orders for Madurai leave our Mumbai stock within 24–48 hours and travel by road on NH48 via Bengaluru–Dindigul, so material is usually on site in about 4 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. We use the same route to serve Salem, Tiruchirappalli, Coimbatore and Chennai, so mixed orders for plants in the region can be planned together."
       ],
@@ -32212,7 +32212,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Machine & test-rig piping",
@@ -32928,7 +32928,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Chennai?",
-        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Chennai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Manali petro belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Chennai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Manali petro belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you handle sour-service and RTJ requirements for Chennai projects?",
@@ -33015,7 +33015,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Chennai?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Chennai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Manali petro belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Spectacle Blind Flanges, Butt Weld Elbows and Lap Joint Flanges to Chennai in A105, F11/F22, SS 316L, Duplex 2205, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (refining) and engineering & auto — including units around Manali petro belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -33553,7 +33553,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Warangal?",
-        "a": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Warangal in SS 304, A105, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from textiles & process and agro & food processing — including units around Madikonda IT/industrial zone — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Warangal in SS 304, A105, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from textiles & process and agro & food processing — including units around Madikonda IT/industrial zone — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "What do textile and process houses in Warangal order for steam and thermic fluid lines?",
@@ -33636,7 +33636,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Warangal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Warangal in SS 304, A105, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from textiles & process and agro & food processing — including units around Madikonda IT/industrial zone — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Slip On Flanges, Threaded Flanges, SW Couplings and Butt Weld Elbows to Warangal in SS 304, A105, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from textiles & process and agro & food processing — including units around Madikonda IT/industrial zone — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -34042,7 +34042,7 @@ export const marketAreaData = {
     "secondaryKeywords": "flange manufacturer in Khammam; forged fittings supplier Khammam; ASME B16.5 flanges Khammam; pipe fittings Khammam; pipe flanges Khammam",
     "meta": {
       "title": "Flange Manufacturer & Supplier for Khammam | Remax Forge",
-      "description": "Flanges & forged fittings for Khammam's cement & mining and food & agro units: A105, Hardox 400/450, ASME B16.5, EN 10204 3.1 MTC.",
+      "description": "Flanges, forged fittings and Hardox plate for Khammam's cement, mining and food units: A105, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Khammam; forged fittings supplier Khammam; ASME B16.5 flanges Khammam; pipe fittings Khammam; pipe flanges Khammam"
     },
     "banner": {
@@ -34069,11 +34069,11 @@ export const marketAreaData = {
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Khammam",
-    "introParagraph": "Supplying Khammam means understanding Granite processing, agro, Sattupalli coal belt fringe. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Khammam industrial units — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Khammam means understanding Granite processing, agro, Sattupalli coal belt fringe. Remax Forge ships <a href=\"/product-details/hardox-plate/\" class=\"text-[#D71920] hover:underline font-semibold\">Hardox plates</a>, <a href=\"/products/flanges/blind-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">blind flanges</a> and <a href=\"/products/flanges/slip-on-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">slip on flanges</a> from Mumbai into Khammam industrial units — A105, Hardox 400/450, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "localGuide": {
       "heading": "Flanges & Fittings for Khammam: Mining, Food & Agro and Power Industry",
       "paragraphs": [
-        "Khammam's demand for flanges and fittings comes mainly from Granite processing, agro, Sattupalli coal belt fringe. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers.",
+        "Khammam's demand for flanges and fittings comes mainly from Granite processing, agro, Sattupalli coal belt fringe. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers.",
         "Stock items for Khammam are dispatched from Mumbai in 24–48 hours and reach site by road in about 3 days (NH65 via Hyderabad–Suryapet). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Hyderabad, Warangal, Nizamabad and Ramagundam, so mixed orders for plants in the region can be planned together."
       ],
@@ -34113,7 +34113,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Boiler & steam headers",
@@ -34179,7 +34179,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Hardox 400/450, Class 150–2500, for cement & mining piping in Khammam.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, Class 150–2500, for cement & mining piping in Khammam.",
         "alt": "Industrial Flanges supplied to Khammam by Remax Forge"
       },
       {
@@ -34196,11 +34196,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Khammam source from Remax Forge?",
-        "a": "We deliver Hardox Plates, Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, Hardox 400/450, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply wear-resistant plate and fittings for Khammam's cement and mineral units?",
-        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate with hardness certificates, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
+        "a": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
       },
       {
         "q": "How long does delivery to Khammam actually take?",
@@ -34279,7 +34279,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Khammam source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Hardox Plates, Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, Hardox 400/450, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Forged Fittings to Khammam in A105, dimensioned to ASME B16.5, B16.47 and B16.11, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from cement & mining and agro & food processing — including units around Khammam industrial units — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -34287,7 +34287,7 @@ export const marketAreaData = {
             "name": "Do you supply wear-resistant plate and fittings for Khammam's cement and mineral units?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate with hardness certificates, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
+              "text": "Yes. For crushing, chute and liner applications we supply Hardox 400/450 plate made by SSAB, with SSAB’s certificate, plus A105 blind and slip-on flanges for plant utility lines. Cement and mineral processors in the Khammam belt receive 3.1 MTCs with every dispatch."
             }
           },
           {
@@ -34384,7 +34384,7 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Ramagundam's Power, Mining and Fertilizer Units",
       "paragraphs": [
-        "Ramagundam's demand for flanges and fittings comes mainly from NTPC Ramagundam super thermal (2,600 MW), SCCL coal, RFCL fertilizer plant. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox-type plate for chutes and liners. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water.",
+        "Ramagundam's demand for flanges and fittings comes mainly from NTPC Ramagundam super thermal (2,600 MW), SCCL coal, RFCL fertilizer plant. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water.",
         "Orders for Ramagundam leave our Mumbai stock within 24–48 hours and travel by road on NH63 via Hyderabad (~950 km), so material is usually on site in about 3 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
         "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Hyderabad, Warangal, Nizamabad and Khammam, so mixed orders for plants in the region can be planned together."
       ],
@@ -34431,7 +34431,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         },
         {
           "service": "Urea & carbamate lines",
@@ -34510,7 +34510,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Ramagundam?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Ramagundam?",
@@ -34597,7 +34597,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Ramagundam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -35828,7 +35828,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Udaipur?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Udaipur?",
@@ -35911,7 +35911,7 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Udaipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -36139,7 +36139,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Agartala source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Elbows, Lap Joint Flanges and Spectacle Blind Flanges to Agartala in A105, F52/F60 on request, SS 316L, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (upstream) and power & boilers — including units around Bodhjungnagar industrial growth centre — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Elbows, Lap Joint Flanges and Spectacle Blind Flanges to Agartala in A105, F52/F60 on request, SS 316L, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (upstream) and power & boilers — including units around Bodhjungnagar industrial growth centre — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you meet NACE sour-service specs for upstream work near Agartala?",
@@ -36226,7 +36226,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Agartala source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Elbows, Lap Joint Flanges and Spectacle Blind Flanges to Agartala in A105, F52/F60 on request, SS 316L, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from oil & gas (upstream) and power & boilers — including units around Bodhjungnagar industrial growth centre — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Elbows, Lap Joint Flanges and Spectacle Blind Flanges to Agartala in A105, F52/F60 on request, SS 316L, dimensioned to ASME B16.5, B16.47, B16.48 and B16.9. Demand here comes mainly from oil & gas (upstream) and power & boilers — including units around Bodhjungnagar industrial growth centre — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -36464,7 +36464,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Varanasi?",
-        "a": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Varanasi in A105, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from railways & heavy fabrication and textiles & process — including units around Ramnagar & Chandpur industrial estates — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Varanasi in A105, SS 304, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from railways & heavy fabrication and textiles & process — including units around Ramnagar & Chandpur industrial estates — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply fittings for railway workshop utility lines in Varanasi?",
@@ -36551,7 +36551,7 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Varanasi?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Varanasi in A105, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from railways & heavy fabrication and textiles & process — including units around Ramnagar & Chandpur industrial estates — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Varanasi in A105, SS 304, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from railways & heavy fabrication and textiles & process — including units around Ramnagar & Chandpur industrial estates — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -37023,7 +37023,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Structural & heavy fabrication",
@@ -37052,7 +37052,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -38054,7 +38054,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Rishikesh source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Rishikesh in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and pharma & biotech — including units around IDPL legacy campus — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Rishikesh in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and pharma & biotech — including units around IDPL legacy campus — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Can you supply large-bore flanges for penstock and hydel work near Rishikesh?",
@@ -38137,7 +38137,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Rishikesh source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipess to Rishikesh in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from hydro power & water infra and pharma & biotech — including units around IDPL legacy campus — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Blind Flanges, Long Weld Neck Flanges and Alloy Steel Pipes to Rishikesh in A105, A350 LF2 (low-temp), dimensioned to ASME B16.5 and B16.47. Demand here comes mainly from hydro power & water infra and pharma & biotech — including units around IDPL legacy campus — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -38284,7 +38284,7 @@ export const marketAreaData = {
         },
         {
           "service": "Chutes, liners & hoppers",
-          "spec": "Wear-resistant plate (Hardox-type), cut to size"
+          "spec": "Hardox wear plate, cut to size"
         }
       ]
     },
@@ -38987,7 +38987,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Haridwar source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply IBR-certified fittings for boiler and steam lines in Haridwar?",
@@ -39074,7 +39074,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Haridwar source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -39841,7 +39841,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "~5-day delivery via NH19 via Nagpur–Asansol (~1,750 km)",
@@ -39905,7 +39905,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         },
         {
           "service": "Auxiliary steam & drains",
@@ -39922,7 +39922,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -39988,7 +39988,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Durgapur source from Remax Forge?",
-        "a": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Which materials suit plant utility and slag-line service in Durgapur?",
@@ -40075,7 +40075,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Durgapur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Blind Flanges, Slip On Flanges, Butt Weld Elbows and Hardox Plates to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Blind Flanges, Slip On Flanges and Butt Weld Elbows to Durgapur in A105, A350 LF2, SS 304, dimensioned to ASME B16.5, B16.47 and B16.9, plus Hardox 400/450 wear plate cut to size. Demand here comes mainly from steel & metals and power & boilers — including units around Durgapur industrial belt (DSP — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
@@ -40167,7 +40167,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Steel & Metals",
-          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Liners."
+          "reason": "Blast furnace utilities, slag lines & abrasion zones: A105 Forged Flanges, Hardox Wear Plate for Liners."
         },
         {
           "feature": "Road dispatch from Mumbai",
@@ -40226,7 +40226,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -40904,7 +40904,7 @@ export const marketAreaData = {
         },
         {
           "service": "Abrasive & slag handling",
-          "spec": "Wear-resistant plate (Hardox-type) and heavy-wall fittings"
+          "spec": "Hardox wear plate and heavy-wall fittings"
         }
       ]
     },
@@ -40945,7 +40945,7 @@ export const marketAreaData = {
       {
         "sector": "Steel & Metals",
         "application": "Blast furnace utilities, slag lines & abrasion zones",
-        "products": "A105 Forged Flanges, Hardox Wear Liners",
+        "products": "A105 Forged Flanges, Hardox Wear Plate for Liners",
         "image": "/images/boiler-quality-plates.webp",
         "links": [
           {
@@ -40979,7 +40979,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Kharagpur source from Remax Forge?",
-        "a": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Kharagpur in A105, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from railways & heavy fabrication and steel & metals — including units around Vidyasagar industrial park — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Kharagpur in A105, SS 304, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from railways & heavy fabrication and steel & metals — including units around Vidyasagar industrial park — and every lot ships with EN 10204 3.1 certification."
       },
       {
         "q": "Do you supply fittings for railway workshop utility lines in Kharagpur?",
@@ -41062,7 +41062,7 @@ export const marketAreaData = {
             "name": "What products can buyers in Kharagpur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Kharagpur in A105, SS 304, dimensioned to ASME B16.5, B16.47 and B16.11. Demand here comes mainly from railways & heavy fabrication and steel & metals — including units around Vidyasagar industrial park — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Forged Fittings, Slip On Flanges, Butt Weld Elbows and Threaded Flanges to Kharagpur in A105, SS 304, dimensioned to ASME B16.5, B16.47, B16.9 and B16.11. Demand here comes mainly from railways & heavy fabrication and steel & metals — including units around Vidyasagar industrial park — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {

@@ -129,8 +129,9 @@ export const OrderText = ({ product, text, label = 'Put this in the quote form' 
  * sections: [{ id, title, body }]
  * faqs: [{ q, a, more?: [path, label] }]   related: [[path, name, note]]
  * sources: [[url, name, what it was used for]]   checked: ['2026-12-23', '23 December 2026']
+ * notice: optional small print under the sources, such as a trademark line
  */
-const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related, sources, checked, closing }) => {
+const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related, sources, checked, closing, notice }) => {
   usePageSchema([faqSchema(faqs)]);
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
@@ -221,6 +222,7 @@ const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related,
             <p className="mt-5 max-w-3xl text-sm text-slate-600">
               Standards are revised and mills update their data sheets. Check the edition your project names before you design or order from the figures here.
             </p>
+            {notice && <p className="mt-2 max-w-3xl text-sm text-slate-600">{notice}</p>}
           </section>
         </article>
       </div>

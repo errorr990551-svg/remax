@@ -4,7 +4,8 @@ import { PlateWeight, OfferCompare } from '../../components/products/PlateTools.
 import { plateKg } from '../../data/plateWeight.js';
 
 // No prices, rates or stock on this page (CLAUDE.md, "No fake prices"). SSAB's cost example is given as
-// ratios only. The owner has not confirmed where their Hardox plate comes from, so the page doesn't say.
+// ratios only. The owner confirmed on 24 December 2026 that the Hardox plate they supply is made by SSAB.
+// They have not said they are an SSAB dealer or certified supplier, so don't say or suggest it.
 
 const THICK = [4, 5, 6, 8, 10, 12, 15, 16, 20, 25, 30, 40, 50];
 const kg = (x) => x.toLocaleString('en-US', { maximumFractionDigits: 1 });
@@ -116,7 +117,7 @@ const sections = [
     title: 'What to check on a Hardox quote',
     body: (
       <>
-        <Fig src="/images/quard-plates.webp" width={1100} height={550} alt="Stacks of wear plate in a steel warehouse" caption="Plate from different mills looks the same in a stack. The marking and the certificate tell you what you are buying." />
+        <Fig src="/images/wear-plate-stacks.webp" width={1100} height={550} alt="Stacks of wear plate in a steel warehouse" caption="Plate from different mills looks the same in a stack. The marking and the certificate tell you what you are buying." />
         <Ticks
           items={[
             <><strong>The mill&rsquo;s name.</strong> &ldquo;Hardox&rdquo; should mean SSAB. &ldquo;Hardox equivalent&rdquo; means another mill, so ask which one.</>,
@@ -128,7 +129,7 @@ const sections = [
           ]}
         />
         <Callout title="If the rate looks too good">
-          <p>In 2025 SSAB warned that fake plate with false certificates was being sold in India under the Hardox name. Ask every seller, including us, to name the mill on the quote. <A to="/blogs/hardox-vs-ar400/">See how to check the plate that arrives</A>.</p>
+          <p>In 2025 SSAB warned that fake plate with false certificates was being sold in India under the Hardox name. Ask every seller to name the mill on the quote. The Hardox plate we supply is made by SSAB and comes with SSAB&rsquo;s certificate. <A to="/blogs/hardox-vs-ar400/">See how to check the plate that arrives</A>.</p>
         </Callout>
       </>
     ),
@@ -181,7 +182,8 @@ const HardoxPlatePrice = () => (
     related={related}
     sources={sources}
     checked={['2026-12-24', '24 December 2026']}
-    closing={{ title: 'Get a price for your plate', text: 'Send the grade, thickness, size, quantity and delivery place. Say if you want full plates or cut pieces, and if only one brand will do.' }}
+    closing={{ title: 'Get a price for SSAB Hardox plate', text: 'The Hardox plate we supply is made by SSAB and comes with SSAB’s certificate. Send the grade, thickness, size, quantity and delivery place, and say if you want full plates or cut pieces.' }}
+    notice="Hardox® is a trademark of the SSAB group of companies."
   />
 );
 
