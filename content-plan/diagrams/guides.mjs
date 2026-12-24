@@ -169,7 +169,35 @@ const tip450 = T(600, 72, 'Hardox 450 in a tipper body', 54, { w: 800 }) + T(600
   + T(600, 480, 'Sides: 4 to 8 mm', 66, { c: '#fff', w: 800 }) + T(600, 545, 'the load slides past them', 42, { c: '#fff' })
   + T(600, 762, 'Floor: 6 to 10 mm', 66, { w: 800 }) + T(600, 820, 'the whole load slides over it on every tip', 40, { c: GREY }) + site;
 
+// 13. A forged slip-on next to a ring cut from plate, both cut through the middle
+const ring = (cx, forged) => {
+  const B = 92, W = 262, P = 158, y0 = 500, y1 = 404, top = 318; // bore, rim and hub radius; face, back and hub height
+  const half = (m) => {
+    const X = (x) => cx + m * x;
+    const body = forged
+      ? `M ${X(B)} ${y0} L ${X(W)} ${y0} L ${X(W)} ${y1} L ${X(P + 16)} ${y1} L ${X(P)} ${y1 - 18} L ${X(P - 8)} ${top} L ${X(B)} ${top} Z`
+      : `M ${X(B)} ${y0} L ${X(W)} ${y0} L ${X(W)} ${y1} L ${X(B)} ${y1} Z`;
+    const grain = [0, 1, 2, 3, 4].map((k) => {
+      const y = y1 + 14 + k * 17;
+      if (!forged) return `<path d="M ${X(B + 4)} ${y} L ${X(W - 4)} ${y}" fill="none" stroke="${BLUE}" stroke-width="4"/>`;
+      const hx = P - 20 - k * 10;
+      return `<path d="M ${X(W - 4)} ${y} L ${X(P + 26 - k * 6)} ${y} Q ${X(hx)} ${y} ${X(hx)} ${y - 44 - k * 6} L ${X(hx)} ${top + 5}" fill="none" stroke="${RED}" stroke-width="4"/>`;
+    }).join('');
+    return `<path d="${body}" fill="${STEEL}" stroke="${LINE}" stroke-width="5" stroke-linejoin="round"/>${grain}`
+      + R(Math.min(X(196), X(230)), y1 - 2, 34, y0 - y1 + 4, '#fff', { s: LINE, sw: 4 });
+  };
+  return half(1) + half(-1) + L(cx, 280, cx, 536, GREY, 2, '22 8 4 8');
+};
+const forgedPlate = T(310, 92, 'Forged slip-on', 54, { w: 800 }) + T(890, 92, 'Cut from plate', 54, { w: 800 })
+  + T(310, 150, 'cut through the middle', 36, { c: GREY }) + T(890, 150, 'cut through the middle', 36, { c: GREY })
+  + ring(310, true) + ring(890, false) + L(600, 190, 600, 800, GRID, 3)
+  + T(310, 246, 'Raised hub on the back', 42, { w: 700 }) + T(890, 246, 'Flat back, no hub', 42, { w: 700 })
+  + T(310, 622, 'Grain bends round the hub', 42, { c: RED, w: 700 }) + T(890, 622, 'Grain lies flat, as rolled', 42, { c: BLUE, w: 700 })
+  + T(310, 706, 'Certificate says', 38, { c: GREY }) + T(310, 760, 'A105, A182 or A350', 46, { w: 700 })
+  + T(890, 706, 'Certificate says', 38, { c: GREY }) + T(890, 760, 'IS 2062, A36 or A516', 46, { w: 700 }) + site;
+
 const DRAW = {
+  'forged-flange-vs-plate-flange': forgedPlate,
   'raised-face-vs-flat-face-flange': rfff, 'asme-b16-47-series-a-vs-series-b': series, 'hardox-vs-ar400-ar450-ar500-hardness': hard,
   'strenx-chassis-hardox-body-tipper': tipper, 'dn65-pn16-4-hole-vs-8-hole-flange': dn65, 'duplex-f51-vs-316l-flange-pressure-rating': rating,
   'flange-marking-heat-number-traceability': trace, 'plate-width-by-road-india': width, 'hardox-plate-20-ft-container-weight-limit': crate,

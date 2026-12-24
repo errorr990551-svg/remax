@@ -15,6 +15,7 @@ export const flangeVariantLinks = {
       [`${F}duplex-blind-flange-manufacturer/`, 'Duplex and super duplex blind flanges', 'F51, F60, F53 and F55 compared, and the tests that prove a thick forging is sound.'],
       [`${F}nickel-blind-flange-manufacturer/`, 'Nickel alloy blind flanges', 'When Inconel 625, Hastelloy C276 or Monel 400 is justified, and how their ratings differ from carbon steel.'],
       [`${F}non-porous-lined-blind-flange/`, 'Non-porous and lined blind flanges', 'Solid alloy or a lined steel body for strong acids, and how to specify the body for lining.'],
+      ['/blogs/forged-flange-vs-plate-flange/', 'Forged or plate blind flanges', 'ASME B16.5 lets a blind be cut from plate. What to write if you want a forging.'],
     ],
   },
   'weld-neck-flange': {
@@ -38,6 +39,7 @@ export const flangeVariantLinks = {
       [`${F}slip-on-flange-for-water-infrastructure/`, 'Slip-on flanges for water projects', 'Flat faces against cast iron valves, PN drilling, and grades by water type.'],
       [`${F}carbon-slip-on-flange-manufacturer/`, 'Carbon steel A105 slip-on flanges', 'Ratings from 38 °C to 300 °C, and where not to use a slip-on.'],
       [`${F}ss304-slip-on-flange-manufacturer/`, 'SS 304 slip-on flanges', '304, 304L or 304H, dual certification, and sealing the crevice when welding.'],
+      ['/blogs/forged-flange-vs-plate-flange/', 'Slip-on or plate flange?', 'How to tell a forged slip-on from a flat ring cut from plate, and where each is right.'],
     ],
   },
   'socket-weld-flange': {

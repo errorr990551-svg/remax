@@ -57,6 +57,7 @@ const HardoxPlateSizes = lazyPage(() => import('./assets/pages/productDetails/Ha
 const HardoxVsAr400 = lazyPage(() => import('./assets/pages/blogs/HardoxVsAr400.jsx'));
 const HardoxVsStrenx = lazyPage(() => import('./assets/pages/blogs/HardoxVsStrenx.jsx'));
 const RaisedVsFlatFace = lazyPage(() => import('./assets/pages/blogs/RaisedVsFlatFace.jsx'));
+const ForgedVsPlateFlange = lazyPage(() => import('./assets/pages/blogs/ForgedVsPlateFlange.jsx'));
 const SeriesAVsSeriesB = lazyPage(() => import('./assets/pages/blogs/SeriesAVsSeriesB.jsx'));
 const DinVsEn = lazyPage(() => import('./assets/pages/blogs/DinVsEn.jsx'));
 const DuplexVs316 = lazyPage(() => import('./assets/pages/blogs/DuplexVs316.jsx'));
@@ -362,6 +363,8 @@ export const appRoutes = (
     <Route path='/blogs/hardox-vs-ar400/' element={<HardoxVsAr400 />} />
     <Route path='/blogs/hardox-vs-weldox-strenx' element={<HardoxVsStrenx />} />
     <Route path='/blogs/hardox-vs-weldox-strenx/' element={<HardoxVsStrenx />} />
+    <Route path='/blogs/forged-flange-vs-plate-flange' element={<ForgedVsPlateFlange />} />
+    <Route path='/blogs/forged-flange-vs-plate-flange/' element={<ForgedVsPlateFlange />} />
     <Route path='/blogs/raised-face-vs-flat-face-flange' element={<RaisedVsFlatFace />} />
     <Route path='/blogs/raised-face-vs-flat-face-flange/' element={<RaisedVsFlatFace />} />
     <Route path='/blogs/asme-b16-47-series-a-vs-series-b' element={<SeriesAVsSeriesB />} />

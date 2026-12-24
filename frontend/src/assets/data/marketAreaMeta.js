@@ -94,7 +94,7 @@ export const marketAreaMeta = {
   },
   "korba": {
     "title": "Flange Manufacturer & Supplier for Korba | Remax Forge",
-    "description": "Flanges & forged fittings for Korba's power & boiler and steel & metals units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC."
+    "description": "Flanges & forged fittings for Korba's power & boiler and steel & metals units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC."
   },
   "durg": {
     "title": "Flange Manufacturer & Supplier for Durg | Remax Forge",
@@ -214,7 +214,7 @@ export const marketAreaMeta = {
   },
   "bhopal": {
     "title": "Flange Manufacturer & Supplier for Bhopal | Remax Forge",
-    "description": "Flanges & forged fittings for Bhopal's power & boiler and engineering units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC."
+    "description": "Flanges & forged fittings for Bhopal's power & boiler and engineering units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC."
   },
   "indore": {
     "title": "Flange Manufacturer & Supplier for Indore | Remax Forge",
@@ -226,7 +226,7 @@ export const marketAreaMeta = {
   },
   "nagpur": {
     "title": "Flange Manufacturer & Supplier for Nagpur | Remax Forge",
-    "description": "Flanges & forged fittings for Nagpur's power & boiler and engineering units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC."
+    "description": "Flanges & forged fittings for Nagpur's power & boiler and engineering units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC."
   },
   "nashik": {
     "title": "Flange Manufacturer & Supplier for Nashik | Remax Forge",
@@ -458,7 +458,7 @@ export const marketAreaMeta = {
   },
   "udaipur-tripura": {
     "title": "Flange Supplier for Udaipur, Tripura | Remax Forge",
-    "description": "Flanges & forged fittings for Udaipur, Tripura's power and agro units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC."
+    "description": "Flanges & forged fittings for Udaipur, Tripura's power and agro units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC."
   },
   "agartala": {
     "title": "Flange Manufacturer & Supplier for Agartala | Remax Forge",
@@ -498,7 +498,7 @@ export const marketAreaMeta = {
   },
   "haridwar": {
     "title": "Flange Manufacturer & Supplier for Haridwar | Remax Forge",
-    "description": "Flanges & forged fittings for Haridwar's power & boiler and engineering units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC."
+    "description": "Flanges & forged fittings for Haridwar's power & boiler and engineering units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC."
   },
   "dehradun": {
     "title": "Flange Supplier in Dehradun, Uttarakhand | Remax Forge",

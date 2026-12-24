@@ -518,7 +518,7 @@ const Home = () => {
               {
                 sector: "Power Plants",
                 application: "Boiler systems & steam generation",
-                products: "IBR Approved Fittings, Alloy Steel",
+                products: "F11, F22 and F91 flanges, alloy steel fittings",
                 image: "/images/power-plant.jpeg",
                 links: [
                   { name: "Butt Weld Tee Fittings", url: "/products/buttweld-fittings/butt-weld-tee-fittings/" },

@@ -102,6 +102,7 @@ export const flangeApplicationContent = {
       ['/materials/alloy-steel-f91-flanges/', 'Alloy steel F91 flanges'],
       ['/materials/alloy-steel-f11-f22-flanges/', 'Alloy steel F11 / F22 flanges'],
       ['/products/flanges/high-pressure-flange-manufacturer/', 'High-pressure flanges'],
+      ['/blogs/ibr-approved-fittings-guide/', 'IBR flanges: which form to ask for'],
     ],
   },
 
@@ -148,6 +149,7 @@ export const flangeApplicationContent = {
       ['/products/flanges/socket-weld-flange/', 'Socket weld flange (all sizes)'],
       ['/materials/alloy-steel-f91-flanges/', 'Alloy steel F91 flanges'],
       ['/products/flanges/weld-neck-flange-for-power-generation/', 'Weld neck flanges for power plants'],
+      ['/blogs/ibr-approved-fittings-guide/', 'The IBR form for steam line flanges'],
     ],
   },
 
@@ -203,6 +205,7 @@ export const flangeApplicationContent = {
       ['/products/flanges/spectacle-blind-flange/', 'Spectacle blind flange (all sizes)'],
       ['/products/flanges/blind-flange/', 'Blind flanges'],
       ['/products/flanges/weld-neck-flange-for-power-generation/', 'Weld neck flanges for power plants'],
+      ['/blogs/ibr-approved-fittings-guide/', 'Boiler regulations: what your flanges need'],
     ],
   },
 
@@ -413,6 +416,7 @@ export const flangeApplicationContent = {
       ['/products/flanges/blind-flange/', 'Blind flange (all sizes)'],
       ['/standards/en-1092-1/', 'EN 1092-1 flange standard'],
       ['/materials/duplex-2205-flanges/', 'Duplex 2205 flanges'],
+      ['/blogs/forged-flange-vs-plate-flange/', 'Blinds: forged or cut from plate'],
     ],
   },
 

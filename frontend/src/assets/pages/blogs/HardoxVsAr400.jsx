@@ -18,7 +18,7 @@ Option A: Hardox 450 (SSAB) only, no substitute
 Option B: any mill, 425 to 475 HBW, with mill and grade named on the quote
 Size: 10 mm × 2000 mm × 6000 mm
 Quantity: 6 plates
-Cutting: none / to attached drawing
+Cutting: none / to drawing no. __
 Will be: bolted / welded / bent
 Certificate: mill certificate with heat number and measured hardness
 Delivery place:`;

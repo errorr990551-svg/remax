@@ -326,11 +326,13 @@ export const pageGuides = {
   '/products/flanges/': {
     sections: [
       { h2: 'Compare before you order', links: [
+        ['/blogs/forged-flange-vs-plate-flange/', 'Forged flange or plate flange: when each is right'],
         ['/blogs/raised-face-vs-flat-face-flange/', 'Raised face or flat face: which one to order'],
         ['/blogs/class-150-vs-class-300-flange/', 'Class 150 vs Class 300'],
         ['/blogs/asme-b16-47-series-a-vs-series-b/', 'ASME B16.47 Series A vs Series B, for NPS 26 and above'],
         ['/blogs/din-2633-vs-en-1092-1/', 'DIN 2633 vs EN 1092-1: will the flanges fit?'],
         ['/blogs/duplex-vs-316-stainless-steel/', 'Duplex 2205 vs 316L stainless steel'],
+        ['/blogs/ibr-approved-fittings-guide/', 'IBR flanges for steam lines in India: the form to ask for'],
       ] },
     ],
     faqs: [

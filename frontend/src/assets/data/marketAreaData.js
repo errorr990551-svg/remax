@@ -302,19 +302,19 @@ export const marketAreaData = {
           "reason": "100% material traceability and certified testing on every order."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Available in SS, Carbon, and Alloy steel grades."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Vijayawada",
-    "introParagraph": "Supplying Vijayawada means understanding Kondapalli thermal & gas power cluster, agro & food processing, Amaravati infrastructure works. Remax Forge ships <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> from Mumbai into Autonagar Industrial Estate, Kondapalli IDA — A105, F11/F22/F91 (IBR), ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Vijayawada means understanding Kondapalli thermal & gas power cluster, agro & food processing, Amaravati infrastructure works. Remax Forge ships <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> from Mumbai into Autonagar Industrial Estate, Kondapalli IDA — A105, F11/F22/F91, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "logistics": "Route: NH65 via Pune–Hyderabad. Ex-stock dispatch 24–48 h from Mumbai; road freight ≈ 3 days to Vijayawada. Custom forgings: 7–15 working days. Packing: seaworthy crates/pallets with rust-preventive coating. Docs: invoice, packing list, 3.1 MTC, test reports, IBR documentation where applicable.",
     "sectors": [
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -380,11 +380,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Vijayawada source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Vijayawada?",
-        "a": "Yes. For steam service around Kondapalli thermal & gas power cluster we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Andhra Pradesh proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Vijayawada?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "How long does delivery to Vijayawada actually take?",
@@ -396,7 +396,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Vijayawada?",
-        "a": "Every Vijayawada dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Vijayawada dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Do you accept small orders from Vijayawada?",
@@ -463,15 +463,15 @@ export const marketAreaData = {
             "name": "What products can buyers in Vijayawada source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Vijayawada in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and agro & food processing — including units around Autonagar Industrial Estate — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Vijayawada?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Vijayawada?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around Kondapalli thermal & gas power cluster we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Andhra Pradesh proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -495,7 +495,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Vijayawada?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Vijayawada dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Vijayawada dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -830,7 +830,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -896,7 +896,7 @@ export const marketAreaData = {
       },
       {
         "q": "What test certificates come with a Nellore order?",
-        "a": "Every Nellore dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Nellore dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Is there a minimum order for delivery to Nellore?",
@@ -995,7 +995,7 @@ export const marketAreaData = {
             "name": "What test certificates come with a Nellore order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Nellore dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Nellore dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -1086,7 +1086,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -1152,7 +1152,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Kurnool?",
-        "a": "Every Kurnool dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Kurnool dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -1247,7 +1247,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Kurnool?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Kurnool dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Kurnool dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -4828,7 +4828,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Bhagalpur's demand for flanges and fittings comes mainly from Silk & textile cluster, NTPC Kahalgaon super thermal power (~30 km). Spinning, dyeing and finishing units need stainless slip-on flanges, threaded couplings and steam-line fittings, mostly in small and medium bore. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations.",
         "Stock items for Bhagalpur are dispatched from Mumbai in 24–48 hours and reach site by road in about 5 days (NH33 via Varanasi–Patna). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Patna, Gaya, Muzaffarpur and Darbhanga, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Patna, Gaya, Muzaffarpur and Darbhanga, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -4891,7 +4891,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -4945,7 +4945,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Bhagalpur dispatches?",
-        "a": "Every Bhagalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Bhagalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -5048,7 +5048,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Bhagalpur dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Bhagalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Bhagalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -5113,9 +5113,9 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Muzaffarpur's Food & Agro, Power and Engineering Units",
       "paragraphs": [
-        "Muzaffarpur's demand for flanges and fittings comes mainly from Litchi & food processing, Kanti thermal power station, light engineering. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316.",
+        "Muzaffarpur's demand for flanges and fittings comes mainly from Litchi & food processing, Kanti thermal power station, light engineering. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316.",
         "Orders for Muzaffarpur leave our Mumbai stock within 24–48 hours and travel by road on NH22 via Patna, so material is usually on site in about 5 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Patna, Gaya, Bhagalpur and Darbhanga, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Patna, Gaya, Bhagalpur and Darbhanga, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -5186,7 +5186,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -5256,7 +5256,7 @@ export const marketAreaData = {
       },
       {
         "q": "What test certificates come with a Muzaffarpur order?",
-        "a": "Every Muzaffarpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Muzaffarpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -5359,7 +5359,7 @@ export const marketAreaData = {
             "name": "What test certificates come with a Muzaffarpur order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Muzaffarpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Muzaffarpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -5753,7 +5753,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Raipur's demand for flanges and fittings comes mainly from Sponge iron & steel rolling cluster (250+ units), ferro alloys, agro processing. Steel and metals plants order heavy A105 flanges, blind flanges and wear-resistant plate for furnace gas, cooling water, slag and oxygen lines. Agro and food plants mostly need stainless slip-on and weld neck flanges, elbows and reducers for product lines, and A105 flanges on boiler and steam headers. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations.",
         "Orders for Raipur leave our Mumbai stock within 24–48 hours and travel by road on NH53 via Nagpur, so material is usually on site in about 3 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Bhilai, Bilaspur, Korba and Durg, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Bhilai, Bilaspur, Korba and Durg, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -5842,7 +5842,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -5896,7 +5896,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Raipur dispatches?",
-        "a": "Every Raipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Raipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Raipur supply?",
@@ -6003,7 +6003,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Raipur dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Raipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Raipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -6392,19 +6392,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Bilaspur",
-    "introParagraph": "Supplying Bilaspur means understanding SECL coal operations, NTPC Sipat super thermal (~25 km), SECR railway zone. Remax Forge ships <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> from Mumbai into Sirgitti & Tifra industrial areas — A105, F11/F22/F91 (IBR), ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Bilaspur means understanding SECL coal operations, NTPC Sipat super thermal (~25 km), SECR railway zone. Remax Forge ships <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> from Mumbai into Sirgitti & Tifra industrial areas — A105, F11/F22/F91, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "localGuide": {
       "heading": "Flanges & Fittings for Bilaspur: Mining, Power and Fabrication Industry",
       "paragraphs": [
         "Bilaspur's demand for flanges and fittings comes mainly from SECL coal operations, NTPC Sipat super thermal (~25 km), SECR railway zone. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Rail and fabrication units buy A105 flanges and couplings for air-brake and hydraulic lines, plus heavy plate and forged fittings for structural assemblies.",
         "Stock items for Bilaspur are dispatched from Mumbai in 24–48 hours and reach site by road in about 4 days (NH130 via Raipur). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Raipur, Bhilai, Korba and Durg, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Raipur, Bhilai, Korba and Durg, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -6478,7 +6478,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -6511,7 +6511,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for cement & mining piping in Bilaspur.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for cement & mining piping in Bilaspur.",
         "alt": "Industrial Flanges supplied to Bilaspur by Remax Forge"
       },
       {
@@ -6528,11 +6528,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Bilaspur source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Bilaspur?",
-        "a": "Yes. For steam service around SECL coal operations we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Chhattisgarh proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Bilaspur?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "How long does delivery to Bilaspur actually take?",
@@ -6548,7 +6548,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Bilaspur?",
-        "a": "Every Bilaspur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Bilaspur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -6611,15 +6611,15 @@ export const marketAreaData = {
             "name": "What products can buyers in Bilaspur source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bilaspur in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and railways & heavy fabrication — including units around Sirgitti & Tifra industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Bilaspur?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Bilaspur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around SECL coal operations we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Chhattisgarh proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -6651,7 +6651,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Bilaspur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Bilaspur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Bilaspur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -6685,7 +6685,7 @@ export const marketAreaData = {
     "secondaryKeywords": "flange manufacturer in Korba; forged fittings supplier Korba; ASME B16.5 flanges Korba; pipe fittings Korba; IBR fittings Korba",
     "meta": {
       "title": "Flange Manufacturer & Supplier for Korba | Remax Forge",
-      "description": "Flanges & forged fittings for Korba's power & boiler and steel & metals units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC.",
+      "description": "Flanges & forged fittings for Korba's power & boiler and steel & metals units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Korba; forged fittings supplier Korba; ASME B16.5 flanges Korba; pipe fittings Korba; IBR fittings Korba"
     },
     "banner": {
@@ -6695,7 +6695,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Power & Boilers",
-          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: Alloy Steel P91/F22 Flanges, IBR Fittings."
+          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: F11, F22 and F91 flanges, alloy steel fittings."
         },
         {
           "feature": "~4-day delivery via NH130 via Raipur",
@@ -6706,19 +6706,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Korba",
-    "introParagraph": "Around Korba industrial belt, procurement runs on NTPC Korba & CSPGCL thermal stations, BALCO aluminium smelter, SECL mines. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91 (IBR), built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
+    "introParagraph": "Around Korba industrial belt, procurement runs on NTPC Korba & CSPGCL thermal stations, BALCO aluminium smelter, SECL mines. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91, built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
     "localGuide": {
       "heading": "Flange Supply for Korba's Power, Steel and Mining Units",
       "paragraphs": [
         "Korba's demand for flanges and fittings comes mainly from NTPC Korba & CSPGCL thermal stations, BALCO aluminium smelter, SECL mines. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Metal-producing units use large-bore slip-on and plate flanges on cooling-water and gas mains, alloy flanges on hot utility lines and abrasion-resistant plate in handling areas. Cement, mining and mineral units order thick carbon steel flanges, blind flanges and wear-resistant plate for slurry, conveying and dust-collection lines.",
         "Orders for Korba leave our Mumbai stock within 24–48 hours and travel by road on NH130 via Raipur, so material is usually on site in about 4 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Raipur, Bhilai, Bilaspur and Durg, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Raipur, Bhilai, Bilaspur and Durg, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -6773,7 +6773,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -6822,7 +6822,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for power & boiler piping in Korba.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for power & boiler piping in Korba.",
         "alt": "Industrial Flanges supplied to Korba by Remax Forge"
       },
       {
@@ -6839,11 +6839,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Korba?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Korba?",
-        "a": "Yes. For steam service around NTPC Korba & CSPGCL thermal stations we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Chhattisgarh proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Korba?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "What lead time should Korba buyers plan for?",
@@ -6859,7 +6859,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Korba dispatches?",
-        "a": "Every Korba dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Korba dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Korba supply?",
@@ -6926,15 +6926,15 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Korba?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Korba in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and steel & metals — including units around Korba industrial belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Korba?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Korba?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around NTPC Korba & CSPGCL thermal stations we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Chhattisgarh proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -6966,7 +6966,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Korba dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Korba dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Korba dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -7772,7 +7772,7 @@ export const marketAreaData = {
       },
       {
         "q": "What lead time should Ahmedabad buyers plan for?",
-        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Ahmedabad in roughly 1 days by road (NH48 direct (~530 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Ahmedabad in about a day by road (NH48 direct (~530 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
       },
       {
         "q": "Which industrial areas in and around Ahmedabad do you deliver to?",
@@ -7867,7 +7867,7 @@ export const marketAreaData = {
             "name": "What lead time should Ahmedabad buyers plan for?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Ahmedabad in roughly 1 days by road (NH48 direct (~530 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Ahmedabad in about a day by road (NH48 direct (~530 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
             }
           },
           {
@@ -8097,7 +8097,7 @@ export const marketAreaData = {
       },
       {
         "q": "What is the realistic delivery time to Surat?",
-        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Surat in roughly 1 days by road (NH48 direct (~280 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Surat in about a day by road (NH48 direct (~280 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
       },
       {
         "q": "Which industrial areas in and around Surat do you deliver to?",
@@ -8192,7 +8192,7 @@ export const marketAreaData = {
             "name": "What is the realistic delivery time to Surat?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Surat in roughly 1 days by road (NH48 direct (~280 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Surat in about a day by road (NH48 direct (~280 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
             }
           },
           {
@@ -8651,7 +8651,7 @@ export const marketAreaData = {
         },
         {
           "service": "Hot oil, steam & heater piping",
-          "spec": "A182 F11 / F22 flanges and A234 WP11 / WP22 fittings, with IBR documents for steam lines"
+          "spec": "A182 F11 / F22 flanges and A234 WP11 / WP22 fittings, with the IBR form ordered for steam lines"
         },
         {
           "service": "Chlor-alkali & caustic",
@@ -8750,7 +8750,7 @@ export const marketAreaData = {
       },
       {
         "q": "What lead time should Vadodara buyers plan for?",
-        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Vadodara in roughly 1 days by road (NH48 direct (~430 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Vadodara in about a day by road (NH48 direct (~430 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
       },
       {
         "q": "Which industrial areas in and around Vadodara do you deliver to?",
@@ -8853,7 +8853,7 @@ export const marketAreaData = {
             "name": "What lead time should Vadodara buyers plan for?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Vadodara in roughly 1 days by road (NH48 direct (~430 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Vadodara in about a day by road (NH48 direct (~430 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
             }
           },
           {
@@ -10178,7 +10178,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Baddi's demand for flanges and fittings comes mainly from India's largest pharma manufacturing cluster, packaging, boilers & process utilities. For API and formulation plants the standard is 304L/316L stainless with a 3.1 certificate per heat, used on solvent, purified-water and utility lines. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Utility and infrastructure projects mainly need mild steel flanges in PN10/PN16 or Class 150, reducers and long-radius bends for distribution mains.",
         "Stock items for Baddi are dispatched from Mumbai in 24–48 hours and reach site by road in about 4 days (NH48 via Delhi–Chandigarh). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Shimla, Dharamshala, Solan and Mandi, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Shimla, Dharamshala, Solan and Mandi, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -10249,7 +10249,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -10319,7 +10319,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Baddi?",
-        "a": "Every Baddi dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Baddi dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Do you accept small orders from Baddi?",
@@ -10426,7 +10426,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Baddi?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Baddi dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Baddi dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -10825,9 +10825,9 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flanges & Fittings for Dhanbad: Mining, Fertilizer and Power Industry",
       "paragraphs": [
-        "Dhanbad's demand for flanges and fittings comes mainly from BCCL coal & washeries, HURL Sindri fertilizer plant (revived). Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers.",
+        "Dhanbad's demand for flanges and fittings comes mainly from BCCL coal & washeries, HURL Sindri fertilizer plant (revived). Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers.",
         "Stock items for Dhanbad are dispatched from Mumbai in 24–48 hours and reach site by road in about 5 days (NH19 via Varanasi). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Jamshedpur, Ranchi, Bokaro and Deoghar, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Jamshedpur, Ranchi, Bokaro and Deoghar, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -10917,7 +10917,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -10971,7 +10971,7 @@ export const marketAreaData = {
       },
       {
         "q": "What test certificates come with a Dhanbad order?",
-        "a": "Every Dhanbad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Dhanbad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -11074,7 +11074,7 @@ export const marketAreaData = {
             "name": "What test certificates come with a Dhanbad order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Dhanbad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Dhanbad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -11465,7 +11465,7 @@ export const marketAreaData = {
       "heading": "Flange Supply for Bokaro's Steel, Power & Process Industries",
       "paragraphs": [
         "Bokaro's industry is built around the SAIL Bokaro Steel Plant, one of India's largest integrated steel plants, together with Electrosteel Steels (Vedanta) at Siyaljori, DVC's thermal power stations at Bokaro Thermal and Chandrapura, cement grinding units, and the engineering and fabrication firms of the Balidih industrial area. The Dhanbad–Jharia coal belt, about 40 km away, adds washery and mining demand.",
-        "Steel and power plants use a lot of piping that is not glamorous but must not fail: cooling and process water, compressed air, oxygen, nitrogen and fuel gas networks, steam and boiler feed lines, and slurry and ash handling. For these we supply A105 and A350 LF2 slip-on and weld neck flanges, F11 / F22 alloy flanges with IBR documents for steam, SS 304L / 316L for DM water and oxygen lines, and Hardox wear plate for chutes and liners.",
+        "Steel and power plants use a lot of piping that is not glamorous but must not fail: cooling and process water, compressed air, oxygen, nitrogen and fuel gas networks, steam and boiler feed lines, and slurry and ash handling. For these we supply A105 and A350 LF2 slip-on and weld neck flanges, F11 / F22 alloy flanges for steam, SS 304L / 316L for DM water and oxygen lines, and Hardox wear plate for chutes and liners.",
         "Orders are dispatched from our Mumbai stock within 24–48 hours and reach Bokaro by road in about five days. For annual rate contracts and capital repairs, we can hold agreed stock and send scheduled consignments with EN 10204 3.1 certificates and inspection reports for each lot."
       ],
       "areas": [
@@ -11497,7 +11497,7 @@ export const marketAreaData = {
         },
         {
           "service": "Steam & boiler feed",
-          "spec": "A105 or A182 F11 / F22 flanges, Class 300–1500, with IBR documentation"
+          "spec": "A105 or A182 F11 / F22 flanges, Class 300–1500, with the IBR form ordered"
         },
         {
           "service": "Oxygen & nitrogen lines",
@@ -11554,7 +11554,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -11608,7 +11608,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Bokaro dispatches?",
-        "a": "Every Bokaro dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Bokaro dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Bokaro supply?",
@@ -11723,7 +11723,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Bokaro dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Bokaro dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Bokaro dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -16214,7 +16214,7 @@ export const marketAreaData = {
     "secondaryKeywords": "flange manufacturer in Bhopal; forged fittings supplier Bhopal; ASME B16.5 flanges Bhopal; pipe fittings Bhopal; IBR fittings Bhopal",
     "meta": {
       "title": "Flange Manufacturer & Supplier for Bhopal | Remax Forge",
-      "description": "Flanges & forged fittings for Bhopal's power & boiler and engineering units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC.",
+      "description": "Flanges & forged fittings for Bhopal's power & boiler and engineering units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Bhopal; forged fittings supplier Bhopal; ASME B16.5 flanges Bhopal; pipe fittings Bhopal; IBR fittings Bhopal"
     },
     "banner": {
@@ -16224,7 +16224,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Power & Boilers",
-          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: Alloy Steel P91/F22 Flanges, IBR Fittings."
+          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: F11, F22 and F91 flanges, alloy steel fittings."
         },
         {
           "feature": "~2-day delivery via NH46 via Nashik–Indore",
@@ -16235,19 +16235,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Bhopal",
-    "introParagraph": "Around Mandideep & Govindpura industrial areas, procurement runs on BHEL Bhopal (heavy electricals), HEG graphite, engineering & fabrication. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91 (IBR), built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
+    "introParagraph": "Around Mandideep & Govindpura industrial areas, procurement runs on BHEL Bhopal (heavy electricals), HEG graphite, engineering & fabrication. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91, built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
     "localGuide": {
       "heading": "Flanges & Fittings for Bhopal: Power, Engineering and Fabrication Industry",
       "paragraphs": [
-        "Bhopal's demand for flanges and fittings comes mainly from BHEL Bhopal (heavy electricals), HEG graphite, engineering & fabrication. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316. Rail and fabrication units buy A105 flanges and couplings for air-brake and hydraulic lines, plus heavy plate and forged fittings for structural assemblies.",
+        "Bhopal's demand for flanges and fittings comes mainly from BHEL Bhopal (heavy electricals), HEG graphite, engineering & fabrication. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316. Rail and fabrication units buy A105 flanges and couplings for air-brake and hydraulic lines, plus heavy plate and forged fittings for structural assemblies.",
         "Stock items for Bhopal are dispatched from Mumbai in 24–48 hours and reach site by road in about 2 days (NH46 via Nashik–Indore). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Ujjain, Gwalior, Jabalpur and Indore, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Ujjain, Gwalior, Jabalpur and Indore, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -16305,7 +16305,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -16354,7 +16354,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for power & boiler piping in Bhopal.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for power & boiler piping in Bhopal.",
         "alt": "Industrial Flanges supplied to Bhopal by Remax Forge"
       },
       {
@@ -16371,11 +16371,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Bhopal?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Bhopal?",
-        "a": "Yes. For steam service around BHEL Bhopal (heavy electricals) we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Madhya Pradesh proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Bhopal?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "What lead time should Bhopal buyers plan for?",
@@ -16391,7 +16391,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Bhopal dispatches?",
-        "a": "Every Bhopal dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Bhopal dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Bhopal supply?",
@@ -16458,15 +16458,15 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Bhopal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Bhopal in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Mandideep & Govindpura industrial areas — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Bhopal?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Bhopal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around BHEL Bhopal (heavy electricals) we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Madhya Pradesh proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -16498,7 +16498,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Bhopal dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Bhopal dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Bhopal dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -17189,7 +17189,7 @@ export const marketAreaData = {
     "secondaryKeywords": "flange manufacturer in Nagpur; forged fittings supplier Nagpur; ASME B16.5 flanges Nagpur; pipe fittings Nagpur; IBR fittings Nagpur",
     "meta": {
       "title": "Flange Manufacturer & Supplier for Nagpur | Remax Forge",
-      "description": "Flanges & forged fittings for Nagpur's power & boiler and engineering units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC.",
+      "description": "Flanges & forged fittings for Nagpur's power & boiler and engineering units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Nagpur; forged fittings supplier Nagpur; ASME B16.5 flanges Nagpur; pipe fittings Nagpur; IBR fittings Nagpur"
     },
     "banner": {
@@ -17199,7 +17199,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Power & Boilers",
-          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: Alloy Steel P91/F22 Flanges, IBR Fittings."
+          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: F11, F22 and F91 flanges, alloy steel fittings."
         },
         {
           "feature": "~2-day delivery via NH48+NH53 via Pune–Amravati (~830 km)",
@@ -17210,19 +17210,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Nagpur",
-    "introParagraph": "Around Butibori & Hingna MIDC, MIHAN SEZ, procurement runs on Power gear & transmission, MIHAN aerospace/logistics, Koradi-Khaperkheda thermal belt. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91 (IBR), built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
+    "introParagraph": "Around Butibori & Hingna MIDC, MIHAN SEZ, procurement runs on Power gear & transmission, MIHAN aerospace/logistics, Koradi-Khaperkheda thermal belt. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91, built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
     "localGuide": {
       "heading": "Flange Supply for Nagpur's Power, Engineering and Defence Units",
       "paragraphs": [
         "Nagpur's demand for flanges and fittings comes mainly from Power gear & transmission, MIHAN aerospace/logistics, Koradi-Khaperkheda thermal belt. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Machine builders and component makers buy small-bore forged fittings, threaded flanges and socket-weld items for hydraulic, compressed-air and coolant circuits. Aerospace, defence and research establishments order nickel-alloy and stainless high-pressure fittings and flanges with full traceability and inspection records.",
         "Orders for Nagpur leave our Mumbai stock within 24–48 hours and travel by road on NH48+NH53 via Pune–Amravati (~830 km), so material is usually on site in about 2 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Mumbai, Nashik, Pune and Thane, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Mumbai, Nashik, Pune and Thane, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -17279,7 +17279,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -17328,7 +17328,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for power & boiler piping in Nagpur.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for power & boiler piping in Nagpur.",
         "alt": "Industrial Flanges supplied to Nagpur by Remax Forge"
       },
       {
@@ -17345,11 +17345,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Nagpur?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Nagpur?",
-        "a": "Yes. For steam service around Power gear & transmission we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Maharashtra proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Nagpur?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "What lead time should Nagpur buyers plan for?",
@@ -17365,7 +17365,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Nagpur dispatches?",
-        "a": "Every Nagpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Nagpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Nagpur supply?",
@@ -17432,15 +17432,15 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Nagpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Nagpur in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around Butibori & Hingna MIDC — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Nagpur?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Nagpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around Power gear & transmission we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Maharashtra proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -17472,7 +17472,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Nagpur dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Nagpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Nagpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -17678,7 +17678,7 @@ export const marketAreaData = {
       },
       {
         "q": "What is the realistic delivery time to Nashik?",
-        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Nashik in roughly 1 days by road (NH160 direct (~170 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Nashik in about a day by road (NH160 direct (~170 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
       },
       {
         "q": "Which industrial areas in and around Nashik do you deliver to?",
@@ -17773,7 +17773,7 @@ export const marketAreaData = {
             "name": "What is the realistic delivery time to Nashik?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Nashik in roughly 1 days by road (NH160 direct (~170 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Nashik in about a day by road (NH160 direct (~170 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
             }
           },
           {
@@ -18328,7 +18328,7 @@ export const marketAreaData = {
       },
       {
         "q": "What lead time should Thane buyers plan for?",
-        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Thane in roughly 1 days by road (Local dispatch (~30 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+        "a": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Thane in about a day by road (Local dispatch (~30 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
       },
       {
         "q": "Which industrial areas in and around Thane do you deliver to?",
@@ -18423,7 +18423,7 @@ export const marketAreaData = {
             "name": "What lead time should Thane buyers plan for?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Thane in roughly 1 days by road (Local dispatch (~30 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
+              "text": "Honestly: ex-stock items dispatch from our Mumbai warehouse within 24–48 hours and reach Thane in about a day by road (Local dispatch (~30 km)). Custom forgings add 7–15 working days of production. We confirm a dated schedule with every quotation rather than promising blanket next-day delivery."
             }
           },
           {
@@ -19198,7 +19198,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -24885,9 +24885,9 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Sambalpur's Steel, Power and Mining Units",
       "paragraphs": [
-        "Sambalpur's demand for flanges and fittings comes mainly from Hindalco Hirakud smelter & power, MCL coalfields, Hirakud dam systems. Steel and metals plants order heavy A105 flanges, blind flanges and wear-resistant plate for furnace gas, cooling water, slag and oxygen lines. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers. Cement, mining and mineral units order thick carbon steel flanges, blind flanges and wear-resistant plate for slurry, conveying and dust-collection lines.",
+        "Sambalpur's demand for flanges and fittings comes mainly from Hindalco Hirakud smelter & power, MCL coalfields, Hirakud dam systems. Steel and metals plants order heavy A105 flanges, blind flanges and wear-resistant plate for furnace gas, cooling water, slag and oxygen lines. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers. Cement, mining and mineral units order thick carbon steel flanges, blind flanges and wear-resistant plate for slurry, conveying and dust-collection lines.",
         "Orders for Sambalpur leave our Mumbai stock within 24–48 hours and travel by road on NH53 via Nagpur–Raipur, so material is usually on site in about 4 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Rourkela, Berhampur, Cuttack and Bhubaneswar, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Rourkela, Berhampur, Cuttack and Bhubaneswar, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -24958,7 +24958,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -25028,7 +25028,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Sambalpur dispatches?",
-        "a": "Every Sambalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Sambalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Sambalpur supply?",
@@ -25135,7 +25135,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Sambalpur dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Sambalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Sambalpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -26462,7 +26462,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Bathinda's demand for flanges and fittings comes mainly from HMEL Guru Gobind Singh Refinery, NFL fertilizer plant, thermal legacy. Refinery and terminal piping runs mostly on A105 and A350 LF2 weld neck flanges in Class 150–600, with RTJ faces from Class 900 up and F11/F22 alloy flanges on heater and hot-oil service. Ammonia-urea plants need low-temperature LF2 forgings, stainless and super duplex flanges and forged tees for high-pressure synthesis loops. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations.",
         "Orders for Bathinda leave our Mumbai stock within 24–48 hours and travel by road on NH48+NH52 via Jaipur, so material is usually on site in about 3 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Patiala, Jalandhar, Amritsar and Ludhiana, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Patiala, Jalandhar, Amritsar and Ludhiana, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -26552,7 +26552,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -26606,7 +26606,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Bathinda?",
-        "a": "Every Bathinda dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Bathinda dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Do you accept small orders from Bathinda?",
@@ -26713,7 +26713,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Bathinda?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Bathinda dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Bathinda dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -26788,7 +26788,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Patiala's demand for flanges and fittings comes mainly from Agricultural implements & foundries, Rajpura thermal plant, cutting tools. Casting and forging units need robust carbon steel flanges, high-pressure hydraulic fittings and blind flanges for isolating press and furnace lines. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Machine builders and component makers buy small-bore forged fittings, threaded flanges and socket-weld items for hydraulic, compressed-air and coolant circuits.",
         "Stock items for Patiala are dispatched from Mumbai in 24–48 hours and reach site by road in about 3 days (NH44 via Delhi). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Bathinda, Jalandhar, Amritsar and Ludhiana, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Bathinda, Jalandhar, Amritsar and Ludhiana, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -26862,7 +26862,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -26932,7 +26932,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Patiala dispatches?",
-        "a": "Every Patiala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Patiala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -27035,7 +27035,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Patiala dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Patiala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Patiala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -28720,9 +28720,9 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Kota's Fertilizer, Power and Chemical Units",
       "paragraphs": [
-        "Kota's demand for flanges and fittings comes mainly from Chambal Fertilisers (Gadepan), DCM Shriram, Kota thermal, instrumentation legacy. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers. Chemical and process plants buy SS 316L and 304L flanges and butt-weld fittings for corrosive lines, moving to duplex 2205 or super duplex where chlorides are present.",
+        "Kota's demand for flanges and fittings comes mainly from Chambal Fertilisers (Gadepan), DCM Shriram, Kota thermal, instrumentation legacy. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers. Chemical and process plants buy SS 316L and 304L flanges and butt-weld fittings for corrosive lines, moving to duplex 2205 or super duplex where chlorides are present.",
         "Orders for Kota leave our Mumbai stock within 24–48 hours and travel by road on NH52 via Indore, so material is usually on site in about 3 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Bikaner, Ajmer, Jodhpur and Jaipur, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Bikaner, Ajmer, Jodhpur and Jaipur, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -28796,7 +28796,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -28866,7 +28866,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Kota dispatches?",
-        "a": "Every Kota dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Kota dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Kota supply?",
@@ -28973,7 +28973,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Kota dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Kota dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Kota dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -31819,7 +31819,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Power & Boilers",
-          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: Alloy Steel P91/F22 Flanges, IBR Fittings."
+          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: F11, F22 and F91 flanges, alloy steel fittings."
         },
         {
           "feature": "~4-day delivery via NH48 via Bengaluru–Salem (~1,270 km)",
@@ -31830,19 +31830,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Tiruchirappalli",
-    "introParagraph": "Tiruchirappalli's buyers order piping hardware for concrete reasons: BHEL Trichy boiler plant & India's largest boiler-fabrication cluster, OFT ordnance. From our Mumbai works we supply <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> into BHEL township, Thuvakudi SIDCO, fabrication belt, in A105, F11/F22/F91 (IBR) — dimensioned to ASME B16.5/B16.11 and certified to EN 10204 3.1.",
+    "introParagraph": "Tiruchirappalli's buyers order piping hardware for concrete reasons: BHEL Trichy boiler plant & India's largest boiler-fabrication cluster, OFT ordnance. From our Mumbai works we supply <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> into BHEL township, Thuvakudi SIDCO, fabrication belt, in A105, F11/F22/F91 — dimensioned to ASME B16.5/B16.11 and certified to EN 10204 3.1.",
     "localGuide": {
       "heading": "Flange Supply for Tiruchirappalli's Power, Defence and Engineering Units",
       "paragraphs": [
         "Tiruchirappalli's demand for flanges and fittings comes mainly from BHEL Trichy boiler plant & India's largest boiler-fabrication cluster, OFT ordnance. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Defence and aerospace buyers usually ask for small-bore 6000# fittings, nickel-alloy or SS 316L flanges and test documentation to their own quality plan. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316.",
         "Orders for Tiruchirappalli leave our Mumbai stock within 24–48 hours and travel by road on NH48 via Bengaluru–Salem (~1,270 km), so material is usually on site in about 4 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Salem, Madurai, Coimbatore and Chennai, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Salem, Madurai, Coimbatore and Chennai, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -31899,7 +31899,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -31948,7 +31948,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for power & boiler piping in Tiruchirappalli.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for power & boiler piping in Tiruchirappalli.",
         "alt": "Industrial Flanges supplied to Tiruchirappalli by Remax Forge"
       },
       {
@@ -31965,11 +31965,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Tiruchirappalli?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Tiruchirappalli?",
-        "a": "Yes. For steam service around BHEL Trichy boiler plant & India's largest boiler-fabrication cluster we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Tamil Nadu proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Tiruchirappalli?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "What is the realistic delivery time to Tiruchirappalli?",
@@ -31985,7 +31985,7 @@ export const marketAreaData = {
       },
       {
         "q": "What test certificates come with a Tiruchirappalli order?",
-        "a": "Every Tiruchirappalli dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Tiruchirappalli dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Is there a minimum order for delivery to Tiruchirappalli?",
@@ -32052,15 +32052,15 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Tiruchirappalli?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Tiruchirappalli in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around BHEL township — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Tiruchirappalli?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Tiruchirappalli?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around BHEL Trichy boiler plant & India's largest boiler-fabrication cluster we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Tamil Nadu proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -32092,7 +32092,7 @@ export const marketAreaData = {
             "name": "What test certificates come with a Tiruchirappalli order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Tiruchirappalli dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Tiruchirappalli dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -32948,7 +32948,7 @@ export const marketAreaData = {
       },
       {
         "q": "What test certificates come with a Chennai order?",
-        "a": "Every Chennai dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Chennai dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Is there a minimum order for delivery to Chennai?",
@@ -33055,7 +33055,7 @@ export const marketAreaData = {
             "name": "What test certificates come with a Chennai order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Chennai dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Chennai dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -33130,7 +33130,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Hyderabad's demand for flanges and fittings comes mainly from Bulk drug & pharma capital, BHEL R.C. Puram, aerospace & defence (Adibatla TASL belt). For API and formulation plants the standard is 304L/316L stainless with a 3.1 certificate per heat, used on solvent, purified-water and utility lines. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Defence and aerospace buyers usually ask for small-bore 6000# fittings, nickel-alloy or SS 316L flanges and test documentation to their own quality plan.",
         "Stock items for Hyderabad are dispatched from Mumbai in 24–48 hours and reach site by road in about 2 days (NH65 via Pune–Solapur (~710 km)). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Warangal, Nizamabad, Khammam and Ramagundam, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Warangal, Nizamabad, Khammam and Ramagundam, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -33201,7 +33201,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -33271,7 +33271,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Hyderabad?",
-        "a": "Every Hyderabad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Hyderabad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Do you accept small orders from Hyderabad?",
@@ -33378,7 +33378,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Hyderabad?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Hyderabad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Hyderabad dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -34073,9 +34073,9 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flanges & Fittings for Khammam: Mining, Food & Agro and Power Industry",
       "paragraphs": [
-        "Khammam's demand for flanges and fittings comes mainly from Granite processing, agro, Sattupalli coal belt fringe. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers.",
+        "Khammam's demand for flanges and fittings comes mainly from Granite processing, agro, Sattupalli coal belt fringe. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers.",
         "Stock items for Khammam are dispatched from Mumbai in 24–48 hours and reach site by road in about 3 days (NH65 via Hyderabad–Suryapet). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Hyderabad, Warangal, Nizamabad and Ramagundam, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Hyderabad, Warangal, Nizamabad and Ramagundam, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -34162,7 +34162,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -34216,7 +34216,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Khammam?",
-        "a": "Every Khammam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Khammam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -34319,7 +34319,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Khammam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Khammam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Khammam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -34363,7 +34363,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Power & Boilers",
-          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: Alloy Steel P91/F22 Flanges, IBR Fittings."
+          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: F11, F22 and F91 flanges, alloy steel fittings."
         },
         {
           "feature": "~3-day delivery via NH63 via Hyderabad (~950 km)",
@@ -34374,19 +34374,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Ramagundam",
-    "introParagraph": "Around NTPC & SCCL township belt, procurement runs on NTPC Ramagundam super thermal (2,600 MW), SCCL coal, RFCL fertilizer plant. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91 (IBR), built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
+    "introParagraph": "Around NTPC & SCCL township belt, procurement runs on NTPC Ramagundam super thermal (2,600 MW), SCCL coal, RFCL fertilizer plant. We serve this demand from Mumbai with <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> in A105, F11/F22/F91, built to ASME B16.5/B16.11 and documented with EN 10204 3.1 certificates.",
     "localGuide": {
       "heading": "Flange Supply for Ramagundam's Power, Mining and Fertilizer Units",
       "paragraphs": [
         "Ramagundam's demand for flanges and fittings comes mainly from NTPC Ramagundam super thermal (2,600 MW), SCCL coal, RFCL fertilizer plant. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Mining and cement plants mostly buy A105 flanges, long-radius elbows for abrasive transport and Hardox wear plate for chutes and liners. Fertilizer complexes order A350 LF2 flanges for ammonia, SS 316L (urea grade where specified) for urea and carbamate lines, and duplex for cooling water.",
         "Orders for Ramagundam leave our Mumbai stock within 24–48 hours and travel by road on NH63 via Hyderabad (~950 km), so material is usually on site in about 3 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Hyderabad, Warangal, Nizamabad and Khammam, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Hyderabad, Warangal, Nizamabad and Khammam, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -34444,7 +34444,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -34493,7 +34493,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for power & boiler piping in Ramagundam.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for power & boiler piping in Ramagundam.",
         "alt": "Industrial Flanges supplied to Ramagundam by Remax Forge"
       },
       {
@@ -34510,11 +34510,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which piping components do you stock for Ramagundam?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Ramagundam?",
-        "a": "Yes. For steam service around NTPC Ramagundam super thermal (2 we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Telangana proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Ramagundam?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "What lead time should Ramagundam buyers plan for?",
@@ -34530,7 +34530,7 @@ export const marketAreaData = {
       },
       {
         "q": "What QA documentation accompanies Ramagundam dispatches?",
-        "a": "Every Ramagundam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Ramagundam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "What is the MOQ for Ramagundam supply?",
@@ -34597,15 +34597,15 @@ export const marketAreaData = {
             "name": "Which piping components do you stock for Ramagundam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Ramagundam in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and fertilizers — including units around NTPC & SCCL township belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Ramagundam?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Ramagundam?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around NTPC Ramagundam super thermal (2 we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Telangana proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -34637,7 +34637,7 @@ export const marketAreaData = {
             "name": "What QA documentation accompanies Ramagundam dispatches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Ramagundam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Ramagundam dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -35674,7 +35674,7 @@ export const marketAreaData = {
     "secondaryKeywords": "flange manufacturer in Udaipur; forged fittings supplier Udaipur; ASME B16.5 flanges Udaipur; pipe fittings Udaipur; IBR fittings Udaipur",
     "meta": {
       "title": "Flange Supplier for Udaipur, Tripura | Remax Forge",
-      "description": "Flanges & forged fittings for Udaipur, Tripura's power and agro units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC.",
+      "description": "Flanges & forged fittings for Udaipur, Tripura's power and agro units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Udaipur; forged fittings supplier Udaipur; ASME B16.5 flanges Udaipur; pipe fittings Udaipur; IBR fittings Udaipur"
     },
     "banner": {
@@ -35684,7 +35684,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Power & Boilers",
-          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: Alloy Steel P91/F22 Flanges, IBR Fittings."
+          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: F11, F22 and F91 flanges, alloy steel fittings."
         },
         {
           "feature": "~9-day delivery via NH8 via Agartala",
@@ -35695,19 +35695,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Udaipur",
-    "introParagraph": "Udaipur's buyers order piping hardware for concrete reasons: OTPC Palatana gas power plant (726 MW) belt, agro & rubber. From our Mumbai works we supply <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> into Gomati district; Palatana power belt, in A105, F11/F22/F91 (IBR) — dimensioned to ASME B16.5/B16.11 and certified to EN 10204 3.1.",
+    "introParagraph": "Udaipur's buyers order piping hardware for concrete reasons: OTPC Palatana gas power plant (726 MW) belt, agro & rubber. From our Mumbai works we supply <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> into Gomati district; Palatana power belt, in A105, F11/F22/F91 — dimensioned to ASME B16.5/B16.11 and certified to EN 10204 3.1.",
     "localGuide": {
       "heading": "Flanges & Fittings for Udaipur: Power, Food & Agro and Oil & Gas Industry",
       "paragraphs": [
-        "Udaipur's demand for flanges and fittings comes mainly from OTPC Palatana gas power plant (726 MW) belt, agro & rubber. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Gas-field and production work calls for Class 600–2500 RTJ flanges, 6000# forged fittings and NACE MR0175 material where sour service is specified.",
+        "Udaipur's demand for flanges and fittings comes mainly from OTPC Palatana gas power plant (726 MW) belt, agro & rubber. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping. Gas-field and production work calls for Class 600–2500 RTJ flanges, 6000# forged fittings and NACE MR0175 material where sour service is specified.",
         "Stock items for Udaipur are dispatched from Mumbai in 24–48 hours and reach site by road in about 9 days (NH8 via Agartala). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Kailashahar, Belonia, Dharmanagar and Agartala, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Kailashahar, Belonia, Dharmanagar and Agartala, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -35762,7 +35762,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -35811,7 +35811,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for power & boiler piping in Udaipur.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for power & boiler piping in Udaipur.",
         "alt": "Industrial Flanges supplied to Udaipur by Remax Forge"
       },
       {
@@ -35828,11 +35828,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Which flanges and fittings does Remax Forge supply to Udaipur?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Udaipur?",
-        "a": "Yes. For steam service around OTPC Palatana gas power plant (726 MW) belt we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Tripura proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Udaipur?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "What is the realistic delivery time to Udaipur?",
@@ -35848,7 +35848,7 @@ export const marketAreaData = {
       },
       {
         "q": "What test certificates come with a Udaipur order?",
-        "a": "Every Udaipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Udaipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       }
     ],
     "schema": [
@@ -35911,15 +35911,15 @@ export const marketAreaData = {
             "name": "Which flanges and fittings does Remax Forge supply to Udaipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Udaipur in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and oil & gas (upstream) — including units around Gomati district; Palatana power belt — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Udaipur?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Udaipur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around OTPC Palatana gas power plant (726 MW) belt we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Tripura proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -35951,7 +35951,7 @@ export const marketAreaData = {
             "name": "What test certificates come with a Udaipur order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Udaipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Udaipur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           }
         ]
@@ -36016,9 +36016,9 @@ export const marketAreaData = {
     "localGuide": {
       "heading": "Flange Supply for Agartala's Oil & Gas, Power and Food & Agro Units",
       "paragraphs": [
-        "Agartala's demand for flanges and fittings comes mainly from ONGC Tripura gas fields, OTPC Palatana CCGT, rubber & agro processing. Field operators and their contractors order high-pressure socket-weld fittings, RTJ weld neck flanges and duplex or LF2 blind flanges for wellhead, gathering and manifold piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping.",
+        "Agartala's demand for flanges and fittings comes mainly from ONGC Tripura gas fields, OTPC Palatana CCGT, rubber & agro processing. Field operators and their contractors order high-pressure socket-weld fittings, RTJ weld neck flanges and duplex or LF2 blind flanges for wellhead, gathering and manifold piping. Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers. Food, sugar and agro-processing units order SS 304/316 flanges and butt-weld fittings for juice, syrup, oil and process lines, plus carbon steel flanges for boiler and utility piping.",
         "Orders for Agartala leave our Mumbai stock within 24–48 hours and travel by road on NH8 via Guwahati (~3,200 km), so material is usually on site in about 8 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Kailashahar, Belonia, Dharmanagar and Udaipur Tripura, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Kailashahar, Belonia, Dharmanagar and Udaipur Tripura, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -36089,7 +36089,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -36159,7 +36159,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Agartala?",
-        "a": "Every Agartala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Agartala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Do you accept small orders from Agartala?",
@@ -36266,7 +36266,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Agartala?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Agartala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Agartala dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it, NACE MR0175 compliance and 3.2 third-party inspection on request. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -37629,7 +37629,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Kanpur's demand for flanges and fittings comes mainly from Ordnance factories cluster, leather & chemicals, Panki thermal, engineering. Aerospace, defence and research establishments order nickel-alloy and stainless high-pressure fittings and flanges with full traceability and inspection records. Process and chemical units typically specify stainless 316L slip-on and weld neck flanges and Sch 10S/40S butt-weld fittings, with duplex items for aggressive media. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations.",
         "Orders for Kanpur leave our Mumbai stock within 24–48 hours and travel by road on NH44+NH19 via Jhansi (~1,320 km), so material is usually on site in about 4 days. Custom forgings and non-stock sizes take 7–15 working days. To quote quickly we need the size (NPS or DN), pressure class, facing (RF, FF or RTJ), material grade and the schedule of the mating pipe.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Varanasi, Agra, Ghaziabad and Lucknow, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Varanasi, Agra, Ghaziabad and Lucknow, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -37718,7 +37718,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -37772,7 +37772,7 @@ export const marketAreaData = {
       },
       {
         "q": "What test certificates come with a Kanpur order?",
-        "a": "Every Kanpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Kanpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Is there a minimum order for delivery to Kanpur?",
@@ -37879,7 +37879,7 @@ export const marketAreaData = {
             "name": "What test certificates come with a Kanpur order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Kanpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Kanpur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -38830,7 +38830,7 @@ export const marketAreaData = {
     "secondaryKeywords": "flange manufacturer in Haridwar; forged fittings supplier Haridwar; ASME B16.5 flanges Haridwar; pipe fittings Haridwar; IBR fittings Haridwar",
     "meta": {
       "title": "Flange Manufacturer & Supplier for Haridwar | Remax Forge",
-      "description": "Flanges & forged fittings for Haridwar's power & boiler and engineering units: A105, F11/F22/F91 (IBR), ASME B16.5, EN 10204 3.1 MTC.",
+      "description": "Flanges & forged fittings for Haridwar's power & boiler and engineering units: A105, F11/F22/F91, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Haridwar; forged fittings supplier Haridwar; ASME B16.5 flanges Haridwar; pipe fittings Haridwar; IBR fittings Haridwar"
     },
     "banner": {
@@ -38840,7 +38840,7 @@ export const marketAreaData = {
       "highlights": [
         {
           "feature": "Power & Boilers",
-          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: Alloy Steel P91/F22 Flanges, IBR Fittings."
+          "reason": "Superheated steam lines, IBR boiler circuits & exhaust pipes: F11, F22 and F91 flanges, alloy steel fittings."
         },
         {
           "feature": "~4-day delivery via NH334 via Delhi (~1,600 km)",
@@ -38851,19 +38851,19 @@ export const marketAreaData = {
           "reason": "Heat numbers marked on every piece; third-party inspection accepted."
         },
         {
-          "feature": "Grades: A105, F11/F22/F91 (IBR)",
+          "feature": "Grades: A105, F11/F22/F91",
           "reason": "Carbon, alloy, stainless and duplex grades held in stock."
         }
       ]
     },
     "warehouseImageAlt": "Remax Forge Mumbai facility — flanges supplied to Haridwar",
-    "introParagraph": "Supplying Haridwar means understanding BHEL Haridwar heavy electricals, SIDCUL auto & FMCG cluster (Hero, ITC belt). Remax Forge ships <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> from Mumbai into SIDCUL Haridwar (IIE), BHEL township — A105, F11/F22/F91 (IBR), ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
+    "introParagraph": "Supplying Haridwar means understanding BHEL Haridwar heavy electricals, SIDCUL auto & FMCG cluster (Hero, ITC belt). Remax Forge ships <a href=\"/products/flanges/weld-neck-flange/\" class=\"text-[#D71920] hover:underline font-semibold\">weld neck flanges</a>, <a href=\"/products/buttweld-fittings/butt-weld-tee-fittings/\" class=\"text-[#D71920] hover:underline font-semibold\">butt weld tees</a> and <a href=\"/products/buttweld-fittings/concentric-reducer/\" class=\"text-[#D71920] hover:underline font-semibold\">concentric reducers</a> from Mumbai into SIDCUL Haridwar (IIE), BHEL township — A105, F11/F22/F91, ASME B16.5/B16.11 dimensions, EN 10204 3.1 MTC on every lot.",
     "localGuide": {
       "heading": "Flanges & Fittings for Haridwar: Power, Engineering and Pharma Industry",
       "paragraphs": [
-        "Haridwar's demand for flanges and fittings comes mainly from BHEL Haridwar heavy electricals, SIDCUL auto & FMCG cluster (Hero, ITC belt). Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and IBR-certified forgings for steam headers. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316. For API and formulation plants the standard is 304L/316L stainless with a 3.1 certificate per heat, used on solvent, purified-water and utility lines.",
+        "Haridwar's demand for flanges and fittings comes mainly from BHEL Haridwar heavy electricals, SIDCUL auto & FMCG cluster (Hero, ITC belt). Boiler and steam-plant demand centres on Class 300–1500 weld neck flanges, A234 WPB/WP11/WP22 fittings and forgings for steam headers. Engineering and auto-component workshops order 3000# and 6000# forged fittings, threaded and slip-on flanges and hydraulic couplings in A105 and SS 304/316. For API and formulation plants the standard is 304L/316L stainless with a 3.1 certificate per heat, used on solvent, purified-water and utility lines.",
         "Stock items for Haridwar are dispatched from Mumbai in 24–48 hours and reach site by road in about 4 days (NH334 via Delhi (~1,600 km)). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Rishikesh, Haldwani, Roorkee and Dehradun, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Rishikesh, Haldwani, Roorkee and Dehradun, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -38921,7 +38921,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -38970,7 +38970,7 @@ export const marketAreaData = {
     "products": [
       {
         "title": "Industrial Flanges",
-        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91 (IBR), Class 150–2500, for power & boiler piping in Haridwar.",
+        "description": "Weld neck, slip-on, blind and threaded flanges to ASME B16.5 / B16.47 in A105, F11/F22/F91, Class 150–2500, for power & boiler piping in Haridwar.",
         "alt": "Industrial Flanges supplied to Haridwar by Remax Forge"
       },
       {
@@ -38987,11 +38987,11 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "What products can buyers in Haridwar source from Remax Forge?",
-        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
+        "a": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
       },
       {
-        "q": "Do you supply IBR-certified fittings for boiler and steam lines in Haridwar?",
-        "a": "Yes. For steam service around BHEL Haridwar heavy electricals we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Uttarakhand proceed without paperwork gaps."
+        "q": "Can you supply IBR flanges for boiler and steam lines in Haridwar?",
+        "a": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
       },
       {
         "q": "How long does delivery to Haridwar actually take?",
@@ -39007,7 +39007,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Haridwar?",
-        "a": "Every Haridwar dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Haridwar dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Do you accept small orders from Haridwar?",
@@ -39074,15 +39074,15 @@ export const marketAreaData = {
             "name": "What products can buyers in Haridwar source from Remax Forge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91 (IBR), dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
+              "text": "We deliver Weld Neck Flanges, Butt Weld Tees, Concentric Reducers and Boiler Quality Plates to Haridwar in A105, F11/F22/F91, dimensioned to ASME B16.5, B16.47 and B16.9. Demand here comes mainly from power & boilers and engineering & auto — including units around SIDCUL Haridwar (IIE) — and every lot ships with EN 10204 3.1 certification."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you supply IBR-certified fittings for boiler and steam lines in Haridwar?",
+            "name": "Can you supply IBR flanges for boiler and steam lines in Haridwar?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For steam service around BHEL Haridwar heavy electricals we supply A105, F11, F22 and F91 flanges, butt-weld tees and reducers with IBR documentation documentation, plus 3.1 MTCs and hydro test reports, so boiler inspectorate approvals in Uttarakhand proceed without paperwork gaps."
+              "text": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Flanges on steam lines above 3.5 kg/cm² need Form IV (Part D) of the Indian Boiler Regulations, 2026, which was Form III-C before October 2026. The maker and the inspecting authority sign it during manufacture, so it has to be on the order from the start."
             }
           },
           {
@@ -39114,7 +39114,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Haridwar?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Haridwar dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Haridwar dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {
@@ -39864,7 +39864,7 @@ export const marketAreaData = {
       "paragraphs": [
         "Durgapur's demand for flanges and fittings comes mainly from SAIL Durgapur Steel Plant, DPL power, heavy engineering & fabrication corridor. Metal-producing units use large-bore slip-on and plate flanges on cooling-water and gas mains, alloy flanges on hot utility lines and abrasion-resistant plate in handling areas. Power stations and boiler houses buy A105 and alloy F11/F22/F91 weld neck flanges and fittings for steam, feedwater and blow-down lines, with IBR documents where the line falls under the Indian Boiler Regulations. Machine builders and component makers buy small-bore forged fittings, threaded flanges and socket-weld items for hydraulic, compressed-air and coolant circuits.",
         "Stock items for Durgapur are dispatched from Mumbai in 24–48 hours and reach site by road in about 5 days (NH19 via Nagpur–Asansol (~1,750 km)). Non-stock sizes and custom forgings run 7–15 working days. Send your size, class, facing, grade and pipe schedule, or simply the BOQ or line list, and we will quote line by line.",
-        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. Steam-line items for boiler work can be supplied with IBR documents. We use the same route to serve Siliguri, Asansol, Kolkata and Kharagpur, so mixed orders for plants in the region can be planned together."
+        "Every lot ships with an EN 10204 3.1 mill test certificate, and heat numbers are marked on each piece so they can be traced back to it. Alloy and stainless items can be PMI-checked before dispatch, and inspection by your own or a third-party agency is welcome at our works. For steam lines under the boiler regulations, write IBR on the enquiry. We use the same route to serve Siliguri, Asansol, Kolkata and Kharagpur, so mixed orders for plants in the region can be planned together."
       ],
       "areas": [
         {
@@ -39938,7 +39938,7 @@ export const marketAreaData = {
       {
         "sector": "Power & Boilers",
         "application": "Superheated steam lines, IBR boiler circuits & exhaust pipes",
-        "products": "Alloy Steel P91/F22 Flanges, IBR Fittings",
+        "products": "F11, F22 and F91 flanges, alloy steel fittings",
         "image": "/images/power-plant.jpeg",
         "links": [
           {
@@ -40008,7 +40008,7 @@ export const marketAreaData = {
       },
       {
         "q": "Which documents do you provide with supply to Durgapur?",
-        "a": "Every Durgapur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+        "a": "Every Durgapur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
       },
       {
         "q": "Do you accept small orders from Durgapur?",
@@ -40115,7 +40115,7 @@ export const marketAreaData = {
             "name": "Which documents do you provide with supply to Durgapur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every Durgapur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, IBR documentation for steam-service items. 100% PMI is standard on alloy and stainless lots."
+              "text": "Every Durgapur dispatch includes EN 10204 3.1 mill test certificates, dimensional reports and hydro/NDT test reports as ordered, and the IBR form for steam lines when the order asks for it. 100% PMI is standard on alloy and stainless lots."
             }
           },
           {

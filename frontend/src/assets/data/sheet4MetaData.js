@@ -7,7 +7,7 @@ export const sheet4MetaData = {
   },
   "/product-details/boiler-quality-plate/": {
     "title": "Boiler Quality Plate Supplier | SA516 Gr 70 | IBR | Remax",
-    "description": "SA516 Gr.60/70 & IS 2002 boiler quality plates ex-stock Mumbai. IBR compliant, EN 10204 3.1 MTC, cut-to-size. Written quote from an ISO 9001:2015 supplier.",
+    "description": "SA516 Gr 60/70 and IS 2002 boiler quality plates ex-stock Mumbai, cut to size, with EN 10204 3.1 certificates. Written quote from an ISO 9001:2015 firm.",
     "h1": "Boiler Quality Plate Supplier - SA516 Gr.60/70, IS 2002",
     "priority": "P0"
   },
@@ -295,7 +295,7 @@ export const sheet4MetaData = {
   },
   "/products/pipes/alloy-steel-pipes/": {
     "title": "Alloy Steel Pipe Supplier | P5 P9 P11 P22 P91 | Remax Forge",
-    "description": "Alloy steel pipes A335 P5/P9/P11/P22/P91 for high-temperature service. Seamless, IBR available, MTC 3.1. Ex-stock Mumbai with cut-to-length.",
+    "description": "Alloy steel pipes A335 P5/P9/P11/P22/P91 for high-temperature service. Seamless, EN 10204 3.1 certificate, ex-stock Mumbai, cut to length.",
     "h1": "Alloy Steel Pipe Supplier (ASTM A335)",
     "priority": "P2"
   },
@@ -1630,6 +1630,15 @@ export const sheet4MetaData = {
     "article": {
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-24"
+    }
+  },
+  "/blogs/forged-flange-vs-plate-flange/": {
+    "title": "Forged Flange vs Plate Flange: How to Tell and Order",
+    "description": "When a flange cut from plate is fine and when it must be forged. What ASME B16.5 allows, how to tell them apart, and words to put on your order.",
+    "h1": "Forged Flange or Plate Flange: When Each Is Right and How to Tell",
+    "article": {
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25"
     }
   },
   "/blogs/raised-face-vs-flat-face-flange/": {

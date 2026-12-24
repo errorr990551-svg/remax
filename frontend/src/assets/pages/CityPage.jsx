@@ -505,7 +505,7 @@ const CityPage = () => {
                 <div className="p-5 bg-white rounded-xl border border-slate-100 shadow-sm">
                   <h4 className="font-bold text-[#0F172A] mb-2">Documents Pack</h4>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    Invoice, packing list, EN 10204 3.1 MTC, PMI reports, hydro test reports, and IBR documentation (if applicable) are dispatched with every order.
+                    Invoice, packing list and EN 10204 3.1 certificate with every order. PMI and hydro test reports, and the IBR form for steam lines, when the order names them.
                   </p>
                 </div>
               </div>

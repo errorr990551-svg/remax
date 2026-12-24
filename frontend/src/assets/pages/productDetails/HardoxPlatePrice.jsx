@@ -18,7 +18,7 @@ const QUOTE = {
 };
 
 const ORDER = `Hardox 450 plate, 10 mm × 2000 mm × 6000 mm: 5 plates (about 4,710 kg)
-Hardox 500 plate, 20 mm, cut to attached drawing: 12 pieces
+Hardox 500 plate, 20 mm, cut to drawing no. __: 12 pieces
 
 Brand: Hardox only / also quote another mill at 425 to 475 HBW, and name the mill
 Certificate: mill certificate with heat number and measured hardness

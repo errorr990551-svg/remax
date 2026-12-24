@@ -6,6 +6,14 @@ import MetaTags from '../components/common/MetaTags.jsx';
 const Blogs = () => {
   const blogs = [
     {
+      id: 'forged-flange-vs-plate-flange',
+      title: 'Forged Flange or Plate Flange: When Each Is Right',
+      excerpt: 'What ASME B16.5 allows, where plate is a fair choice, how to tell what arrived, and why two quotes for the same flange can be far apart.',
+      image: '/images/guides/forged-flange-vs-plate-flange.webp',
+      date: 'Flange Buying',
+      author: 'Remax Forge & Fittings',
+    },
+    {
       id: 'raised-face-vs-flat-face-flange',
       title: 'Raised Face vs Flat Face Flange: Which One to Order',
       excerpt: 'Raised face for steel, flat face for cast iron and plastic. Gaskets, step heights, a size chart, and what happens when the two are bolted together.',

@@ -452,6 +452,7 @@ export const flangeProductContent = {
       ['/materials/alloy-steel-f91-flanges/', 'F91 creep-strength flange data'],
       ['/products/flanges/weld-neck-flange/', 'Weld neck flange range'],
       ['/products/flanges/high-temperature-cryogenic-flange/', 'High-temperature and cryogenic flanges'],
+      ['/blogs/ibr-approved-fittings-guide/', 'IBR certificate for alloy flanges'],
     ],
   },
 
@@ -499,6 +500,7 @@ export const flangeProductContent = {
       ['/materials/carbon-steel-flanges/', 'Carbon steel flange material page'],
       ['/products/flanges/class-150-flange-supplier/', 'Class 150 flange ratings'],
       ['/products/flanges/slip-on-flange-for-water-infrastructure/', 'Slip-on flanges for water infrastructure'],
+      ['/blogs/forged-flange-vs-plate-flange/', 'Forged slip-on or plate flange?'],
     ],
   },
 
@@ -1242,6 +1244,7 @@ export const flangeProductContent = {
       ['/products/flanges/weld-neck-flange-for-power-generation/', 'Weld neck flanges for power generation'],
       ['/products/flanges/socket-weld-flange-for-power-generation/', 'Socket weld flanges for power generation'],
       ['/materials/stainless-steel-304-flanges/', 'F304 forged flange material page'],
+      ['/blogs/forged-flange-vs-plate-flange/', 'Forged or plate for large water lines'],
     ],
   },
 
@@ -1288,6 +1291,7 @@ export const flangeProductContent = {
       ['/products/flanges/blind-flange-for-water-infrastructure/', 'Blind flanges for water infrastructure'],
       ['/products/flanges/threaded-flange-for-water-infrastructure/', 'Threaded flanges for water lines'],
       ['/materials/duplex-2205-flanges/', 'UNS S31803 / S32205 flanges'],
+      ['/blogs/forged-flange-vs-plate-flange/', 'When a flange cut from plate is fine'],
     ],
   },
 

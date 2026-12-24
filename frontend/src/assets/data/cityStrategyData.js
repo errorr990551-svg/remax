@@ -1020,10 +1020,10 @@ export const cityStrategyData = {
             },
             {
               "@type": "Question",
-              "name": "Do you supply IBR-certified flanges for boiler steam lines?",
+              "name": "Can you supply IBR flanges for boiler steam lines?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, with relevant inspection documentation and mill test certificates per specification."
+                "text": "Write IBR on the enquiry, with the pressure and the State, and the quote will say if the flanges can be supplied with the certificate. Since October 2026 it is Form IV (Part D) of the Indian Boiler Regulations, 2026. Before that it was Form III-C."
               }
             },
             {
@@ -1291,8 +1291,8 @@ export const cityStrategyData = {
         "answer": "No. Ammonia attacks copper and its alloys; use steel flanges - A105 for typical cold-store temperatures, A350 LF2 where the design metal temperature is below -29 °C."
       },
       {
-        "question": "Do you supply IBR-certified flanges for boiler steam lines?",
-        "answer": "Yes, with relevant inspection documentation and mill test certificates per specification."
+        "question": "Can you supply IBR flanges for boiler steam lines?",
+        "answer": "Write IBR on the enquiry, with the pressure and the State, and the quote will say if the flanges can be supplied with the certificate. Since October 2026 it is Form IV (Part D) of the Indian Boiler Regulations, 2026. Before that it was Form III-C."
       },
       {
         "question": "What is the difference between A105 and A350 LF2?",

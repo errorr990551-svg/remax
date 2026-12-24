@@ -142,7 +142,7 @@ const sections = [
           'IBR pieces go to their own rack. Without the form next to it, an IBR flange looks like any other.',
         ]} />
         <Callout title="Lots certified under the 1950 regulations">
-          <p>If you still have flanges in the store with a Form III-C, ask your boiler inspector if they can go into a new line, and get the answer in writing. Suppliers say the old forms remain valid. We did not find that rule in the Gazette text, so we do not promise it.</p>
+          <p>If you still have flanges in the store with a Form III-C, ask your boiler inspector if they can go into a new line, and get the answer in writing. Suppliers say that such lots simply keep their old form numbers. We did not find a rule on this in the Gazette text, so we do not promise it.</p>
         </Callout>
       </>
     ),

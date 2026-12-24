@@ -282,6 +282,7 @@ const related = [
   ['/blogs/class-150-vs-class-300-flange/', 'Class 150 vs Class 300', 'Avoid paying for a class you don’t need.'],
   ['/blogs/a105-vs-a350-lf2/', 'A105 vs A350 LF2', 'Which carbon steel suits cold lines.'],
   ['/blogs/raised-face-vs-flat-face-flange/', 'Raised face vs flat face', 'The facing mistake that cracks cast iron.'],
+  ['/blogs/forged-flange-vs-plate-flange/', 'Forged or plate flange', 'Why two quotes for one list can be far apart.'],
   ['/blogs/forged-vs-wrought-fittings/', 'Forged vs wrought fittings', 'Add the fittings for the same line.'],
 ];
 
