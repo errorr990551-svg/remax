@@ -134,7 +134,7 @@ const OilAndGasFittings = () => {
               For carbon and low-alloy steel fittings in sour service, NACE MR0175 imposes strict requirements:
             </p>
             <ul className="list-disc pl-6 mb-10 space-y-2 text-slate-600 marker:text-[#D71920]">
-              <li><strong>Maximum Hardness:</strong> Generally 22 HRC (approx. 250 HBW) to prevent SSC.</li>
+              <li><strong>Maximum Hardness:</strong> Generally 22 HRC (about 237 HBW), and 187 HBW for A105 forgings, to prevent SSC.</li>
               <li><strong>Heat Treatment:</strong> Specific cycles like Quench and Temper are often required.</li>
               <li><strong>Chemistry:</strong> Restrictions on Carbon Equivalent (CE), sulfur, and phosphorus.</li>
             </ul>

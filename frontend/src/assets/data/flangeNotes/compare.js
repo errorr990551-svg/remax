@@ -32,7 +32,7 @@ Certificate: EN 10204 3.1`,
     facts: [
       ['Close a pipe end for good', 'Blind flange'],
       ['Isolate a line now and then', 'Spectacle blind'],
-      ['Isolate once, in an emergency', 'Paddle blank between the flanges'],
+      ['Isolate once, for one job', 'Paddle blank between the flanges'],
       ['Standards', 'ASME B16.5 for blinds, ASME B16.48 for spectacle blinds'],
       ['Studs', 'A spectacle blind needs longer ones'],
       ['Gaskets', 'One for a blind flange, two for a spectacle blind'],
@@ -120,19 +120,19 @@ Certificate: EN 10204 3.1`,
     after: 'The stub end adds back some stainless, and its weight depends on the schedule and the length. In thin schedules it is a small part of the weld neck\'s weight.',
     bulk: ['Work out the saving on your own list', [
       'Take the large stainless sizes first. For each one ask for two prices: a weld neck in the pipe grade, and a carbon steel lap joint flange with a stub end. The small sizes rarely change the answer.',
-      'Add one more thing to the lap joint side: the coating of the carbon steel ring. Bare steel next to stainless rusts and stains the pipe, and food and pharma plants may not accept it.',
+      'Add one more thing to the lap joint side: the coating of the carbon steel ring. Bare steel next to stainless rusts and stains the pipe, and food and pharma plants may not accept it. Where fire is a risk, ask if zinc is allowed, because molten zinc can crack stainless steel.',
       'If the project has a fixed piping specification, ask for the change in writing. A lap joint is a change of design and not only of price.',
     ]],
     order: `1. Weld neck flange, NPS 8, Class 150, RF, Sch 10S, ASTM A182 F316L, ASME B16.5: 40 pcs
 Alternative:
-2. Lap joint flange, NPS 8, Class 150, ASTM A105 galvanised, ASME B16.5: 40 pcs
+2. Lap joint flange, NPS 8, Class 150, ASTM A105, finish: painted / galvanised, ASME B16.5: 40 pcs
 3. Stub end, NPS 8, Sch 10S, ASTM A403 WP316L, ASME B16.9: 40 pcs (quote if you can supply)
 Certificate: EN 10204 3.1 for all`,
     check: [
       'Lap joint: the flange turns freely behind the stub.',
       'Weld neck: bore equals the pipe bore.',
     ],
-    src: ['b165', 'b169'],
+    src: ['b165', 'b169', 'lme'],
   },
   '/blogs/blind-flange-vs-blank-flange/': {
     h1: 'Blind Flange or Blank Flange: Is It the Same Part?',
@@ -147,7 +147,7 @@ Certificate: EN 10204 3.1 for all`,
     after: 'These are blind flanges to ASME B16.5. If the part in your drawing is much thinner and has no bolt holes, you need a line blank to B16.48.',
     bulk: ['One word, three parts: how to stop a wrong delivery', [
       'Purchase departments copy the word from the site request. The site says "blank" and means a spade. The office orders a blind. Ask one question before the order goes out: are there bolt holes in it?',
-      'Undrilled blanks are useful stock for a workshop. One disc in each size can become a Class 150 blind, a PN 16 blind or a tapped one when the need comes. Ask for them faced on both sides and with the heat number stamped on the edge.',
+      'Undrilled blanks are useful stock for a workshop. One disc, cut a little oversize, can become a Class 150 blind, a PN 16 blind or a tapped one when the need comes. Ask for them faced on both sides and with the heat number stamped on the edge.',
       'For a hydrotest, both parts can close the line, but the thin one needs checking. Ask your engineer before a spade is used as a test end.',
     ]],
     order: `1. Blind flange, NPS 6, Class 150, RF, drilled, ASTM A105N, ASME B16.5: 30 pcs
@@ -176,7 +176,7 @@ Certificate: EN 10204 3.1`,
       'Before a large order, start with a small one. Ten flanges with full papers show more than any certificate on a wall: how the marking looks, how fast questions are answered and whether the numbers agree.',
       'For lots of several hundred pieces, agree the inspection plan with the order: how many are measured, how many are tested and what happens if one fails. ISO 2859-1 gives ready sampling tables that both sides can use.',
     ]],
-    order: `Flange list attached: type, NPS, class, face, schedule, grade, quantity for each line
+    order: `Flange list: type, NPS, class, face, schedule, grade, quantity for each line
 Vendor papers needed: ISO 9001, GST, Udyam, sample 3.1 certificate, quality plan
 Trial lot: __ pcs of line __
 Inspection plan: sampling to ISO 2859-1 / 100% / your procedure

@@ -397,7 +397,7 @@ export const exportCitiesData = {
       "region": "Eastern Province (provincial seat)",
       "paragraphs": [
         "Dammam is the seat and largest city of Saudi Arabia's Eastern Province, an industrial port on the Persian Gulf coast with 1,386,166 residents in 2022, the fifth-largest city in the kingdom. It is the core of Greater Dammam, which takes in the governorates of Khobar and Qatif and had 2,743,318 residents in 2022, the country's third-largest metropolitan area. King Abdulaziz Port in Dammam, described as the largest port on the Persian Gulf, is where our Eastern Province shipments are discharged.",
-        "Dammam orders often serve oil, gas and petrochemical work across the province, where line classes run higher than in building services. We supply weld neck and RTJ flanges up to Class 2500, NACE MR0175 / ISO 15156 statements for sour service, where carbon steel is limited to 22 HRC, and hardness tests before dispatch when the order asks for them. If the end user's specification requires an approved manufacturer, raise it in the RFQ so it is checked before we quote."
+        "Dammam orders often serve oil, gas and petrochemical work across the province, where line classes run higher than in building services. We supply weld neck and RTJ flanges up to Class 2500, NACE MR0175 / ISO 15156 statements for sour service, where A105 is limited to 187 HBW and other carbon steel to 22 HRC, and hardness tests before dispatch when the order asks for them. If the end user's specification requires an approved manufacturer, raise it in the RFQ so it is checked before we quote."
       ],
       "industries": [
         "Oil and gas maintenance contractors",
@@ -413,7 +413,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "Do you supply sour-service flanges to Dammam?",
-        "a": "Yes, on order. Carbon steel flanges for sour service are heat treated to meet NACE MR0175 / ISO 15156, which caps hardness at 22 HRC; A105 needs normalising, or normalising and tempering. A NACE statement goes with the mill test certificate."
+        "a": "Yes, on order. Carbon steel flanges for sour service are heat treated to meet NACE MR0175 / ISO 15156. A105 is normalised, or normalised and tempered, and held to 187 HBW; other carbon steel is held to 22 HRC. A NACE statement goes with the mill test certificate."
       },
       {
         "q": "Can one shipment to Dammam mix flange types and classes?",
@@ -1100,7 +1100,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "What does sour service add to a Dhahran order?",
-        "a": "The flange must meet NACE MR0175/ISO 15156: A105 is supplied normalised, or normalised and tempered, with hardness at 22 HRC or below, reported with the mill certificate. Mark it on each RFQ line it applies to."
+        "a": "The flange must meet NACE MR0175/ISO 15156: A105 is supplied normalised, or normalised and tempered, with hardness at 187 HBW or below, reported with the mill certificate. Mark it on each RFQ line it applies to."
       },
       {
         "q": "When do we need a 3.2 certificate?",
@@ -2549,7 +2549,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What does sour service change on a carbon steel flange order?",
-        "a": "The flange must meet NACE MR0175/ISO 15156: A105 is supplied normalised, or normalised and tempered, with hardness held at 22 HRC or below, and the result is reported with the mill certificate. Mark sour service on the RFQ line by line so nothing is missed."
+        "a": "The flange must meet NACE MR0175/ISO 15156: A105 is supplied normalised, or normalised and tempered, with hardness held at 187 HBW or below, and the result is reported with the mill certificate. Mark sour service on the RFQ line by line so nothing is missed."
       }
     ]
   },
@@ -4079,7 +4079,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What hardness limit applies in sour service?",
-        "a": "Under NACE MR0175/ISO 15156, A105 is supplied normalised, or normalised and tempered, with hardness at 22 HRC or below, reported on the mill certificate."
+        "a": "Under NACE MR0175/ISO 15156, A105 is supplied normalised, or normalised and tempered, with hardness at 187 HBW or below, reported on the mill certificate."
       },
       {
         "q": "Can shutdown spares be inspected before dispatch?",
@@ -4561,7 +4561,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What does sour service need on A105?",
-        "a": "Under NACE MR0175/ISO 15156, normalised or normalised and tempered material with hardness at 22 HRC or below, reported with the mill certificate."
+        "a": "Under NACE MR0175/ISO 15156, normalised, or normalised and tempered, with hardness at 187 HBW or below for A105 and 22 HRC or below for other carbon steel, reported with the mill certificate."
       },
       {
         "q": "How close is the port to Safwa?",
@@ -5327,7 +5327,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "What does sour service mean for the flanges we order?",
-        "a": "Under NACE MR0175/ISO 15156, carbon steel flanges must be normalised or normalised and tempered, with hardness at 22 HRC or below, and that is reported on the certificate. Mark each sour line on the RFQ."
+        "a": "Under NACE MR0175/ISO 15156, carbon steel flanges must be normalised, or normalised and tempered. A105 is held to 187 HBW and other carbon steel to 22 HRC, and the reading is on the certificate. Mark each sour line on the RFQ."
       },
       {
         "q": "What are the main dimensions of an NPS 6 Class 900 flange?",

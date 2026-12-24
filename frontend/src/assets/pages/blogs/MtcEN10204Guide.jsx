@@ -147,7 +147,7 @@ const MtcEN10204Guide = () => {
               <div className="border border-slate-200 rounded-xl p-5 bg-white">
                 <h3 className="font-bold text-slate-900 mb-2">What does "EN 10204 3.1 with NACE MR0175" mean?</h3>
                 <p className="text-sm text-slate-600">
-                  It certifies that the material meets both EN 10204 3.1 specific testing rules and NACE MR0175 / ISO 15156 sour service limits—specifically maximum hardness (typically ≤ 22 HRC / 237 HBW) and strict sulfur/phosphorus ceilings to prevent sulfide stress cracking.
+                  It is a 3.1 certificate, based on tests of the material supplied, that also states the material meets NACE MR0175 / ISO 15156 for sour (H2S) service. The main points are an accepted heat treatment and the hardness limit: 187 HBW for A105 forgings and 22 HRC for most other carbon and low-alloy steel.
                 </p>
               </div>
             </div>

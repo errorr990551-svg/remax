@@ -71,7 +71,7 @@ const WeldNeck = () => {
     { label: "Pressure Classes", value: "150#, 300#, 400#, 600#, 900#, 1500#, 2500# (ASME B16.5); PN6 to PN400 (DIN/EN)" },
     { label: "Pipe Schedule", value: "SCH 10S, 20, 40, 80, 120, 160, XXS — bore machined to match exact pipe schedule" },
     { label: "Face Types", value: "RF (Raised Face), FF (Flat Face), RTJ (Ring Type Joint), T&G, M&F" },
-    { label: "Standards", value: "ANSI/ASME B16.5, B16.47 Series A & B, EN 1092-1, DIN 2633/2635, JIS B2220, BS 4504, MSS SP-44, API 6A, API 605, GOST, AWWA" },
+    { label: "Standards", value: "ANSI/ASME B16.5, B16.47 Series A & B, EN 1092-1, DIN 2633/2635, JIS B2220, BS 4504, MSS SP-44, API 605, GOST, AWWA" },
     { label: "Weld Type", value: "Single full-penetration V-groove butt weld (1 weld only)" },
     { label: "MTC", value: "EN 10204 3.1 standard; 3.2 on request; NACE MR0175/MR0103 available" },
     { label: "Bore", value: "Machined to the pipe schedule ordered (SCH 10S to XXS) or to a specified ID" },

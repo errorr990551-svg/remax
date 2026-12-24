@@ -50,6 +50,7 @@ const weights = ({ type, types, cls, nps, cols, sch = '40', density = 7.85, what
     cols.length === 1 && only === 'kg' ? 'Weight in kg per piece.' : '',
     only === 'pcs' ? 'Whole pieces in 1,000 kg, one size at a time.' : '',
     `Worked out from ASME B16.5 dimensions for ${what} with a raised face${bored ? `, bored to Sch ${sch}` : ''}. Use it to plan freight and lifting. The packing list has the real weights.`,
+    cols.includes('ring') && cols.includes('kg') ? 'The ring joint face adds a little weight.' : '',
     cols.includes('tf') ? 'Thickness is without the raised face.' : '',
     rows.some((r) => r.includes(DASH)) ? 'A dash means ASME B16.5 does not list that size.' : '',
   ].filter(Boolean).join(' ');

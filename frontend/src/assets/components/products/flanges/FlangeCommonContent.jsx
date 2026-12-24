@@ -154,14 +154,12 @@ export const StandardsTable = () => {
     { std: "JIS B2220", flag: "🇯🇵", scope: "Japanese Industrial Standard" },
     { std: "BS 4504 / BS 10 Table D/E/F/H", flag: "🇬🇧", scope: "British Standard" },
     { std: "MSS SP-44", flag: "🇺🇸", scope: "Large diameter steel pipeline flanges" },
-    { std: "API 6A", flag: "🇺🇸", scope: "Wellhead and Christmas tree equipment" },
     { std: "API 605", flag: "🇺🇸", scope: "Large diameter carbon steel flanges" },
     { std: "AWWA C207", flag: "🇺🇸", scope: "Water works flanges" },
     { std: "GOST 12820 / 12821", flag: "🇷🇺", scope: "Russian/CIS standard" },
     { std: "AS 2129 / AS 4087 / AS/NZS 4331.1", flag: "🇦🇺", scope: "Australian standard" },
     { std: "KS B1503", flag: "🇰🇷", scope: "Korean standard" },
     { std: "ISO 7005-1 / ISO 9624", flag: "🌐", scope: "International standard" },
-    { std: "SAE J518", flag: "🇺🇸", scope: "Hydraulic flanged tube fittings" },
     { std: "GB Standard", flag: "🇨🇳", scope: "Chinese national standard" }
   ];
 
@@ -346,7 +344,7 @@ export const TestingInspection = () => {
     { title: "Ultrasonic Testing (UT)", desc: "Volumetric check for internal laminations, inclusions and forging defects, carried out where the order or the service calls for it." },
     { title: "Hydrostatic Testing", desc: "Carried out when the purchase order specifies it; state the test pressure and hold time on your RFQ." },
     { title: "Face Finish Check", desc: "Raised and flat faces are machined with a serrated finish of 125–250 µin Ra (3.2–6.3 µm) unless your order asks for a smooth or other finish." },
-    { title: "Hardness Testing", desc: "Confirms the heat treatment. For sour service to NACE MR0175 / ISO 15156, carbon steel is limited to 22 HRC maximum: state NACE on the RFQ." },
+    { title: "Hardness Testing", desc: "Confirms the heat treatment. For sour service to NACE MR0175 / ISO 15156, A105 is limited to 187 HBW and other carbon steel to 22 HRC: state NACE on the RFQ." },
     { title: "Charpy Impact Testing", desc: "For low-temperature service. ASTM A350 LF2 Class 1 is impact tested at −46 °C (−50 °F); A105 is not impact tested unless the order adds it." },
     { title: "Marking Check", desc: "ASME B16.5 flanges are marked to the MSS SP-25 system: maker, material grade, size, class and the B16 designation. On arrival, match the heat number on each flange to its MTC." }
   ];

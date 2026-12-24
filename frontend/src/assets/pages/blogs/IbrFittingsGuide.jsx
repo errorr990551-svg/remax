@@ -1,197 +1,195 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { Home, ChevronRight, Clock, User, FileText, CheckCircle2, ShieldCheck, Flame, Droplets } from 'lucide-react';
-import MetaTags from '../../components/common/MetaTags.jsx';
-import TrustBar from '../../components/common/TrustBar.jsx';
+import BuyerGuide, { A, P, H3, Tbl, Ticks, Steps, Callout, OrderText } from '../../components/common/BuyerGuide.jsx';
 
-const IbrFittingsGuide = () => {
-  return (
-    <div className="min-h-screen bg-slate-50 pt-20 font-sans">
-      <MetaTags 
-        title="IBR Approved Pipe Fittings Guide: Rules & MTC | Remax"
-        description="Complete guide to IBR (Indian Boiler Regulations) approved pipe fittings and flanges. Form III-C, Form IV-A, inspection procedures, and steam piping compliance."
-        keywords="IBR approved fittings, Indian Boiler Regulations 1950, Form III-C certificate, IBR steam piping, boiler quality fittings, IBR flange manufacturer Mumbai"
-      />
-      
-      {/* Breadcrumb Header */}
-      <div className="bg-[#0F172A] text-white py-12">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2 text-sm text-slate-400 mb-6">
-            <Link to="/" aria-label="Home" className="hover:text-[#D71920] transition-colors"><Home size={14} aria-hidden="true" /></Link>
-            <ChevronRight size={14} />
-            <Link to="/blogs/" className="hover:text-[#D71920] transition-colors">Blogs</Link>
-            <ChevronRight size={14} />
-            <span className="text-[#f87171] font-medium truncate">IBR Approved Fittings Guide</span>
-          </div>
-          <div className="inline-block bg-[#D71920] text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
-            Statutory & Boiler Compliance
-          </div>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            The Complete Guide to IBR Approved Pipe Fittings & Flanges: Standards, Forms & Testing
-          </h1>
-          <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
-            <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Quality & IBR Directorate</span>
-            <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • Indian Boiler Regulations 1950</span>
-          </div>
-        </div>
-      </div>
+// Written from the 2026 regulations (Gazette copy) and the Boilers Act, 2025.
+// The owner has not confirmed that we hold an IBR approval, so the page says "the quote will say", never "we are IBR approved".
 
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        <div className="bg-white rounded-2xl shadow-lg p-6 md:p-12">
-          
-          <div className="prose prose-slate max-w-none">
-            <p className="text-lg text-slate-700 leading-relaxed font-medium mb-6">
-              In India and across global engineering projects executing steam generation lines, <strong>Indian Boiler Regulations (IBR 1950)</strong> compliance is a statutory legal mandate. Installing uncertified fittings on lines carrying steam over 1.0 bar (14.2 psi) is a punishable offense that risks severe plant shutdowns. Understanding how IBR governs forged fittings, buttweld components, and flanges ensures flawless safety, statutory approvals, and audit compliance.
-            </p>
-
-            <TrustBar className="my-8" />
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              1. What Constitutes an IBR Pipe Fitting?
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Under Chapter VIII of the Indian Boiler Regulations, any piping component used in a steam line, boiler feed water circuit, or blowdown header must be manufactured from IBR-approved well-known steelmakers and stamped under the supervision of an authorized Inspector of Boilers.
-            </p>
-            <div className="grid md:grid-cols-2 gap-4 my-6 not-prose">
-              <div className="p-5 bg-slate-50 rounded-xl border border-slate-200">
-                <h4 className="font-bold text-slate-900 mb-1 flex items-center gap-2">
-                  <Flame className="text-[#D71920] w-5 h-5" /> Steam Piping Scope
-                </h4>
-                <p className="text-sm text-slate-600">
-                  Any pipe or fitting through which steam passes at a design pressure exceeding 3.5 kg/cm² (gauge) or where pipe diameter exceeds 254 mm (10 in) at any pressure.
-                </p>
-              </div>
-              <div className="p-5 bg-slate-50 rounded-xl border border-slate-200">
-                <h4 className="font-bold text-slate-900 mb-1 flex items-center gap-2">
-                  <Droplets className="text-blue-600 w-5 h-5" /> Boiler Feed Water Scope
-                </h4>
-                <p className="text-sm text-slate-600">
-                  Piping delivering feed water from the economizer to the boiler drum under full design pressure and elevated feed water temperatures.
-                </p>
-              </div>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              2. Mandatory Statutory Forms: Form III-C vs. Form IV-A
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              The validity of an IBR fitting rests on its legal certificate signed by an authorized inspecting authority:
-            </p>
-            <div className="overflow-x-auto my-6 not-prose">
-              <table className="w-full text-sm text-left border border-slate-200 rounded-lg overflow-hidden">
-                <thead className="bg-[#0F172A] text-white">
-                  <tr>
-                    <th className="p-3">Certificate Type</th>
-                    <th className="p-3">Governing Regulation</th>
-                    <th className="p-3">Components Covered</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-200">
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Form III-C</td>
-                    <td className="p-3 text-slate-700">Regulation 4(g) & 361</td>
-                    <td className="p-3 font-bold text-emerald-700">
-                      Pipe fittings, buttweld bends, tees, reducers, forged socket weld fittings, and flanges
-                    </td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">Form III-A</td>
-                    <td className="p-3 text-slate-700">Regulation 4(e)</td>
-                    <td className="p-3 text-slate-700">Pipes and tubes manufactured from seamless or welded billets</td>
-                  </tr>
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Form IV-A</td>
-                    <td className="p-3 text-slate-700">Regulation 4(c)</td>
-                    <td className="p-3 text-slate-700">Raw steel forgings, cast steel, and plate materials before machining</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              3. Raw Material & Testing Requirements
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              IBR requires complete end-to-end traceability from raw melt heat to final dimensional inspection:
-            </p>
-            <ul className="list-disc pl-6 mb-6 space-y-2 text-slate-600">
-              <li>
-                <strong>Raw Material Pedigree:</strong> Steel must originate from an IBR-recognized "Well Known Steel Maker" or be re-inspected and cleared by the Directorate of Steam Boilers.
-              </li>
-              <li>
-                <strong>Mechanical Testing:</strong> Tensile strength, yield point, elongation, and flattening/bend tests conducted in an IBR-approved laboratory in the presence of an inspector.
-              </li>
-              <li>
-                <strong>Hydraulic Proof Testing:</strong> Every completed fitting or flange must withstand a hydro test pressure equal to at least 1.5 times the design operating pressure.
-              </li>
-              <li>
-                <strong>Mandatory Hard Stamping:</strong> Each fitting bears the inspector's official symbol, heat number, manufacturer symbol (RF), and design pressure rating.
-              </li>
-            </ul>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              4. Common Material Grades for IBR Service
-            </h2>
-            <div className="grid md:grid-cols-3 gap-4 my-6 not-prose">
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs font-bold text-[#D71920] uppercase block mb-1">Carbon Steel</span>
-                <h4 className="font-bold text-slate-900 mb-2">ASTM A105 / A234 WPB</h4>
-                <p className="text-xs text-slate-600">For saturated steam and boiler feed lines up to 400°C (750°F).</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs font-bold text-[#D71920] uppercase block mb-1">Low Alloy (P11/P22)</span>
-                <h4 className="font-bold text-slate-900 mb-2">ASTM A182 F11 / F22</h4>
-                <p className="text-xs text-slate-600">For superheated steam and reheater piping operating from 450°C to 540°C.</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs font-bold text-[#D71920] uppercase block mb-1">High Alloy (P91)</span>
-                <h4 className="font-bold text-slate-900 mb-2">ASTM A182 F91</h4>
-                <p className="text-xs text-slate-600">For supercritical and ultra-supercritical boiler headers up to 600°C.</p>
-              </div>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              Frequently Asked Questions
-            </h2>
-            <div className="space-y-6 my-6 not-prose">
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">Can imported fittings be used under IBR regulations?</h3>
-                <p className="text-sm text-slate-600">
-                  Yes, provided the foreign manufacturing mill holds recognition as a "Well-Known Forge/Steel Maker" by the Central Boilers Board (CBB) of India, or the fittings are inspected prior to dispatch by an authorized inspection agency (e.g., Lloyd's, BV, SGS, TUV) recognized under IBR Appendix C.
-                </p>
-              </div>
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">What is the difference between an IBR MTC and a standard EN 10204 3.1 MTC?</h3>
-                <p className="text-sm text-slate-600">
-                  A standard EN 10204 3.1 MTC is issued solely by the manufacturer's quality control department. An IBR Form III-C certificate requires countersigning and physical stamping by a designated statutory government Boiler Inspector, providing legal proof of compliance for plant registration.
-                </p>
-              </div>
-            </div>
-
-            {/* CTAs */}
-            <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">
-              <h3 className="text-2xl font-bold mb-3">Order IBR Approved Forged Flanges & Fittings</h3>
-              <p className="text-slate-300 text-sm max-w-xl mx-auto mb-6">
-                Remax Forge supplies fully certified IBR Form III-C forged fittings, buttweld elbows, and flanges tested under Directorate of Steam Boilers inspection with complete material heat traceability.
-              </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <Link to="/products/forged-fittings/" className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Forged Fittings
-                </Link>
-                <Link to="/products/flanges/" className="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors border border-slate-700">
-                  Flanges Catalog
-                </Link>
-                <Link to="/contact/" className="bg-white hover:bg-slate-100 text-slate-900 font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Submit IBR RFQ
-                </Link>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+const QUOTE = {
+  product: 'Flanges and fittings for an IBR steam line',
+  message: 'IBR line: main steam / feed water / other: __\nPressure and temperature: __ kg/cm², __ °C\nItems (type, NPS, class or schedule, face, material, quantity):\n1. \n2. \nCertificate: IBR Form IV (Part D), formerly Form III-C, and EN 10204 3.1\nState where the boiler stands: \nInspecting authority, if fixed: \nNeeded by: ',
+  label: 'Get a quote for an IBR line',
 };
+
+const ORDER = `1. Weld neck flange, NPS 4, Class 600, RF, Sch 80, ASTM A105N, carbon 0.25% max, ASME B16.5: 40 pcs
+2. Weld neck flange, NPS 6, Class 900, RTJ, Sch 120, ASTM A182 F22 Class 3, ASME B16.5: 12 pcs
+Line: main steam / feed water, __ kg/cm², __ °C
+Certificate: IBR Form IV (Part D), formerly Form III-C, plus EN 10204 3.1
+Inspecting authority: boiler directorate of __ / third party __
+Stamp on each piece: heat number, grade, size, class, IBR, PO number
+State where the boiler stands:
+Delivery town and date:`;
+
+const sections = [
+  {
+    id: 'changed',
+    title: 'What changed in October 2026',
+    body: (
+      <>
+        <P>The Indian Boiler Regulations, 2026 replaced the regulations of 1950. They were made under the Boilers Act, 2025 and published in the Gazette of India in October 2026. The forms were renumbered. Many tenders, drawings and piping specifications still use the old names.</P>
+        <Tbl
+          label="Old and new form numbers under the Indian Boiler Regulations"
+          head={['What you are buying', 'Form now (2026)', 'Old name (1950)']}
+          rows={[
+            ['Flanges, pipe fittings, valves and mountings', 'Form IV (Part D)', 'Form III-C'],
+            ['Pipes', 'Form IV (Part B)', 'Form III-A'],
+            ['Tubes', 'Form IV (Part C)', 'Form III-B'],
+            ['Plate and bar: the steel maker’s certificate', 'Form V (Part A)', 'Form IV'],
+          ]}
+        />
+        <P>Look at the last row. “Form IV” used to mean the steel maker’s certificate. Now it is the family of forms for pipes, tubes and fittings. If a supplier offers “Form IV”, ask which part, and under which year’s regulations.</P>
+        <P>Until your own specification is updated, write both names on the order: <strong>IBR Form IV (Part D), formerly Form III-C</strong>.</P>
+      </>
+    ),
+  },
+  {
+    id: 'covered',
+    title: 'Does your line need it?',
+    body: (
+      <>
+        <P>The Boilers Act, 2025 says what a steam pipe is, and it includes every fitting connected to that pipe. So a flange follows the line it sits on.</P>
+        <Tbl
+          label="Which lines fall under the Boilers Act, 2025"
+          head={['Line', 'Under the boiler rules?']}
+          rows={[
+            ['Steam above 3.5 kg/cm² (gauge)', 'Yes, in any pipe size'],
+            ['Steam above 1 kg/cm² (gauge) in a pipe over 254 mm inside diameter', 'Yes'],
+            ['Feed water pipe that leads to the boiler', 'Yes, the Act names feed pipes too'],
+            ['Steam at a lower pressure in a smaller pipe', 'Not as a steam pipe. Ask your boiler inspector if it is part of the boiler.'],
+            ['Cooling water, compressed air, fire water, fuel oil and process lines', 'No. An EN 10204 3.1 certificate is the usual paper.'],
+          ]}
+        />
+        <P>On a boiler house list, mark IBR only on the lines that need it. Every IBR lot has to be inspected while it is made, and that costs time.</P>
+      </>
+    ),
+  },
+  {
+    id: 'signs',
+    title: 'Who signs the form, and when',
+    body: (
+      <>
+        <P>Regulation 12 asks for a certificate of manufacture and test, signed by the maker and by the Inspecting Authority, for fittings “during manufacture”. Those two words matter most to a buyer. The inspector has to be there while the flanges are being made. Nobody can add the form to finished flanges afterwards.</P>
+        <Steps items={[
+          'Write IBR on the enquiry, with the pressure, the temperature and the State where the boiler stands.',
+          'The quote says if the maker can supply the item with the form, and who will inspect.',
+          'The inspecting authority identifies the steel: heat number, chemistry and the steel maker’s certificate.',
+          'The tests are done and witnessed, and the flanges are stamped.',
+          'The maker and the inspecting authority sign the form for that lot.',
+        ]} />
+        <P>The 2026 regulations also provide for third-party inspecting authorities at every stage, next to the boiler directorates of the States. Ask your own inspector which ones they accept before you name one on the order.</P>
+        <H3>Buying from stock or from a trader</H3>
+        <P>Stock can have the form if it was inspected when it was made. The regulations accept a photocopy, but only if the maker or the inspecting authority that signed the original has endorsed it. Ask the trader for that endorsed copy, with your quantity and heat numbers, before you pay.</P>
+      </>
+    ),
+  },
+  {
+    id: 'papers',
+    title: 'IBR form, 3.1 and 3.2 are three different papers',
+    body: (
+      <>
+        <Tbl
+          label="IBR form compared with EN 10204 3.1 and 3.2 certificates"
+          head={['Paper', 'Who signs', 'What it is for']}
+          rows={[
+            ['EN 10204 3.1', 'The maker’s own inspector', 'Shows the test results of the heat you receive'],
+            ['EN 10204 3.2', 'The maker’s inspector and an inspector named by the buyer or the rules', 'Shows the same results, confirmed by a second party'],
+            ['IBR Form IV (Part D)', 'The maker and the inspecting authority', 'Lets the boiler inspector accept the flange on a steam or feed line'],
+          ]}
+        />
+        <P>A 3.1 certificate does not replace the IBR form, and neither does a 3.2. For a steam line you normally file the IBR form and keep the 3.1 with it. Our guide to <A to="/blogs/mtc-en10204-explained/">EN 10204 certificates</A> explains the first two in detail.</P>
+      </>
+    ),
+  },
+  {
+    id: 'grades',
+    title: 'Grades and extra points in Indian specifications',
+    body: (
+      <>
+        <Tbl
+          label="Flange and fitting grades for steam and feed water lines"
+          head={['Line temperature', 'Flange', 'Butt weld fitting']}
+          rows={[
+            ['Up to about 425 °C', 'ASTM A105N', 'ASTM A234 WPB'],
+            ['Up to about 590 °C', 'ASTM A182 F11 or F22', 'ASTM A234 WP11 or WP22'],
+            ['Modern main steam and reheat lines', 'ASTM A182 F91', 'ASTM A234 WP91'],
+          ]}
+        />
+        <P>The design sets the grade. The regulations allow carbon steel flanges that are forged, cast or cut from plate, but a project specification is often stricter and asks for forged ones.</P>
+        <P>The standard flange notes of Engineers India show what large plants add on top. They ask for the original IBR certificate, or at least a photocopy attested by the local boiler inspector, and they hold the carbon in IBR carbon steel flanges to 0.25% maximum. ASTM A105 alone allows more, so write the limit on the order if your specification has it.</P>
+      </>
+    ),
+  },
+  {
+    id: 'order',
+    title: 'Order text you can copy',
+    body: (
+      <>
+        <OrderText product="Flanges and fittings for an IBR steam line" text={ORDER} />
+        <P>Put IBR and non-IBR items on separate lines, even when the flange is the same. One heat for each size and grade also helps, because every heat needs its own tests and its own entry on the form.</P>
+      </>
+    ),
+  },
+  {
+    id: 'arrival',
+    title: 'When the goods arrive',
+    body: (
+      <>
+        <Ticks items={[
+          'The form is the original, or a copy endorsed by the maker or by the authority that signed it.',
+          'It says Part D for flanges and fittings. Lots made before October 2026 can say Form III-C.',
+          'Heat numbers, sizes and quantities on the form match the pieces in the box.',
+          'Chemistry, heat treatment and test results are filled in, and carbon is within your limit.',
+          'The stamps you ordered are on every piece and can be read.',
+          'IBR pieces go to their own rack. Without the form next to it, an IBR flange looks like any other.',
+        ]} />
+        <Callout title="Lots certified under the 1950 regulations">
+          <p>If you still have flanges in the store with a Form III-C, ask your boiler inspector if they can go into a new line, and get the answer in writing. Suppliers say the old forms remain valid. We did not find that rule in the Gazette text, so we do not promise it.</p>
+        </Callout>
+      </>
+    ),
+  },
+];
+
+const faqs = [
+  { q: 'What is the new name of IBR Form III-C?', a: 'Form IV (Part D). The Indian Boiler Regulations, 2026 renumbered the forms in October 2026. It is the certificate of manufacture and test for boiler mountings and steam-pipe fittings, and it covers flanges on steam lines.' },
+  { q: 'Can I use a flange with only an EN 10204 3.1 certificate on an IBR line?', a: 'Not in place of the IBR form. The 3.1 is signed by the maker alone. Regulation 12 asks for a certificate signed by the maker and by the inspecting authority during manufacture.' },
+  { q: 'Can the IBR certificate be made after the flanges are finished?', a: 'No. The inspecting authority signs for work seen during manufacture. If you find out late that a line is under the boiler rules, order new flanges with the form or ask your boiler inspector what they will accept.' },
+  { q: 'Is a photocopy of the IBR certificate accepted?', a: 'Yes, if the maker or the inspecting authority that signed the original has endorsed the copy. Some project specifications still ask for the original.' },
+  { q: 'From what pressure does a steam line fall under IBR?', a: 'Above 3.5 kg/cm² gauge in any size, and above 1 kg/cm² gauge if the pipe is more than 254 mm inside diameter. The Boilers Act, 2025 includes the fittings on that pipe.' },
+  { q: 'Do cooling water flanges in a power plant need an IBR certificate?', a: 'No. Cooling water, service water, air and fire water lines are not steam or feed pipes. Slip-on flanges with a 3.1 certificate are common there.' },
+  { q: 'Can Remax supply flanges with an IBR certificate?', a: 'Write IBR on your enquiry with the line, the pressure and the State. The written quote will say if we can supply the item with the certificate, before you place an order.' },
+];
+
+const IbrFittingsGuide = () => (
+  <BuyerGuide
+    crumbs={[['/blogs/', 'Blogs']]}
+    crumb="IBR flanges and fittings"
+    h1="IBR Flanges and Pipe Fittings: Which Form to Ask For and Who Signs It"
+    answer="Flanges and fittings on a steam line above 3.5 kg/cm² in India need a certificate under the Indian Boiler Regulations. Since October 2026 it is called Form IV (Part D). Before that it was Form III-C. The maker and an inspecting authority sign it while the parts are being made, so it has to be on the order from the start."
+    quote={QUOTE}
+    sections={sections}
+    faqs={faqs}
+    related={[
+      ['/products/flanges/weld-neck-flange-for-power-generation/', 'Weld neck flanges for power plants', 'Weights, grades and order text for steam and feed lines.'],
+      ['/products/flanges/alloy-weld-neck-flange-manufacturer/', 'F11, F22 and F91 weld neck flanges', 'Heat treatment classes and hardness limits.'],
+      ['/products/flanges/socket-weld-flange-for-power-generation/', 'Socket weld flanges for power plants', 'Drains, vents and steam traps.'],
+      ['/products/flanges/spectacle-blind-flange-for-power-generation/', 'Spectacle blinds for power plants', 'Isolation before boiler maintenance.'],
+      ['/blogs/mtc-en10204-explained/', 'EN 10204 certificates explained', 'What 2.1, 2.2, 3.1 and 3.2 mean.'],
+      ['/products/flanges/bulk-flange-orders/', 'Bulk flange orders', 'Build a flange list and see its weight.'],
+    ]}
+    sources={[
+      ['https://www.goa.gov.in/wp-content/uploads/2026/10/Indian-Boiler-Regulations-2026_Gazette-Notification1.pdf', 'Indian Boiler Regulations, 2026, Gazette copy on the Goa government site (PDF)', 'Regulation 12, the endorsed photocopy, and the ways a carbon steel flange may be made.'],
+      ['https://www.indiacode.nic.in/bitstream/123456789/21395/1/A2025-12.pdf', 'The Boilers Act, 2025 (PDF)', 'The meaning of steam pipe and feed pipe.'],
+      ['https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352952&reg=48&lang=2', 'Press Information Bureau, DPIIT year-end review 2026', 'Publication in October 2026 and third-party inspecting authorities.'],
+      ['https://ahromlabs.com/ibr/forms', 'Ahrom Labs, IBR 2026 forms and their 1950 names', 'Old and new form numbers.'],
+      ['https://bcplonline.co.in/Tenderdoc/mucg06m1tw_List%20of%20documents.pdf', 'Engineers India standard notes for flanges, in a tender of Brahmaputra Cracker and Polymer (PDF)', 'Original certificate and the 0.25% carbon limit.'],
+    ]}
+    checked={['2026-12-25', '25 December 2026']}
+    closing={{
+      title: 'Send the IBR items with the rest of your list',
+      text: 'Mark the lines that need the form. You get one written quote that says, line by line, what can be supplied with it.',
+    }}
+    notice="This page explains the rules for buyers. It is not legal advice. The boiler inspector of your State has the last word on what a line needs."
+  />
+);
 
 export default IbrFittingsGuide;

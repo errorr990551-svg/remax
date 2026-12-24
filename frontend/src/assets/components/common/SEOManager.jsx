@@ -103,7 +103,6 @@ const SEOManager = () => {
       'url': 'https://remaxforge.com/',
       'logo': `${baseUrl}/images/REMAX_FORGE_AND_FITTINGS-01.webp`,
       'description': 'ISO 9001:2015 certified manufacturer of forged flanges, buttweld fittings and pipe fittings in Mumbai, India.',
-      'foundingDate': '2004',
       'address': {
         '@type': 'PostalAddress',
         'streetAddress': '135, New Madhav Baug, C.P. Tank Road, Bhuleshwar',

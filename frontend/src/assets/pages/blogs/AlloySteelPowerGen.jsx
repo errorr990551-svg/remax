@@ -127,7 +127,7 @@ const AlloySteelPowerGen = () => {
             <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Applicable Codes and Standards</h2>
             <ul className="list-disc pl-6 mb-10 space-y-4 marker:text-[#D71920]">
               <li><strong>ASME B31.1 (Power Piping):</strong> The primary governing code for steam and water piping from boilers and turbines.</li>
-              <li><strong>Indian Boiler Regulations (IBR):</strong> Mandatory in India. Requires IBR-approved materials, Authorized Inspector certification, and specific stamping.</li>
+              <li><strong>Indian Boiler Regulations (IBR):</strong> The law for steam and feed lines in India. Fittings need a certificate signed by the maker and the inspecting authority during manufacture: Form IV (Part D) since October 2026, formerly Form III-C.</li>
               <li><strong>ASME Section I:</strong> Applies to piping within the boiler jurisdiction boundary.</li>
             </ul>
 
@@ -161,7 +161,7 @@ const AlloySteelPowerGen = () => {
                 In power generation, piping specification decisions play out over decades. A Grade 91 fitting with correct heat treatment provides 25–30 years of reliable service; one with marginal heat treatment may fail in 10.
               </p>
               <p className="text-slate-300 leading-relaxed mb-8 relative z-10 font-medium">
-                Remax Forge & Fittings manufactures alloy steel pipe fittings for power generation with the rigor this industry demands. Our products include full heat treatment records and IBR certification where required.
+                Remax Forge & Fittings manufactures alloy steel pipe fittings for power generation with the rigor this industry demands. Heat treatment records come with the certificate. For a line under the boiler regulations, write IBR on the enquiry and the quote will say if the form can be supplied.
               </p>
               
               <Link 

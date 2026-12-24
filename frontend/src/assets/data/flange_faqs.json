@@ -76,7 +76,7 @@
     },
     {
       "question": "Do you supply IBR approved weld neck flanges?",
-      "answer": "Yes. Carbon and alloy steel weld neck flanges for boiler and steam piping can be supplied with IBR (Indian Boiler Regulations) documentation, including Form IIIC where required."
+      "answer": "Write IBR on the enquiry, with the line, the pressure and the State, and the quote will say if the item can be supplied with the certificate. Since October 2026 the form for flanges is Form IV (Part D) of the Indian Boiler Regulations, 2026. Before that it was Form III-C. It is signed during manufacture, so it has to be on the order from the start."
     },
     {
       "question": "What tests are done on weld neck flanges?",
@@ -294,7 +294,7 @@
     },
     {
       "question": "Can you supply IBR-approved flanges for Mumbai power plants?",
-      "answer": "Yes — IBR certificates provided for all carbon steel and alloy flanges."
+      "answer": "Write IBR on the enquiry for flanges on steam and feed water lines, and the quote will say if they can be supplied with the certificate: Form IV (Part D) since October 2026, Form III-C before. Cooling water and air lines do not need it."
     },
     {
       "question": "Do you have a Mumbai warehouse or office?",
@@ -440,7 +440,7 @@
     },
     {
       "question": "What export documents do you provide?",
-      "answer": "Commercial Invoice, Packing List, COO, MTR (EN 10204 3.1), IBR Certificate, Third-party inspection reports."
+      "answer": "Commercial invoice, packing list, certificate of origin, EN 10204 3.1 mill test certificate, and third-party inspection reports when the order asks for them."
     }
   ],
   "socket-weld-elbow-fittings": [
@@ -476,7 +476,7 @@
     },
     {
       "question": "Do you supply P91 pipes with IBR approval?",
-      "answer": "Yes — ASTM A335 P91 pipes supplied with IBR-approved material certificates and hydro-test records."
+      "answer": "Write IBR on the enquiry, and the quote will say if the pipe can be supplied with the certificate. Since October 2026 the form for pipes is Form IV (Part B) of the Indian Boiler Regulations, 2026. Before that it was Form III-A."
     },
     {
       "question": "What NDT tests are performed on alloy pipes?",
@@ -494,7 +494,7 @@
     },
     {
       "question": "Do you supply IBR-approved boiler quality plates?",
-      "answer": "Yes — all BQ plates supplied with IBR-approved material test reports as required under IBR 1950."
+      "answer": "Write IBR on the enquiry, and the quote will say which plates can be supplied with the steel maker's certificate the boiler rules ask for. Under the Indian Boiler Regulations, 2026 that is Form V (Part A). Before October 2026 it was called Form IV."
     },
     {
       "question": "What is HIC-tested A516 Gr70 and when is it needed?",

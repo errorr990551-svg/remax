@@ -102,8 +102,8 @@ Call-off: all at once / in __ lots`,
     after: 'Thickness is the flange without its raised face. For a flat face flange, order the same thickness and say FF.',
     bulk: ['Large cooling water lines: forged or cut from plate?', [
       'Above NPS 24 a cooling water flange is usually a ring cut from plate or rolled and welded, because the pressure is low and the ring is big. Ask for a price both ways. Say which material you accept, IS 2062 or ASTM A516, and the drilling.',
-      'Ash water wears the inside of the pipe, not the flange. Leave the flange in A105 and put the money into the lining or the bend.',
-      'Order gaskets by the flange face. A full-face gasket for a flat face flange has bolt holes. A ring gasket does not, and on a cast iron pump it can crack the casing when the bolts are tightened.',
+      'Ash water wears the pipe bends first. Leave the flange in A105 and put the money into the bends and the lining.',
+      'Order gaskets by the flange face. A full-face gasket for a flat face flange has bolt holes. A ring gasket does not, and on a cast iron pump it can crack the pump flange when the bolts are tightened.',
     ]],
     order: `1. Slip-on flange, NPS 20, Class 150, FF, ASTM A105, ASME B16.5: 24 pcs
 2. Ring flange to drawing, bore __ mm, OD __ mm, thickness __ mm, __ holes of __ mm on __ mm PCD, IS 2062 E250: 10 pcs
@@ -132,7 +132,7 @@ Certificate: 3.1`,
     bulk: ['Reading a water tender before you ask for a price', [
       'IS 6392 was revised in 2020 and replaced the 1971 edition. If the tender still quotes the 1971 edition, ask the department which one applies. The answer belongs in the bid file.',
       'Look for four things in the tender: the drilling, plate or forged, the coating, and who inspects. A price without these four is a guess, and the difference between a plate flange and a forged one is large.',
-      'Water boards often want the flanges with the pipe and the specials at one site store. Give the store address and the unloading help available. Flanges over NPS 16 need a crane or a chain pulley.',
+      'Water boards often want the flanges with the pipe and the specials at one site store. Give the store address and the unloading help available. From NPS 12 up, each flange weighs more than 25 kg, so plan a crane or a chain pulley.',
     ]],
     order: `1. Slip-on flange, NPS 12, flat face, drilled to IS 6392 PN __ / BS 10 Table E / Class 150, ASTM A105: 80 pcs
 2. Slip-on flange, NPS 8, flat face, same drilling, ASTM A105: 120 pcs
@@ -263,14 +263,14 @@ Packing: cartons by size`,
   '/products/flanges/threaded-flange-for-marine/': {
     h1: 'Threaded Flanges for Ships and Boats',
     facts: [
-      ['Thread', 'NPT or BSPT. The yard decides, and older vessels are often BSP.'],
+      ['Thread', 'NPT or BSPT. The yard decides. Ships built outside North America often have BSP.'],
       ['Used on', 'Air, fresh water, sounding pipes, deck drains and small instrument lines'],
       ['Often not allowed on', 'Fuel, seawater and high-pressure lines. The class rules set the limits.'],
-      ['Grades', 'Galvanised A105, F316L, bronze if the system is bronze'],
+      ['Grades', 'Galvanised A105, F316L'],
       ['Drilling', 'ASME, PN or JIS (5K, 10K), as the vessel is built'],
     ],
     table: { type: 'T', cls: ['150', '300'], nps: ['½', '¾', '1', '1½', '2', '3'], cols: ['od', 'kg'] },
-    after: 'JIS 10K and PN 16 flanges of the same pipe size usually have other outside diameters. Measure the old flange before you order a replacement.',
+    after: 'JIS 10K and PN 16 flanges of the same pipe size usually have different outside diameters. Measure the old flange before you order a replacement.',
     bulk: ['Spares for a vessel: order by measurement, not by name', [
       'Repair lists often say "2 inch flange" and no more. Four facts make it usable: outside diameter, bolt circle, holes, and thread. A photo with a tape measure across the flange answers most of them.',
       'A dry dock lasts a few weeks. Send the list before the vessel arrives, with the items you are sure of. Add the rest after the survey, on the same order.',

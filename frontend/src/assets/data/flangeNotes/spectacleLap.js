@@ -33,7 +33,7 @@ Certificate: EN 10204 3.1`,
       ['Standard', 'ASME B16.48'],
       ['Used on', 'Reactor, furnace, compressor and battery-limit isolation'],
       ['Grades', 'A516 Gr 70, LF2, F11, F22, F304L, F316L, F321'],
-      ['Facing', 'RF with a serrated finish, or RTJ (male, female or both sides oval)'],
+      ['Facing', 'RF with a serrated finish, or RTJ (a groove in both faces, or a raised ring on both faces)'],
       ['Class', 'The same class as the flanges on each side'],
       ['Marking', 'Size, class, grade and heat number on the web'],
     ],
@@ -44,13 +44,13 @@ Certificate: EN 10204 3.1`,
     ]],
     order: `1. Spectacle blind, NPS 8, Class 300, RF, ASTM A182 F11 Class 2, ASME B16.48: 6 pcs
 2. Spectacle blind, NPS 3, Class 600, RTJ female both sides, ASTM A182 F321, ASME B16.48: 10 pcs
-Tag numbers: punched on the web, list attached
+Tag numbers: punched on the web. Tag list:
 Paint: colour for permanent __, for temporary __
 Certificate: EN 10204 3.1, PMI on alloy`,
     check: [
       'Tag list against the pieces, one by one. A missing blind is found on the first night of the shutdown.',
       'RTJ: groove or ring side as ordered, with the R number.',
-      'PMI on every alloy piece. Carbon steel blinds in F11 lines have caused failures.',
+      'PMI on every alloy piece. A carbon steel blind looks the same as an F11 one.',
     ],
     src: ['b1648', 'b165'],
   },
@@ -95,10 +95,11 @@ Certificate: EN 10204 3.1`,
     after: 'This is the carbon steel part of the joint. On an NPS 8 line in 316L, that is about 12 kg of steel per flange that does not have to be stainless.',
     bulk: ['When does a lap joint save money?', [
       'Compare the price of one stainless weld neck with one carbon steel lap joint flange plus one stainless stub end. The saving grows with the size and with the alloy. At NPS 1 it is often nothing. At NPS 8 in 316L or duplex it is worth asking.',
+      'Ask before you order galvanised rings. In a fire, melted zinc can crack stainless steel, so check that the plant specification allows galvanised parts next to it.',
       'A stub end adds a weld and has a lead time of its own. Put both parts on the enquiry, and line up their dates, or the site gets flanges with nothing to fit them to.',
       'The backing flange can be used again. On lines that corrode, a plant can keep the flanges and buy only new stub ends at the next shutdown.',
     ]],
-    order: `1. Lap joint flange, NPS 6, Class 150, ASTM A105, galvanised, ASME B16.5: 60 pcs
+    order: `1. Lap joint flange, NPS 6, Class 150, ASTM A105, finish: painted / galvanised / bare, ASME B16.5: 60 pcs
 2. Stub end, long / short pattern, NPS 6, Sch 10S, ASTM A403 WP316L, ASME B16.9: 60 pcs (quote if you can supply)
 Lap finish: serrated / smooth
 PMI on stub ends: yes
@@ -108,7 +109,7 @@ Certificate: EN 10204 3.1 for both`,
       'Stub end schedule matches the pipe.',
       'Galvanised flange: the bore still slides over the stub.',
     ],
-    src: ['b165', 'b169'],
+    src: ['b165', 'b169', 'lme'],
   },
   '/products/flanges/lap-joint-flange-for-water-infrastructure/': {
     h1: 'Lap Joint Flanges for Water and Desalination Plants',
@@ -143,18 +144,19 @@ Site and district:`,
       ['Used on', 'Corrosion-resistant utility and process lines at low and medium class'],
       ['Avoid on', 'Vibrating, cyclic or high-pressure hydrocarbon lines'],
       ['Flange', 'A105N or LF2'],
-      ['Stub end', 'WP316L, duplex S31803, super duplex or copper nickel, to ASME B16.9 or MSS SP-43'],
+      ['Stub end', 'WP316L, duplex S31803 or super duplex, to ASME B16.9 or MSS SP-43'],
       ['Class', '150 and 300, sometimes 600'],
-      ['Offshore', 'Coated or galvanised ring, or a ring in the same alloy'],
+      ['Offshore', 'Coated ring, or a ring in the same alloy as the stub end'],
     ],
     table: { type: 'L', cls: ['150', '300', '600'], nps: ['2', '3', '4', '6', '8', '10', '12'], cols: ['kg'] },
     after: 'The lap joint flange weighs about the same as a slip-on. The money is in the stub end, so compare the two parts together.',
     bulk: ['Check these before you choose lap joints offshore', [
       'Ask the owner first. Several operators allow lap joints only on listed services, and a waiver can take longer than the flanges.',
       'Weight on a platform costs money for its whole life. A lap joint adds a stub end and a ring where one weld neck would do, so compare total weight as well as price.',
+      'Settle the coating of the ring with the project engineer. Molten zinc from a fire can crack stainless steel, so a galvanised or zinc-primed ring next to a 316L stub end needs approval first.',
       'Stub ends come in long and short patterns. The long one gives the welder room. The short one saves space on a skid, but the weld sits close to the ring and has to be ground flush.',
     ]],
-    order: `1. Lap joint flange, NPS 4, Class 300, ASTM A105N, zinc-rich primer, ASME B16.5: 50 pcs
+    order: `1. Lap joint flange, NPS 4, Class 300, ASTM A105N, coating system __, ASME B16.5: 50 pcs
 2. Stub end, long pattern, NPS 4, Sch 40S, ASTM A815 S31803, ASME B16.9: 50 pcs (quote if you can supply)
 Service and location: onshore / offshore
 Tests: ferrite and corrosion test on duplex
@@ -164,6 +166,6 @@ Certificate: EN 10204 3.1`,
       'Duplex stubs: PMI reading and ferrite result.',
       'Lap face: flat, with the finish you ordered.',
     ],
-    src: ['b165', 'b169'],
+    src: ['b165', 'b169', 'lme'],
   },
 };

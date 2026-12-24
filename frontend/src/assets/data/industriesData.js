@@ -40,7 +40,7 @@ export const industriesData = {
     "faqs": [
       {
         "q": "What testing is performed for NACE MR0175 sour service flanges?",
-        "a": "Sour service flanges undergo restricted hardness testing (22 HRC / 237 HBW max), HIC (Hydrogen Induced Cracking) test per NACE TM0284, and SSCC (Sulfide Stress Corrosion Cracking) test per NACE TM0177."
+        "a": "Hardness, on every order: NACE MR0175 / ISO 15156 limits A105 forgings to 187 HBW and other carbon and low-alloy steel to 22 HRC. Tests for hydrogen-induced cracking (NACE TM0284) and sulphide stress cracking (NACE TM0177) are added when the order asks for them."
       },
       {
         "q": "Which flange material is standard for refinery hydrocarbon lines?",
@@ -116,7 +116,7 @@ export const industriesData = {
       {
         "title": "Sour Service and Low-Temperature Requirements",
         "body": [
-          "When hydrogen sulphide is present, NACE MR0175 / ISO 15156 limits hardness on carbon and low-alloy steel, typically 22 HRC maximum, and sets conditions for stainless and nickel alloys. Hardness is checked after heat treatment and reported on the certificate.",
+          "When hydrogen sulphide is present, NACE MR0175 / ISO 15156 limits hardness on carbon and low-alloy steel (187 HBW for A105 forgings, 22 HRC for most others) and sets conditions for stainless and nickel alloys. Hardness is checked after heat treatment and reported on the certificate.",
           "Low-temperature lines downstream of pressure letdown, and cold-climate installations, use A350 LF2 Class 1 with Charpy impact testing at -46°C, or LF3 for lower temperatures. Give the minimum design metal temperature so the test temperature is quoted correctly."
         ]
       },
@@ -249,7 +249,7 @@ export const industriesData = {
     ],
     "certifications": [
       "ASME BPVC Compliance",
-      "IBR (Indian Boiler Regulations) Form III-C Certified",
+      "IBR Form IV (Part D), formerly Form III-C: write it on the enquiry",
       "EN 10204 3.1 MTC"
     ],
     "faqs": [

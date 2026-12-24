@@ -19,7 +19,7 @@ export default {
       'Rejected parts: there is a marked place for them, and there are parts in it. A shop with no rejects is not checking.',
       'Finished flanges: pick any one from a box and ask for its certificate. The heat number on the steel, the paper and the packing list should be the same.',
     ]],
-    order: `Flange list attached: type, NPS, class, face, schedule, grade, quantity for each line
+    order: `Flange list: type, NPS, class, face, schedule, grade, quantity for each line
 Standard: ASME B16.5 / B16.47 Series A or B
 Certificate: EN 10204 3.1 / 3.2 by __
 Inspection at Mumbai works: material / machining / final

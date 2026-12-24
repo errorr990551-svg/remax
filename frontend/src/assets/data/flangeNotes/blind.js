@@ -4,7 +4,7 @@ export default {
     h1: 'Blind Flanges for Ships and Marine Piping',
     facts: [
       ['Used on', 'Ballast, bilge, fire main, cargo and fuel lines, tank tops and overboard spools'],
-      ['Grades', 'A105 galvanised, F316L, F51, F53 and copper nickel 90/10'],
+      ['Grades', 'A105 galvanised, F316L, F51 and F53'],
       ['Drilling', 'ASME Class 150 and 300, EN 1092-1 PN 10 and PN 16, JIS 5K and 10K'],
       ['Facing', 'Raised or flat, to match the valve or spool'],
       ['Certificate', 'EN 10204 3.1, or 3.2 with the class surveyor'],
@@ -43,7 +43,7 @@ Port and docking date:`,
     after: 'Weight decides how fast a blocked line is opened. A Class 600 blind in NPS 12 weighs about 124 kg, so a hinge or davit saves time every time it is opened.',
     bulk: ['Stocking blinds for a remote site', [
       'Look at which lines block. Those need a spare blind and a set of studs on the shelf. The rest can wait for the next lot.',
-      'Standardise the drilling. Many Indian mines have Table D water pipe, ASME pumps and PN valves on one site. A list of what each area uses saves more time than any stock of blinds.',
+      'Standardise the drilling. A mine can have Table D water pipe, ASME pumps and PN valves on one site. A list of what each area uses saves more time than any stock of blinds.',
       'Paint the back of each blind with its size and class before it goes to the yard. After one monsoon the stamp is hard to read.',
     ]],
     order: `1. Blind flange, NPS 10, Class 150, FF, ASTM A105, ASME B16.5, tapped NPS 2 NPT at centre: 10 pcs
@@ -66,7 +66,7 @@ Lifting eye tapped on the rim: yes / no`,
       ['Facing', 'RF to Class 600, RTJ usually from Class 900'],
       ['Grades', 'A105N, A350 LF2 Class 1, A694 F52 to F65, F316L, F51'],
       ['Tests to add', 'UT on thick blinds, impact test, hardness for sour service'],
-      ['Extras', 'Drilled and tapped for a gauge, or with a weldolet for a pig signaller or vent'],
+      ['Extras', 'Drilled and tapped for a gauge or a vent'],
     ],
     table: { type: 'B', cls: ['600', '900', '1500'], nps: ['2', '4', '6', '8', '10', '12', '16'], cols: ['kg', 'tf'] },
     after: 'A blind is solid steel, so it is the heaviest flange of its size. Thickness here is without the raised face or the RTJ ring height.',
@@ -215,12 +215,12 @@ Certificate: 3.1 / 3.2 by`,
     table: { type: 'B', cls: ['150', '300'], nps: ['1', '2', '3', '4', '6', '8'], cols: ['tf', 'kg'], density: 8.44, what: 'alloy 625' },
     after: 'These weights are for alloy 625. Monel 400 and C276 are about 5% heavier, and since nickel alloy is priced by weight, that shows in the quote.',
     bulk: ['Solid, overlaid or lined: compare before you buy', [
-      'A solid nickel alloy blind above NPS 8 is a heavy piece of an expensive metal. A carbon steel blind with a 3 mm alloy weld overlay does the same job in many acid lines. Ask for both prices.',
+      'A solid nickel alloy blind above NPS 8 is a heavy piece of an expensive metal. A carbon steel blind with a 3 mm alloy weld overlay does the same job in many acid lines. Compare both before you order.',
       'Small blinds are the other way round. Below about NPS 4 the machining costs more than the metal, so solid alloy is simpler and has no bond to fail.',
       'Nickel moves on the metal exchange every day. Expect short validity on these quotes, and have your approval ready before you ask for the final price.',
     ]],
     order: `1. Blind flange, NPS 3, Class 300, RF, ASTM B564 UNS N10276, ASME B16.5: 10 pcs
-2. Blind flange, NPS 10, Class 150, RF, ASTM A105 with alloy 625 overlay, 3 mm finished: 4 pcs
+2. Blind flange, NPS 10, Class 150, RF, ASTM A105 with alloy 625 overlay, 3 mm finished: 4 pcs (quote if you can supply)
 Fluid, concentration, temperature:
 PMI: every piece
 Certificate: 3.1 / 3.2`,
@@ -250,7 +250,7 @@ Certificate: 3.1 / 3.2`,
     order: `1. Blind flange body, NPS 6, Class 150, ASTM A105, ASME B16.5, edges R 3 mm, ready for __ mm rubber lining: 20 pcs
 2. Blind flange, NPS 2, Class 150, forged ASTM A182 F316L, solid: 40 pcs
 Fluid, concentration, temperature:
-Lining by: us / you
+Lining: by our own contractor / quote if you can supply
 Tests: UT on forgings, spark test on lining`,
     check: [
       'Forged body: a UT or a dye penetrant report if the line is dangerous.',

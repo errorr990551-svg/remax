@@ -8,7 +8,7 @@ export const flangeApplicationContent = {
   '/products/flanges/weld-neck-flange-for-petrochemical/': {
     title: 'Weld Neck Flange for Petrochemical Plants | Remax Forge',
     description: 'Buy weld neck flanges for petrochemical piping: ASME B16.5/B16.47, Class 150–2500, A105, LF2, F304/F316L, F321, F11/F22. EN 10204 3.1 MTC. Get a quote.',
-    intro: 'Remax Forge & Fittings manufactures forged weld neck flanges for petrochemical process piping at its Mumbai works: ASME B16.5 (NPS ½"–24") and ASME B16.47 (NPS 26"–60"), Classes 150 to 2500, raised face or ring type joint, each bored to the schedule of the pipe it is welded to and shipped with an EN 10204 3.1 mill test certificate.',
+    intro: 'Remax Forge & Fittings manufactures forged weld neck flanges for petrochemical process piping at its Mumbai works: ASME B16.5 (NPS ½ to 24) and ASME B16.47 (NPS 26 to 60), Classes 150 to 2500, raised face or ring type joint, each bored to the schedule of the pipe it is welded to and shipped with an EN 10204 3.1 mill test certificate.',
     sections: [
       {
         h2: 'Why petrochemical piping specifies weld neck flanges',
@@ -121,7 +121,7 @@ export const flangeApplicationContent = {
         h2: 'Installation points that affect what you order',
         list: [
           'Socket bore: give the pipe schedule. The bore must match the pipe wall so the flow path stays smooth.',
-          'Expansion gap: standard practice is to withdraw the pipe about 1.6 mm (1/16") from the socket bottom before welding, so the weld does not crack when the pipe heats up.',
+          'Expansion gap: standard practice is to withdraw the pipe about 1.6 mm (1/16 inch) from the socket bottom before welding, so the weld does not crack when the pipe heats up.',
           'Crevice: the gap left inside the socket can trap fluid. In corrosive or chemical-dosing service, confirm with your specification that socket welds are acceptable.',
           'Material match: order the flange in the same P-number family as the pipe (A105 with carbon steel, F22 with P22, F91 with P91) so the weld procedure covers the joint.',
         ],
@@ -140,7 +140,7 @@ export const flangeApplicationContent = {
     ],
     faqs: [
       { q: 'What sizes are socket weld flanges made in?', a: 'Socket weld flanges are small-bore flanges. ASME B16.5 covers them only in the smaller NPS sizes, and the range depends on pressure class. Tell us the NPS and class you need, and we will confirm it against the standard in the quotation.' },
-      { q: 'Why leave a gap at the bottom of the socket?', a: 'A gap of about 1.6 mm (1/16") between the pipe end and the socket shoulder lets the pipe expand when it heats up, so the fillet weld is not cracked by thermal growth. It is standard practice in ASME B31.1 and B31.3 piping.' },
+      { q: 'Why leave a gap at the bottom of the socket?', a: 'A gap of about 1.6 mm (1/16 inch) between the pipe end and the socket shoulder lets the pipe expand when it heats up, so the fillet weld is not cracked by thermal growth. It is standard practice in ASME B31.1 and B31.3 piping.' },
       { q: 'Can you supply F91 socket weld flanges?', a: 'Yes. ASTM A182 F91 socket weld flanges are supplied normalised and tempered, with the results on the EN 10204 3.1 certificate, for drains and vents on P91 headers.' },
       { q: 'Socket weld or threaded flange for small-bore steam lines?', a: 'Socket weld flanges give a seal-welded joint and are generally preferred on steam and high-temperature lines. Threaded flanges are used where welding is not allowed. Your piping specification decides which is permitted.' },
     ],
@@ -194,7 +194,7 @@ export const flangeApplicationContent = {
       },
     ],
     faqs: [
-      { q: 'Which standard covers spectacle blinds?', a: 'ASME B16.48 (Line Blanks) covers spectacle blinds, paddle blanks and paddle spacers, sized to fit between ASME B16.5 and B16.47 flanges in Classes 150 to 2500.' },
+      { q: 'Which standard covers spectacle blinds?', a: 'ASME B16.48 (Line Blanks) covers spectacle blinds, paddle blanks and paddle spacers from NPS ½ to 24 in Classes 150 to 2500. They fit between ASME B16.5 flanges. A larger blind, for B16.47 flanges, is made to a drawing.' },
       { q: 'Does the spectacle blind need to be the same class as the flanges?', a: 'Yes. The blind thickness is set by its pressure class, so it must match the class of the line. A lower-class blind may not hold the line\'s test or design pressure.' },
       { q: 'Can you supply spectacle blinds in F22 or F91?', a: 'Yes. Spectacle blinds and paddle blanks can be supplied in Cr-Mo grades to match high-temperature steam lines. State the grade and the mating flange class in the RFQ.' },
       { q: 'RF or RTJ spectacle blind?', a: 'Order the facing that matches the mating flanges. RTJ blinds have ring grooves on both faces for ring-type joint gaskets on high-pressure lines.' },
@@ -388,7 +388,7 @@ export const flangeApplicationContent = {
         table: {
           head: ['Requirement', 'Options'],
           rows: [
-            ['Drilling', 'ASME B16.5 Class 150/300, ASME B16.47 for NPS 26"+, EN 1092-1 PN10/PN16/PN25'],
+            ['Drilling', 'ASME B16.5 Class 150/300, ASME B16.47 for NPS 26 and above, EN 1092-1 PN10/PN16/PN25'],
             ['Potable and process water', 'ASTM A105 with the coating your project specifies, or A182 F304L/F316L'],
             ['Seawater, brine, RO high-pressure', 'ASTM A182 F51 duplex, F53 / F55 super duplex'],
           ],
@@ -398,7 +398,7 @@ export const flangeApplicationContent = {
       {
         h2: 'Large-diameter water mains',
         paras: [
-          'Transmission mains above NPS 24" fall outside ASME B16.5. Steel water pipelines are often flanged to AWWA C207, which has its own classes and drilling. Process piping on desalination and treatment plants more often uses ASME B16.47 Series A or B. These patterns are not interchangeable, so give the standard, class and nominal size of the flange the blind will bolt to, or send the mating flange drawing.',
+          'Transmission mains above NPS 24 fall outside ASME B16.5. Steel water pipelines are often flanged to AWWA C207, which has its own classes and drilling. Process piping on desalination and treatment plants more often uses ASME B16.47 Series A or B. These patterns are not interchangeable, so give the standard, class and nominal size of the flange the blind will bolt to, or send the mating flange drawing.',
           'Bolting and gaskets complete the joint. State the gasket type (full-face rubber, spiral wound or ring) and the bolt material and coating your specification requires, so the blind face finish and bolt holes are confirmed against them in the quotation.',
         ],
       },
@@ -515,7 +515,7 @@ export const flangeApplicationContent = {
         "h2": "How each seal works",
         "paras": [
           "On an RF flange the bolt load is concentrated on the raised area, which under ASME B16.5 is 1/16 inch (1.6 mm) high on Class 150 and 300 and 1/4 inch (6.4 mm) on Class 400 and above. The serrations bite into the gasket filler and stop leaks across the face.",
-          "On an RTJ flange the ring is solid metal, deliberately softer than the groove. Bolting deforms the ring into the groove and creates a line contact seal. Internal pressure pushes the ring outward against the groove wall, which helps it seal as pressure rises. The flanges do not touch; a gap remains between faces."
+          "On an RTJ flange the ring is solid metal, deliberately softer than the groove. Bolting deforms the ring into the groove and creates a line contact seal. A plain R ring seals by bolt load alone. RX and BX rings are shaped so that the pressure in the line adds to the seal. With an R ring the flange faces do not touch, and a small gap stays between them."
         ]
       },
       {
@@ -648,7 +648,7 @@ export const flangeApplicationContent = {
       },
       {
         "q": "What material should a spectacle blind be?",
-        "a": "The same grade as the mating flanges, so it has the same pressure rating and corrosion resistance."
+        "a": "The same material group as the mating flanges, so it has the same pressure rating and corrosion resistance. In an A105 line that is A105 or ASTM A516 Grade 70 plate."
       }
     ],
     "related": [
@@ -688,12 +688,12 @@ export const flangeApplicationContent = {
           ],
           "rows": [
             [
-              "-29 to 38°C",
+              "−29 to 38 °C",
               "19.6 bar (285 psig)",
               "51.1 bar (740 psig)"
             ],
             [
-              "200°C",
+              "200 °C",
               "13.8 bar",
               "43.8 bar"
             ]
@@ -734,11 +734,11 @@ export const flangeApplicationContent = {
       },
       {
         "q": "What is the hydrotest pressure for a Class 150 flange?",
-        "a": "ASME B16.5 shell test pressure is 1.5 times the 38°C rating, rounded up. Your piping code sets the system test pressure."
+        "a": "ASME B16.5 lets a flanged joint be tested at up to 1.5 times its rating at 38 °C, rounded up to the next whole bar. For A105 that is 30 bar in Class 150 and 77 bar in Class 300. Loose flanges do not have to be pressure tested. Your piping code sets the test pressure of the whole line."
       },
       {
         "q": "Are Class 150 and PN20 the same?",
-        "a": "They are often listed as equivalent in pressure, but drilling and dimensions differ from EN 1092-1 PN flanges, so they are not interchangeable."
+        "a": "Yes. PN 20 is the label ISO 7005-1 gave to the Class 150 flange, and PN 50 is Class 300. It is not one of the EN 1092-1 ratings. The PN 10, PN 16, PN 25 and PN 40 flanges of EN 1092-1 have other drillings and do not bolt to Class 150 or Class 300 in most sizes."
       },
       {
         "q": "Does stainless steel change the rating?",

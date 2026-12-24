@@ -16,7 +16,7 @@ const AlloySteelPipeManufacturerinIndia = () => {
     { label: "Grades", value: "P5, P9, P11, P22, P91, P92 (Chrome-Moly Alloy)" },
     { label: "Size Range", value: "1/2\" to 36\" Nominal Pipe Size (Seamless)" },
     { label: "Schedules / Wall Thickness", value: "SCH 10, 20, 40, 80, 160, XXS" },
-    { label: "Compliance", value: "IBR (Indian Boiler Regulations) certified Form III-A / III-B" },
+    { label: "Boiler lines in India", value: "Write IBR on the enquiry. The form for pipes is Form IV (Part B) since October 2026, formerly Form III-A." },
   ];
 
   return (

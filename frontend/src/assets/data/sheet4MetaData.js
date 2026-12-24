@@ -1040,12 +1040,20 @@ export const sheet4MetaData = {
   "/blogs/rtj-vs-raised-face-flange/": {
     "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
     "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
-    "h1": "RTJ or Raised Face Flange: Which One Do You Need?"
+    "h1": "RTJ or Raised Face Flange: Which One Do You Need?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/rtj-vs-raised-face-flange": {
     "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
     "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
-    "h1": "RTJ or Raised Face Flange: Which One Do You Need?"
+    "h1": "RTJ or Raised Face Flange: Which One Do You Need?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/blind-flange-vs-spectacle-blind/": {
     "title": "Blind Flange vs Spectacle Blind: Which Isolation to Use",
@@ -1056,37 +1064,65 @@ export const sheet4MetaData = {
   "/blogs/blind-flange-vs-spectacle-blind": {
     "title": "Blind Flange vs Spectacle Blind — Isolation Method | Remax",
     "description": "Blind flange vs spectacle blind comparison. Permanent end closure vs positive line isolation for piping maintenance, turnaround safety, and ASME B16.48 rules.",
-    "h1": "Blind Flange or Spectacle Blind?"
+    "h1": "Blind Flange or Spectacle Blind?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/class-150-vs-class-300-flange/": {
     "title": "Class 150 vs Class 300 Flange — What Changes | Remax Forge",
     "description": "Class 150 vs Class 300 flanges compared: pressure-temperature ratings, wall thickness, bolt count, weight and cost per ASME B16.5, and when to specify each.",
-    "h1": "Class 150 or Class 300 Flange?"
+    "h1": "Class 150 or Class 300 Flange?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/class-150-vs-class-300-flange": {
     "title": "Class 150 vs Class 300 Flange — What Changes | Remax Forge",
     "description": "Class 150 vs Class 300 flanges compared: pressure-temperature ratings, wall thickness, bolt count, weight and cost per ASME B16.5, and when to specify each.",
-    "h1": "Class 150 or Class 300 Flange?"
+    "h1": "Class 150 or Class 300 Flange?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/socket-weld-vs-threaded-flange/": {
     "title": "Socket Weld vs Threaded Flange — Strength & Application",
     "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and NPS limits per ASME B16.5, and which suits high-pressure, vibrating or flammable service.",
-    "h1": "Socket Weld or Threaded Flange?"
+    "h1": "Socket Weld or Threaded Flange?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/socket-weld-vs-threaded-flange": {
     "title": "Socket Weld vs Threaded Flange — Strength & Application",
     "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and NPS limits per ASME B16.5, and which suits high-pressure, vibrating or flammable service.",
-    "h1": "Socket Weld or Threaded Flange?"
+    "h1": "Socket Weld or Threaded Flange?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/lap-joint-vs-weld-neck-flange/": {
     "title": "Lap Joint vs Weld Neck Flange — When to Choose Each | Remax",
     "description": "Lap joint vs weld neck flange engineering guide. Stub end mating, cost savings with carbon steel backing on exotic alloy pipe, and bolt alignment ease.",
-    "h1": "Lap Joint or Weld Neck Flange?"
+    "h1": "Lap Joint or Weld Neck Flange?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/lap-joint-vs-weld-neck-flange": {
     "title": "Lap Joint vs Weld Neck Flange — When to Choose Each | Remax",
     "description": "Lap joint vs weld neck flange engineering guide. Stub end mating, cost savings with carbon steel backing on exotic alloy pipe, and bolt alignment ease.",
-    "h1": "Lap Joint or Weld Neck Flange?"
+    "h1": "Lap Joint or Weld Neck Flange?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/weld-neck-vs-slip-on-flange/": {
     "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
@@ -1101,12 +1137,20 @@ export const sheet4MetaData = {
   "/blogs/blind-flange-vs-blank-flange/": {
     "title": "Blind Flange vs Blank Flange — Is There a Difference | Remax",
     "description": "Blind flange vs blank flange terminology explained. ASME B16.5 bolted blind discs vs paddle blanks / spade blinds, testing methods, and piping specs.",
-    "h1": "Blind Flange or Blank Flange: Is It the Same Part?"
+    "h1": "Blind Flange or Blank Flange: Is It the Same Part?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/blind-flange-vs-blank-flange": {
     "title": "Blind Flange vs Blank Flange — Is There a Difference | Remax",
     "description": "Blind flange vs blank flange terminology explained. ASME B16.5 bolted blind discs vs paddle blanks / spade blinds, testing methods, and piping specs.",
-    "h1": "Blind Flange or Blank Flange: Is It the Same Part?"
+    "h1": "Blind Flange or Blank Flange: Is It the Same Part?",
+    "article": {
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-25"
+    }
   },
   "/products/flanges/non-porous-lined-blind-flange/": {
     "title": "Non-Porous & Lined Blind Flanges for Corrosive Duty | Remax",
@@ -1150,7 +1194,7 @@ export const sheet4MetaData = {
   },
   "/about/iso-9001-certified-flange-manufacturer/": {
     "title": "ISO 9001:2015 Certified Flange Manufacturer, Mumbai | Remax",
-    "description": "Buying flanges in bulk? See what our ISO 9001:2015 quality system covers: EN 10204 3.1 MTC, PMI and UT, ASME B16.5/B16.47. Send an RFQ, get a written quote in 30 minutes.",
+    "description": "Buying flanges in bulk? See what our ISO 9001:2015 system covers: EN 10204 3.1 MTC, PMI, UT and size checks to ASME B16.5 and B16.47. Get a written quote.",
     "h1": "ISO 9001 Certified Flange Manufacturer in Mumbai"
   },
   "/about/iso-9001-certified-flange-manufacturer": {
@@ -1426,14 +1470,22 @@ export const sheet4MetaData = {
     "h1": "Duplex vs. Super Duplex Stainless Steel: PREN, Strength & Corrosion"
   },
   "/blogs/ibr-approved-fittings-guide/": {
-    "title": "IBR Approved Pipe Fittings Guide: Rules & MTC | Remax",
-    "description": "Complete guide to IBR approved pipe fittings and flanges. Form III-C, Form IV-A, inspection procedures, and steam piping compliance under IBR 1950.",
-    "h1": "The Complete Guide to IBR Approved Pipe Fittings & Flanges"
+    "title": "IBR Flanges & Fittings: Form IV Part D, Old Form III-C",
+    "description": "IBR rules changed in October 2026. Which steam lines need the certificate, what replaced Form III-C, who signs it and what to write on your order.",
+    "h1": "IBR Flanges and Pipe Fittings: Which Form to Ask For and Who Signs It",
+    "article": {
+      "datePublished": "2026-08-17",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/ibr-approved-fittings-guide": {
-    "title": "IBR Approved Pipe Fittings Guide: Rules & MTC | Remax",
-    "description": "Complete guide to IBR approved pipe fittings and flanges. Form III-C, Form IV-A, inspection procedures, and steam piping compliance under IBR 1950.",
-    "h1": "The Complete Guide to IBR Approved Pipe Fittings & Flanges"
+    "title": "IBR Flanges & Fittings: Form IV Part D, Old Form III-C",
+    "description": "IBR rules changed in October 2026. Which steam lines need the certificate, what replaced Form III-C, who signs it and what to write on your order.",
+    "h1": "IBR Flanges and Pipe Fittings: Which Form to Ask For and Who Signs It",
+    "article": {
+      "datePublished": "2026-08-17",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/mtc-en10204-explained/": {
     "title": "EN 10204 MTC Guide: 2.1, 2.2, 3.1 & 3.2 Differences | Remax",

@@ -246,7 +246,7 @@ const MarketAreaIndex = () => {
                 <li>EN 10204 3.1 mill test certificate per heat</li>
                 <li>Dimensional and visual inspection report</li>
                 <li>PMI report for alloy and stainless lots</li>
-                <li>IBR Form III-C for boiler-quality F11 / F22 / F91 items when ordered</li>
+                <li>For steam lines under the Indian Boiler Regulations: write IBR on the enquiry, and the quote confirms the form</li>
                 <li>Third-party inspection release note when your PO specifies it</li>
               </ul>
             </div>

@@ -135,8 +135,8 @@ const Blogs = () => {
     },
     {
       id: 'ibr-approved-fittings-guide',
-      title: 'The Complete Guide to IBR Approved Pipe Fittings & Flanges',
-      excerpt: 'Indian Boiler Regulations 1950 statutory compliance: Form III-C certification, raw material pedigree, hydrostatic testing, and high-pressure steam line rules.',
+      title: 'IBR Flanges and Pipe Fittings: Which Form to Ask For',
+      excerpt: 'The boiler rules changed in October 2026. Which lines need the certificate, what replaced Form III-C, who signs it and what to write on the order.',
       image: '/images/b5-1.jpeg',
       date: 'Boiler Regulations',
       author: 'Remax Forge & Fittings',

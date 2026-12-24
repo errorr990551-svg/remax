@@ -16,7 +16,7 @@ const BoilerQualityPlateSupplierinIndia = () => {
     { label: "Thickness Range", value: "6mm to 150mm standard stock" },
     { label: "Plate Sizes", value: "Widths up to 3000mm, lengths up to 12000mm" },
     { label: "Testing Scope", value: "HIC (Hydrogen Induced Cracking) NACE TM0284, Charpy V-notch impact test at -29°C" },
-    { label: "Certifications", value: "IBR Form IV approved, EN 10204 3.1 / 3.2 MTCs" },
+    { label: "Certificates", value: "EN 10204 3.1, 3.2 on request. For boilers in India: the steel maker's certificate, Form V (Part A) since October 2026, formerly Form IV" },
   ];
 
   return (

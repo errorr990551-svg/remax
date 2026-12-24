@@ -5,7 +5,7 @@
 
 export const flangeProductContent = {
   '/products/flanges/blind-flange-for-marine/': {
-    intro: 'Remax Forge & Fittings supplies forged blind flanges for shipboard, offshore-support and port piping from its Mumbai works: ASME B16.5 sizes NPS ½"–24" and ASME B16.47 for larger lines, raised face or flat face, in carbon steel, stainless steel and duplex grades. Every flange is marked with its heat number and shipped with an EN 10204 3.1 mill test certificate.',
+    intro: 'Remax Forge & Fittings supplies forged blind flanges for shipboard, offshore-support and port piping from its Mumbai works: ASME B16.5 sizes NPS ½ to 24 and ASME B16.47 for larger lines, raised face or flat face, in carbon steel, stainless steel and duplex grades. Every flange is marked with its heat number and shipped with an EN 10204 3.1 mill test certificate.',
     sections: [
       {
         h2: 'Where blind flanges are used in marine piping',
@@ -95,7 +95,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/blind-flange-for-oil-and-gas/': {
-    intro: 'Remax Forge & Fittings supplies forged blind flanges for wellsite, gathering, pipeline and gas-processing piping from its Mumbai works. They are made to ASME B16.5 (NPS ½"–24", Classes 150 to 2500) and ASME B16.47 for large diameters, with a raised face or a ring type joint groove, in A105, low-temperature LF2, stainless steel and duplex. Each is traceable to an EN 10204 3.1 mill test certificate.',
+    intro: 'Remax Forge & Fittings supplies forged blind flanges for wellsite, gathering, pipeline and gas-processing piping from its Mumbai works. They are made to ASME B16.5 (NPS ½ to 24, Classes 150 to 2500) and ASME B16.47 for large diameters, with a raised face or a ring type joint groove, in A105, low-temperature LF2, stainless steel and duplex. Each is traceable to an EN 10204 3.1 mill test certificate.',
     sections: [
       {
         h2: 'Why the blind flange is the most heavily loaded flange in the line',
@@ -124,7 +124,7 @@ export const flangeProductContent = {
       {
         h2: 'Low-temperature and sour-service grades',
         paras: [
-          'A105 has no impact test requirement. Where a gas line can chill through blowdown or Joule-Thomson cooling, specify A350 LF2 Class 1, which is Charpy tested at −46 °C. For wet gas containing H2S, call up NACE MR0175 / ISO 15156: carbon steel blind flanges are then supplied with hardness at or below 22 HRC, and hardness values are reported on the certificate.',
+          'A105 has no impact test requirement. Where a gas line can chill through blowdown or Joule-Thomson cooling, specify A350 LF2 Class 1, which is Charpy tested at −46 °C. For wet gas containing H2S, call up NACE MR0175 / ISO 15156: A105 blind flanges are then held to 187 HBW and LF2 to 22 HRC, and the hardness values are reported on the certificate.',
           'For produced water and corrosive condensate, duplex F51 or super duplex F53 blind flanges remove the need for an internal corrosion allowance.',
         ],
       },
@@ -157,7 +157,7 @@ export const flangeProductContent = {
         h2: '304L or 316L: choosing the grade',
         paras: [
           'F316L contains about 2–3% molybdenum, which F304L does not. Molybdenum improves resistance to pitting from chlorides, so 316L is the safer choice wherever hydrochloric acid traces, chlorinated solvents or chloride-bearing cleaning agents can reach the flange. F304L is adequate for many solvent and utility duties. The "L" low-carbon grades are standard because they resist sensitisation at weld-heat-affected zones.',
-          'Because 304L and 316L look identical, the flanges are PMI-tested to confirm the molybdenum content before it is marked and released. The PMI result is recorded against the heat number.',
+          'Because 304L and 316L look identical, the flanges are PMI-tested to confirm the molybdenum content before they are marked and released. The PMI result is recorded against the heat number.',
         ],
       },
       {
@@ -199,7 +199,7 @@ export const flangeProductContent = {
         table: {
           head: ['Parameter', 'Range'],
           rows: [
-            ['Standards', 'ASME B16.5 (NPS ½"–24"), ASME B16.47 Series A and B (NPS 26"–60"), and drawing-specific blinds'],
+            ['Standards', 'ASME B16.5 (NPS ½ to 24), ASME B16.47 Series A and B (NPS 26 to 60), and drawing-specific blinds'],
             ['Pressure classes', 'Class 150, 300, 600, 900, 1500 and 2500 (B16.5)'],
             ['Facings', 'Raised face, flat face and ring type joint'],
             ['Materials', 'A105, A350 LF2, F304/F304L, F316/F316L, F321, F11, F22, F91, duplex F51/F60, super duplex F53/F55, nickel alloys to ASTM B564'],
@@ -217,7 +217,7 @@ export const flangeProductContent = {
     faqs: [
       { q: 'Can I inspect blind flanges at your Mumbai works before dispatch?', a: 'Name the inspection body and the witness points (dimensions, PMI, UT or hydrostatic test) in the RFQ. The quote confirms the witness inspection, and an EN 10204 3.2 certificate can be issued where the order calls for it.' },
       { q: 'Which blind flange materials do Mumbai refineries usually order?', a: 'A105 and A350 LF2 for general and low-temperature hydrocarbon service, F11, F22 and F91 alloy steel for hot sections, and NACE MR0175 hardness-controlled carbon steel for sour service.' },
-      { q: 'Do you make blind flanges larger than 24 inches?', a: 'Yes. ASME B16.47 Series A and Series B blind flanges cover NPS 26" to 60". State the series, because Series A and B differ in bolt circle and thickness.' },
+      { q: 'Do you make blind flanges larger than 24 inches?', a: 'Yes. ASME B16.47 Series A and Series B blind flanges cover NPS 26 to 60. State the series, because Series A and B differ in bolt circle and thickness.' },
       { q: 'What paperwork comes with a Mumbai order?', a: 'A tax invoice under the company\'s GST registration and an EN 10204 3.1 MTC for every heat. Export orders also get a certificate of origin, packing list and bill of lading.' },
     ],
     related: [
@@ -363,7 +363,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/spectacle-blind-flange-for-oil-and-gas/': {
-    intro: 'Remax Forge & Fittings manufactures spectacle blinds, paddle blinds and paddle spacers to ASME B16.48 for oil and gas isolation duty at its Mumbai works. The range covers NPS ½"–24" in Classes 150 to 2500, raised face or ring type joint, in A105, A350 LF2, stainless steel and duplex, each with an EN 10204 3.1 certificate.',
+    intro: 'Remax Forge & Fittings manufactures spectacle blinds, paddle blinds and paddle spacers to ASME B16.48 for oil and gas isolation duty at its Mumbai works. The range covers NPS ½ to 24 in Classes 150 to 2500, raised face or ring type joint, in A105, A350 LF2, stainless steel and duplex, each with an EN 10204 3.1 certificate.',
     sections: [
       {
         h2: 'Positive isolation on oil and gas plants',
@@ -396,7 +396,7 @@ export const flangeProductContent = {
       },
     ],
     faqs: [
-      { q: 'What standard covers spectacle blinds?', a: 'ASME B16.48 covers spectacle blinds, paddle blinds and paddle spacers for NPS ½" to 24", Classes 150 to 2500, to fit between ASME B16.5 flanges.' },
+      { q: 'What standard covers spectacle blinds?', a: 'ASME B16.48 covers spectacle blinds, paddle blinds and paddle spacers for NPS ½ to 24, Classes 150 to 2500, to fit between ASME B16.5 flanges.' },
       { q: 'When should I use a paddle blind instead of a spectacle blind?', a: 'When the one-piece spectacle becomes too heavy to rotate by hand, which happens at larger sizes and higher classes. A paddle blind and paddle spacer pair is then used.' },
       { q: 'Do RTJ spectacle blinds need special gaskets?', a: 'They use ring joint gaskets to ASME B16.20 on both faces, so two rings are needed per joint. The ring must be softer than the groove, so specify both materials.' },
       { q: 'Can spectacle blinds be supplied for sour service?', a: 'Yes, when NACE MR0175 / ISO 15156 is on the order. Hardness is held within the standard\'s limits and reported on the EN 10204 3.1 certificate.' },
@@ -456,7 +456,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/carbon-slip-on-flange-manufacturer/': {
-    intro: 'Remax Forge & Fittings manufactures ASTM A105 carbon steel slip-on flanges at its Mumbai works to ASME B16.5, NPS ½"–24", raised face or flat face, with A350 LF2 for low-temperature lines. Every flange is stamped with its heat number and supplied with an EN 10204 3.1 mill test certificate.',
+    intro: 'Remax Forge & Fittings manufactures ASTM A105 carbon steel slip-on flanges at its Mumbai works to ASME B16.5, NPS ½ to 24, raised face or flat face, with A350 LF2 for low-temperature lines. Every flange is stamped with its heat number and supplied with an EN 10204 3.1 mill test certificate.',
     sections: [
       {
         h2: 'Why A105 slip-on flanges are the workhorse of utility piping',
@@ -489,10 +489,10 @@ export const flangeProductContent = {
       },
     ],
     faqs: [
-      { q: 'What is the difference between A105 and A105N slip-on flanges?', a: 'A105N means the forging has been normalized. Specify it if the project requires normalized material; the heat treatment is then stated on the EN 10204 3.1 certificate.' },
+      { q: 'What is the difference between A105 and A105N slip-on flanges?', a: 'A105N means the forging has been normalised. Specify it if the project requires normalised material; the heat treatment is then stated on the EN 10204 3.1 certificate.' },
       { q: 'Slip-on or weld neck for a carbon steel line?', a: 'Slip-on for low-pressure, non-cyclic utility service where fit-up speed and cost matter. Weld neck for high pressure, temperature cycling, vibration or where full radiography of the joint is required.' },
       { q: 'Can A105 slip-on flanges be galvanised or painted?', a: 'State the coating, such as primer, paint system or hot-dip galvanising, in the RFQ. The quote confirms what is applied.' },
-      { q: 'Are A105 slip-on flanges suitable below 0 °C?', a: 'A105 is not impact tested. For lines that can go below about −29 °C, or where the code calls for impact testing, use A350 LF2 Class 1.' },
+      { q: 'Are A105 slip-on flanges suitable below 0 °C?', a: 'A105 is not impact tested. ASME B16.5 rates it down to −29 °C. Even so, a large A105 flange cracked in the cold at a plant in Belgium, and the labour ministry there advises a check of A105 flanges that work below 0 °C. For cold lines, or where the code calls for impact testing, use A350 LF2 Class 1.' },
     ],
     related: [
       ['/products/flanges/slip-on-flange/', 'Slip-on flange range'],
@@ -503,7 +503,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/ss304-slip-on-flange-manufacturer/': {
-    intro: 'Remax Forge & Fittings manufactures ASTM A182 F304 and F304L stainless steel slip-on flanges at its Mumbai works to ASME B16.5, NPS ½"–24", raised face or flat face. Each flange is PMI-tested, stamped with its heat number and certified to EN 10204 3.1.',
+    intro: 'Remax Forge & Fittings manufactures ASTM A182 F304 and F304L stainless steel slip-on flanges at its Mumbai works to ASME B16.5, NPS ½ to 24, raised face or flat face. Each flange is PMI-tested, stamped with its heat number and certified to EN 10204 3.1.',
     sections: [
       {
         h2: 'Where 304 stainless slip-on flanges fit',
@@ -549,7 +549,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/ss316-weld-neck-flange-manufacturer/': {
-    intro: 'Remax Forge & Fittings manufactures ASTM A182 F316 and F316L stainless steel weld neck flanges at its Mumbai works to ASME B16.5 (NPS ½"–24") and B16.47 (NPS 26"–60"), Classes 150 to 2500. Each is bored to the schedule of the pipe, PMI-tested for molybdenum and certified to EN 10204 3.1.',
+    intro: 'Remax Forge & Fittings manufactures ASTM A182 F316 and F316L stainless steel weld neck flanges at its Mumbai works to ASME B16.5 (NPS ½ to 24) and B16.47 (NPS 26 to 60), Classes 150 to 2500. Each is bored to the schedule of the pipe, PMI-tested for molybdenum and certified to EN 10204 3.1.',
     sections: [
       {
         h2: 'Why 316L weld neck flanges are specified',
@@ -585,7 +585,7 @@ export const flangeProductContent = {
       { q: 'What is the difference between 316 and 316L weld neck flanges?', a: '316L has a maximum of 0.030% carbon against 0.08% for 316. That protects welded joints from sensitisation but lowers the ASME B16.5 rating. Dual-certified F316/F316L gives both benefits.' },
       { q: 'Which bore should I order for a 316L weld neck?', a: 'The bore must match the pipe inside diameter, so state the schedule, for example Sch 10S, 40S or 80S, or give the wall thickness for each size.' },
       { q: 'Is 316L suitable for seawater?', a: '316L is used for mild chloride exposure. It can pit and crevice-corrode in warm seawater, where duplex or super duplex is the better choice.' },
-      { q: 'Do you supply 316L weld neck flanges above 24 inches?', a: 'Yes. ASME B16.47 Series A and Series B weld neck flanges cover NPS 26" to 60". State the series when ordering.' },
+      { q: 'Do you supply 316L weld neck flanges above 24 inches?', a: 'Yes. ASME B16.47 Series A and Series B weld neck flanges cover NPS 26 to 60. State the series when ordering.' },
     ],
     related: [
       ['/materials/stainless-steel-316-flanges/', 'Grade 316 flange properties'],
@@ -596,7 +596,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/class-150-flange-supplier/': {
-    intro: 'Remax Forge & Fittings supplies Class 150 flanges in every ASME B16.5 type from its Mumbai works: weld neck, slip-on, socket weld, threaded, lap joint and blind, NPS ½"–24", plus ASME B16.47 for NPS 26"–60". Materials are carbon, low-temperature, stainless, alloy and duplex steel, each with an EN 10204 3.1 mill test certificate.',
+    intro: 'Remax Forge & Fittings supplies Class 150 flanges in every ASME B16.5 type from its Mumbai works: weld neck, slip-on, socket weld, threaded, lap joint and blind, NPS ½ to 24, plus ASME B16.47 for NPS 26 to 60. Materials are carbon, low-temperature, stainless, alloy and duplex steel, each with an EN 10204 3.1 mill test certificate.',
     sections: [
       {
         h2: 'What "Class 150" actually rates',
@@ -653,7 +653,7 @@ export const flangeProductContent = {
           rows: [
             ['Weld neck', 'High pressure, temperature cycling, radiographed butt welds'],
             ['Slip-on', 'Low-pressure utility and water lines'],
-            ['Socket weld', 'Small-bore process and instrument lines, NPS ½"–3"'],
+            ['Socket weld', 'Small-bore process and instrument lines, NPS ½ to 3'],
             ['Threaded', 'Non-welded small-bore utility lines'],
             ['Lap joint', 'Alloy stub-end systems that need bolt-hole rotation'],
             ['Blind', 'End closures, test closures, future tie-ins'],
@@ -668,7 +668,7 @@ export const flangeProductContent = {
         h2: 'Who buys flanges from a Mumbai manufacturer',
         paras: [
           'Mumbai sits next to one of India\'s densest process-industry belts. The refinery, fertiliser and petrochemical units around Chembur and Trombay need alloy, low-temperature and sour-service flanges for turnarounds. Chemical, dye and pharmaceutical plants in the Thane–Belapur MIDC area and Taloja need stainless steel and duplex flanges. Pipe-spool fabricators and EPC contractors across Maharashtra need mixed-type orders delivered to one specification.',
-          'For buyers outside India, orders ship through Jawaharlal Nehru Port (Nhava Sheva)',
+          'For buyers outside India, orders ship through Jawaharlal Nehru Port (Nhava Sheva).',
         ],
       },
       {
@@ -684,7 +684,7 @@ export const flangeProductContent = {
     ],
     faqs: [
       { q: 'Where is Remax Forge & Fittings located?', a: 'The works and dispatch point are in Mumbai, India. Orders for other Indian states are dispatched from Mumbai, and export orders ship through Jawaharlal Nehru Port.' },
-      { q: 'Which flange standards do you manufacture to?', a: 'ASME B16.5 for NPS ½" to 24", ASME B16.47 Series A and B for NPS 26" to 60", ASME B16.48 for spectacle blinds, and customer drawings for special flanges.' },
+      { q: 'Which flange standards do you manufacture to?', a: 'ASME B16.5 for NPS ½ to 24, ASME B16.47 Series A and B for NPS 26 to 60, ASME B16.48 for spectacle blinds, and customer drawings for special flanges.' },
       { q: 'Can one order mix flange types and materials?', a: 'Yes. Fabricators often order weld neck, slip-on, blind and socket weld flanges in several grades together. Send the full bill of materials and it is quoted line by line.' },
       { q: 'Is the company ISO certified?', a: 'Yes. Remax Forge & Fittings is ISO 9001:2015 certified, and its certificates are shown on the certification page.' },
     ],
@@ -742,7 +742,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/weld-neck-flange-manufacturer-mumbai/': {
-    intro: 'Remax Forge & Fittings manufactures weld neck flanges at its Mumbai works to ASME B16.5 (NPS ½"–24", Classes 150 to 2500) and ASME B16.47 Series A and B (NPS 26"–60"). Each flange is bored to the schedule of the pipe it will be welded to, in carbon, low-temperature, stainless, chrome-moly, duplex or nickel alloy steel, with an EN 10204 3.1 certificate.',
+    intro: 'Remax Forge & Fittings manufactures weld neck flanges at its Mumbai works to ASME B16.5 (NPS ½ to 24, Classes 150 to 2500) and ASME B16.47 Series A and B (NPS 26 to 60). Each flange is bored to the schedule of the pipe it will be welded to, in carbon, low-temperature, stainless, chrome-moly, duplex or nickel alloy steel, with an EN 10204 3.1 certificate.',
     sections: [
       {
         h2: 'Weld neck flanges for Mumbai\'s process plants',
@@ -754,12 +754,12 @@ export const flangeProductContent = {
       {
         h2: 'Getting the bore right',
         paras: [
-          'A weld neck is butt welded to the pipe, so its bore must equal the pipe inside diameter. A 6" Sch 40 pipe has a different bore from a 6" Sch 80 or Sch 160 pipe. A flange bored to the wrong schedule leaves a step at the root, which is hard to weld, collects deposits and erodes. Every weld neck is bored to the schedule or wall thickness on the order, and the hub end is bevelled for butt welding.',
+          'A weld neck is butt welded to the pipe, so its bore must equal the pipe inside diameter. An NPS 6 Sch 40 pipe has a different bore from an NPS 6 Sch 80 or Sch 160 pipe. A flange bored to the wrong schedule leaves a step at the root, which is hard to weld, collects deposits and erodes. Every weld neck is bored to the schedule or wall thickness on the order, and the hub end is bevelled for butt welding.',
         ],
         table: {
           head: ['What to specify', 'Example'],
           rows: [
-            ['Size and standard', 'NPS 6", ASME B16.5'],
+            ['Size and standard', 'NPS 6, ASME B16.5'],
             ['Class and facing', 'Class 300, raised face'],
             ['Pipe schedule (sets the bore)', 'Sch 80'],
             ['Material grade', 'A105, F316L or F11 Class 2'],
@@ -770,14 +770,14 @@ export const flangeProductContent = {
       {
         h2: 'Large-bore and long weld neck flanges',
         paras: [
-          'Cooling water and flare headers often run above 24", where ASME B16.47 applies. Series A (heavier, derived from MSS SP-44) and Series B (lighter, derived from API 605) do not share bolt circles, so state the series. For vessel nozzles and thermowell connections, the long weld neck form has an extended straight barrel in place of the tapered hub.',
+          'Cooling water and flare headers often run above NPS 24, where ASME B16.47 applies. Series A (heavier, derived from MSS SP-44) and Series B (lighter, derived from API 605) do not share bolt circles, so state the series. For vessel nozzles and thermowell connections, the long weld neck form has an extended straight barrel in place of the tapered hub.',
           'Mumbai buyers can arrange witness inspection at the works by naming the inspector and the witness points in the order.',
         ],
       },
     ],
     faqs: [
       { q: 'Why does a weld neck flange need the pipe schedule?', a: 'The flange bore must match the pipe inside diameter, and that changes with schedule. Without it the butt weld root will not line up.' },
-      { q: 'What is the difference between B16.47 Series A and Series B?', a: 'Both cover NPS 26" to 60". In Class 150, Series A is the heavier flange and Series B is lighter with smaller bolts. In Class 150 and 300 the bolt circles differ, so the two do not bolt together.' },
+      { q: 'What is the difference between B16.47 Series A and Series B?', a: 'Both cover NPS 26 to 60. In Class 150, Series A is the heavier flange and Series B is lighter with smaller bolts. In Class 150 and 300 the bolt circles differ, so the two do not bolt together.' },
       { q: 'Which weld neck materials do Mumbai refineries order?', a: 'Commonly A105 and A350 LF2 carbon steel, F11, F22 and F91 chrome-moly for hot sections, and F316L or duplex for corrosive streams, with NACE MR0175 hardness control for sour service.' },
       { q: 'Do you make long weld neck flanges?', a: 'Yes. Long weld neck flanges are made for vessel nozzles and instrument connections, to the barrel length and bore on the order.' },
     ],
@@ -804,7 +804,7 @@ export const flangeProductContent = {
           ],
         },
         paras: [
-          'These are ASME B16.5 ratings at ambient temperature and fall as temperature rises. Choose the class from the rating at the design temperature. In ASME B16.5, Class 2500 is only defined up to NPS 12".',
+          'These are ASME B16.5 ratings at ambient temperature and fall as temperature rises. Choose the class from the rating at the design temperature. In ASME B16.5, Class 2500 is only defined up to NPS 12.',
         ],
       },
       {
@@ -827,7 +827,7 @@ export const flangeProductContent = {
     faqs: [
       { q: 'What pressure does a Class 1500 flange hold?', a: 'In A105 carbon steel, 255.3 bar at 38 °C under ASME B16.5, reducing as temperature rises. Stainless and alloy grades have their own ratings.' },
       { q: 'Should a Class 900 flange be RTJ or raised face?', a: 'RTJ is the common choice from Class 900 upward, especially on gas and hydrocarbon service. Raised face with a spiral wound gasket is also used. Follow the project piping specification.' },
-      { q: 'What is the largest Class 2500 flange in ASME B16.5?', a: 'NPS 12". Larger high-pressure flanges are designed to other standards or the customer\'s drawing.' },
+      { q: 'What is the largest Class 2500 flange in ASME B16.5?', a: 'NPS 12. Larger high-pressure flanges are designed to other standards or the customer\'s drawing.' },
       { q: 'Are high-pressure flanges hydrostatically tested?', a: 'ASME B16.5 does not require hydrostatic tests on individual flanges. Hydrostatic testing, UT and PMI can be added to the order, with the results reported against the heat number.' },
     ],
     related: [
@@ -995,7 +995,7 @@ export const flangeProductContent = {
         h2: 'Low-temperature and sour gas',
         paras: [
           'Gas lines can chill sharply during depressurisation. A105 is not impact tested, so specify A350 LF2 Class 1, which is Charpy tested at −46 °C, wherever blowdown or Joule-Thomson cooling can reach the flange.',
-          'For gas or crude containing H2S, call up NACE MR0175 / ISO 15156. Carbon steel flanges are then held to 22 HRC maximum hardness and the values are reported. The ring material must also be suitable for sour service, so specify it at the same time.',
+          'For gas or crude containing H2S, call up NACE MR0175 / ISO 15156. A105 flanges are then held to 187 HBW, other carbon steels such as LF2 to 22 HRC, and the values are reported. The ring material must also be suitable for sour service, so specify it at the same time.',
         ],
         list: [
           'Produced water and wet CO2 service: duplex F51 or super duplex F53 RTJ flanges, with matching corrosion-resistant rings.',
@@ -1028,41 +1028,80 @@ export const flangeProductContent = {
     intro: 'Remax Forge & Fittings supplies forged flanges for sour (H2S) service from its Mumbai works. They are made and tested to the hardness and material requirements of NACE MR0175 / ISO 15156 for oil and gas production, or NACE MR0103 for refining. Grades include A105, A350 LF2, F316L and duplex, in all ASME B16.5 and B16.47 types, with hardness results on the EN 10204 3.1 certificate.',
     sections: [
       {
-        h2: 'What sour service does to steel',
-        paras: [
-          'Wet hydrogen sulphide releases atomic hydrogen at the steel surface. In hard, high-strength steel, that hydrogen causes sulphide stress cracking (SSC): sudden brittle cracking well below the design stress, often with no warning. The defence is to limit hardness and control heat treatment and chemistry. NACE MR0175 / ISO 15156 sets those limits for production equipment, and NACE MR0103 sets them for refinery sour service.',
-        ],
-      },
-      {
-        h2: 'Main requirements for sour-service flanges',
+        h2: 'Is your line sour? Check the pressure and the H2S',
         table: {
-          head: ['Requirement', 'Carbon and low-alloy steel (e.g. A105, LF2)'],
+          head: ['Line pressure, bar absolute', 'H2S in the gas that reaches the limit'],
           rows: [
-            ['Hardness', '22 HRC maximum (about 250 HV) in the flange'],
-            ['Nickel content', 'Below 1% for carbon and low-alloy steels'],
-            ['Heat treatment', 'An acceptable condition such as normalized, or normalized and tempered, stated on the certificate'],
-            ['Welds', 'Weld and heat-affected-zone hardness controlled; the fabricator\'s welding procedure must be qualified for sour service'],
+            ['10 bar', '300 ppm'],
+            ['20 bar', '150 ppm'],
+            ['40 bar', '75 ppm'],
+            ['70 bar', '43 ppm'],
+            ['100 bar', '30 ppm'],
+            ['150 bar', '20 ppm'],
           ],
         },
         paras: [
-          'Corrosion-resistant alloys such as 316L and duplex are covered by part 3 of ISO 15156. There, the hardness limits and the allowed H2S partial pressure, chloride level and temperature depend on the alloy. Send the service conditions with the RFQ so the grade can be checked.',
+          'NACE MR0175 / ISO 15156 starts to matter when the partial pressure of H2S in the gas reaches 0.3 kPa (0.05 psi). Partial pressure is the total pressure multiplied by the share of H2S. That is why the same gas can be harmless at 10 bar and sour at 100 bar.',
+          'Many project specifications set a lower limit, or call the whole system sour. If the line list says sour, order to NACE whatever this table shows.',
         ],
       },
       {
-        h2: 'How sour-service flanges are made and documented',
+        h2: 'What sour service does to steel',
+        paras: [
+          'Wet hydrogen sulphide releases atomic hydrogen at the steel surface. In hard, high-strength steel, that hydrogen causes sulphide stress cracking (SSC): sudden brittle cracking well below the design stress, often with no warning. The defence is to limit the hardness and to control the heat treatment and the chemistry. NACE MR0175 / ISO 15156 sets those limits for production equipment, and NACE MR0103 sets them for refineries.',
+        ],
+      },
+      {
+        h2: 'Limits by flange grade',
+        table: {
+          head: ['Flange grade', 'Limit for sour service', 'What to know before you order'],
+          rows: [
+            ['ASTM A105 (A105N)', '187 HBW maximum', 'Order it normalised, and write the 187 HBW on the order'],
+            ['ASTM A350 LF2', '22 HRC maximum, nickel below 1%', 'Its own ASTM limit is 197 HBW, so a standard LF2 flange is already inside'],
+            ['ASTM A694 F52 to F65', '22 HRC maximum, nickel below 1%', 'For high-strength pipeline steel. Ask for the hardness of the finished forging.'],
+            ['ASTM A182 F11 and F22', '22 HRC maximum, nickel below 1%', 'Normalised and tempered, or quenched and tempered'],
+            ['ASTM A182 F316L', 'Set by ISO 15156-3', 'Depends on the H2S, the chlorides and the temperature of the line'],
+            ['ASTM A182 F51 duplex', 'Set by ISO 15156-3, ferrite 35 to 65%', 'Solution annealed and water quenched. Depends on the same three figures.'],
+          ],
+        },
+        paras: [
+          'Stainless and duplex steels have no single yes or no. Send the H2S, the chlorides, the pressure and the temperature with the enquiry, so your engineer and our quote work from the same figures.',
+        ],
+      },
+      {
+        h2: 'Why an A105 flange can pass ASTM and still be too hard',
+        paras: [
+          'ASTM raised the hardness limit of A105. The 2014 edition allowed 187 HBW, and the 2021 edition allows 197 HBW. The limit for sour service is still 187 HBW. A flange at 192 HBW therefore meets its own standard and fails yours.',
+          'So "A105N, NACE" is not enough on an order. Write "187 HBW max" next to it, and ask for the reading on the certificate.',
+          'ASTM A350 LF3 is the other trap. It is made for colder lines than LF2, but it has 3.3 to 3.7% nickel. The usual rule for sour service keeps carbon and low-alloy steel below 1%.',
+        ],
+      },
+      {
+        h2: 'Do you need an HIC test?',
+        paras: [
+          'Hydrogen-induced cracking (HIC) starts at flat inclusions in rolled plate. ISO 15156-2 says forgings with less than 0.025% sulphur are not normally considered sensitive to it. For a forged flange, reading the sulphur on the certificate is usually enough.',
+          'A blind or a ring cut from plate is different, because the plate was rolled. If your specification asks for the test, name the method (NACE TM0284) and the acceptance limits on the enquiry. The test takes time in a laboratory, so it has to be agreed before the order.',
+        ],
+      },
+      {
+        h2: 'What the certificate has to show',
         list: [
-          'Material is ordered and heat treated to meet the hardness limits, and hardness is tested and recorded for the flanges supplied.',
-          'The EN 10204 3.1 certificate gives chemistry, including nickel, plus the heat treatment, mechanical properties and hardness values, and states the NACE standard.',
-          'Alloy and stainless grades are PMI-tested.',
-          'Flanges are marked with the NACE standard alongside grade and heat number, when the order calls for it.',
+          'The full name of the standard: NACE MR0175 / ISO 15156, or NACE MR0103. "NACE" alone does not say which.',
+          'Hardness as a number, with the limit beside it, for each heat or each piece as ordered.',
+          'Heat treatment in words, such as normalised, or normalised and tempered.',
+          'Full chemistry, with nickel and sulphur.',
+          'The heat number that is stamped on the flange. Ask for the NACE standard to be stamped as well, so sour and normal flanges can be told apart in the store.',
         ],
       },
     ],
     faqs: [
-      { q: 'What does "NACE flange" mean?', a: 'A flange whose material, heat treatment and hardness meet NACE MR0175 / ISO 15156 (production) or NACE MR0103 (refining), so it resists sulphide stress cracking in wet H2S service.' },
-      { q: 'What is the hardness limit for A105 in sour service?', a: '22 HRC maximum, about 250 HV, for carbon steel under NACE MR0175 / ISO 15156. MR0103 sets its own limits for refinery service, including weld hardness. Hardness values are reported on the certificate.' },
-      { q: 'MR0175 or MR0103: which applies?', a: 'MR0175 / ISO 15156 covers oil and gas production and processing equipment. MR0103 covers sour service in refineries. Your project specification will name one of them.' },
-      { q: 'Can stainless or duplex flanges be NACE compliant?', a: 'Yes, within the limits ISO 15156-3 sets for each alloy on hardness, H2S partial pressure, chlorides and temperature. Send the service conditions to confirm.' },
+      { q: 'What does "NACE flange" mean?', a: 'A flange whose material, heat treatment and hardness meet NACE MR0175 / ISO 15156 (oil and gas production) or NACE MR0103 (refineries), so it resists sulphide stress cracking in wet H2S.' },
+      { q: 'What is the hardness limit for A105 in sour service?', a: '187 HBW for A105 forgings under NACE MR0175 / ISO 15156. The general limit for other carbon and low-alloy steels is 22 HRC. The 2021 edition of ASTM A105 allows 197 HBW, so write 187 HBW max on the order.' },
+      { q: 'At how many ppm of H2S does a line count as sour?', a: 'It depends on the pressure. The limit is an H2S partial pressure of 0.3 kPa (0.05 psi). That is 300 ppm at 10 bar absolute, 75 ppm at 40 bar and 30 ppm at 100 bar. Your project may set a lower figure.' },
+      { q: 'Do forged flanges need an HIC test?', a: 'Usually not. ISO 15156-2 does not normally consider forgings with less than 0.025% sulphur sensitive to hydrogen-induced cracking. Flanges and blinds cut from rolled plate are a different case. Follow the project specification if it asks for the test.' },
+      { q: 'Can I use normal B7 studs on a sour line?', a: 'Not where the gas can reach the studs, for example on buried, insulated or boxed-in flanges. The usual choice there is A193 B7M with A194 2HM nuts. Every B7M stud is hardness tested. It is weaker than B7, 100 ksi against 125 ksi, so the tightening values change too.' },
+      { q: 'MR0175 or MR0103: which applies?', a: 'MR0175 / ISO 15156 covers oil and gas production and gas treatment. MR0103, also published as ISO 17945, covers refineries. Your project specification will name one of them.' },
+      { q: 'Can stainless or duplex flanges be NACE compliant?', a: 'Yes, within the limits ISO 15156-3 sets for each alloy on hardness, H2S partial pressure, chlorides and temperature. Send the service conditions so they can be checked.' },
     ],
     related: [
       ['/products/flanges/blind-flange-for-oil-and-gas/', 'Blind flanges for pipelines and wellsites'],
@@ -1187,7 +1226,7 @@ export const flangeProductContent = {
       {
         h2: 'Large-bore cooling water lines',
         paras: [
-          'Main condenser cooling water lines are often larger than NPS 24". ASME B16.47 does not include slip-on flanges, so large water lines are usually flanged with weld necks to B16.47, or with ring or plate flanges to a water-industry standard or a drawing. For those, send the standard or drawing, and the quote confirms what can be made.',
+          'Main condenser cooling water lines are often larger than NPS 24. ASME B16.47 does not include slip-on flanges, so large water lines are usually flanged with weld necks to B16.47, or with ring or plate flanges to a water-industry standard or a drawing. For those, send the standard or drawing, and the quote confirms what can be made.',
           'Demineralised water lines are stainless. F304L or F316L slip-ons are used to keep iron pick-up out of the boiler water, and each is PMI-tested.',
         ],
       },
@@ -1253,7 +1292,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/socket-weld-flange-for-chemical-processing/': {
-    intro: 'Remax Forge & Fittings supplies socket weld flanges for small-bore chemical process piping from its Mumbai works. They are made to ASME B16.5 in sizes NPS ½" to 3" in F304L, F316L, duplex, nickel alloys and A105, with the socket bored to the pipe schedule. Every flange is PMI-tested where alloyed and certified to EN 10204 3.1.',
+    intro: 'Remax Forge & Fittings supplies socket weld flanges for small-bore chemical process piping from its Mumbai works. They are made to ASME B16.5 in sizes NPS ½ to 3 in F304L, F316L, duplex, nickel alloys and A105, with the socket bored to the pipe schedule. Every flange is PMI-tested where alloyed and certified to EN 10204 3.1.',
     sections: [
       {
         h2: 'Small-bore lines in a chemical plant',
@@ -1288,7 +1327,7 @@ export const flangeProductContent = {
     faqs: [
       { q: 'Why is a 1.6 mm gap left in a socket weld joint?', a: 'It allows the pipe to expand and the fillet weld to shrink without cracking. The pipe is bottomed in the socket and then withdrawn about 1.6 mm before welding.' },
       { q: 'When should socket weld flanges not be used in chemical plants?', a: 'Where crevice corrosion or severe erosion may occur, as ASME B31.3 advises, for example with chloride-bearing fluids that attack the grade, caustic service or slurries. Use butt-welded weld neck flanges there.' },
-      { q: 'What sizes do socket weld flanges come in?', a: 'Small bore, typically NPS ½" to 3" under ASME B16.5. Larger lines use weld neck or slip-on flanges.' },
+      { q: 'What sizes do socket weld flanges come in?', a: 'Small bore, typically NPS ½ to 3 under ASME B16.5. Larger lines use weld neck or slip-on flanges.' },
       { q: 'Can socket weld flanges be used on vacuum lines?', a: 'Yes. A sound fillet weld holds vacuum well. The crevice behind the pipe end is the only concern, and only where the fluid attacks the flange or pipe grade.' },
       { q: 'Which stainless grade is best for socket weld flanges?', a: 'F316L for most chemical service, because the molybdenum gives better crevice and pitting resistance than 304L. That matters because of the socket crevice.' },
     ],
@@ -1301,7 +1340,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/socket-weld-flange-for-oil-and-gas/': {
-    intro: 'Remax Forge & Fittings supplies socket weld flanges for small-bore oil and gas piping from its Mumbai works. They are made to ASME B16.5, NPS ½" to 3", in Classes 150 to 1500, in A105, A350 LF2, F316L and duplex, raised face or RTJ, with NACE MR0175 hardness control when ordered and EN 10204 3.1 certificates.',
+    intro: 'Remax Forge & Fittings supplies socket weld flanges for small-bore oil and gas piping from its Mumbai works. They are made to ASME B16.5, NPS ½ to 3, in Classes 150 to 1500, in A105, A350 LF2, F316L and duplex, raised face or RTJ, with NACE MR0175 hardness control when ordered and EN 10204 3.1 certificates.',
     sections: [
       {
         h2: 'Small-bore piping on production and processing sites',
@@ -1322,7 +1361,7 @@ export const flangeProductContent = {
           head: ['Service condition', 'Socket weld flange grade'],
           rows: [
             ['Gas lines that cool on blowdown', 'A350 LF2 Class 1, impact tested at −46 °C'],
-            ['Wet H2S (sour) service', 'A105 or LF2 to NACE MR0175 / ISO 15156, 22 HRC maximum'],
+            ['Wet H2S (sour) service', 'A105 (187 HBW maximum) or LF2 (22 HRC maximum), to NACE MR0175 / ISO 15156'],
             ['Produced water and chemical injection', 'F316L, duplex F51 or super duplex F53'],
             ['Dry sweet gas and oil at ambient temperature', 'A105'],
           ],
@@ -1333,7 +1372,7 @@ export const flangeProductContent = {
       },
     ],
     faqs: [
-      { q: 'What pressure classes are socket weld flanges made in?', a: 'Under ASME B16.5, socket weld flanges cover Classes 150 to 1500 in small bore. Above that, or above NPS 3", weld neck flanges are used.' },
+      { q: 'What pressure classes are socket weld flanges made in?', a: 'Under ASME B16.5, socket weld flanges cover Classes 150 to 1500 in small bore. Above that, or above NPS 3, weld neck flanges are used.' },
       { q: 'Why do small-bore socket weld connections fail?', a: 'Mostly from vibration fatigue at the fillet weld, especially near compressors and pumps. Short, braced assemblies and correctly sized welds with the expansion gap prevent most failures.' },
       { q: 'Can socket weld flanges be used in sour service?', a: 'Yes, when the flange and the weld meet NACE MR0175 / ISO 15156 hardness limits. Order the flanges as NACE, and hardness is reported on the certificate.' },
       { q: 'Do socket weld flanges come with RTJ facing?', a: 'Yes. In the higher classes, socket weld flanges can be faced for ring type joints to match the line specification.' },
@@ -1413,7 +1452,7 @@ export const flangeProductContent = {
       {
         h2: 'Making a reliable threaded joint',
         paras: [
-          'NPT threads are tapered and seal on the thread flanks. Use a sealant or PTFE tape suited to the fluid and temperature, make up the joint to the normal hand-tight-plus-wrench engagement, and do not back it off to align bolt holes. Align the bolt holes by rotating the mating flange instead.',
+          'NPT threads are tapered and seal on the thread flanks. Use a sealant or PTFE tape suited to the fluid and temperature, make up the joint to the normal hand-tight-plus-wrench engagement, and never back it off to line up the bolt holes. Turn it on a little further, or turn the mating flange if it is still free.',
           'For stainless threaded joints, use an anti-seize sealant. Stainless threads gall easily when screwed together dry. State whether you need NPT or another thread form, such as BSPT, in the RFQ, and the flange is threaded accordingly.',
         ],
       },
@@ -1448,7 +1487,7 @@ export const flangeProductContent = {
         paras: [
           'The thread root is a crevice. On seawater, that crevice corrodes fast in carbon steel and can pit 316 stainless, which is why seawater systems are normally welded or flanged, not threaded. On fresh water and air lines, galvanised carbon steel or F316 threaded flanges perform well.',
           'Engine and propeller vibration loosens threads. Support threaded flanged assemblies close to the joint, use a thread sealant rated for the vibration and fluid, and inspect the joints at regular surveys.',
-          'Where a threaded flange joins galvanised pipe, keep the bare thread hidden inside the flange. Exposed thread beyond the flange face is where rust starts on weather-deck lines, so paint or wrap the joint after make-up.',
+          'Where a threaded flange joins galvanised pipe, keep the bare thread hidden inside the flange. Exposed thread behind the hub is where rust starts on weather-deck lines, so paint or wrap the joint after make-up.',
         ],
       },
       {
@@ -1487,7 +1526,7 @@ export const flangeProductContent = {
         h2: 'Marine systems that call for weld neck flanges',
         paras: [
           'On a vessel, the weld neck is chosen wherever a joint sees engine and propeller vibration, high pressure or temperature swings. That includes main seawater cooling headers and pump connections, cargo lines on product and chemical tankers, fuel oil transfer and hydraulic systems, and steam and thermal oil lines. Its tapered hub spreads vibration stress into the pipe, and the full-penetration butt weld can be radiographed for class approval of the piping.',
-          'On liquefied gas carriers, cryogenic cargo lines use weld necks because the joint must stay tight through repeated cool-downs from ambient to cargo temperature, where a fillet-welded flange would crack.',
+          'On liquefied gas carriers, cryogenic cargo lines use weld necks because the joint must stay tight through repeated cool-downs from ambient to cargo temperature, where a fillet-welded flange could crack.',
         ],
       },
       {
@@ -1545,7 +1584,7 @@ export const flangeProductContent = {
           rows: [
             ['Sweet oil and gas, ambient temperature', 'A105, raised face to Class 600, RTJ above'],
             ['Gas lines exposed to blowdown cooling', 'A350 LF2 Class 1, impact tested at −46 °C'],
-            ['Sour (H2S) service', 'A105 or LF2 to NACE MR0175 / ISO 15156, 22 HRC maximum'],
+            ['Sour (H2S) service', 'A105 (187 HBW maximum) or LF2 (22 HRC maximum), to NACE MR0175 / ISO 15156'],
             ['Produced water and wet CO2', 'Duplex F51 / F60 or super duplex F53'],
           ],
         },
@@ -1564,7 +1603,7 @@ export const flangeProductContent = {
       { q: 'Why are weld neck flanges preferred for pipelines?', a: 'They carry bending and vibration loads well, their butt welds can be radiographed, and their bore matches the pipe so pigs pass without obstruction.' },
       { q: 'Can a weld neck flange be welded to API 5L X-grade pipe?', a: 'Yes, when the flange hub and material suit the pipe wall and the welding procedure. Send the pipe grade and wall thickness so the bore and hub can be matched.' },
       { q: 'Raised face or RTJ for an oil and gas weld neck?', a: 'Raised face is common up to Class 600 on oil and moderate gas service. RTJ is normal from Class 900, and it is often specified at Class 600 on gas.' },
-      { q: 'Do you supply NACE weld neck flanges?', a: 'Yes. Carbon steel weld necks are supplied with hardness at or below 22 HRC to NACE MR0175 / ISO 15156, with values reported on the EN 10204 3.1 certificate.' },
+      { q: 'Do you supply NACE weld neck flanges?', a: 'Yes. For NACE MR0175 / ISO 15156, A105 weld necks are held to 187 HBW and LF2 to 22 HRC. The readings are printed on the EN 10204 3.1 certificate.' },
     ],
     related: [
       ['/products/flanges/weld-neck-flange/', 'Compare weld neck flange options'],
@@ -1574,7 +1613,7 @@ export const flangeProductContent = {
     ],
   },
   '/products/flanges/custom-special-flange-manufacturer/': {
-    intro: 'Remax Forge & Fittings machines custom and special flanges to your drawing at its Mumbai works: non-standard outside diameters, bores, thicknesses and drilling patterns, special facings, and flanges that combine dimensions from more than one standard. Every piece is forged, machined, inspected and shipped with an EN 10204 3.1 mill test certificate (3.2 on request). Send the drawing with the material and quantity and we reply with a written quote.',
+    intro: 'Remax Forge & Fittings machines custom and special flanges to your drawing at its Mumbai works: non-standard outside diameters, bores, thicknesses and drilling patterns, special facings, and flanges that combine dimensions from more than one standard. Every piece is forged, machined, inspected and shipped with an EN 10204 3.1 mill test certificate (3.2 on request). Tell us the material and quantity, send the drawing, and we reply with a written quote.',
     sections: [
       {
         h2: 'What a custom or special flange covers',
@@ -1586,7 +1625,7 @@ export const flangeProductContent = {
           'Non-standard outside diameter, bore, hub length or thickness',
           'Special drilling: bolt circle, hole count or hole size that differs from the standard, or drilling to a second standard',
           'Special facing: raised face, flat face, ring type joint groove, tongue and groove, or male and female, with the surface finish you specify',
-          'Customized blind flanges: tapped holes, a vent or drain connection, or a thickness above the class table',
+          'Customised blind flanges: tapped holes, a vent or drain connection, or a thickness above the class table',
           'Spectacle blinds and spacers made to your drawing',
           'Combined standards: for example ASME B16.5 dimensions drilled to EN 1092-1, or a bore matched to a specific pipe schedule',
         ],
@@ -1603,7 +1642,7 @@ export const flangeProductContent = {
           ],
         },
         paras: [
-          'State the grade, any supplementary requirements, and the heat-treatment condition. If the drawing names a material we cannot confirm, we say so in the quote rather than substituting it.',
+          'State the grade, any extra requirements and the heat treatment. If the drawing names a material we cannot confirm, the quote says so. We do not change the material without asking.',
         ],
       },
       {
@@ -1626,7 +1665,8 @@ export const flangeProductContent = {
           'Marking, coating and packing requirements',
         ],
         paras: [
-          'A complete RFQ lets us quote once instead of going back and forth. Missing tolerances or an unclear facing are the most common reasons a special-flange quote is delayed.',
+          'A complete enquiry lets us quote once. Missing tolerances or an unclear facing are the most common reasons a special-flange quote is delayed.',
+          'The quote form has no file upload. Send the form first and write "drawing to follow" in the message. Our email address then shows at the foot of the page. Email the drawing there as a PDF, with the same company name.',
         ],
       },
       {

@@ -31,5 +31,6 @@ export default {
   iaf: ['https://help.iso.org/en/articles/424922-how-to-verify-an-accredited-certification', 'ISO, How to verify an accredited certification', 'Where to check an ISO 9001 certificate.'],
   msme: ['https://www.dcmsme.gov.in/NewFAQs01022022.pdf', 'Ministry of MSME, Public procurement policy FAQs (PDF)', 'The 25% share for micro and small enterprises.'],
   eway: ['https://docs.ewaybillgst.gov.in/html/faq_new.html', 'GST e-way bill system, FAQ', 'One day of validity for each 200 km.'],
+  lme: ['https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-liquid-metal-embrittlement-and-what-are-common-embrittling-metal-couples', 'TWI, Liquid metal embrittlement', 'Why molten zinc and stainless steel do not go together.'],
   rf: ['https://wermac.org/flanges/flanges_rf_height.html', 'Wermac, Raised face height', 'Step height by pressure class.'],
 };
