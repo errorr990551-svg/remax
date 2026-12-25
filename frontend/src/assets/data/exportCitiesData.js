@@ -93,7 +93,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1/2 Class 900 flange?",
-        "a": "Per ASME B16.5 it is 120 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 3/4 in on a 82.6 mm bolt circle; the ring-joint version takes ring R12. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 120 mm across with a minimum thickness of 22.3 mm, and takes 4 studs of 3/4 in on an 82.6 mm bolt circle; the ring-joint version takes ring R12. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 1500 flange rated for at 50 °C?",
@@ -140,7 +140,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 3/4 Class 1500 flange?",
-        "a": "Per ASME B16.5 it is 130 mm across with a minimum thickness of 25.4 mm, and takes 4 studs of 3/4 in on a 88.9 mm bolt circle; the ring-joint version takes ring R14. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 130 mm across with a minimum thickness of 25.4 mm, and takes 4 studs of 3/4 in on an 88.9 mm bolt circle; the ring-joint version takes ring R14. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is a duplex F51 Class 300 flange rated for at 250 °C?",
@@ -187,7 +187,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1/2 Class 2500 flange?",
-        "a": "Per ASME B16.5 it is 135 mm across with a minimum thickness of 30.2 mm, and takes 4 studs of 3/4 in on a 88.9 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 135 mm across with a minimum thickness of 30.2 mm, and takes 4 studs of 3/4 in on an 88.9 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 1500 flange rated for at 250 °C?",
@@ -5808,7 +5808,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1-1/4 Class 150 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on an 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 300 flange rated for at 50 °C?",
@@ -8382,7 +8382,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 24 Class 600 flange?",
-        "a": "Per ASME B16.5 it is 940 mm across with a minimum thickness of 101.6 mm, and takes 24 studs of 1-7/8 in on a 838.2 mm bolt circle; the ring-joint version takes ring R77. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 940 mm across with a minimum thickness of 101.6 mm, and takes 24 studs of 1-7/8 in on an 838.2 mm bolt circle; the ring-joint version takes ring R77. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 2500 flange rated for at 250 °C?",
@@ -11796,7 +11796,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 20 Class 1500 flange?",
-        "a": "Per ASME B16.5 it is 985 mm across with a minimum thickness of 177.8 mm, and takes 16 studs of 3 in on a 831.9 mm bolt circle; the ring-joint version takes ring R75. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 985 mm across with a minimum thickness of 177.8 mm, and takes 16 studs of 3 in on an 831.9 mm bolt circle; the ring-joint version takes ring R75. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an F316 Class 1500 flange rated for at 200 °C?",
@@ -14627,7 +14627,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 24 Class 300 flange?",
-        "a": "Per ASME B16.5 it is 915 mm across with a minimum thickness of 68.3 mm, and takes 24 studs of 1-1/2 in on a 812.8 mm bolt circle; the ring-joint version takes ring R77. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 915 mm across with a minimum thickness of 68.3 mm, and takes 24 studs of 1-1/2 in on an 812.8 mm bolt circle; the ring-joint version takes ring R77. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 900 flange rated for at 150 °C?",
@@ -14675,7 +14675,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1-1/4 Class 150 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on an 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 150 flange rated for at 250 °C?",
@@ -14964,7 +14964,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 3/4 Class 300 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on an 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an F304 Class 150 flange rated for at 200 °C?",
@@ -15588,7 +15588,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1 Class 300 flange?",
-        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on a 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on an 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 600 flange rated for at 150 °C?",
@@ -15683,7 +15683,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 3/4 Class 300 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on an 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an F316 Class 300 flange rated for at 50 °C?",
@@ -16258,7 +16258,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 3/4 Class 600 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on an 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 900 flange rated for at 250 °C?",
@@ -16498,7 +16498,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1-1/4 Class 150 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on an 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an F304 Class 150 flange rated for at 50 °C?",
@@ -17553,7 +17553,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1-1/4 Class 150 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on a 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 1/2 in on an 88.9 mm bolt circle; the ring-joint version takes ring R17. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an F316L Class 150 flange rated for at 150 °C?",
@@ -17649,7 +17649,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1 Class 300 flange?",
-        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on a 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on an 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an F316L Class 300 flange rated for at 150 °C?",
@@ -18753,7 +18753,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 3/4 Class 300 flange?",
-        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on a 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 115 mm across with a minimum thickness of 14.3 mm, and takes 4 studs of 5/8 in on an 82.6 mm bolt circle; the ring-joint version takes ring R13. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 300 flange rated for at 300 °C?",
@@ -19940,7 +19940,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1 Class 300 flange?",
-        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on a 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 15.9 mm, and takes 4 studs of 5/8 in on an 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an A105 Class 150 flange rated for at 300 °C?",
@@ -20035,7 +20035,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the main dimensions of an NPS 1 Class 600 flange?",
-        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on a 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
+        "a": "Per ASME B16.5 it is 125 mm across with a minimum thickness of 17.5 mm, and takes 4 studs of 5/8 in on an 88.9 mm bolt circle; the ring-joint version takes ring R16. Check these against the mating flange before you order."
       },
       {
         "q": "What pressure is an F316L Class 600 flange rated for at 100 °C?",

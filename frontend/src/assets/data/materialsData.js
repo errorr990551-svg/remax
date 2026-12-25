@@ -148,7 +148,7 @@ export const materialsData = {
       },
       {
         "q": "What Mill Test Reports (MTC) are supplied with Carbon Steel flanges?",
-        "a": "Every shipment is accompanied by EN 10204 3.1 Certified Material Test Reports detailing actual heat heat analysis, mechanical tensile values, hardness testing, and Charpy impact values for LF2."
+        "a": "Every shipment is accompanied by EN 10204 3.1 Certified Material Test Reports detailing the actual heat analysis, mechanical tensile values, hardness testing, and Charpy impact values for LF2."
       },
       {
         "q": "Is there a flange material grade chart?",

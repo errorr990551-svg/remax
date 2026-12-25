@@ -2435,7 +2435,7 @@ export const cityStrategyData = {
         "sec_name": "Delivery & documents",
         "element": "H2 + P",
         "heading": "Delivery to Itanagar, Naharlagun and Doimukh",
-        "copy": "Consignments travel by road from Mumbai via Guwahati, entering Arunachal at the Banderdewa check gate, and typically reach the capital region 7-10 days after dispatch Consignments move directly by road from Mumbai via Guwahati to Naharlagun and Itanagar.. Invoices carry IGST as an inter-state supply, an e-way bill accompanies consignments above Rs 50,000, and material test certificates match each flange's heat number.",
+        "copy": "Consignments travel by road from Mumbai via Guwahati, entering Arunachal at the Banderdewa check gate, and typically reach Naharlagun and Itanagar 7-10 days after dispatch. Invoices carry IGST as an inter-state supply, an e-way bill accompanies consignments above Rs 50,000, and material test certificates match each flange's heat number.",
         "dev_note": null
       },
       {

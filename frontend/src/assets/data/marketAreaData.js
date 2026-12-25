@@ -9235,7 +9235,7 @@ export const marketAreaData = {
           "reason": "Municipal water distribution, water treatment & supply mains: Mild Steel Flanges, Concentric Reducers, Weld Bends."
         },
         {
-          "feature": "~5-day delivery via via Delhi–Pathankot",
+          "feature": "~5-day delivery via Delhi–Pathankot",
           "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Dharamshala."
         },
         {
@@ -9869,7 +9869,7 @@ export const marketAreaData = {
           "reason": "High-volume water diversion, penstocks & cooling loops: Large-Diameter Flanges, Concentric Reducers."
         },
         {
-          "feature": "~5-day delivery via via Delhi–Chandigarh",
+          "feature": "~5-day delivery via Delhi–Chandigarh",
           "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Mandi."
         },
         {
@@ -18835,7 +18835,7 @@ export const marketAreaData = {
           "reason": "Sanitary grade pipelines and food manufacturing lines: SS 304/316 Flanges, Buttweld Elbows."
         },
         {
-          "feature": "~9-day delivery via via Imphal",
+          "feature": "~9-day delivery via Imphal",
           "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Thoubal."
         },
         {
@@ -19471,7 +19471,7 @@ export const marketAreaData = {
           "reason": "Sanitary grade pipelines and food manufacturing lines: SS 304/316 Flanges, Buttweld Elbows."
         },
         {
-          "feature": "~9-day delivery via via Imphal",
+          "feature": "~9-day delivery via Imphal",
           "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Kakching."
         },
         {
@@ -19758,7 +19758,7 @@ export const marketAreaData = {
           "reason": "High-volume water diversion, penstocks & cooling loops: Large-Diameter Flanges, Concentric Reducers."
         },
         {
-          "feature": "~10-day delivery via via Imphal",
+          "feature": "~10-day delivery via Imphal",
           "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Churachandpur."
         },
         {
@@ -21001,7 +21001,7 @@ export const marketAreaData = {
           "reason": "Sanitary grade pipelines and food manufacturing lines: SS 304/316 Flanges, Buttweld Elbows."
         },
         {
-          "feature": "~9-day delivery via via Guwahati",
+          "feature": "~9-day delivery via Guwahati",
           "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Tura."
         },
         {
@@ -22608,7 +22608,7 @@ export const marketAreaData = {
           "reason": "Municipal water distribution, water treatment & supply mains: Mild Steel Flanges, Concentric Reducers, Weld Bends."
         },
         {
-          "feature": "~10-day delivery via via Aizawl",
+          "feature": "~10-day delivery via Aizawl",
           "reason": "Ex-stock dispatch from Mumbai in 24–48 h, then road freight to Lunglei."
         },
         {
