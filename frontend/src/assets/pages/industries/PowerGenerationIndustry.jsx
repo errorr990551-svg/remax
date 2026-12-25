@@ -1,6 +1,7 @@
 import React from 'react';
 import IndustryCommonContent from '../../components/industries/IndustryCommonContent.jsx';
 import { industriesData } from '../../data/industriesData.js';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const PowerGenerationIndustry = () => {
   const industry = industriesData['power-generation'];
@@ -13,6 +14,7 @@ const PowerGenerationIndustry = () => {
           <span className="text-xs font-bold uppercase tracking-wider text-[#D71920] block mb-2">Industry Application Guide</span>
           <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight">{industry.h1}</h1>
           <p className="text-slate-300 mt-3 text-base md:text-lg max-w-3xl">{industry.metaDesc}</p>
+          <HeroQuote />
         </header>
 
         <IndustryCommonContent industry={industry} />

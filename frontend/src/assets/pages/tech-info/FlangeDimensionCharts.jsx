@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight } from 'lucide-react';
 import PageGuide from '../../components/common/PageGuide.jsx';
 import { QuoteCta } from '../../components/common/FlangeToolShell.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 // ASME B16.5, inches. OD, bolt circle and drilling cross-checked in two published B16.5 tables; thickness from one.
 // [NPS, OD, min. thickness, bolt circle, holes, hole dia]
@@ -97,6 +98,7 @@ const FlangeDimensionCharts = () => (
           <span aria-current="page" className="text-white font-medium">Flange Dimension Charts</span>
         </nav>
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Flange Dimension Charts (ASME B16.5)</h1>
+        <HeroQuote className="mt-6 hidden lg:flex" />
       </div>
     </div>
 

@@ -7,6 +7,7 @@ import {
   HowToOrder,
   FlangeFAQs
 } from '../components/products/flanges/FlangeCommonContent.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 
 const exportRange = [
   { product: '90° / 45° / 180° Elbows (LR & SR)', url: '/products/buttweld-fittings/butt-weld-elbow-fittings/', materials: 'A234 WPB / WPC, A403 WP304L / WP316L, A420 WPL6, WP11 / WP22 / WP91, duplex S31803', standard: 'ASME B16.9, MSS SP-75' },
@@ -61,6 +62,7 @@ const ButtweldFittingsExporterinIndia = () => {
           <p className="mt-4 text-slate-300 max-w-3xl text-sm md:text-base leading-relaxed">
             ASME B16.9 elbows, tees, reducers and caps manufactured in Mumbai and exported with EN 10204 3.1 certificates and full export documents. Send your MTO for an FOB or CIF quote.
           </p>
+          <HeroQuote />
         </div>
       </div>
 

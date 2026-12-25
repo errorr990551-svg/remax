@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import { useQuotePopup } from '../../context/QuotePopupContext';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const OilAndGasFittings = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -34,6 +35,7 @@ const OilAndGasFittings = () => {
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Oil & Gas Sector Technical Reference</span>
           </div>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

@@ -5,11 +5,16 @@ import { unlockContactDetails } from "../data/contactDetails.js";
 // rejects with an Error carrying err.response = { data, status }.
 const baseURL = import.meta.env.VITE_API_URL || "https://remax.errorr990551.workers.dev/api";
 
-const request = async (method, url, body) => {
-  const res = await fetch(`${baseURL}${url}`, {
+// Second way to the same server, on our own domain (public/enquiry.php): some company firewalls block workers.dev
+const RELAY = "/enquiry.php";
+
+const request = async (method, url, body, { timeout = 20000 } = {}) => {
+  const res = await fetch(url === RELAY ? RELAY : `${baseURL}${url}`, {
     method,
     headers: { "Content-Type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body),
+    // On a weak phone network a request can hang for minutes. Give up in time, so the form can say so.
+    signal: AbortSignal.timeout?.(timeout),
   });
 
   const text = await res.text();
@@ -26,13 +31,14 @@ const request = async (method, url, body) => {
     throw err;
   }
   // Any successful quote / contact form submission unlocks the gated contact details
-  if (method === "POST" && url === "/contact") unlockContactDetails();
+  if (method === "POST" && (url === "/contact" || url === RELAY)) unlockContactDetails();
   return { data, status: res.status };
 };
 
 const api = {
   get: (url) => request("GET", url),
-  post: (url, body) => request("POST", url, body),
+  post: (url, body, options) => request("POST", url, body, options),
+  relayContact: (body, options) => request("POST", RELAY, body, options),
 };
 
 export default api;

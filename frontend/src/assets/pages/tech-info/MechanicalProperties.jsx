@@ -2,6 +2,7 @@ import React from 'react';
 import { Home, ChevronRight, Settings } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const MechanicalProperties = () => {
   return (
@@ -22,6 +23,7 @@ const MechanicalProperties = () => {
             <span className="text-[#D71920] font-medium">Mechanical Properties</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Mechanical Properties</h1>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

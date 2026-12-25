@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, Shield, CheckCircle2, Hammer } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const Hardox400Vs450 = () => {
   return (
@@ -33,6 +34,7 @@ const Hardox400Vs450 = () => {
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Special Steels & Plate Division</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • Wear Resistant Steel Metallurgy</span>
           </div>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

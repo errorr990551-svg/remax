@@ -1355,12 +1355,12 @@ export const sheet4MetaData = {
   },
   "/brochure/": {
     "title": "Download Technical Product Catalog (PDF) | Remax Forge",
-    "description": "Download the complete Remax Forge & Fittings technical catalog. ASME dimensions, weight charts, material grades (A105, SS 316, Duplex), and flange ratings.",
+    "description": "Download the Remax Forge & Fittings catalogue (PDF): product range, ASME B16.5 flange dimensions for Class 150 and 300, and BS 10 Tables D, E, F and H.",
     "h1": "Remax Technical Product Brochure"
   },
   "/brochure": {
     "title": "Download Technical Product Catalog (PDF) | Remax Forge",
-    "description": "Download the complete Remax Forge & Fittings technical catalog. ASME dimensions, weight charts, material grades (A105, SS 316, Duplex), and flange ratings.",
+    "description": "Download the Remax Forge & Fittings catalogue (PDF): product range, ASME B16.5 flange dimensions for Class 150 and 300, and BS 10 Tables D, E, F and H.",
     "h1": "Remax Technical Product Brochure"
   },
   "/career/": {

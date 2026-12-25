@@ -92,7 +92,7 @@ const FlangesCategoryHub = () => {
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <button
-              onClick={() => openQuotePopup("Flanges Category Hub")}
+              onClick={() => openQuotePopup("Flanges")}
               className="bg-[#D71920] hover:bg-[#b5141a] text-white font-bold py-3 px-6 rounded-lg transition-all shadow-md flex items-center gap-2"
             >
               Request a Quote <ArrowRight size={16} />

@@ -9,8 +9,8 @@
   }
 }
 
-@media (max-width: 767px) {
-  /* iOS Safari zooms the page when a focused field's text is under 16px */
+@media (max-width: 767px), (pointer: coarse) {
+  /* Safari on iPhones and iPads zooms the page when a focused field's text is under 16px */
   input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
   select,
   textarea {
@@ -25,4 +25,10 @@
   .hero-banner {
     background-image: url('/images/banner.webp');
   }
+}
+/* The floating Get Quote buttons step aside while the page's own quote form is on the screen: they would cover its
+   fields (QuoteForm.jsx sets the class) */
+.quote-form-on-screen .floating-quote {
+  visibility: hidden;
+  opacity: 0;
 }

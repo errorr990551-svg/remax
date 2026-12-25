@@ -8,7 +8,7 @@ import { getContactDetails } from '../../data/contactDetails.js';
 
 const Footer = () => {
   const { openProductMenu } = useProductMenu();
-  const { isUnlocked, openQuotePopup, openCallbackPopup } = useQuotePopup();
+  const { isUnlocked, openContactPopup, openCallbackPopup } = useQuotePopup();
   // Site rule: contact details only after the quote/contact form has been submitted
   const contact = isUnlocked ? getContactDetails() : null;
   return (
@@ -160,7 +160,7 @@ const Footer = () => {
                   {!contact ? (
                     <button
                       type="button"
-                      onClick={openQuotePopup}
+                      onClick={openContactPopup}
                       className="mt-1 py-2.5 px-4 bg-[#D71920] hover:bg-red-700 text-white text-xs font-bold rounded transition-colors uppercase tracking-wider shadow-sm cursor-pointer"
                     >
                       Show Email Details

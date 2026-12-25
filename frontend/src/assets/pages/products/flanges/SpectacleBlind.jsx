@@ -5,6 +5,8 @@ import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { MaterialGradesTable, StandardsTable, FlangeFaceTypes, TestingInspection, DocumentsCertificates, SurfaceFinish, ExportMarkets, IndustriesApplications, WhyChooseRemax, HowToOrder, FlangeDimensionsTable, FlangeFAQs, RelatedFlanges } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
 import SpectacleBlindVideo from '../../../components/products/flanges/SpectacleBlindVideo.jsx';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
+import CatalogueCta from '../../../components/common/CatalogueCta.jsx';
 
 const TrustBar = () => (
   <div className="bg-[#0F172A] rounded-2xl px-6 py-4 mb-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
@@ -113,6 +115,7 @@ const SpectacleBlind = () => {
           <p className="mt-4 max-w-3xl text-slate-300 text-sm md:text-base leading-relaxed">
             Remax Forge manufactures spectacle blinds (figure-8 blinds) to ASME B16.48 in NPS ½" to 24", Class 150 to 2500, with RF, FF or RTJ facing. We supply carbon steel, stainless, duplex, alloy and nickel alloy grades, with an EN 10204 3.1 MTC and full heat traceability.
           </p>
+          <HeroQuote />
         </div>
       </div>
 
@@ -154,7 +157,7 @@ const SpectacleBlind = () => {
             </div>
             <div className="mt-10 flex flex-wrap gap-4">
               <button onClick={() => openQuotePopup()} className="px-8 py-3 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center gap-2">Request Quote <ArrowRight size={18} /></button>
-              <Link to="/contact/" className="px-6 py-3 rounded font-bold text-slate-700 bg-white border border-slate-300 hover:border-slate-500 transition-all flex items-center gap-2"><Download size={18} className="text-slate-500" /> Request Catalogue</Link>
+              <Link to="/brochure/" className="px-6 py-3 rounded font-bold text-slate-700 bg-white border border-slate-300 hover:border-slate-500 transition-all flex items-center gap-2"><Download size={18} className="text-slate-500" /> Download Catalogue</Link>
             </div>
           </div>
         </div>
@@ -522,17 +525,7 @@ const SpectacleBlind = () => {
 
         <WhyChooseRemax />
 
-        {/* PDF CTA */}
-        <div className="bg-gradient-to-r from-[#0F172A] to-slate-800 rounded-2xl p-8 md:p-10 shadow-xl mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h2 className="text-2xl font-extrabold text-white mb-2">📥 Spectacle Blind Flange Catalogue (PDF)</h2>
-            <p className="text-slate-400 text-sm leading-relaxed max-w-lg">Covers ASME B16.48 size and class range, material grades, facings and testing options. Send your line list or RFQ and we will return certified drawings with the quote.</p>
-          </div>
-          <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-            <Link to="/contact/" className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#D71920] hover:bg-red-600 text-white font-bold rounded-xl transition-all shadow-lg whitespace-nowrap"><Download size={18} /> Request PDF Catalogue</Link>
-            <button onClick={() => openQuotePopup()} className="inline-flex items-center gap-2 px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl transition-all border border-white/20 whitespace-nowrap">Get Instant Quote <ArrowRight size={18} /></button>
-          </div>
-        </div>
+        <CatalogueCta />
 
         <HowToOrder />
 

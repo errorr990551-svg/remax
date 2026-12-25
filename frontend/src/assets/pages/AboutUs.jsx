@@ -2,6 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Home, ChevronRight, Award, Users, Globe, CheckCircle2, Factory, FileText, ArrowRight } from 'lucide-react';
 import MetaTags from '../components/common/MetaTags.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 
 const AboutUs = () => {
   const navigate = useNavigate();
@@ -21,6 +22,7 @@ const AboutUs = () => {
             <span className="text-[#D71920] font-medium">About Us</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Building Trust Through Quality</h1>
+          <HeroQuote />
         </div>
       </div>
 

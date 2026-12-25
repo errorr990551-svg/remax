@@ -1670,7 +1670,7 @@ export const flangeProductContent = {
         ],
         paras: [
           'A complete enquiry lets us quote once. Missing tolerances or an unclear facing are the most common reasons a special-flange quote is delayed.',
-          'The quote form has no file upload. Send the form first and write "drawing to follow" in the message. Our email address then shows at the foot of the page. Email the drawing there as a PDF, with the same company name.',
+          'Attach the drawing to the quote form as a PDF, DWG or STEP file of up to 3 MB. If yours is larger, write "drawing to follow" in the message and send the form without it. Our email address then appears, and you can send the drawing there with the same company name.',
         ],
       },
       {

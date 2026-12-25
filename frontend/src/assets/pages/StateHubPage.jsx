@@ -16,8 +16,7 @@ import {
 } from 'lucide-react';
 import { cityStrategyData } from '../data/cityStrategyData.js';
 import useStrategySeo from '../components/common/useStrategySeo.js';
-import CityHeroQuoteForm from '../components/city/CityHeroQuoteForm.jsx';
-import CityFullRfqForm from '../components/city/CityFullRfqForm.jsx';
+import { QuoteCard } from '../components/common/QuoteSection.jsx';
 
 const StateHubPage = ({ forcedKey }) => {
   const { stateSlug } = useParams();
@@ -131,23 +130,10 @@ const StateHubPage = ({ forcedKey }) => {
                 </div>
               </div>
 
-              <div className="pt-2 flex flex-wrap gap-4 items-center">
-                <button
-                  onClick={scrollToRfq}
-                  className="inline-flex items-center gap-2 bg-[#D71920] hover:bg-[#b5141a] text-white font-bold px-6 py-3 rounded-lg shadow-lg transition"
-                >
-                  Request Statewide RFQ
-                  <ArrowRight size={16} />
-                </button>
-              </div>
             </div>
 
             <div className="lg:col-span-5 w-full">
-              <CityHeroQuoteForm 
-                city={pageData.city} 
-                state={pageData.state} 
-                pageUrl={pageData.canonical} 
-              />
+              <QuoteCard id="city_hero_form" />
             </div>
 
           </div>
@@ -405,11 +391,7 @@ const StateHubPage = ({ forcedKey }) => {
             </p>
           </div>
 
-          <CityFullRfqForm 
-            city={pageData.city} 
-            state={pageData.state} 
-            pageUrl={pageData.canonical} 
-          />
+          <QuoteCard anchor="rfq" id="city_page_form" title="" className="mx-auto max-w-2xl" />
         </div>
       </section>
 

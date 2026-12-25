@@ -1,16 +1,44 @@
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import PopUp from "../pages/PopUp.jsx";
-import { isContactUnlocked, unlockContactDetails, CONTACT_UNLOCKED_EVENT } from "../data/contactDetails.js";
+import { isContactUnlocked, CONTACT_UNLOCKED_EVENT } from "../data/contactDetails.js";
+import { dropUntouchedPrefill, prefillMessage } from "../services/quoteDraft.js";
+import { trackStep } from "../services/trackLead.js";
 
 const QuotePopupContext = createContext();
 
+// Names of the forms in Google Analytics (form_id)
+const FORM_IDS = { quote: "floating_quote_form", callback: "callback_popup_form", contact: "show_contact_form", exit: "exit_popup_form" };
+
+const remember = (key) => {
+  try {
+    localStorage.setItem(key, "true");
+    sessionStorage.setItem(key, "true");
+  } catch {
+    // storage blocked: the popup may come back on the next page
+  }
+};
+
+const remembered = (key) => {
+  try {
+    return localStorage.getItem(key) === "true" || sessionStorage.getItem(key) === "true";
+  } catch {
+    return false;
+  }
+};
+
+// Is the visitor filling in a quote form right now? Then no popup may open by itself.
+const isTyping = () => !!document.activeElement?.closest?.("form[data-quote-form]");
+
 export const QuotePopupProvider = ({ children }) => {
-  const [isQuoteOpen, setIsQuoteOpen] = useState(false);
-  const [quoteProduct, setQuoteProduct] = useState("");
-  const [quoteMessage, setQuoteMessage] = useState("");
-  const [isCallbackOpen, setIsCallbackOpen] = useState(false);
+  const { pathname } = useLocation();
+  const [popup, setPopup] = useState(null); // { mode, formId, product, key } while one is open
   // Contact details (phone / email) stay hidden until a quote/contact form is submitted
   const [isUnlocked, setIsUnlocked] = useState(isContactUnlocked);
+  const current = useRef(null);
+  const sent = useRef(false);
+  const lastButton = useRef("");
+  const closedAt = useRef(0);
 
   useEffect(() => {
     const onUnlock = () => setIsUnlocked(true);
@@ -18,28 +46,41 @@ export const QuotePopupProvider = ({ children }) => {
     return () => window.removeEventListener(CONTACT_UNLOCKED_EVENT, onUnlock);
   }, []);
 
-  // message: optional spec text (e.g. from the flange tools) prefilled into the quote form
-  const openQuotePopup = (productName = "", message = "") => {
-    setQuoteProduct(typeof productName === "string" ? productName : "");
-    setQuoteMessage(typeof message === "string" ? message : "");
-    setIsQuoteOpen(true);
-  };
+  const open = useCallback((mode, product, message, openedBy) => {
+    prefillMessage(message);
+    sent.current = false;
+    current.current = { mode, formId: FORM_IDS[mode], product, key: Date.now() };
+    setPopup(current.current);
+    trackStep("quote_form_open", { form_id: FORM_IDS[mode], opened_by: openedBy || lastButton.current || "button" });
+  }, []);
 
-  const closeQuotePopup = () => {
-    setIsQuoteOpen(false);
-  };
+  // product and message are optional (e.g. from the flange tools): the message is prefilled into the form.
+  // Many buttons pass their click event instead, hence the checks.
+  const openQuotePopup = useCallback((product, message) => {
+    open("quote", typeof product === "string" ? product : "", typeof message === "string" ? message : "");
+  }, [open]);
+  const openCallbackPopup = useCallback(() => open("callback"), [open]);
+  const openContactPopup = useCallback(() => open("contact"), [open]);
+  const openExitPopup = useCallback(() => open("exit", "", "", "leaving the page"), [open]);
 
-  const openCallbackPopup = () => {
-    setIsCallbackOpen(true);
-  };
+  const markSent = useCallback(() => { sent.current = true; }, []);
 
-  const closeCallbackPopup = () => {
-    setIsCallbackOpen(false);
-  };
+  const closePopup = useCallback(() => {
+    if (!current.current) return;
+    const { mode, formId } = current.current;
+    current.current = null;
+    closedAt.current = Date.now();
+    remember("remax_rfq_popup_dismissed");
+    if (mode === "exit") remember("remax_exit_dismissed");
+    if (!sent.current) trackStep("quote_form_close", { form_id: formId });
+    setPopup(null);
+  }, []);
 
-  const unlockDetails = () => {
-    unlockContactDetails();
-  };
+  // Another page: close the popup (back button) and forget a suggested text nobody changed
+  useEffect(() => () => {
+    closePopup();
+    dropUntouchedPrefill();
+  }, [pathname, closePopup]);
 
   // Attach global functions and click interception for sitewide 'req a call' / 'Request Callback'
   useEffect(() => {
@@ -49,8 +90,12 @@ export const QuotePopupProvider = ({ children }) => {
     const handleDocumentClick = (e) => {
       const el = e.target.closest("button, a");
       if (!el) return;
+      const label = (el.getAttribute("aria-label") || el.textContent || "").trim();
+      // Only for a popup that this very click opens
+      lastButton.current = label.slice(0, 60);
+      setTimeout(() => { lastButton.current = ""; }, 0);
       const text = (el.textContent || "").trim().toLowerCase();
-      
+
       // Match variants of request callback / req a call
       if (
         text.includes("req a call") ||
@@ -70,62 +115,41 @@ export const QuotePopupProvider = ({ children }) => {
     return () => {
       document.removeEventListener("click", handleDocumentClick, true);
     };
-  }, []);
+  }, [openQuotePopup, openCallbackPopup]);
 
   // Auto-show Instant RFQ Popup for first-time visitors (Home page or any other landing page)
   useEffect(() => {
-    const isDismissed =
-      localStorage.getItem("remax_rfq_popup_dismissed") === "true" ||
-      sessionStorage.getItem("remax_rfq_popup_dismissed") === "true";
-
     const path = window.location.pathname.toLowerCase();
-    const isExcluded = path.includes("/thank-you") || path.includes("/contact");
+    // Contact and brochure open with their own form in view
+    const isExcluded = path.includes("/thank-you") || path.includes("/contact") || path.includes("/brochure");
     // No auto-opening full-screen popup on phones/tablets: Google treats it as an intrusive
     // interstitial (mobile ranking penalty). The sticky bar's "Get Quote" opens it on demand.
     const isMobile = window.matchMedia("(max-width: 1023px)").matches;
 
     // Not during prerender, or the open modal gets baked into the static HTML.
-    if (!isDismissed && !isExcluded && !isMobile && !window.__PRERENDER__) {
-      const timer = setTimeout(() => {
-        const stillNotDismissed =
-          localStorage.getItem("remax_rfq_popup_dismissed") === "true" ||
-          sessionStorage.getItem("remax_rfq_popup_dismissed") === "true";
-        if (!stillNotDismissed) {
-          openQuotePopup();
-        }
-      }, 1000); // 1 second: owner wants the quote form shown almost immediately
+    if (remembered("remax_rfq_popup_dismissed") || isExcluded || isMobile || window.__PRERENDER__) return undefined;
+    const timer = setTimeout(() => {
+      // isContactUnlocked: this visitor has already sent us a form
+      if (remembered("remax_rfq_popup_dismissed") || current.current || isTyping() || isContactUnlocked()) return;
+      open("quote", "", "", "automatic");
+    }, 1000); // 1 second: owner wants the quote form shown almost immediately
+    return () => clearTimeout(timer);
+  }, [open]);
 
-      return () => clearTimeout(timer);
-    }
-  }, []);
+  // Not right after another popup was closed, never again once it was closed, never to someone who already wrote to us
+  const mayShowExitPopup = useCallback(
+    () => !current.current && !isUnlocked && !isTyping() && !remembered("remax_exit_dismissed") && Date.now() - closedAt.current > 30000,
+    [isUnlocked],
+  );
 
   return (
     <QuotePopupContext.Provider
-      value={{
-        isQuoteOpen,
-        openQuotePopup,
-        closeQuotePopup,
-        quoteProduct,
-        quoteMessage,
-        isCallbackOpen,
-        openCallbackPopup,
-        closeCallbackPopup,
-        isUnlocked,
-        unlockDetails,
-      }}
+      value={{ popup, isUnlocked, openQuotePopup, openCallbackPopup, openContactPopup, openExitPopup, mayShowExitPopup, closePopup, markSent }}
     >
       {children}
-
-      {/* Global Image 2 'Send Us a Message' Popup (Triggered sitewide on 'Request Callback' / 'req a call') */}
-      <PopUp
-        isOpen={isCallbackOpen}
-        onClose={closeCallbackPopup}
-        autoShow={false}
-        onSuccess={unlockDetails}
-      />
+      <PopUp />
     </QuotePopupContext.Provider>
   );
 };
 
 export const useQuotePopup = () => useContext(QuotePopupContext);
-

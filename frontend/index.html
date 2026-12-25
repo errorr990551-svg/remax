@@ -40,22 +40,39 @@
     </script>
 
     <!-- The page can be read about a second before its script is ready. A button tapped in that gap would do
-         nothing, so the tap is kept and repeated once React runs the page (see RepeatEarlyTap in main.jsx). -->
+         nothing, so the tap is kept and repeated once React runs the page (see RepeatEarlyTap in main.jsx).
+         The same goes for text typed into a quote form and for sending it. -->
     <script>
       (function () {
-        var tap = null;
+        var tap = null, typed = {}, typedIn = null, sentForm = '';
         function name(b) { return b.getAttribute('aria-label') || b.textContent.trim(); }
         function same(n) { return [].filter.call(document.querySelectorAll('#root button'), function (b) { return name(b) === n; }); }
         function keep(e) {
           var b = e.target.closest && e.target.closest('#root button');
           if (b && !b.form) tap = { name: name(b), index: same(name(b)).indexOf(b) };
         }
+        function type(e) {
+          var t = e.target, f = t.form && t.form.getAttribute('data-quote-form');
+          if (f && t.type !== 'file' && t.name !== 'website_hp') { typed[t.name] = t.value; typedIn = [f, t.name]; }
+        }
+        function send(e) {
+          var f = e.target.getAttribute('data-quote-form');
+          if (!f) return;
+          e.preventDefault();
+          sentForm = f;
+          if (e.submitter) e.submitter.textContent = 'Sending…';
+        }
         document.addEventListener('click', keep, true);
+        document.addEventListener('input', type, true);
+        document.addEventListener('submit', send, true);
         window.repeatEarlyTap = function () {
           document.removeEventListener('click', keep, true);
+          document.removeEventListener('input', type, true);
+          document.removeEventListener('submit', send, true);
           var b = tap && same(tap.name)[tap.index];
           tap = null;
           if (b) b.click();
+          return { typed: typed, typedIn: typedIn, sentForm: sentForm };
         };
       })();
     </script>

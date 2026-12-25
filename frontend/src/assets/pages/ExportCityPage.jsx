@@ -93,7 +93,7 @@ const ExportCityPage = () => {
                 {cityData.intro || `Buy forged flanges for projects in ${cityData.city}, ${cityData.country} direct from the manufacturer. Remax Forge & Fittings forges and machines flanges at its Mumbai works to ${cityData.standards || 'ASME B16.5 / B16.47'}, and ships them with EN 10204 3.1 mill test certificates.`}
               </p>
               <div className="flex flex-wrap gap-4 pt-4">
-                <button onClick={() => openQuotePopup(`Flange inquiry for ${cityData.city}, ${cityData.country}`)} className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2">
+                <button onClick={() => openQuotePopup()} className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2">
                   Get Flange Price for {cityData.city} <ArrowRight size={18} />
                 </button>
                 <button onClick={openProductMenu} className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-lg transition-all">
@@ -177,7 +177,7 @@ const ExportCityPage = () => {
               <ul className="space-y-2">
                 {RFQ_CHECKLIST.map((item) => <li key={item} className="flex items-start gap-2 text-sm text-slate-700"><CheckCircle2 size={16} className="text-red-500 shrink-0 mt-0.5" />{item}</li>)}
               </ul>
-              <button onClick={() => openQuotePopup(`RFQ for ${cityData.city}`)} className="px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg text-sm">Send RFQ</button>
+              <button onClick={() => openQuotePopup()} className="px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg text-sm">Send RFQ</button>
             </section>
 
             <section className={card}>
@@ -235,7 +235,7 @@ const ExportCityPage = () => {
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
               <h2 className="font-bold text-slate-900 border-b border-slate-200 pb-3 text-base flex items-center gap-2"><FileText className="text-red-600" size={18} /> Flange quote for {cityData.city}</h2>
               <p className="text-xs text-slate-600 leading-relaxed">Send your sizes, classes, grades and quantities. You get a written offer with price, production time and freight terms to {cityData.city}.</p>
-              <button onClick={() => openQuotePopup(`Flange inquiry for ${cityData.city}`)} className="w-full py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-xl text-sm transition-all shadow-md hover:shadow-red-600/20">Get Quote</button>
+              <button onClick={() => openQuotePopup()} className="w-full py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-xl text-sm transition-all shadow-md hover:shadow-red-600/20">Get Quote</button>
             </div>
 
             <div className="bg-slate-900 text-white p-6 rounded-2xl space-y-3">

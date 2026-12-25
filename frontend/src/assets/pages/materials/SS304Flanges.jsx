@@ -1,6 +1,7 @@
 import React from 'react';
 import MaterialCommonContent from '../../components/materials/MaterialCommonContent.jsx';
 import { materialsData } from '../../data/materialsData.js';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const SS304Flanges = () => {
   const material = materialsData['stainless-steel-304-flanges'];
@@ -13,6 +14,7 @@ const SS304Flanges = () => {
           <span className="text-xs font-bold uppercase tracking-wider text-[#D71920] block mb-2">Material Grade Specification</span>
           <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight">{material.h1}</h1>
           <p className="text-slate-300 mt-3 text-base md:text-lg max-w-3xl">{material.metaDesc}</p>
+          <HeroQuote />
         </header>
 
         <MaterialCommonContent material={material} />

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { 
@@ -18,6 +19,8 @@ import {
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
 import FlangeVariantLinks from '../../../components/products/flanges/FlangeVariantLinks.jsx';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
+import CatalogueCta from '../../../components/common/CatalogueCta.jsx';
 
 const SlipOn = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -114,6 +117,7 @@ const SlipOn = () => {
             <span className="text-[#D71920] font-medium">Slip On Flange</span>
           </div>
           <h1 className="text-xl md:text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">Slip On Flange Supplier in India</h1>
+          <HeroQuote />
         </div>
       </div>
 
@@ -172,17 +176,16 @@ const SlipOn = () => {
 }
             </div>
             
-            <div className="mt-10 flex gap-4">
+            <div className="mt-10 flex flex-wrap gap-4">
                <button onClick={() => openQuotePopup()} className="px-8 py-3 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center gap-2">
                  Request Quote <ArrowRight size={18} />
                </button>
-               <a
-                 href="/contact/"
+               <Link to="/brochure/"
                  className="px-6 py-3 rounded font-bold text-slate-700 bg-white border border-slate-300 hover:border-slate-500 transition-all flex items-center gap-2"
                >
                  <Download size={18} className="text-slate-500" />
                  Download Catalogue
-               </a>
+               </Link>
             </div>
           </div>
         </div>
@@ -338,7 +341,7 @@ const SlipOn = () => {
             Review our detailed dimensional chart for Class 150# forged Slip On Flanges. Dimensions per ASME B16.5. Weights are approximate for Carbon Steel A105. Click column headers to sort:
           </p>
           <p className="text-xs text-slate-500 italic mb-8">
-            Contact us for exact drawings, Class 300# dimensions, or downloadable PDF catalogue.
+            Class 300 dimensions are in our <Link to="/tech-info/dimensions/" className="font-semibold underline">flange dimension charts</Link>.
           </p>
           <FlangeDimensionsTable slug="slip-on-flange" altText="ASME B16.5 Slip On Flange dimensions chart" />
         </div>
@@ -532,32 +535,7 @@ const SlipOn = () => {
         {/* Why Choose Remax Forge? */}
         <WhyChooseRemax />
 
-        {/* ── EXTRA: PDF Download CTA ── */}
-        <div className="bg-gradient-to-r from-[#0F172A] to-slate-800 rounded-2xl p-8 md:p-10 shadow-xl mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h2 className="text-2xl font-extrabold text-white mb-2">
-              📥 Download Slip On Flange Catalogue (PDF)
-            </h2>
-            <p className="text-slate-400 text-sm leading-relaxed max-w-lg">
-              Get the complete technical catalogue including product description, full ASME B16.5 Class 150# & 300# dimension tables, material grades, standards, and weight charts — ready to share with your team or attach to your RFQ.
-            </p>
-          </div>
-          <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-            <a
-              href="/contact/"
-              className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#D71920] hover:bg-red-600 text-white font-bold rounded-xl transition-all shadow-lg hover:shadow-red-600/30 whitespace-nowrap"
-            >
-              <Download size={18} />
-              Request PDF Catalogue
-            </a>
-            <button
-              onClick={() => openQuotePopup()}
-              className="inline-flex items-center gap-2 px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl transition-all border border-white/20 whitespace-nowrap"
-            >
-              Get Instant Quote <ArrowRight size={18} />
-            </button>
-          </div>
-        </div>
+        <CatalogueCta />
 
         {/* How to Order */}
         <HowToOrder />

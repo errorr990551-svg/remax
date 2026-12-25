@@ -3,8 +3,8 @@
 //
 // Google only uses <lastmod> when it matches what really happened on the page. So a page gets
 // a new date only when its own content changes: title, description, structured data, text or
-// links. The menu, footer, quote button and mobile bar are ignored, because a change there is
-// not a change to 764 pages.
+// links. The menu, footer, mobile bar and every quote button or form (data-sitewide) are ignored,
+// because a change there is not a change to 764 pages.
 //
 // sitemap_dates.json remembers, for each page, the date of its last change and a fingerprint of
 // its content. Commit it together with the content. If someone forgets, the deploy still works:
@@ -53,26 +53,29 @@ export function pageContent(html) {
     .replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/g, '');
 
   // Level 1 is #root, level 2 the app frame, level 3 its blocks: menu, page, quote button,
-  // mobile bar, footer. Only the page itself is kept.
+  // mobile bar, footer. Only the page itself is kept, without the shared blocks in it.
   const tags = /<(\/?)([a-zA-Z][\w-]*)((?:"[^"]*"|'[^']*'|[^'">])*)>/g;
   const links = [];
   let text = '';
   let level = 0;
   let keep = false;
+  let shared = 0; // the level of the data-sitewide block that we are in
   let last = 0;
   for (let m = tags.exec(body); m; m = tags.exec(body)) {
-    if (keep) text += `${body.slice(last, m.index)} `;
+    if (keep && !shared) text += `${body.slice(last, m.index)} `;
     last = tags.lastIndex;
     const [, closing, name, attrs] = m;
     if (VOID_TAGS.has(name)) continue;
     if (closing) {
+      if (level === shared) shared = 0;
       level -= 1;
       if (level === 0) break;
       if (level === 2) keep = false;
     } else {
       level += 1;
       if (level === 3) keep = name !== 'nav' && name !== 'footer' && !/class="(?:[^"]*\s)?fixed[\s"]/.test(attrs);
-      if (keep && name === 'a') links.push(attrs.match(/href="([^"]*)"/)?.[1] ?? '');
+      if (!shared && /\sdata-sitewide/.test(attrs)) shared = level;
+      if (keep && !shared && name === 'a') links.push(attrs.match(/href="([^"]*)"/)?.[1] ?? '');
     }
   }
   return { title, description, schemas, text: text.replace(/\s+/g, ' ').trim(), links };

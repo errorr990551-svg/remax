@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft, CheckCircle2, AlertTriangle, ShieldCheck } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const WeldNeckVsSlipOn = () => {
   return (
@@ -33,6 +34,7 @@ const WeldNeckVsSlipOn = () => {
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings Technical Team</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME B16.5 Reference</span>
           </div>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

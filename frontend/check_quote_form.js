@@ -3,9 +3,12 @@
 // SITE RULE: the Get Quote popup is the website's only lead source. It must open and
 // submit on every page, on desktop and on mobile. This script fails the build (so the
 // deploy stops) if:
-//   1. any built page is missing the floating "Get Quote" button or the mobile sticky bar, or
-//   2. on a sample of every page template, in a real browser, the popup does not open,
-//      does not POST /contact with the visitor's details, or shows no success message.
+//   1. any built page is missing the floating "Get Quote" button, the mobile sticky bar or the quote form
+//      on the page itself, or
+//   2. on a sample of every page template, in a real browser, the popup or the form on the page does not open,
+//      does not POST /contact with the visitor's details, or shows no success message, or
+//   3. a form shows success although the enquiry did not arrive, loses what the visitor typed, or does not try
+//      the second way (/enquiry.php) when the server's address is blocked.
 // The POST is intercepted here, so no real enquiry is sent.
 //
 // Do not weaken or remove this check. See CLAUDE.md -> "Quote popup".
@@ -30,15 +33,19 @@ const walk = (dir) => {
 walk(dist);
 const routes = [];
 const missing = [];
+const formless = [];
+const NO_FORM = ['/career/']; // people who look for a job, not for flanges
 for (const file of pages) {
   const html = fs.readFileSync(file, 'utf8');
   if (/http-equiv="refresh"/i.test(html)) continue;
   const route = '/' + path.relative(dist, path.dirname(file)).split(path.sep).join('/') + '/';
   routes.push(route.replace(/^\/\/$/, '/'));
   if (!html.includes('aria-label="Get Instant Quote"') || !html.includes('aria-label="Get Quote"')) missing.push(route);
+  if (!html.includes('data-quote-form="') && !NO_FORM.includes(route)) formless.push(route);
 }
 if (!routes.length) fail('no built pages found in dist/');
 if (missing.length) fail(`${missing.length} page(s) have no Get Quote button: ${missing.slice(0, 10).join(', ')}`);
+if (formless.length) fail(`${formless.length} page(s) have no quote form on the page: ${formless.slice(0, 10).join(', ')}`);
 
 // 2. Browser: one page per template (first path segment + depth), plus key pages
 const sample = new Map([['/', '/'], ['/contact/', '/contact/'], ['/about-us/', '/about-us/'], ['/brochure/', '/brochure/']]);
@@ -79,20 +86,34 @@ const browser = await puppeteer.launch({
 
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Allow-Methods': 'POST, OPTIONS' };
 
-// Opens a popup with `open`, fills the visible modal form, submits, and checks the POST + success message
-const testPopup = async (route, viewport, open, label) => {
-  const page = await browser.newPage();
+const VALUES = { name: 'Build Check', company: 'Build Check', phone: '9999999999', email: 'check@example.com', location: 'Mumbai', message: 'build check' };
+const SUCCESS = /Quote Request Received|success|download has started/i;
+const OK = { status: 200, headers: CORS, contentType: 'application/json', body: '{"success":true,"message":"Quote request received!"}' };
+
+// Fills in and sends one form, and checks the POST and the success message.
+// open:   opens a popup; left out for the form on the page itself
+// server: how the server behaves: 'ok', 'down' (error 500 every time) or 'blocked' (its address cannot be reached)
+const testForm = async (route, viewport, label, { open, server: behaviour = 'ok' } = {}) => {
+  const visitor = await browser.createBrowserContext(); // each test is a new visitor
+  const page = await visitor.newPage();
   await page.setViewport(viewport);
+  // Several pages are open at once: without this only the front one receives what is typed
+  await (await page.createCDPSession()).send('Emulation.setFocusEmulationEnabled', { enabled: true });
   // Stop the auto-popup from racing the click; the auto-popup itself is checked separately
   await page.evaluateOnNewDocument(() => localStorage.setItem('remax_rfq_popup_dismissed', 'true'));
   await page.setRequestInterception(true);
+  let state = behaviour;
   let posted = null;
+  let relayed = null;
   page.on('request', (req) => {
     const url = req.url();
+    if (url.endsWith('/contact') && state === 'blocked') return req.abort();
     if (url.endsWith('/contact') && req.method() === 'OPTIONS') return req.respond({ status: 204, headers: CORS });
-    if (url.endsWith('/contact') && req.method() === 'POST') {
-      posted = req.postData();
-      return req.respond({ status: 200, headers: CORS, contentType: 'application/json', body: '{"success":true,"message":"Quote request received!"}' });
+    if ((url.endsWith('/contact') || url.endsWith('/enquiry.php')) && req.method() === 'POST') {
+      if (state === 'down') return req.respond({ status: 500, headers: CORS, contentType: 'application/json', body: '{"success":false,"message":"Failed to send email"}' });
+      if (url.endsWith('/enquiry.php')) relayed = req.postData();
+      else posted = req.postData();
+      return req.respond(OK);
     }
     // Keep the check offline and fast: only the local site loads
     return url.startsWith(origin) || url.startsWith('data:') ? req.continue() : req.abort();
@@ -100,33 +121,49 @@ const testPopup = async (route, viewport, open, label) => {
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   try {
-    await page.goto(origin + route, { waitUntil: 'networkidle0', timeout: 30000 });
+    await page.goto(origin + route, { waitUntil: 'networkidle0', timeout: 45000 });
     // Retry until hydrated: a click on prerendered HTML before React attaches does nothing
     let form = null;
     for (let i = 0; i < 20 && !form; i++) {
-      await open(page);
+      if (open) await open(page);
       await new Promise((r) => setTimeout(r, 250));
-      form = await page.evaluateHandle(() => [...document.querySelectorAll('.fixed input[name="name"]')]
-        .find((el) => el.offsetParent !== null)?.closest('form') || null);
+      form = await page.evaluateHandle((inPopup) => [...document.querySelectorAll('form[data-quote-form] input[name="name"]')]
+        .find((el) => el.offsetParent !== null && !!el.closest('.fixed') === inPopup)?.closest('form') || null, !!open);
       if (!(await form.evaluate((f) => !!f))) form = null;
     }
-    if (!form) throw new Error('popup did not open');
-    const values = { name: 'Build Check', company: 'Build Check', phone: '9999999999', email: 'check@example.com', location: 'Mumbai', message: 'build check' };
-    for (const [name, value] of Object.entries(values)) {
+    if (!form) throw new Error(open ? 'popup did not open' : 'no form on the page');
+    for (const [name, value] of Object.entries(VALUES)) {
       const input = await form.$(`[name="${name}"]`);
       if (input) await input.type(value);
     }
-    await (await form.$('button[type="submit"]')).click();
-    await page.waitForFunction(() => /Quote Request Received|Quote request received|success/i.test(document.body.innerText), { timeout: 5000 })
+    const box = await form.evaluateHandle((f) => f.closest('.fixed') || f.parentElement.parentElement);
+    const send = async () => (await form.$('button[type="submit"]')).evaluate((b) => b.click());
+    const sent = () => box.evaluate((el) => el.querySelector('[role="status"]')?.innerText || '');
+    await send();
+
+    if (behaviour === 'down') {
+      await page.waitForFunction((el) => /did not go through/.test(el.querySelector('[role="alert"]')?.innerText || ''), { timeout: 15000 }, box)
+        .catch(() => { throw new Error('the server failed, but the visitor was not told'); });
+      if (await sent()) throw new Error('shows success although the enquiry did not arrive');
+      const kept = await form.evaluate((f) => [f.elements.name.value, f.elements.phone.value, f.elements.email.value].join('|'));
+      if (kept !== [VALUES.name, VALUES.phone, VALUES.email].join('|')) throw new Error(`a failed send lost what was typed: ${kept}`);
+      if (await page.evaluate(() => localStorage.getItem('remax_contact_unlocked'))) throw new Error('a failed send unlocked the contact details');
+      state = 'ok';
+      await send();
+    }
+
+    await page.waitForFunction((el) => !!el.querySelector('[role="status"]'), { timeout: 15000 }, box)
       .catch(() => { throw new Error('no success message after submit'); });
-    if (!posted) throw new Error('form did not POST /contact');
-    const body = JSON.parse(posted);
-    if (body.name !== values.name || body.phone !== values.phone || body.email !== values.email) throw new Error(`POST body missing visitor details: ${posted.slice(0, 200)}`);
+    if (!SUCCESS.test(await sent())) throw new Error(`unexpected text after submit: ${(await sent()).slice(0, 100)}`);
+    const arrived = behaviour === 'blocked' ? relayed : posted;
+    if (!arrived) throw new Error(behaviour === 'blocked' ? 'server address blocked, but the form did not try /enquiry.php' : 'form did not POST /contact');
+    const body = JSON.parse(arrived);
+    if (body.name !== VALUES.name || body.phone !== VALUES.phone || body.email !== VALUES.email) throw new Error(`POST body missing visitor details: ${arrived.slice(0, 200)}`);
     if (errors.length) throw new Error(`page error: ${errors[0]}`);
   } catch (e) {
     throw new Error(`${label} on ${route}: ${e.message}`);
   } finally {
-    await page.close();
+    await visitor.close();
   }
 };
 
@@ -135,11 +172,22 @@ const MOBILE = { width: 390, height: 844, isMobile: true, hasTouch: true, device
 const click = (selector) => (page) => page.evaluate((s) => document.querySelector(s)?.click(), selector);
 
 try {
-  for (const route of testRoutes) {
-    await testPopup(route, DESKTOP, click('button[aria-label="Get Instant Quote"]'), 'desktop Get Quote');
-    await testPopup(route, MOBILE, click('button[aria-label="Get Quote"]'), 'mobile Get Quote');
-  }
-  await testPopup('/', DESKTOP, (page) => page.evaluate(() => window.openCallbackPopup?.()), 'Request Callback popup');
+  const getQuote = click('button[aria-label="Get Instant Quote"]');
+  const tests = testRoutes.flatMap((route) => [
+    () => testForm(route, DESKTOP, 'desktop Get Quote', { open: getQuote }),
+    () => testForm(route, MOBILE, 'mobile Get Quote', { open: click('button[aria-label="Get Quote"]') }),
+    ...(NO_FORM.includes(route) ? [] : [() => testForm(route, MOBILE, 'form on the page')]),
+  ]);
+  tests.push(
+    () => testForm('/', DESKTOP, 'Request Callback popup', { open: (page) => page.evaluate(() => window.openCallbackPopup?.()) }),
+    () => testForm('/', MOBILE, 'mobile Call', { open: click('button[aria-label^="Call"]') }),
+    () => testForm('/', DESKTOP, 'popup with a failing server', { open: getQuote, server: 'down' }),
+    () => testForm('/contact/', MOBILE, 'contact page with a failing server', { server: 'down' }),
+    () => testForm('/', DESKTOP, 'popup with a blocked server', { open: getQuote, server: 'blocked' }),
+    () => testForm('/contact/', MOBILE, 'contact page with a blocked server', { server: 'blocked' }),
+  );
+  // A few at a time
+  await Promise.all(Array.from({ length: 4 }, async () => { while (tests.length) await tests.shift()(); }));
 
   // Desktop auto-popup for first-time visitors (opens after 1 s); fresh profile so no "dismissed" flag
   const ctx = await browser.createBrowserContext();
@@ -159,4 +207,4 @@ try {
 
 await browser.close();
 server.close();
-console.log(`✓ Quote popup: ${routes.length} pages have Get Quote; popup opened and submitted on ${testRoutes.length} page templates (desktop + mobile), callback popup and auto-popup OK`);
+console.log(`✓ Quote popup: ${routes.length} pages have Get Quote; popup opened and submitted on ${testRoutes.length} page templates (desktop + mobile), form on the page sent on every one of them; Call, callback and auto-popup OK; failed and blocked sends handled`);

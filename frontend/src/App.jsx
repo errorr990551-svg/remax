@@ -12,6 +12,7 @@ import SEOManager from './assets/components/common/SEOManager.jsx';
 import FloatingQuoteButton from './assets/components/common/FloatingQuoteButton.jsx';
 import StickyMobileBar from './assets/components/common/StickyMobileBar.jsx';
 import ExitIntentModal from './assets/components/common/ExitIntentModal.jsx';
+import { SitewideQuoteSection } from './assets/components/common/QuoteSection.jsx';
 import { appRoutes, legacyProductRedirects, optionARedirects } from './routes.jsx';
 
 const TrailingSlashRedirector = () => {
@@ -72,6 +73,7 @@ function App() {
       <FloatingQuoteButton />
       <StickyMobileBar />
       <ExitIntentModal />
+      <SitewideQuoteSection />
 
       <Footer />
     </div>

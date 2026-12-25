@@ -281,7 +281,7 @@ export const pageGuides = {
   '/contact/': {
     sections: [
       { h2: 'What to include in your enquiry', paras: [
-        'A flange enquiry can be quoted in one reply when it carries the details below. Copy them from your purchase requisition or line list. The form has no attachment box, so email a drawing or bill of materials to the address you see after sending it.'],
+        'A flange enquiry can be quoted in one reply when it carries the details below. Copy them from your purchase requisition or line list, or attach the file to the form: a list, a bill of materials or a drawing as Excel, PDF, DWG or a photo, up to 3 MB.'],
         list: [
           'Flange type: weld neck, slip-on, blind, socket weld, threaded, lap joint or spectacle blind',
           'Standard and size: ASME B16.5 (NPS ½"–24") or ASME B16.47 for larger sizes, or your drawing for a custom flange',
@@ -299,7 +299,7 @@ export const pageGuides = {
     ],
     faqs: [
       { q: 'Do I need a drawing to get a flange quote?', a: 'Not for standard flanges. The type, size, class, facing, material and quantity are enough. A drawing is needed only for a custom or non-standard flange.' },
-      { q: 'Can I send one enquiry for several flange types?', a: 'Yes. List each item on its own line, and every line is priced on the same quotation. If the bill of materials is long, send the form first and then email the file to the address it shows you.' },
+      { q: 'Can I send one enquiry for several flange types?', a: 'Yes. List each item on its own line, and every line is priced on the same quotation. If the bill of materials is long, attach it to the form as an Excel or PDF file.' },
       { q: 'Which certificate comes with the flanges?', a: 'An EN 10204 3.1 mill test certificate as standard, traced by heat number to each flange. An EN 10204 3.2 certificate can be quoted on request.' },
     ],
   },

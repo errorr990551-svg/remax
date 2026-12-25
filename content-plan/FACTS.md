@@ -70,4 +70,6 @@ Each fact is taken from the live site source. Add a new fact only with a source.
   "quote if you can supply", never "we supply".
 - **Plants and tender rules** may be named to help with specifications, never as our customers.
 - **Weights** are worked out in `data/flangeWeight.js`. Never type one by hand.
-- The quote form cannot take a file. Don't write "attached". The email address appears in the footer after the form is sent.
+- The quote form takes one file: Excel, PDF, Word, text, DWG, DXF, STEP or a photo, up to 3 MB (large photos are made smaller by the form).
+  "Attach your list or drawing" is fine. Our phone numbers and email address appear in the thank-you message and in the footer after the form
+  is sent.

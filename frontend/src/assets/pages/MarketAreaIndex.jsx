@@ -13,7 +13,7 @@ import {
 import { cityStrategyData } from '../data/cityStrategyData.js';
 import { INDIA_STATES } from '../data/indiaStates.js';
 import useStrategySeo from '../components/common/useStrategySeo.js';
-import CityFullRfqForm from '../components/city/CityFullRfqForm.jsx';
+import { QuoteCard } from '../components/common/QuoteSection.jsx';
 
 const MarketAreaIndex = () => {
   const pageData = cityStrategyData['market_area'];
@@ -282,11 +282,7 @@ const MarketAreaIndex = () => {
             </p>
           </div>
 
-          <CityFullRfqForm 
-            city="Pan-India" 
-            state="India" 
-            pageUrl="https://remaxforge.com/market-area/" 
-          />
+          <QuoteCard anchor="rfq" id="city_page_form" title="" className="mx-auto max-w-2xl" />
         </div>
       </section>
 

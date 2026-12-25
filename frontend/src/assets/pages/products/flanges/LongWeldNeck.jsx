@@ -1,7 +1,10 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { MaterialGradesTable, StandardsTable, FlangeFaceTypes, TestingInspection, DocumentsCertificates, SurfaceFinish, ExportMarkets, IndustriesApplications, WhyChooseRemax, HowToOrder, FlangeFAQs, RelatedFlanges } from '../../../components/products/flanges/FlangeCommonContent.jsx';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
+import CatalogueCta from '../../../components/common/CatalogueCta.jsx';
 
 const LongWeldNeck = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -94,6 +97,7 @@ const LongWeldNeck = () => {
           <h1 className="text-xl md:text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">
             Long Weld Neck Flange Manufacturer in India | LWN / LWNF / Long Hub / Nozzle Flange | ASME B16.5 | Remax Forge
           </h1>
+          <HeroQuote />
         </div>
       </div>
 
@@ -132,9 +136,9 @@ const LongWeldNeck = () => {
                 </div>
               ))}
             </div>
-            <div className="mt-10 flex gap-4">
+            <div className="mt-10 flex flex-wrap gap-4">
               <button onClick={() => openQuotePopup()} className="px-8 py-3 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center gap-2">Request Quote <ArrowRight size={18} /></button>
-              <a href="/contact/" className="px-6 py-3 rounded font-bold text-slate-700 bg-white border border-slate-300 hover:border-slate-500 transition-all flex items-center gap-2"><Download size={18} className="text-slate-500" /> Download Catalogue</a>
+              <Link to="/brochure/" className="px-6 py-3 rounded font-bold text-slate-700 bg-white border border-slate-300 hover:border-slate-500 transition-all flex items-center gap-2"><Download size={18} className="text-slate-500" /> Download Catalogue</Link>
             </div>
           </div>
         </div>
@@ -381,16 +385,7 @@ const LongWeldNeck = () => {
 
         <WhyChooseRemax />
 
-        <div className="bg-gradient-to-r from-[#0F172A] to-slate-800 rounded-2xl p-8 md:p-10 shadow-xl mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h2 className="text-2xl font-extrabold text-white mb-2">📥 Download Long Weld Neck Flange Catalogue (PDF)</h2>
-            <p className="text-slate-400 text-sm leading-relaxed max-w-lg">Technical catalogue including typical neck lengths, material grades, ordering guide, face types, and ASME B16.5 flange face dimensions.</p>
-          </div>
-          <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-            <a href="/contact/" className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#D71920] hover:bg-red-600 text-white font-bold rounded-xl transition-all shadow-lg whitespace-nowrap"><Download size={18} /> Request PDF Catalogue</a>
-            <button onClick={() => openQuotePopup()} className="inline-flex items-center gap-2 px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl transition-all border border-white/20 whitespace-nowrap">Get LWN Quote <ArrowRight size={18} /></button>
-          </div>
-        </div>
+        <CatalogueCta />
 
         <HowToOrder />
 

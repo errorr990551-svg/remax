@@ -23,6 +23,7 @@ import {
 import SEOManager from '../components/common/SEOManager';
 import PageGuide from '../components/common/PageGuide.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 
 const Certification = () => {
   const [copiedGst, setCopiedGst] = useState(false);
@@ -125,6 +126,7 @@ const Certification = () => {
             Ministry of MSME, and the Central Board of Indirect Taxes and Customs (CBIC). Review, verify, 
             and download our official registration documents below.
           </p>
+          <HeroQuote />
         </div>
       </div>
 

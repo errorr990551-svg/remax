@@ -626,7 +626,7 @@ const ORDER_DETAILS = {
     ],
   },
   plate: {
-    intro: 'Give the details below for each plate and you get a written quote the first time, without a round of questions. If you need cut pieces, write the sizes in the form, then email the drawing to the address it shows you.',
+    intro: 'Give the details below for each plate and you get a written quote the first time, without a round of questions. If you need cut pieces, write the sizes in the form and attach the drawing.',
     steps: [
       "Grade, and if only one brand or mill is accepted",
       "Thickness in mm or inches",
@@ -641,7 +641,7 @@ const ORDER_DETAILS = {
 };
 
 export const HowToOrder = ({ item = 'flange' }) => {
-  const { isUnlocked, openQuotePopup } = useQuotePopup();
+  const { isUnlocked, openContactPopup, openQuotePopup } = useQuotePopup();
   // Site rule: contact details only after the quote/contact form has been submitted
   const contact = isUnlocked ? getContactDetails() : null;
   const { intro, steps } = ORDER_DETAILS[item];
@@ -692,7 +692,7 @@ export const HowToOrder = ({ item = 'flange' }) => {
               {!contact ? (
                 <button
                   type="button"
-                  onClick={openQuotePopup}
+                  onClick={openContactPopup}
                   className="w-full py-3 px-4 bg-[#D71920] hover:bg-red-700 text-white font-bold rounded-xl transition-all text-xs uppercase tracking-wider shadow-md flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Mail size={16} /> Show Phone & Email

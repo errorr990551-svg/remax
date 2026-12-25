@@ -2,6 +2,7 @@ import React from 'react';
 import { Home, ChevronRight, CheckCircle2, ShieldCheck, Award, Target, Users, Zap } from 'lucide-react';
 import MetaTags from '../components/common/MetaTags.jsx';
 import PageGuide from '../components/common/PageGuide.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 
 const Quality = () => {
   return (
@@ -20,6 +21,7 @@ const Quality = () => {
             <span className="text-[#D71920] font-medium">Quality</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Our Commitment to Quality</h1>
+          <HeroQuote />
         </div>
       </div>
 

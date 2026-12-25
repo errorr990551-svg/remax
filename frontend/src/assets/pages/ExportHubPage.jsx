@@ -108,7 +108,7 @@ const ExportHubPage = ({ slugOverride }) => {
 
               <div className="flex flex-wrap gap-4 pt-4">
                 <button
-                  onClick={() => openQuotePopup(`Export Inquiry - ${hub.country}`)}
+                  onClick={() => openQuotePopup()}
                   className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2"
                 >
                   Get Flange Quote for {hub.country} <ArrowRight size={18} />
@@ -227,7 +227,7 @@ const ExportHubPage = ({ slugOverride }) => {
               {RFQ_CHECKLIST.map((item) => <li key={item} className="flex items-start gap-2 text-sm text-slate-700"><CheckCircle2 size={16} className="text-red-600 mt-0.5 shrink-0" />{item}</li>)}
             </ul>
             <button
-              onClick={() => openQuotePopup(`Export RFQ - ${hub.country}`)}
+              onClick={() => openQuotePopup()}
               className="mt-6 px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg text-sm"
             >
               Send Your RFQ
@@ -352,7 +352,7 @@ const ExportHubPage = ({ slugOverride }) => {
 
         <div className="text-center">
           <button
-            onClick={() => openQuotePopup(`Export Inquiry - ${hub.country}`)}
+            onClick={() => openQuotePopup()}
             className="px-8 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg inline-flex items-center gap-2"
           >
             Get a Written Flange Quotation <ArrowRight size={18} />

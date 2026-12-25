@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, Home } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import FittingBuyerGuide, { FittingIntro } from '../../../components/products/FittingBuyerGuide.jsx';
 import MetaTags from '../../../components/common/MetaTags.jsx';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
 
 const SocketWeldNipple = () => {
     const { openQuotePopup } = useQuotePopup();
@@ -33,6 +34,7 @@ const SocketWeldNipple = () => {
             <span className="text-[#D71920] font-medium">Socket Weld Nipple Fittings</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Socket Weld Nipple Fittings</h1>
+          <HeroQuote />
         </div>
       </div>
 
@@ -82,7 +84,7 @@ const SocketWeldNipple = () => {
                </div>
             </div>
 
-            <div className="mt-10 flex gap-4">
+            <div className="mt-10 flex flex-wrap gap-4">
                <button onClick={() => openQuotePopup()} className="px-8 py-3 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center gap-2">
                  Request Quote <ArrowRight size={18} />
                </button>

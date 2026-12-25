@@ -4,6 +4,7 @@ import { Home, ChevronRight, Clock, User, Gauge, ShieldCheck, CheckCircle2 } fro
 import MetaTags from '../../components/common/MetaTags.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const FlangePressureClassGuide = () => {
   return (
@@ -34,6 +35,7 @@ const FlangePressureClassGuide = () => {
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Piping Applications Group</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME B16.5 / B16.47</span>
           </div>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

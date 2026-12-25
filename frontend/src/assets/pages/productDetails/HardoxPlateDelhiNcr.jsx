@@ -81,7 +81,7 @@ const sections = [
         <Steps
           items={[
             'Measure the liners in September. Note the thinnest spot on each one, and how thick it was when new.',
-            'Draw each piece with its bolt holes. A photo with the sizes written on it also works. Our email address appears once you send the quote form, so you can send the drawing there.',
+            'Draw each piece with its bolt holes. A photo with the sizes written on it also works. You can attach it to the quote form.',
             'Have the holes made before delivery. A cobalt drill lasts only a few holes in Hardox 500, so drilling at the site is slow.',
             'Ask for the grade and plate number on every piece. Cut pieces of 450 and 500 look the same.',
             'Store the pieces flat, off the ground and under a roof. SSAB gives its standard red primer about six months.',

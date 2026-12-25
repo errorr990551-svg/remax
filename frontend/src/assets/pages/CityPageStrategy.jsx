@@ -19,8 +19,7 @@ import {
 } from 'lucide-react';
 import { cityStrategyData } from '../data/cityStrategyData.js';
 import useStrategySeo from '../components/common/useStrategySeo.js';
-import CityHeroQuoteForm from '../components/city/CityHeroQuoteForm.jsx';
-import CityFullRfqForm from '../components/city/CityFullRfqForm.jsx';
+import { QuoteCard } from '../components/common/QuoteSection.jsx';
 
 const clientLogos = [
   "/images/1.webp", "/images/3.webp", "/images/4.webp", "/images/5.webp", "/images/6.webp", "/images/8.webp", "/images/9.webp", "/images/10.webp", "/images/11.svg", "/images/12.webp", "/images/13.webp", "/images/14.webp", "/images/15.webp", "/images/16.webp", "/images/17.webp", "/images/19.webp", "/images/c2.webp", "/images/Adani_2012_logo.webp", "/images/air-products-logo.webp", "/images/Arcelor_Mittal.svg.webp", "/images/BHEL_logo.svg.webp", "/images/bhilosa.webp", "/images/deccan.webp", "/images/deepak-chem-tech.webp", "/images/DESMET.jpg.webp", "/images/gardner-denver.webp", "/images/gnfc.webp", "/images/godrej-logo.jpg.webp", "/images/gujrat-state-fertilizers.webp", "/images/Hindustan-Petroleum.webp", "/images/indian-oil.jpg.webp", "/images/isrro.jpg.webp", "/images/jindal-steel.webp", "/images/jsw.webp", "/images/larsen.webp", "/images/linde.webp", "/images/nrl-og-logo.webp", "/images/ongc.webp", "/images/paharpur.webp", "/images/pidilite-logo.jpg.webp", "/images/Praj.jpg.webp", "/images/Shree_Renuka_Sugars.jpg.webp", "/images/tata-steel.jpg.webp", "/images/thyssenkurpp.webp", "/images/upl.webp", "/images/wipro-logo-300x300.webp"
@@ -198,27 +197,14 @@ const CityPageStrategy = ({ forcedKey }) => {
                 </div>
               </div>
 
-              <div className="pt-2 flex flex-wrap gap-4 items-center">
-                <button
-                  onClick={scrollToRfq}
-                  className="inline-flex items-center gap-2 bg-[#D71920] hover:bg-[#b5141a] text-white font-bold px-6 py-3 rounded-lg shadow-lg transition"
-                >
-                  Jump to Detailed RFQ
-                  <ArrowRight size={16} />
-                </button>
-                <span className="text-xs text-slate-400">
-                  Written line-by-line quotes by email · No unsolicited phone calls
-                </span>
-              </div>
+              <p className="text-sm text-slate-300">
+                Written line-by-line quotes by email · No unsolicited phone calls
+              </p>
             </div>
 
             {/* Right Column (Desktop) / Below (Mobile): Form A */}
             <div className="lg:col-span-5 w-full">
-              <CityHeroQuoteForm 
-                city={pageData.city} 
-                state={pageData.state} 
-                pageUrl={pageData.canonical} 
-              />
+              <QuoteCard id="city_hero_form" />
             </div>
 
           </div>
@@ -590,12 +576,7 @@ const CityPageStrategy = ({ forcedKey }) => {
             </p>
           </div>
 
-          {/* Form B with id="rfq" */}
-          <CityFullRfqForm 
-            city={pageData.city} 
-            state={pageData.state} 
-            pageUrl={pageData.canonical} 
-          />
+          <QuoteCard anchor="rfq" id="city_page_form" title="" className="mx-auto max-w-2xl" />
         </div>
       </section>
 

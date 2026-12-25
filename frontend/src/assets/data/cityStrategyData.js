@@ -198,7 +198,7 @@ export const cityStrategyData = {
         "sec_name": "Hero",
         "element": "P (hero) + Form A",
         "heading": "",
-        "copy": "Remax Forge is a flanges manufacturer in Mumbai that supplies forged flanges to plants, EPC contractors and fabricators across Visakhapatnam and the neighbouring Anakapalli district - the steel and refinery belt, the ports and shipyard, and the pharma and SEZ clusters at Parawada, Duvvada and Atchutapuram. Send your sizes, pressure class and material through the form and we reply by email with a line-by-line price and dispatch date within one working day.",
+        "copy": "Remax Forge is a flanges manufacturer in Mumbai that supplies forged flanges to plants, EPC contractors and fabricators across Visakhapatnam and the neighbouring Anakapalli district - the steel and refinery belt, the ports and shipyard, and the pharma and SEZ clusters at Parawada, Duvvada and Atchutapuram. Send your sizes, pressure class and material through the form and we reply by email with a line-by-line price and dispatch date.",
         "dev_note": "Form A (tab 10) beside/below this paragraph."
       },
       {
@@ -294,7 +294,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -328,7 +328,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -651,7 +651,7 @@ export const cityStrategyData = {
         "sec_name": "Hero",
         "element": "P (hero) + Form A",
         "heading": "",
-        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Vijayawada's power stations, the Kondapalli industrial belt, Autonagar fabricators and the contractors building the Amaravati capital region. Tell us the size, class and material in the form - or upload your BOQ - and we send a written quote by email within one working day.",
+        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Vijayawada's power stations, the Kondapalli industrial belt, Autonagar fabricators and the contractors building the Amaravati capital region. Tell us the size, class and material in the form - or upload your BOQ - and we send a written quote by email.",
         "dev_note": "Form A (tab 10) beside/below this paragraph."
       },
       {
@@ -747,7 +747,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -781,7 +781,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -1084,7 +1084,7 @@ export const cityStrategyData = {
         "sec_name": "Hero",
         "element": "P (hero) + Form A",
         "heading": "",
-        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Guntur's cold-storage operators, agro-processing plants, refrigeration and boiler contractors, and projects in the capital-region mandals of Guntur district. Send your size, class and grade in the form and we reply with a written quote within one working day.",
+        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Guntur's cold-storage operators, agro-processing plants, refrigeration and boiler contractors, and projects in the capital-region mandals of Guntur district. Send your size, class and grade in the form and we reply with a written quote.",
         "dev_note": "Form A (tab 10) beside/below this paragraph."
       },
       {
@@ -1180,7 +1180,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -1214,7 +1214,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -1513,7 +1513,7 @@ export const cityStrategyData = {
         "sec_name": "Hero",
         "element": "P (hero) + Form A",
         "heading": "",
-        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Nellore's power stations, the Krishnapatnam port area, seafood processors and the EPC supply chain forming around BPCL's planned refinery near Ramayapatnam. Send sizes, classes and grades - or your project line list - through the form and we reply in writing within one working day.",
+        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Nellore's power stations, the Krishnapatnam port area, seafood processors and the EPC supply chain forming around BPCL's planned refinery near Ramayapatnam. Send sizes, classes and grades - or your project line list - through the form and we reply in writing.",
         "dev_note": "Form A (tab 10) beside/below this paragraph."
       },
       {
@@ -1609,7 +1609,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -1643,7 +1643,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -1954,7 +1954,7 @@ export const cityStrategyData = {
         "sec_name": "Hero",
         "element": "P (hero) + Form A",
         "heading": "",
-        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Kurnool's pumped-storage and renewable projects, lift-irrigation schemes, cement and mineral plants and the Orvakal industrial area. Send your sizes, drilling standard and material through the form - large-bore and custom-drilled flanges included - and we reply in writing within one working day.",
+        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying Kurnool's pumped-storage and renewable projects, lift-irrigation schemes, cement and mineral plants and the Orvakal industrial area. Send your sizes, drilling standard and material through the form - large-bore and custom-drilled flanges included - and we reply in writing.",
         "dev_note": "Form A (tab 10) beside/below this paragraph."
       },
       {
@@ -2050,7 +2050,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -2084,7 +2084,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -2387,7 +2387,7 @@ export const cityStrategyData = {
         "sec_name": "Hero",
         "element": "P (hero) + Form A",
         "heading": "",
-        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying contractors, departments and plant operators across the Itanagar capital region - Itanagar, Naharlagun, Nirjuli and Doimukh. Tell us what you need in the form and we reply in writing with price, dispatch date and a realistic delivery estimate for Arunachal Pradesh within one working day.",
+        "copy": "Remax Forge is a flanges manufacturer in Mumbai supplying contractors, departments and plant operators across the Itanagar capital region - Itanagar, Naharlagun, Nirjuli and Doimukh. Tell us what you need in the form and we reply in writing with price, dispatch date and a realistic delivery estimate for Arunachal Pradesh.",
         "dev_note": "Form A (tab 10) beside/below this paragraph."
       },
       {
@@ -2483,7 +2483,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -2517,7 +2517,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -2894,7 +2894,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -2928,7 +2928,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -3264,7 +3264,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -3298,7 +3298,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -3457,7 +3457,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": null,
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": null
       }
     ],
@@ -3491,7 +3491,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -3573,7 +3573,7 @@ export const cityStrategyData = {
         "sec_name": "Hero",
         "element": "Form A copy",
         "heading": "",
-        "copy": "Remax Forge is an ISO 9001:2015 certified manufacturer of forged steel flanges in Mumbai supplying engineering contractors, fabricators, and institutions across Naharlagun and the Papum Pare district. We supply hospital HVAC and fire-fighting piping, public infrastructure, and rail-linked cargo consignments. Upload your BOQ or required sizes for an itemized written quote within one working day.",
+        "copy": "Remax Forge is an ISO 9001:2015 certified manufacturer of forged steel flanges in Mumbai supplying engineering contractors, fabricators, and institutions across Naharlagun and the Papum Pare district. We supply hospital HVAC and fire-fighting piping, public infrastructure, and rail-linked cargo consignments. Upload your BOQ or required sizes for an itemized written quote.",
         "dev_note": "Intro above Form A"
       },
       {
@@ -3629,7 +3629,7 @@ export const cityStrategyData = {
         "sec_name": "Request a quote",
         "element": "H2 + intro",
         "heading": "Request a Written Quote for Naharlagun Delivery",
-        "copy": "Send your size list, pressure ratings, and project specifications through our full RFQ form below for a line-by-line quote within one working day.",
+        "copy": "Send your size list, pressure ratings, and project specifications through our full RFQ form below for a line-by-line quote.",
         "dev_note": "RFQ section intro"
       },
       {
@@ -3653,7 +3653,7 @@ export const cityStrategyData = {
         "sec_name": "Bottom CTA",
         "element": "H2 + body",
         "heading": "Need Forged Flanges Delivered to Naharlagun?",
-        "copy": "Upload your BOQ or drawing for an itemized written quote from our Mumbai manufacturing works within one working day.",
+        "copy": "Upload your BOQ or drawing for an itemized written quote from our Mumbai manufacturing works.",
         "dev_note": "Bottom CTA"
       }
     ],
@@ -3687,7 +3687,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -4017,7 +4017,7 @@ export const cityStrategyData = {
         "sec_name": "Request a quote",
         "element": "H2 + intro",
         "heading": "Request a Written Quote for Pasighat Delivery",
-        "copy": "Upload your bill of quantities or size schedule for a prompt written quotation within one working day.",
+        "copy": "Upload your bill of quantities or size schedule for a prompt written quotation.",
         "dev_note": "RFQ intro"
       },
       {
@@ -4075,7 +4075,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -4405,7 +4405,7 @@ export const cityStrategyData = {
         "sec_name": "Request a quote",
         "element": "H2 + intro",
         "heading": "Request a Written Quote for Tawang Delivery",
-        "copy": "Submit your flange sizes, pressure class, and required impact test temperature for a written quotation within one working day.",
+        "copy": "Submit your flange sizes, pressure class, and required impact test temperature for a written quotation.",
         "dev_note": "RFQ intro"
       },
       {
@@ -4463,7 +4463,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },
@@ -4793,7 +4793,7 @@ export const cityStrategyData = {
         "sec_name": "Request a quote",
         "element": "H2 + intro",
         "heading": "Request a Written Quote for Ziro Delivery",
-        "copy": "Upload your BOQ or size requirements for a line-by-line written quote from our Mumbai manufacturing works within one working day.",
+        "copy": "Upload your BOQ or size requirements for a line-by-line written quote from our Mumbai manufacturing works.",
         "dev_note": "RFQ intro"
       },
       {
@@ -4851,7 +4851,7 @@ export const cityStrategyData = {
         "sec_name": "Final CTA",
         "element": "CTA band + button 'Get a written quote' → #rfq",
         "heading": "",
-        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email within one working day. No phone calls needed - everything is in writing.",
+        "copy": "Send your requirement - we reply in writing. Fill the form or upload your BOQ; you get a line-by-line quote by email. No phone calls needed - everything is in writing.",
         "dev_note": "Edit here only - page rows reference this row."
       }
     },

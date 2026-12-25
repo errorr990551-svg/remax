@@ -4,6 +4,7 @@ import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import usePageSchema, { faqSchema } from '../../components/common/usePageSchema.js';
 import FlangeRfqBlock from '../../components/common/FlangeRfqBlock.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const flangeTypes = [
   { type: 'Weld Neck (WN)', to: '/products/flanges/weld-neck-flange/', joint: 'Butt weld', sizes: 'NPS ½–60', service: 'High pressure, high / low temperature, cyclic service' },
@@ -108,6 +109,7 @@ const PipeFlangesGuide = () => {
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Updated <time dateTime="2026-10-31">31 October 2026</time> · 15 min read</span>
           </div>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

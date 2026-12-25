@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight } from 'lucide-react';
 import PageGuide from './PageGuide.jsx';
 import { useQuotePopup } from '../../context/QuotePopupContext.jsx';
+import HeroQuote from './HeroQuote.jsx';
 
 // Shared layout and inputs for the five flange tools (data in data/flangeTools.js).
 export const TOOLS = [
@@ -110,6 +111,7 @@ export const ToolPage = ({ path, crumb, h1, intro, children }) => (
         </nav>
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">{h1}</h1>
         <p className="mt-4 max-w-3xl text-lg text-slate-300 leading-relaxed">{intro}</p>
+        <HeroQuote className="mt-6 hidden lg:flex" />
       </div>
     </div>
 

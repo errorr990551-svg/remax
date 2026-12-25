@@ -4,6 +4,7 @@ import { ArrowRight, ShieldCheck, Globe, Settings, Clock, CheckCircle2, Calendar
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
 import { useProductMenu } from '../context/ProductMenuContext.jsx';
 import MetaTags from '../components/common/MetaTags.jsx';
+import QuoteSection from '../components/common/QuoteSection.jsx';
 
 const Home = () => {
   const navigate = useNavigate();
@@ -213,9 +214,17 @@ const Home = () => {
             {/* Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto flex-wrap">
               <button 
-                onClick={scrollToProducts}
+                onClick={() => openQuotePopup()}
                 className="w-full sm:w-auto px-8 py-4 rounded font-bold text-white transition-all transform hover:-translate-y-1 hover:shadow-2xl flex items-center justify-center gap-2 group whitespace-nowrap shrink-0 min-w-[180px]"
                 style={{ backgroundColor: '#D71920' }}
+              >
+                GET A WRITTEN QUOTE
+                <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+              </button>
+
+              <button 
+                onClick={scrollToProducts}
+                className="w-full sm:w-auto px-8 py-4 rounded font-bold text-white border-2 border-white/30 bg-white/10 backdrop-blur-sm transition-all transform hover:-translate-y-1 hover:shadow-2xl hover:bg-white/20 flex items-center justify-center gap-2 group whitespace-nowrap shrink-0 min-w-[180px]"
               >
                 OUR PRODUCTS
                 <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
@@ -420,19 +429,10 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Request a Quote Button */}
-          <div className="mt-12 text-center">
-            <button 
-              onClick={openQuotePopup}
-              className="px-8 py-3 rounded font-bold text-white transition-all transform hover:-translate-y-1 hover:shadow-lg inline-flex items-center gap-2"
-              style={{ backgroundColor: '#D71920' }}
-            >
-              Request a Quote
-              <ArrowRight size={18} />
-            </button>
-          </div>
         </div>
       </div>
+
+      <QuoteSection />
 
       {/* Why Choose Us Grid Section (Static, Dark Background) */}
       <div className="py-24" style={{ backgroundColor: '#0F172A' }}>

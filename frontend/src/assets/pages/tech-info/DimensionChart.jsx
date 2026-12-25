@@ -2,6 +2,7 @@ import React from 'react';
 import { Home, ChevronRight, Grid } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const DimensionChart = () => {
   return (
@@ -22,6 +23,7 @@ const DimensionChart = () => {
             <span className="text-[#D71920] font-medium">Dimension Chart</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Dimension Chart</h1>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

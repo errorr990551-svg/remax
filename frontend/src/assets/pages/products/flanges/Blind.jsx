@@ -19,6 +19,8 @@ import {
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
 import FlangeVariantLinks from '../../../components/products/flanges/FlangeVariantLinks.jsx';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
+import CatalogueCta from '../../../components/common/CatalogueCta.jsx';
 
 const Blind = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -97,6 +99,7 @@ const Blind = () => {
           <p className="mt-4 max-w-3xl text-slate-300 text-sm md:text-base leading-relaxed">
             Remax Forge manufactures forged blind flanges to ASME B16.5 (NPS ½" to 24") and B16.47 Series A / B (NPS 26" to 60"), Class 150 to 2500, with RF, FF or RTJ facing. We make them in A105, A350 LF2, stainless, duplex, alloy and nickel alloy grades, with an EN 10204 3.1 MTC. Class 150 and 300 thickness and weight charts are below.
           </p>
+          <HeroQuote />
         </div>
       </div>
 
@@ -146,12 +149,12 @@ const Blind = () => {
                 </div>
               ))}
             </div>
-            <div className="mt-10 flex gap-4">
+            <div className="mt-10 flex flex-wrap gap-4">
               <button onClick={() => openQuotePopup()} className="px-8 py-3 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all transform hover:-translate-y-1 flex items-center gap-2">
                 Request Quote <ArrowRight size={18} />
               </button>
-              <Link to="/contact/" className="px-6 py-3 rounded font-bold text-slate-700 bg-white border border-slate-300 hover:border-slate-500 transition-all flex items-center gap-2">
-                <Download size={18} className="text-slate-500" /> Request Catalogue
+              <Link to="/brochure/" className="px-6 py-3 rounded font-bold text-slate-700 bg-white border border-slate-300 hover:border-slate-500 transition-all flex items-center gap-2">
+                <Download size={18} className="text-slate-500" /> Download Catalogue
               </Link>
             </div>
           </div>
@@ -473,25 +476,7 @@ const Blind = () => {
 
         <WhyChooseRemax />
 
-        {/* PDF Download CTA */}
-        <div className="bg-gradient-to-r from-[#0F172A] to-slate-800 rounded-2xl p-8 md:p-10 shadow-xl mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h2 className="text-2xl font-extrabold text-white mb-2">
-              📥 Blind Flange Catalogue (PDF)
-            </h2>
-            <p className="text-slate-400 text-sm leading-relaxed max-w-lg">
-              Get the complete technical catalogue including product description, full ASME B16.5 Class 150# & 300# dimension and weight tables, material grades, standards — ready to attach to your RFQ.
-            </p>
-          </div>
-          <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-            <Link to="/contact/" className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#D71920] hover:bg-red-600 text-white font-bold rounded-xl transition-all shadow-lg whitespace-nowrap">
-              <Download size={18} /> Request PDF Catalogue
-            </Link>
-            <button onClick={() => openQuotePopup()} className="inline-flex items-center gap-2 px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl transition-all border border-white/20 whitespace-nowrap">
-              Get Instant Quote <ArrowRight size={18} />
-            </button>
-          </div>
-        </div>
+        <CatalogueCta />
 
         <HowToOrder />
 

@@ -6,6 +6,7 @@ import {
   FlangeFAQs
 } from '../../components/products/flanges/FlangeCommonContent.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 // The owner confirmed on 24 December 2026 that the Hardox plate they supply is made by SSAB.
 // They have not said they are an SSAB dealer or certified supplier, so the page must not say or suggest it.
@@ -40,6 +41,7 @@ const HardoxPlateSupplierinIndia = () => {
           <p className="mt-4 max-w-3xl text-base md:text-lg leading-relaxed text-slate-200">
             Hardox wear plate made by SSAB, supplied from Mumbai with SSAB&rsquo;s certificate. Compare 400, 450, 500 and 600 below, then send your size for a written quote.
           </p>
+          <HeroQuote />
         </div>
       </div>
 
@@ -94,7 +96,7 @@ const HardoxPlateSupplierinIndia = () => {
                 </div>
               </div>
             </div>
-            <div className="mt-10 flex gap-4">
+            <div className="mt-10 flex flex-wrap gap-4">
               <button 
                 onClick={openQuotePopup} 
                 className="px-8 py-4 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center gap-2"

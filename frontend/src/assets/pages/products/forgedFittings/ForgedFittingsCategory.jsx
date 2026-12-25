@@ -7,6 +7,7 @@ import {
   HowToOrder,
   FlangeFAQs
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
 
 const ForgedFittingsManufacturerinIndia = () => {
   const { openQuotePopup } = useQuotePopup();
@@ -34,6 +35,7 @@ const ForgedFittingsManufacturerinIndia = () => {
           <h1 className="text-2xl md:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">
             Forged Fittings Manufacturer in India
           </h1>
+          <HeroQuote />
         </div>
       </div>
 
@@ -77,7 +79,7 @@ const ForgedFittingsManufacturerinIndia = () => {
                 </div>
               </div>
             </div>
-            <div className="mt-10 flex gap-4">
+            <div className="mt-10 flex flex-wrap gap-4">
               <button 
                 onClick={openQuotePopup} 
                 className="px-8 py-4 rounded font-bold text-white bg-[#D71920] hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center gap-2"

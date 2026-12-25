@@ -50,7 +50,7 @@ const WhereWeExport = () => {
               </p>
             </div>
             <button
-              onClick={() => openQuotePopup("Global Export Inquiry")}
+              onClick={() => openQuotePopup("Flanges and fittings for export")}
               className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-xl shadow-lg transition-all flex items-center gap-2 shrink-0"
             >
               Request International RFQ <ArrowRight size={18} />

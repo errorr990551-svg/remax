@@ -7,6 +7,7 @@ import {
   HowToOrder,
   FlangeFAQs
 } from '../components/products/flanges/FlangeCommonContent.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 
 const productRange = [
   { name: 'Forged Flanges', url: '/products/flanges/', spec: 'Weld neck, slip-on, blind, socket weld, threaded, lap joint, spectacle blind. 1/2" to 48", Class 150 to 2500 (ASME B16.5 / B16.47).' },
@@ -63,6 +64,7 @@ const PipeFittingsManufacturerinIndia = () => {
           <p className="mt-4 text-slate-300 max-w-3xl text-sm md:text-base leading-relaxed">
             Remax Forge & Fittings manufactures forged flanges, butt weld fittings and forged socket weld / threaded fittings at its Mumbai works and supplies them across India and for export. Send your BOQ and get a written, line-by-line quote.
           </p>
+          <HeroQuote />
         </div>
       </div>
 

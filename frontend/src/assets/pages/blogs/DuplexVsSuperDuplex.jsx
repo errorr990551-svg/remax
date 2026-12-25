@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ShieldCheck, CheckCircle2, Droplets } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const DuplexVsSuperDuplex = () => {
   return (
@@ -33,6 +34,7 @@ const DuplexVsSuperDuplex = () => {
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Materials Laboratory</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • Norsok M-650 / ASTM A182</span>
           </div>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 

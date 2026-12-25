@@ -3,6 +3,7 @@ import { Download, FileText, Search } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const PipeDimensions = () => {
   const [search, setSearch] = useState('');
@@ -47,6 +48,7 @@ const PipeDimensions = () => {
           <p className="text-slate-600 text-sm leading-relaxed mb-6">
             Comprehensive reference chart for Nominal Pipe Size (NPS 1/8" to 24"), Outer Diameter (OD in mm & inches), and nominal wall thickness for Schedule 10, 40, 80, 160 and XXS. STD is the same as Sch 40 up to NPS 10, and XS is the same as Sch 80 up to NPS 8.
           </p>
+          <HeroQuote className="mb-6 hidden lg:flex" />
 
           <div className="flex flex-wrap gap-4 items-center justify-between">
             <div className="relative w-full max-w-xs">
@@ -64,7 +66,7 @@ const PipeDimensions = () => {
               to="/brochure/"
               className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider shadow-md flex items-center gap-2"
             >
-              <Download className="w-4 h-4" /> Download Complete Dimension PDF
+              <Download className="w-4 h-4" /> Download Catalogue (PDF)
             </Link>
           </div>
         </div>

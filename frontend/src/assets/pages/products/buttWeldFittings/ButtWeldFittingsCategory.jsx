@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, ClipboardList, Home } from 'luc
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { PageSchema, faqSchema } from '../../../components/common/usePageSchema.js';
 import { WhyChooseRemax, HowToOrder } from '../../../components/products/flanges/FlangeCommonContent.jsx';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
 
 // Category hub for /products/buttweld-fittings/.
 // Product facts come from the 12 butt weld product pages (data/fittingGuides.js).
@@ -107,6 +108,7 @@ const ButtWeldFittingsCategory = () => {
           <p className="text-slate-300 mt-3 max-w-3xl">
             Seamless and welded butt welding fittings in NPS ½" to 48", Sch 5S to XXS, made at our ISO 9001:2015 works in Mumbai with an EN 10204 3.1 certificate for every heat.
           </p>
+          <HeroQuote />
         </div>
       </div>
 

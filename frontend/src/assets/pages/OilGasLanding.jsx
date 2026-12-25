@@ -87,7 +87,7 @@ const OilGasLanding = () => {
                 to="/brochure/"
                 className="bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-6 rounded-xl transition-all text-sm uppercase tracking-wider flex items-center gap-2 border border-slate-700"
               >
-                <FileText className="w-4 h-4" /> Download Tech Catalog
+                <FileText className="w-4 h-4" /> Download Catalogue (PDF)
               </Link>
             </div>
           </div>

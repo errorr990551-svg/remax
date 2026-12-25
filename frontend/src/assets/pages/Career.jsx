@@ -26,7 +26,7 @@ import { useQuotePopup } from '../context/QuotePopupContext.jsx';
 import { getContactDetails } from '../data/contactDetails.js';
 
 const CareerPage = () => {
-  const { isUnlocked, openQuotePopup } = useQuotePopup();
+  const { isUnlocked, openContactPopup } = useQuotePopup();
   // Site rule: contact details only after the quote/contact form has been submitted
   const contact = isUnlocked ? getContactDetails() : null;
 
@@ -318,7 +318,7 @@ const CareerPage = () => {
                   ) : (
                     <button
                       type="button"
-                      onClick={() => openQuotePopup()}
+                      onClick={openContactPopup}
                       className="self-start py-3 px-5 bg-[#D71920] hover:bg-red-700 text-white text-xs font-bold rounded-lg transition-colors uppercase tracking-wider shadow-sm"
                     >
                       Show Email Address

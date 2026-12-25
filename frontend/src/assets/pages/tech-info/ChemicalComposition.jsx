@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight, FileText } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import usePageSchema, { faqSchema } from '../../components/common/usePageSchema.js';
+import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const stainlessRows = [
   { g: '301', c: '0.15', mn: '2.00', p: '0.045', s: '0.030', si: '1.00', cr: '16.00 - 18.00', ni: '6.00 - 8.00', mo: '-', n: '0.10', other: '-' },
@@ -107,6 +108,7 @@ const ChemicalComposition = () => {
           <p className="mt-4 max-w-3xl text-slate-300 text-sm md:text-base leading-relaxed">
             Chemical composition limits (weight %) for stainless steel, duplex and super duplex, carbon steel and chrome-moly alloy steel grades used for flanges, fittings and plate. Values are maximums unless a range or "min" is shown.
           </p>
+          <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
 
