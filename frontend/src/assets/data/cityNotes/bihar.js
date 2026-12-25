@@ -92,7 +92,7 @@ Needed by: __`,
     sections: [
       {
         title: 'Where a power station really uses flanges',
-        paras: ['The hottest and strongest pipes are mostly welded from end to end, because every joint less is one leak less. Flanges are needed where something has to be opened: at pumps, tanks, valves, filters and instruments.'],
+        paras: ['The hottest and strongest pipes are mostly welded from end to end, because fewer joints mean fewer places to leak. Flanges are needed where something has to be opened: at pumps, tanks, valves, filters and instruments.'],
         table: {
           head: ['System', 'Typical flange', 'Number'],
           rows: [
@@ -222,7 +222,7 @@ Contact person at the gate: __`,
       { q: 'Can the flanges go straight to the Numaligarh refinery?', a: 'Yes. It lies in Assam, about 110 km from Dimapur. Give the site’s PIN, the contractor’s name and a contact person at the gate. Check with your contractor which inspection has to happen before dispatch.' },
       { q: 'How many spare flanges should we order?', a: 'One spare for each size in small orders, and 2 to 3% in large ones. For alloy, duplex and ring joint flanges take at least one of each size, because a replacement needs a long road and often new production.' },
       { q: 'How long is the e-way bill valid for this distance?', a: 'One day for each 200 km, so about 15 days for 3,000 km. If the lorry is delayed, the validity can be extended around the time it ends. The transporter can do this.' },
-      { q: 'What do food units in Ganeshnagar need?', a: 'Usually SS 304 slip-on flanges in Class 150 for product lines, and A105 for steam and air. Say if the line is cleaned with chlorine products, because SS 316L is then the safer choice.', more: ['/materials/stainless-steel-304-flanges/', 'SS 304 flanges'] },
+      { q: 'What do food units in Ganeshnagar need?', a: 'SS 304 slip-on flanges in Class 150 for water and process lines, and A105 for steam and air. Pipes that touch the food itself often have clamp unions instead of flanges. Say if a line is cleaned with chlorine products, because SS 316L is then the safer choice.', more: ['/materials/stainless-steel-304-flanges/', 'SS 304 flanges'] },
     ],
     near: ['kohima', 'jorhat', 'guwahati', ['/products/flanges/weld-neck-flange-for-petrochemical/', 'Weld neck flanges for refineries'], ['/blogs/mtc-en10204-explained/', 'What a 3.1 certificate shows']],
     sources: [
@@ -230,6 +230,6 @@ Contact person at the gate: __`,
       ['https://en.wikipedia.org/wiki/National_Highway_129_(India)', 'Wikipedia, National Highway 129', 'The road between Dimapur and Numaligarh.'],
       ['https://www.gem.wiki/Doyang_hydroelectric_plant', 'Global Energy Monitor, Doyang hydro station', 'The station in Wokha district.'],
     ],
-    closing: 'Put the spares on the first list. On this road the second delivery always costs more time than the first.',
+    closing: 'Put the spares on the first list. A second delivery would have to come the same 3,000 km.',
   },
 };

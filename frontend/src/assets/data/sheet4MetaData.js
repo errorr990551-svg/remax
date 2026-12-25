@@ -1490,12 +1490,20 @@ export const sheet4MetaData = {
   "/blogs/mtc-en10204-explained/": {
     "title": "EN 10204 MTC Guide: 2.1, 2.2, 3.1 & 3.2 Differences | Remax",
     "description": "Understand EN 10204 inspection documents: 2.1, 2.2, 3.1, and 3.2 Mill Test Certificates. Traceability, chemical analysis, and 3rd-party inspection rules.",
-    "h1": "MTC EN 10204 Explained: 2.1, 2.2, 3.1 & 3.2 Certificates"
+    "h1": "MTC EN 10204 Explained: 2.1, 2.2, 3.1 & 3.2 Certificates",
+    "article": {
+      "datePublished": "2025-10-10",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/mtc-en10204-explained": {
     "title": "EN 10204 MTC Guide: 2.1, 2.2, 3.1 & 3.2 Differences | Remax",
     "description": "Understand EN 10204 inspection documents: 2.1, 2.2, 3.1, and 3.2 Mill Test Certificates. Traceability, chemical analysis, and 3rd-party inspection rules.",
-    "h1": "MTC EN 10204 Explained: 2.1, 2.2, 3.1 & 3.2 Certificates"
+    "h1": "MTC EN 10204 Explained: 2.1, 2.2, 3.1 & 3.2 Certificates",
+    "article": {
+      "datePublished": "2025-10-10",
+      "dateModified": "2026-12-25"
+    }
   },
   "/blogs/flange-pressure-class-guide/": {
     "title": "Flange Pressure Class Chart: 150 to 2500 Ratings Explained",
@@ -1546,7 +1554,7 @@ export const sheet4MetaData = {
     "h1": "Bulk Flange Orders: Build Your List, Get One Quote",
     "article": {
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     "guide": true
   },

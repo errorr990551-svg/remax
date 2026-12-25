@@ -1,0 +1,42 @@
+Make a 60-second animated explainer video for my website, remaxforge.com. We are Remax Forge & Fittings, a flange and pipe fitting manufacturer in Mumbai.
+
+TOPIC: How to read the marking on a flange and match it to the certificate.
+VIEWERS: Buyers, store keepers and site engineers who receive flanges in bulk.
+PLACE: My guide on EN 10204 certificates and my page on bulk flange orders. It plays without sound, so the drawings and on-screen text must explain everything.
+
+WHAT TO GIVE ME
+- One real MP4 file: H.264, 1920 x 1080, 30 frames per second, no sound, under 10 MB.
+- One thumbnail image, 1280 x 720.
+Build it as a 2D animation with code, then export it.
+
+LOOK
+- Clean technical drawing on a light background. Navy #0F172A for lines and text, red #D71920 for the heat number and key words only, grey for steel, blue for the pipe.
+- My logo, small, in one corner.
+- One idea per scene, large enough to read on a phone.
+
+DRAW IT CORRECTLY
+- The example is an NPS 6 Class 300 flange in A105N: 320 mm across, 12 bolt holes on a 270 mm circle, pipe 168.3 mm.
+- For comparison, NPS 6 Class 150 is 280 mm across with 8 bolt holes on a 241 mm circle.
+- The marking on the rim is: MAKER B16.5 6 300 A105N HEAT 4C217. It is the same example as in my picture on the bulk orders page.
+
+SCENES
+1. Title, 4 s: "How to read the marking on a flange". The flange lies on its face with the marking on the rim.
+2. The rim rolls out into a flat strip, 3 s.
+3. The six parts, one after the other, about 3.6 s each:
+   "Who made it": the maker's name or mark.
+   "The standard": ASME B16.5 fixes the bolt holes and the sizes.
+   "The pipe size": NPS 6 is the pipe (168.3 mm), not the width of the flange (320 mm).
+   "The class": Class 300 is not 300 psi. In A105 it holds 51.1 bar at 38 °C. Class 150 has 8 holes, Class 300 has 12.
+   "The steel": A105 is forged carbon steel. N: normalised. Heated, then cooled in air.
+   "The heat number": one melt of steel, many flanges.
+4. The certificate comes in, 9 s: "Same heat number? Same grade?" Then: "The certificate belongs to this flange."
+5. A second certificate with 4C271, 8 s: "Two digits swapped: not a match. Ask the supplier before you fit it."
+6. Checklist, 8 s: "When the goods arrive". Open one crate of each size. Read the stamp. Match it to the certificate. Do it before the sizes get mixed.
+7. End card, 5 s: "Buying flanges in bulk? Send size, class, material and quantity. Get a written quote at remaxforge.com".
+
+DO NOT INCLUDE
+- Phone numbers, emails, WhatsApp, prices, stock, delivery times, offers, reviews, customer names or approvals.
+- Technical facts that are not in this prompt.
+
+BEFORE YOU SEND IT
+Look at a still from every scene. Fix anything misspelled, cut off, overlapping or too small to read on a phone.

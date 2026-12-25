@@ -1,5 +1,6 @@
 import React from 'react';
 import BuyerGuide, { A, P, H3, Tbl, Ticks, Steps, Callout, Fig, OrderText } from '../components/common/BuyerGuide.jsx';
+import FlangeMarkingVideo from '../components/products/flanges/FlangeMarkingVideo.jsx';
 import FlangeListBuilder from '../components/products/flanges/FlangeListBuilder.jsx';
 import { flangeWeight, kgText } from '../data/flangeWeight.js';
 
@@ -162,6 +163,8 @@ const sections = [
             'Do it before the flanges go into the yard and get mixed.',
           ]}
         />
+        <P>This short video reads a marking part by part and compares it with the certificate.</P>
+        <FlangeMarkingVideo tableLink />
       </>
     ),
   },
@@ -306,7 +309,7 @@ const BulkFlangeOrders = () => (
     faqs={faqs}
     related={related}
     sources={sources}
-    checked={['2026-12-24', '24 December 2026']}
+    checked={['2026-12-25', '25 December 2026']}
     closing={{ title: 'Ready to send your list?', text: 'Paste it in the form as it is. Mark any line you are not sure about, and it will be checked before the price is worked out.' }}
   />
 );
