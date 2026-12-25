@@ -8525,7 +8525,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "Can Fereej Al Murra workshops order Class 300 and 600 flanges for fabrication?",
-        "a": "Yes. Weld neck, socket weld, blind and slip-on flanges are made in Class 150 to 2500 to ASME B16.5. Give size, class, facing, bore schedule and grade for each, and the quote confirms the parts with their 3.1 certificates."
+        "a": "Yes. Weld neck and blind flanges are made in Class 150 to 2500, and slip-on and socket weld flanges in the lower classes, to ASME B16.5. Give size, class, facing, bore schedule and grade for each, and the quote confirms the parts with their 3.1 certificates."
       },
       {
         "q": "What are the main dimensions of an NPS 2 Class 900 flange?",
@@ -9046,7 +9046,7 @@ export const exportCitiesData = {
       "region": "Doha Municipality (formerly Al Rayyan; Zone 57)",
       "paragraphs": [
         "The Industrial Area is a 32.1 km² district of Doha Municipality, formerly part of Al Rayyan. Its population rose from 62,555 in 2004 to 261,401 in 2010 and 364,710 in 2015, then 313,754 in 2020. Asian Town, once West End Park, is its main commercial complex, Hazm Mebaireek General Hospital opened there in December 2018, six bus lines serve it and an Industrial Area station is planned on the Green Line.",
-        "This is where much of Qatar's pipe fabrication, stockholding and workshop repair happens. Fabricators order full ranges: slip-on, weld neck, socket weld, threaded, blind and RTJ flanges, Class 150 to 2500, in A105, A350 LF2, F304L and F316L. For a mixed order, ask on the RFQ for packing by job number so the shop can issue each case straight to the bench; the quote confirms what we can offer."
+        "This is where much of Qatar's pipe fabrication, stockholding and workshop repair happens. Fabricators order full ranges: slip-on, weld neck, socket weld, threaded, blind and RTJ flanges, in the classes ASME B16.5 lists for each type, in A105, A350 LF2, F304L and F316L. For a mixed order, ask on the RFQ for packing by job number so the shop can issue each case straight to the bench; the quote confirms what we can offer."
       ],
       "industries": [
         "Pipe spool fabrication shops",

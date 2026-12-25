@@ -64,7 +64,7 @@ Delivery: steel plant gate __ / Kalunga / Rajgangpur, PIN __`,
     faqs: [
       { q: 'Which flanges can be used on an oxygen line?', a: 'Flanges that are free of oil, grease and loose scale, and sealed after cleaning. Many plants use stainless steel at valves and pressure reducing stations and carbon steel elsewhere. The plant’s oxygen standard decides. Say “for oxygen service” on the enquiry.' },
       { q: 'What class does descaling water need?', a: 'It depends on the pump. At 50 °C an A105 flange holds 150 bar in Class 900, 250 bar in Class 1500 and 417 bar in Class 2500. Take the highest pressure the pump can give, not the usual one.' },
-      { q: 'Do Series A and Series B flanges fit each other?', a: 'No. In NPS 36, Class 150, Series A has 32 holes on a bolt circle of 1,086 mm. Series B has 44 smaller holes on a circle of 1,009 mm. Check which one the old main has before you order.' },
+      { q: 'Do Series A and Series B flanges fit each other?', a: 'No. In NPS 36, Class 150, Series A has 32 holes on a bolt circle of 1,086 mm. Series B has 44 smaller holes on a circle of 1,010 mm. Check which one the old main has before you order.' },
       { q: 'Can small units in Kalunga order a few pieces?', a: 'Send the list as it is. The quote says for each line if we can make it in that quantity. It helps to put all sizes for the next months on one list, because one lot with one set of certificates is easier to receive and check.' },
       { q: 'How long is the trip from Mumbai to Rourkela?', a: 'About 1,500 km through Nagpur, Raipur and Sambalpur, or about four days for a lorry. The quote gives the date each line is ready to leave.' },
     ],
@@ -80,7 +80,7 @@ Delivery: steel plant gate __ / Kalunga / Rajgangpur, PIN __`,
   },
 
   bhubaneswar: {
-    answer: 'Flange orders placed in Bhubaneswar often go somewhere else: to the refinery and fertiliser plants at Paradip, or to the steel belt at Kalinganagar and Angul. We make the flanges in Mumbai, bill your office and send the goods to the site, about 1,650 km by road.',
+    answer: 'Odisha’s big flange users lie outside Bhubaneswar: the refinery and fertiliser plants at Paradip, and the steel belt at Kalinganagar and Angul. We make the flanges in Mumbai, bill your office in the city and send the goods to the site, about 1,650 km by road.',
     buyers: {
       title: 'Where flanges ordered in Bhubaneswar are used',
       rows: [
@@ -229,7 +229,7 @@ Delivery: __, PIN __`,
   },
 
   durgapur: {
-    answer: 'Durgapur has a steel plant, an alloy steel plant and power stations within a few kilometres, and all of them are being renewed. Old mains with odd drilling meet new equipment with standard flanges. We make both kinds in Mumbai and send them about 1,900 km by road.',
+    answer: 'Durgapur has a steel plant, an alloy steel plant and power stations within a few kilometres of each other. Old mains with odd drilling meet new equipment with standard flanges. We make both kinds in Mumbai and send them about 1,900 km by road.',
     buyers: {
       title: 'Durgapur’s flange buyers',
       rows: [

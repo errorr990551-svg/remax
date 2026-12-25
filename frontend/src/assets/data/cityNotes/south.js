@@ -29,7 +29,7 @@ export default {
           ],
           note: 'PN 10 is the same as PN 16 up to DN 150. In DN 200 it has 8 holes instead of 12.',
         },
-        after: 'The good news is that the pipe fits both. DN 100 and NPS 4 pipe both measure 114.3 mm outside, and DN 200 and NPS 8 pipe measure 219.1 mm. So you keep your pipe and weld on a flange in the standard of the equipment.',
+        after: 'The good news is that the pipe fits both. DN 100 and NPS 4 pipe both measure 114.3 mm outside, and DN 200 and NPS 8 pipe measure 219.1 mm. So you keep your pipe and weld on a flange in the standard of the equipment. Measure the pipe in DN 150, because some Indian water pipe is a few millimetres thinner than NPS 6 pipe.',
       },
       {
         title: 'Six questions to the skid maker before it is shipped',

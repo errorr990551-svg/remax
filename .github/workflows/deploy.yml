@@ -1,4 +1,14 @@
-name: Hostinger Zip Deploy with PHP Auto-Extract
+name: Build site and package it for Hostinger
+
+# How a publish works
+# 1. A push to main builds the site (npm run build runs the contact gate, price and quote form checks)
+#    and puts the finished files as a zip into the release "site-package" of this repository.
+# 2. The hosting server fetches that zip into its own backup folder and copies it into remaxforge.com's
+#    web folder only.
+#
+# The FTP steps at the end are off. The FTP login in the repository secrets opens another website's folder
+# on the same hosting account, so files sent through it never reach remaxforge.com. Correct the login first,
+# then set the repository variable FTP_DEPLOY to "on".
 
 on:
   push:
@@ -12,9 +22,12 @@ on:
         type: boolean
         default: false
 
+permissions:
+  contents: write
+
 jobs:
-  build-and-deploy:
-    name: Build & Fast Deploy
+  build-and-package:
+    name: Build and package
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -40,42 +53,81 @@ jobs:
           SKIP_PRERENDER: ${{ github.event.inputs.skip_prerender || 'false' }}
         run: npm run build
 
+      - name: Package the built site
+        run: |
+          set -euo pipefail
+          NAME="remaxforge-site-${GITHUB_SHA::12}.zip"
+          mkdir -p site-package
+          # The dot takes dotfiles such as .htaccess along
+          (cd frontend/dist && zip -qr "$GITHUB_WORKSPACE/site-package/$NAME" .)
+          cd site-package
+          sha256sum "$NAME" > "$NAME.sha256"
+          cat "$NAME.sha256"
+          unzip -l "$NAME" | tail -1
+
+      - name: Put the package into the release "site-package"
+        # Only a finished main build becomes a package. A run on another branch is a test of the build.
+        if: github.ref == 'refs/heads/main' && github.event.inputs.skip_prerender != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: site-package
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$GITHUB_SHA" --prerelease --latest=false \
+              --title "Website package" \
+              --notes "Built files of remaxforge.com, one zip for each build of main. The hosting server fetches them from here."
+          fi
+          gh release upload "$TAG" site-package/* --clobber
+          # Keep the five newest packages
+          gh release view "$TAG" --json assets \
+            --jq '[.assets[] | select(.name | endswith(".zip"))] | sort_by(.createdAt) | reverse | .[5:] | .[].name' |
+          while read -r OLD; do
+            gh release delete-asset "$TAG" "$OLD" --yes
+            gh release delete-asset "$TAG" "$OLD.sha256" --yes || true
+          done
+
+      # ---- FTP route, off unless the repository variable FTP_DEPLOY is "on" (see the top of this file) ----
+
       - name: Package Build into Zip & Prepare Auto-Extractor
+        if: vars.FTP_DEPLOY == 'on'
         run: |
           mkdir -p deploy-package
-          
+
           # Compress dist contents into deploy.zip (ensuring dotfiles like .htaccess are included)
           cd frontend/dist
           zip -r ../../deploy-package/deploy.zip .
           cd ../..
-          
+
           # Generate a secure one-time secret token
           DEPLOY_TOKEN=$(openssl rand -hex 16)
           # Public repo: later steps print their env in the logs, so hide the token there
           echo "::add-mask::${DEPLOY_TOKEN}"
           echo "DEPLOY_TOKEN=${DEPLOY_TOKEN}" >> $GITHUB_ENV
-          
+
           # Copy standalone PHP auto-extractor and inject secret token
           cp .github/scripts/deploy_extract.php deploy-package/deploy_extract.php
           sed -i "s/__SECRET_TOKEN__/${DEPLOY_TOKEN}/g" deploy-package/deploy_extract.php
           echo "Package prepared with deploy.zip and deploy_extract.php"
 
       - name: 🔍 Resolve & Sanitize FTP Server Host
+        if: vars.FTP_DEPLOY == 'on'
         run: |
           RAW_SERVER="${{ secrets.FTP_SERVER }}"
           # Clean protocol prefix (ftp://, ftps://, etc.), port (:21), trailing slashes, whitespace
           CLEAN=$(echo "$RAW_SERVER" | sed -e 's|^[a-zA-Z]*://||' -e 's|:[0-9]*$||' -e 's|/.*$||' -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')
-          
+
           echo "Sanitized FTP host/IP: '$CLEAN'"
           if [ -z "$CLEAN" ]; then
             echo "❌ Error: FTP_SERVER secret is empty!"
             exit 1
           fi
-          
+
           echo "RESOLVED_FTP_SERVER=$CLEAN" >> $GITHUB_ENV
           echo "Using FTP server: $CLEAN"
 
       - name: Upload Zip & Extractor via FTP
+        if: vars.FTP_DEPLOY == 'on'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ env.RESOLVED_FTP_SERVER }}
@@ -86,22 +138,23 @@ jobs:
           dangerous-clean-slate: false
 
       - name: Trigger Remote Auto-Extract & Verification
+        if: vars.FTP_DEPLOY == 'on'
         run: |
           echo "Waiting for remote filesystem sync..."
           sleep 3
-          
+
           MAX_ATTEMPTS=5
           ATTEMPT=1
           SUCCESS=0
-          
+
           while [ $ATTEMPT -le $MAX_ATTEMPTS ]; do
             echo "Attempt $ATTEMPT of $MAX_ATTEMPTS: Calling deploy_extract.php..."
             HTTP_STATUS=$(curl -s -o /tmp/deploy_response.txt -w "%{http_code}" -L --max-time 180 "https://remaxforge.com/deploy_extract.php?token=${DEPLOY_TOKEN}")
             RESPONSE=$(cat /tmp/deploy_response.txt)
-            
+
             echo "HTTP Status: ${HTTP_STATUS}"
             echo "Response: ${RESPONSE}"
-            
+
             if [[ "${RESPONSE}" == *"DEPLOY_SUCCESS"* ]]; then
               echo "🎉 Deployment successfully extracted and verified on Hostinger!"
               SUCCESS=1
@@ -115,7 +168,7 @@ jobs:
             fi
             ATTEMPT=$((ATTEMPT + 1))
           done
-          
+
           if [ $SUCCESS -ne 1 ]; then
             echo "❌ Deployment auto-extraction failed."
             if [[ "${HTTP_STATUS}" == "404" ]]; then

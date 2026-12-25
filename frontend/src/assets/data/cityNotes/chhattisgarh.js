@@ -16,7 +16,7 @@ export default {
       {
         title: 'Steam from a sponge iron kiln: why Class 600 is not enough',
         paras: [
-          'The waste heat boiler behind a kiln usually makes steam at about 66 kg/cm² and 490 °C. That is 65 bar. Many enquiries ask for Class 600, because the pressure looks modest. But a flange loses strength as it gets hot, and at 490 °C Class 600 no longer covers 65 bar in any of the usual steels.',
+          'The waste heat boiler behind a kiln usually makes steam at about 66 kg/cm² and 490 °C. That is about 65 bar. The pressure is modest, so Class 600 looks like the right choice. But a flange loses strength as it gets hot, and at 490 °C Class 600 no longer covers 65 bar in any of the usual steels.',
         ],
         table: {
           head: ['Flange steel', 'Class 600 holds at 490 °C', 'Class 900 holds at 490 °C'],
@@ -27,7 +27,7 @@ export default {
           ],
           note: 'Read between the 475 °C and 500 °C lines of the ASME B16.5 tables. A105 should not run at this temperature for long.',
         },
-        after: 'So the main steam flanges of such a plant are Class 900 in F11 or F22. Lines after the turbine are cooler and carry less pressure, and A105 in Class 150 or 300 often does the job. Order by line, not one class for the whole plant.',
+        after: 'So the main steam flanges of such a plant belong in Class 900, in F11 or F22. Lines after the turbine are cooler and carry less pressure, and A105 in Class 150 or 300 often does the job. Order by line, not one class for the whole plant.',
       },
       {
         title: 'Feed water: the flange everyone forgets to check',
@@ -87,7 +87,7 @@ Needed by: __`,
       rows: [
         ['South Eastern Coalfields and its contractors', 'Pumping out open-cast and underground mines', 'The drilling table, the pipe’s outside diameter, and the working pressure at the pump'],
         ['Sipat', 'NTPC’s 2,980 MW station, with an 800 MW unit under construction by BHEL', 'Package name, quality plan number and tag for each item'],
-        ['Sirgitti and Tifra', 'Fabrication, engineering and railway supply units', 'Flanges to a drawing, with your part number stamped on'],
+        ['Sirgitti and Tifra', 'Fabrication and engineering units', 'Flanges to a drawing, with your part number stamped on'],
         ['Contractors across the division', 'Water supply and industrial piping', 'PN or Class, and the valves the line will meet'],
       ],
     },
@@ -147,7 +147,7 @@ Needed by: __`,
     faqs: [
       { q: 'Which flange standard do coal mine water lines use?', a: 'Many tenders name IS 6392 with a PN 16 table. Older pipes in the same mine may be drilled to BS 10. Measure the outside diameter, bolt circle and holes of one pipe before you order, because the two do not bolt together.' },
       { q: 'How many flanges do I need for 1 km of 6-inch pipe?', a: 'With 6 m pipes, 334 flanges: two for each of the 167 pipes. You also need 167 gaskets and 1,336 bolts, because an NPS 6 Class 150 flange has 8 holes.' },
-      { q: 'Can the flange weight be cut for pipes that are carried by hand?', a: 'Yes, by choosing the drilling and thickness for the real pressure and not a higher class “to be safe”. An NPS 6 slip-on weighs about 7.3 kg in Class 150 and about 17 kg in Class 300. Your mine’s specification has the last word.' },
+      { q: 'Can the flange weight be cut for pipes that are carried by hand?', a: 'Yes, by choosing the drilling and thickness for the real pressure and not a higher class “to be safe”. An NPS 6 slip-on with a flat face weighs about 7.3 kg in Class 150 and about 16 kg in Class 300. Your mine’s specification has the last word.' },
       { q: 'What does a flange order for the Sipat project need?', a: 'The package, the technical specification, the tag numbers and the quality plan with its revision. If an inspector has to be present, say from which agency. The quote then gives a date for inspection and a date for dispatch.' },
       { q: 'How far is Bilaspur from your works?', a: 'About 1,220 km by road through Nagpur and Raipur, which takes about four days. A full lorry can go straight to the mine or the site.' },
     ],
@@ -161,7 +161,7 @@ Needed by: __`,
   },
 
   korba: {
-    answer: 'Korba lives from coal power. NTPC, the State’s generating company and Balco all run power units there, and the State is adding two units of 660 MW. Steam lines need alloy flanges with papers. Ash lines need many plain ones that let you turn the pipe. We send both from Mumbai, about 1,300 km by road.',
+    answer: 'Korba lives on coal power. NTPC, the State’s generating company and Balco all run power units there, and the State is adding two units of 660 MW. Steam lines need alloy flanges with papers. Ash lines need many plain ones that let you turn the pipe. We send both from Mumbai, about 1,300 km by road.',
     buyers: {
       title: 'Where Korba’s flanges go',
       rows: [

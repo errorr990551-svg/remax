@@ -27,7 +27,7 @@ const rfqItems = [
 ];
 
 const industries = [
-  'Oil & gas, refineries and petrochemicals', 'Power plants and boilers (IBR grades F11 / F22 / F91)',
+  'Oil & gas, refineries and petrochemicals', 'Power plants and boilers (alloy grades F11 / F22 / F91)',
   'Fertilizer and chemical plants', 'Pharma and food processing (SS 304 / 316L)',
   'Water infrastructure and desalination', 'Shipbuilding, ports and defence',
   'Steel, cement and mining', 'EPC contractors and piping fabricators',

@@ -172,7 +172,7 @@ First lot by: __, rest by: __`,
     sections: [
       {
         title: 'Check the lot before it leaves Mumbai',
-        paras: ['A wrong flange found in Dimapur costs a week on the road for the right one. Every check below takes minutes while the goods are still at the works.'],
+        paras: ['If a wrong flange is found in Dimapur, the right one needs a week or more on the road. Every check below takes minutes while the goods are still at the works.'],
         steps: [
           'Ask for the packing list and the size report by email one day before dispatch.',
           'Compare three figures on each line: number of holes, bolt circle and bore.',

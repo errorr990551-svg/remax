@@ -15899,7 +15899,7 @@ export const marketAreaData = {
       "heading": "Flange buyers in Jabalpur: the four ordnance units and their suppliers",
       "paragraphs": [
         "Jabalpur has four ordnance units: Ordnance Factory Khamaria, the Gun Carriage Factory, Vehicle Factory Jabalpur and the Grey Iron Foundry. The Gun Carriage Factory dates from 1904. Vehicle Factory Jabalpur, set up in 1969 to build vehicles for the armed forces, is now part of Armoured Vehicles Nigam Limited, and Khamaria is a major ammunition plant.",
-        "Plants of this kind run boiler houses, process steam, compressed air, hydraulic presses and pressure test rigs. Steam and air headers take A105 weld neck or slip-on flanges in Class 150/300. Hydraulic and test-rig lines are small-bore and high-pressure, which means socket weld or weld neck flanges in Class 600 to 2500, with blind flanges to close test points.",
+        "Plants of this kind run boiler houses, process steam, compressed air, hydraulic presses and pressure test rigs. Steam and air headers take A105 weld neck or slip-on flanges in Class 150/300. Hydraulic and test-rig lines are small-bore and high-pressure, which means socket weld flanges up to Class 1500 or weld neck flanges up to Class 2500, with blind flanges to close test points.",
         "Defence-sector buyers and their vendors usually ask for full traceability. Every flange we supply carries a heat number tied to its EN 10204 3.1 MTC, and a 3.2 certificate with third-party inspection can be quoted when the purchase order requires it."
       ],
       "areas": [
@@ -15923,7 +15923,7 @@ export const marketAreaData = {
         },
         {
           "service": "Hydraulic presses",
-          "spec": "Socket weld or weld neck, Class 1500/2500, A105 or alloy"
+          "spec": "Socket weld in Class 1500, or weld neck in Class 1500/2500, A105 or alloy"
         },
         {
           "service": "Pressure test rigs",
@@ -16006,7 +16006,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Do you supply high-pressure flanges for hydraulic and test-rig lines in Jabalpur?",
-        "a": "Yes. Socket weld and weld neck flanges to ASME B16.5 Class 1500 and 2500 in A105 or alloy steel, with the bore matched to the pipe schedule and an EN 10204 3.1 MTC."
+        "a": "Yes. Weld neck flanges in Class 1500 and 2500 and socket weld flanges in Class 1500, to ASME B16.5, in A105 or alloy steel, with the bore matched to the pipe schedule and an EN 10204 3.1 MTC."
       },
       {
         "q": "Can you provide a 3.2 certificate for a defence-sector order?",
@@ -16093,7 +16093,7 @@ export const marketAreaData = {
             "name": "Do you supply high-pressure flanges for hydraulic and test-rig lines in Jabalpur?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Socket weld and weld neck flanges to ASME B16.5 Class 1500 and 2500 in A105 or alloy steel, with the bore matched to the pipe schedule and an EN 10204 3.1 MTC."
+              "text": "Yes. Weld neck flanges in Class 1500 and 2500 and socket weld flanges in Class 1500, to ASME B16.5, in A105 or alloy steel, with the bore matched to the pipe schedule and an EN 10204 3.1 MTC."
             }
           },
           {
@@ -17871,7 +17871,7 @@ export const marketAreaData = {
       "heading": "Pune flange buyers: Chakan, Ranjangaon and Bhosari MIDC",
       "paragraphs": [
         "Chakan MIDC, on NH-60 and NH-48, is Pune's main automotive and engineering hub, with vehicle assembly plants and many tier-1 suppliers. Ranjangaon MIDC, a five-star industrial area on the Pune–Ahmednagar highway about 50 km north-east of Pune, has automotive, electronics, consumer goods and chemical plants. Bhosari MIDC, east of Pimpri, is a dense estate of metalworking, plastics and general engineering units. In 2025, 49 MSMEs committed about Rs 2,321 crore of investment in the Chakan–Bhosari belt.",
-        "Auto plants use flanges on paint-shop, compressed-air, chilled-water and hydraulic systems. Compressed air and small-bore utilities take threaded and socket weld flanges in Class 150/300; hydraulic presses and test benches take socket weld or weld neck flanges in Class 1500/2500. Chemical units at Ranjangaon add SS 316L and alloy flanges on process lines.",
+        "Auto plants use flanges on paint-shop, compressed-air, chilled-water and hydraulic systems. Compressed air and small-bore utilities take threaded and socket weld flanges in Class 150/300; hydraulic presses and test benches take socket weld flanges in Class 1500 or weld neck flanges in Class 1500/2500. Chemical units at Ranjangaon add SS 316L and alloy flanges on process lines.",
         "Being close to Mumbai helps on urgent orders, but the lead time still depends on what is in stock and what has to be machined. Mark urgent lines on the RFQ, and the quote will give a lead time for each."
       ],
       "areas": [
@@ -17895,7 +17895,7 @@ export const marketAreaData = {
         },
         {
           "service": "Hydraulic presses and test benches",
-          "spec": "Socket weld or weld neck, Class 1500/2500, A105"
+          "spec": "Socket weld in Class 1500, or weld neck in Class 1500/2500, A105"
         },
         {
           "service": "Paint shop and chilled water",
@@ -17978,7 +17978,7 @@ export const marketAreaData = {
     "faqs": [
       {
         "q": "Do you supply Class 2500 flanges for hydraulic presses in Chakan?",
-        "a": "Yes. Socket weld and weld neck flanges to ASME B16.5 Class 1500 and 2500 in A105 or alloy, with the bore matched to the pipe schedule and an EN 10204 3.1 MTC."
+        "a": "Yes, as weld neck flanges to ASME B16.5 in A105 or alloy. The standard lists socket weld flanges only up to Class 1500. The bore is matched to the pipe schedule, and an EN 10204 3.1 MTC comes with each lot."
       },
       {
         "q": "Which flanges suit compressed-air lines in an auto plant?",
@@ -18065,7 +18065,7 @@ export const marketAreaData = {
             "name": "Do you supply Class 2500 flanges for hydraulic presses in Chakan?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Socket weld and weld neck flanges to ASME B16.5 Class 1500 and 2500 in A105 or alloy, with the bore matched to the pipe schedule and an EN 10204 3.1 MTC."
+              "text": "Yes, as weld neck flanges to ASME B16.5 in A105 or alloy. The standard lists socket weld flanges only up to Class 1500. The bore is matched to the pipe schedule, and an EN 10204 3.1 MTC comes with each lot."
             }
           },
           {
@@ -39220,7 +39220,7 @@ export const marketAreaData = {
         },
         {
           "service": "Pilot and research plants",
-          "spec": "Socket weld and weld neck, Class 600–2500, stainless or alloy"
+          "spec": "Socket weld up to Class 1500, weld neck up to Class 2500, stainless or alloy"
         }
       ]
     },
@@ -39303,7 +39303,7 @@ export const marketAreaData = {
       },
       {
         "q": "Do you supply small, high-pressure lots for pilot plants?",
-        "a": "Yes. Socket weld and weld neck flanges in Class 600 to 2500, in stainless or alloy, can be quoted in small quantities. We don't publish a minimum order."
+        "a": "Yes. Weld neck flanges in Class 600 to 2500 and socket weld flanges up to Class 1500, in stainless or alloy, can be quoted in small quantities. We don't publish a minimum order."
       },
       {
         "q": "Can the grade and heat number be marked on every piece?",
@@ -39398,7 +39398,7 @@ export const marketAreaData = {
             "name": "Do you supply small, high-pressure lots for pilot plants?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Socket weld and weld neck flanges in Class 600 to 2500, in stainless or alloy, can be quoted in small quantities. We don't publish a minimum order."
+              "text": "Yes. Weld neck flanges in Class 600 to 2500 and socket weld flanges up to Class 1500, in stainless or alloy, can be quoted in small quantities. We don't publish a minimum order."
             }
           },
           {
