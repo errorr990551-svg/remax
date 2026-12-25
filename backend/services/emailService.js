@@ -1,6 +1,10 @@
 const { Resend } = require("resend");
 
-exports.sendMail = async ({ to, cc, replyTo, subject, html, attachments = [] }) => {
+// Worth another try a second later: too many mails at once, or the same mail is being sent by another request right now
+const TRY_AGAIN = ["rate_limit_exceeded", "concurrent_idempotent_requests"];
+
+// idempotencyKey: the mail service sends one mail per key within 24 hours, however often it is asked
+exports.sendMail = async ({ to, cc, replyTo, subject, html, attachments = [], idempotencyKey }) => {
   try {
     const apiKey = process.env.RESEND_API_KEY || (globalThis.process && globalThis.process.env && globalThis.process.env.RESEND_API_KEY);
     if (!apiKey) {
@@ -9,7 +13,7 @@ exports.sendMail = async ({ to, cc, replyTo, subject, html, attachments = [] }) 
     }
 
     const resend = new Resend(apiKey);
-    const response = await resend.emails.send({
+    const send = () => resend.emails.send({
       from: "REMAX <no-reply@inquiry.errorr.in>",
       to: Array.isArray(to) ? to : [to],
       cc: cc
@@ -24,7 +28,13 @@ exports.sendMail = async ({ to, cc, replyTo, subject, html, attachments = [] }) 
         filename: file.filename,
         content: file.content,
       })),
-    });
+    }, { idempotencyKey });
+
+    let response = await send();
+    for (let i = 0; i < 8 && TRY_AGAIN.includes(response.error?.name); i++) {
+      await new Promise((resolve) => setTimeout(resolve, 1000));
+      response = await send();
+    }
 
     console.log("Resend full response:", JSON.stringify(response));
 

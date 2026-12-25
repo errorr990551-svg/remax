@@ -1,3 +1,4 @@
+const { createHash } = require("crypto");
 const { sendMail } = require("../services/emailService");
 
 // Whatever a visitor typed is shown in the mail as text, never as HTML
@@ -18,8 +19,16 @@ const readAttachment = (file) => {
   return { filename, content: file.content };
 };
 
-// How the mail's subject starts. Quote requests keep "New RFQ" / "New Website Inquiry".
-const REQUESTS = new Map([["callback", "Callback request"], ["contact", "Contact request"], ["brochure", "Brochure download"]]);
+// How the mail's subject starts. Quote requests keep "New RFQ" / "New Website Inquiry". "file" is the photo or drawing
+// that follows an enquiry in a second mail.
+const REQUESTS = new Map([["callback", "Callback request"], ["contact", "Contact request"], ["brochure", "Brochure download"], ["file", "File for RFQ"]]);
+
+// The form sends the same enquiry on a second way when the first one stays silent (frontend services/api.js). The mail
+// service sends one mail per key. The key covers the text too: an enquiry that was changed is always sent.
+const mailKey = (id, mail, file) =>
+  typeof id === "string" && id
+    ? createHash("sha256").update(JSON.stringify([id, mail.subject, mail.html, file && file.filename, file && file.content.length])).digest("hex")
+    : undefined;
 
 exports.submitContactForm = async (req, res) => {
   try {
@@ -45,6 +54,7 @@ exports.submitContactForm = async (req, res) => {
       page_url,
       request_type,
       attachment,
+      enquiry_id,
       website_hp,
     } = req.body || {};
 
@@ -148,17 +158,17 @@ exports.submitContactForm = async (req, res) => {
       `,
     };
 
-    // "Reply" in the mail program answers the buyer. If the mail service refuses the reply address or the file, the
-    // enquiry still goes out without them.
-    const extras = {
-      replyTo: EMAIL.test(contactEmail) ? contactEmail : undefined,
-      attachments: file ? [file] : [],
-    };
+    // "Reply" in the mail program answers the buyer. If the mail service refuses the reply address, the file or the
+    // key, the enquiry still goes out without them.
     let attached = Boolean(file);
     try {
-      await sendMail({ ...mail, ...extras });
-    } catch (err) {
-      if (!extras.replyTo && !file) throw err;
+      await sendMail({
+        ...mail,
+        replyTo: EMAIL.test(contactEmail) ? contactEmail : undefined,
+        attachments: file ? [file] : [],
+        idempotencyKey: mailKey(enquiry_id, mail, file),
+      });
+    } catch {
       attached = false;
       await sendMail(mail);
     }
