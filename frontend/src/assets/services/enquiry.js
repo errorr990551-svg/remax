@@ -1,7 +1,7 @@
-import api from './api.js';
+import { postContact, postFile } from './api.js';
 
 // Everything between the quote form and the server. A lost enquiry is the worst outcome here: a weak network or a
-// blocked address gets a second try, and a file that does not get through never takes the enquiry down with it.
+// blocked address gets a second try (api.js), and a file never holds up the enquiry or takes it down with it.
 
 // The server accepts digits, spaces, brackets, plus and minus. "98765 43210 / 022 2345 678" must not lose a lead.
 export const cleanPhone = (v) => v.replace(/[^\d+()\s-]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -30,10 +30,13 @@ export const suggestEmail = (v) => {
 const MAX_FILE_MB = 3;
 export const FILE_TYPES = ['pdf', 'xls', 'xlsx', 'csv', 'doc', 'docx', 'txt', 'jpg', 'jpeg', 'png', 'webp', 'dwg', 'dxf', 'stp', 'step'];
 
+const UNREADABLE = 'This file could not be read. Please choose it again, or send the form without it.';
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 const readBase64 = (blob) => new Promise((resolve, reject) => {
   const r = new FileReader();
   r.onload = () => resolve(String(r.result).split(',')[1] || '');
-  r.onerror = () => reject(new Error('This file could not be read. Please choose it again, or send the form without it.'));
+  r.onerror = () => reject(new Error(UNREADABLE));
   r.readAsDataURL(blob);
 });
 
@@ -52,8 +55,7 @@ const shrinkPhoto = async (file) => {
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('photo'))), 'image/jpeg', 0.8));
 };
 
-// Returns { filename, content } for the server, or throws an Error whose message can be shown to the visitor
-export const prepareFile = async (file) => {
+const prepare = async (file) => {
   let blob = file;
   let filename = file.name;
   if (/^image\//.test(file.type) && (file.size > 700 * 1024 || !/\.(jpe?g|png|webp)$/i.test(filename))) {
@@ -72,38 +74,43 @@ export const prepareFile = async (file) => {
   return { filename, content: await readBase64(blob) };
 };
 
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+// Resolves to { filename, content } for the server, or rejects with an Error whose message can be shown to the visitor.
+// A phone that cannot cope with its own photo must not hold up the form for ever.
+export const prepareFile = (file) => Promise.race([prepare(file), wait(15000).then(() => { throw new Error(UNREADABLE); })]);
 
-// Resolves to how the enquiry got through: 'direct' or 'relay'
-const post = async (payload) => {
-  try {
-    await api.post('/contact', payload);
-    return 'direct';
-  } catch (err) {
-    // 4xx means the server read the form and said no: sending the same again does not help
-    if (err.response && err.response.status < 500) throw err;
-    await wait(1000);
-    if (err.response) {
-      await api.post('/contact', payload);
-      return 'direct';
-    }
-    // No answer at all: the address may be blocked on this network, so go through our own domain
-    await api.relayContact(payload, { timeout: 40000 });
-    return 'relay';
-  }
-};
+// A short list (up to 45 kB) goes in the same mail as the enquiry. Photos and drawings follow in a mail of their own:
+// on a phone network they take their time, and the enquiry itself must be through in a second or two.
+const SHORT = 60000; // base64 characters. sendBeacon in api.js takes 64 kB at most
 
-// Resolves to { route, fileArrived }; fileArrived is null when there was no file
-export const sendEnquiry = async (payload, file) => {
-  if (file) {
-    try {
-      const res = await api.post('/contact', { ...payload, attachment: file }, { timeout: 60000 });
-      return { route: 'direct', fileArrived: res.data?.attachment === true };
-    } catch (err) {
-      if (err.response?.status === 400) throw err;
-    }
-    const note = `(The buyer attached "${file.filename}", but the file did not get through. Please ask for it.)`;
-    return { route: await post({ ...payload, message: `${payload.message}\n\n${note}` }), fileArrived: false };
-  }
-  return { route: await post(payload), fileArrived: null };
+// Stays the same while a visitor presses the button again after a failure, so the server can tell a second try from a
+// second enquiry
+let enquiryId = '';
+
+// file: { filename, content }, content '' when it could not be read. Resolves as soon as the enquiry itself is through:
+//   route  'own' or 'direct', see api.js
+//   file   '' (none), 'arrived', 'lost' or 'sending'
+//   rest   only for 'sending': resolves to 'arrived' or 'lost'. onProgress gets the part that is through (0 to 1).
+export const sendEnquiry = async (payload, file, onProgress) => {
+  enquiryId ||= `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+  const enquiry = { ...payload, enquiry_id: enquiryId };
+  const withNote = (note) => ({ ...enquiry, message: `${enquiry.message}\n\n(The buyer attached "${file.filename}"${note})` });
+  const plain = file ? withNote(', but the file did not get through. Please ask for it.') : enquiry;
+  const long = file?.content.length > SHORT;
+
+  const { way, data } = long
+    ? await postContact(withNote('. It comes in a second mail. If that mail does not come, please ask for the file.'))
+    : await postContact(file?.content ? { ...enquiry, attachment: file } : plain, plain);
+  enquiryId = '';
+
+  if (!file) return { route: way, file: '' };
+  if (!long) return { route: way, file: data.attachment === true ? 'arrived' : 'lost' };
+  const { name, company, phone, email, product_name, page_url } = payload;
+  const rest = postFile({
+    name, company, phone, email, product_name, page_url,
+    request_type: 'file',
+    enquiry_id: `${enquiry.enquiry_id}-file`,
+    message: `This is the file "${file.filename}" for the enquiry from ${name} that came a moment ago. If nothing is attached here, please ask the buyer for the file.`,
+    attachment: file,
+  }, way, onProgress).then((arrived) => (arrived ? 'arrived' : 'lost'));
+  return { route: way, file: 'sending', rest };
 };

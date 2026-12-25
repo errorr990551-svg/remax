@@ -6,14 +6,17 @@
 //   1. any built page is missing the floating "Get Quote" button, the mobile sticky bar or the quote form
 //      on the page itself, or
 //   2. on a sample of every page template, in a real browser, the popup or the form on the page does not open,
-//      does not POST /contact with the visitor's details, or shows no success message, or
-//   3. a form shows success although the enquiry did not arrive, loses what the visitor typed, or does not try
-//      the second way (/enquiry.php) when the server's address is blocked.
-// The POST is intercepted here, so no real enquiry is sent.
+//      does not send the visitor's details or an attached file, or shows no success message, or
+//   3. a form shows success although the enquiry did not arrive, loses what the visitor typed, or does not take the
+//      other way when one is blocked or silent.
+// The enquiry has two ways to POST /contact: through our own domain (/enquiry.php passes it on) and, when that fails
+// or stays silent, directly to the server. Both are intercepted here, so no real enquiry is sent.
 //
 // Do not weaken or remove this check. See CLAUDE.md -> "Quote popup".
 import http from 'http';
+import { Buffer } from 'buffer';
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import process from 'process';
 import puppeteer from 'puppeteer-core';
@@ -46,6 +49,11 @@ for (const file of pages) {
 if (!routes.length) fail('no built pages found in dist/');
 if (missing.length) fail(`${missing.length} page(s) have no Get Quote button: ${missing.slice(0, 10).join(', ')}`);
 if (formless.length) fail(`${formless.length} page(s) have no quote form on the page: ${formless.slice(0, 10).join(', ')}`);
+// enquiry.php must be there and lead to the same POST /contact as the form's direct way
+const contactUrl = fs.existsSync(path.join(dist, 'enquiry.php')) && fs.readFileSync(path.join(dist, 'enquiry.php'), 'utf8').match(/^\$server = '(https:\/\/[^']+)\/contact';$/m)?.[1];
+if (!contactUrl) fail('dist/enquiry.php is missing or does not pass the enquiry on to POST /contact');
+const scripts = path.join(dist, 'assets');
+if (!fs.readdirSync(scripts).some((f) => f.endsWith('.js') && fs.readFileSync(path.join(scripts, f), 'utf8').includes(contactUrl))) fail(`enquiry.php and the form use different servers (${contactUrl})`);
 
 // 2. Browser: one page per template (first path segment + depth), plus key pages
 const sample = new Map([['/', '/'], ['/contact/', '/contact/'], ['/about-us/', '/about-us/'], ['/brochure/', '/brochure/']]);
@@ -88,12 +96,18 @@ const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers
 
 const VALUES = { name: 'Build Check', company: 'Build Check', phone: '9999999999', email: 'check@example.com', location: 'Mumbai', message: 'build check' };
 const SUCCESS = /Quote Request Received|success|download has started/i;
-const OK = { status: 200, headers: CORS, contentType: 'application/json', body: '{"success":true,"message":"Quote request received!"}' };
+const OK = { status: 200, headers: CORS, contentType: 'application/json', body: '{"success":true,"attachment":true,"message":"Quote request received!"}' };
+// Long names without a space are common on phones. They must not push the form wider than the screen.
+const FILE = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'quote-form-')), 'scan_of_the_flange_list_for_unit_2_revision_03_signed_and_stamped_20261225.pdf');
+fs.writeFileSync(FILE, 'build check');
+process.on('exit', () => fs.rmSync(path.dirname(FILE), { recursive: true, force: true }));
 
 // Fills in and sends one form, and checks the POST and the success message.
-// open:   opens a popup; left out for the form on the page itself
-// server: how the server behaves: 'ok', 'down' (error 500 every time) or 'blocked' (its address cannot be reached)
-const testForm = async (route, viewport, label, { open, server: behaviour = 'ok' } = {}) => {
+// open:        opens a popup; left out for the form on the page itself
+// own, direct: what happens on the two ways. 'ok', 'down' (error 500), 'blocked' (no connection), 'silent' (no answer
+//              and no error) or 'foreign' (a page that is not from our server, such as a network's login page)
+// file:        attach a file with a long name as well
+const testForm = async (route, viewport, label, { open, own = 'ok', direct = 'ok', file } = {}) => {
   const visitor = await browser.createBrowserContext(); // each test is a new visitor
   const page = await visitor.newPage();
   await page.setViewport(viewport);
@@ -102,17 +116,18 @@ const testForm = async (route, viewport, label, { open, server: behaviour = 'ok'
   // Stop the auto-popup from racing the click; the auto-popup itself is checked separately
   await page.evaluateOnNewDocument(() => localStorage.setItem('remax_rfq_popup_dismissed', 'true'));
   await page.setRequestInterception(true);
-  let state = behaviour;
-  let posted = null;
-  let relayed = null;
+  let state = { own, direct };
+  const got = { own: null, direct: null };
   page.on('request', (req) => {
     const url = req.url();
-    if (url.endsWith('/contact') && state === 'blocked') return req.abort();
-    if (url.endsWith('/contact') && req.method() === 'OPTIONS') return req.respond({ status: 204, headers: CORS });
-    if ((url.endsWith('/contact') || url.endsWith('/enquiry.php')) && req.method() === 'POST') {
-      if (state === 'down') return req.respond({ status: 500, headers: CORS, contentType: 'application/json', body: '{"success":false,"message":"Failed to send email"}' });
-      if (url.endsWith('/enquiry.php')) relayed = req.postData();
-      else posted = req.postData();
+    const way = url.endsWith('/enquiry.php') ? 'own' : url.endsWith('/contact') ? 'direct' : '';
+    if (way && req.method() === 'OPTIONS') return req.respond({ status: 204, headers: CORS });
+    if (way && req.method() === 'POST') {
+      if (state[way] === 'silent') return undefined;
+      if (state[way] === 'blocked') return req.abort();
+      if (state[way] === 'foreign') return req.respond({ status: 200, headers: CORS, contentType: 'text/html', body: '<html>Please log in to this network</html>' });
+      if (state[way] === 'down') return req.respond({ status: 500, headers: CORS, contentType: 'application/json', body: '{"success":false,"message":"Failed to send email"}' });
+      got[way] = req.postData();
       return req.respond(OK);
     }
     // Keep the check offline and fast: only the local site loads
@@ -136,29 +151,39 @@ const testForm = async (route, viewport, label, { open, server: behaviour = 'ok'
       const input = await form.$(`[name="${name}"]`);
       if (input) await input.type(value);
     }
+    if (file) {
+      await (await form.$('input[type="file"]')).uploadFile(FILE);
+      await page.waitForFunction((f, name) => f.innerText.includes(name), { timeout: 5000 }, form, path.basename(FILE))
+        .catch(() => { throw new Error('the attached file does not show'); });
+      const button = await form.$eval('button[type="submit"]', (b) => b.getBoundingClientRect().toJSON());
+      if (button.left < 0 || button.right > viewport.width) throw new Error(`a long file name pushes the send button off the screen (${Math.round(button.left)} to ${Math.round(button.right)} px of ${viewport.width})`);
+    }
     const box = await form.evaluateHandle((f) => f.closest('.fixed') || f.parentElement.parentElement);
     const send = async () => (await form.$('button[type="submit"]')).evaluate((b) => b.click());
     const sent = () => box.evaluate((el) => el.querySelector('[role="status"]')?.innerText || '');
     await send();
 
-    if (behaviour === 'down') {
+    if (own !== 'ok' && direct !== 'ok') {
       await page.waitForFunction((el) => /did not go through/.test(el.querySelector('[role="alert"]')?.innerText || ''), { timeout: 15000 }, box)
         .catch(() => { throw new Error('the server failed, but the visitor was not told'); });
       if (await sent()) throw new Error('shows success although the enquiry did not arrive');
       const kept = await form.evaluate((f) => [f.elements.name.value, f.elements.phone.value, f.elements.email.value].join('|'));
       if (kept !== [VALUES.name, VALUES.phone, VALUES.email].join('|')) throw new Error(`a failed send lost what was typed: ${kept}`);
       if (await page.evaluate(() => localStorage.getItem('remax_contact_unlocked'))) throw new Error('a failed send unlocked the contact details');
-      state = 'ok';
+      state = { own: 'ok', direct: 'ok' };
       await send();
     }
 
     await page.waitForFunction((el) => !!el.querySelector('[role="status"]'), { timeout: 15000 }, box)
       .catch(() => { throw new Error('no success message after submit'); });
     if (!SUCCESS.test(await sent())) throw new Error(`unexpected text after submit: ${(await sent()).slice(0, 100)}`);
-    const arrived = behaviour === 'blocked' ? relayed : posted;
-    if (!arrived) throw new Error(behaviour === 'blocked' ? 'server address blocked, but the form did not try /enquiry.php' : 'form did not POST /contact');
+    const arrived = own === 'ok' || direct !== 'ok' ? got.own : got.direct;
+    if (!arrived) throw new Error(own === 'ok' ? 'the form did not send the enquiry to /enquiry.php' : `/enquiry.php ${own}, but the form did not POST /contact directly`);
+    if (own === 'ok' && got.direct) throw new Error('sent on both ways although the first one worked');
     const body = JSON.parse(arrived);
     if (body.name !== VALUES.name || body.phone !== VALUES.phone || body.email !== VALUES.email) throw new Error(`POST body missing visitor details: ${arrived.slice(0, 200)}`);
+    if (file && Buffer.from(body.attachment?.content || '', 'base64').toString() !== 'build check') throw new Error('the attached file was not sent');
+    if (!body.enquiry_id) throw new Error('no enquiry_id: an enquiry that takes both ways would become two mails');
     if (errors.length) throw new Error(`page error: ${errors[0]}`);
   } catch (e) {
     throw new Error(`${label} on ${route}: ${e.message}`);
@@ -176,15 +201,21 @@ try {
   const tests = testRoutes.flatMap((route) => [
     () => testForm(route, DESKTOP, 'desktop Get Quote', { open: getQuote }),
     () => testForm(route, MOBILE, 'mobile Get Quote', { open: click('button[aria-label="Get Quote"]') }),
-    ...(NO_FORM.includes(route) ? [] : [() => testForm(route, MOBILE, 'form on the page')]),
+    ...(NO_FORM.includes(route) ? [] : [() => testForm(route, MOBILE, 'form on the page', { file: route !== '/brochure/' })]),
   ]);
   tests.push(
+    () => testForm('/products/flanges/weld-neck-flange/', MOBILE, 'mobile Get Quote with a file', { open: click('button[aria-label="Get Quote"]'), file: true }),
     () => testForm('/', DESKTOP, 'Request Callback popup', { open: (page) => page.evaluate(() => window.openCallbackPopup?.()) }),
     () => testForm('/', MOBILE, 'mobile Call', { open: click('button[aria-label^="Call"]') }),
-    () => testForm('/', DESKTOP, 'popup with a failing server', { open: getQuote, server: 'down' }),
-    () => testForm('/contact/', MOBILE, 'contact page with a failing server', { server: 'down' }),
-    () => testForm('/', DESKTOP, 'popup with a blocked server', { open: getQuote, server: 'blocked' }),
-    () => testForm('/contact/', MOBILE, 'contact page with a blocked server', { server: 'blocked' }),
+    () => testForm('/', DESKTOP, 'popup with a failing server', { open: getQuote, own: 'down', direct: 'down' }),
+    () => testForm('/contact/', MOBILE, 'contact page with a failing server', { own: 'down', direct: 'down' }),
+    () => testForm('/', DESKTOP, 'popup without internet', { open: getQuote, own: 'blocked', direct: 'blocked' }),
+    () => testForm('/', DESKTOP, "popup with the server's address blocked", { open: getQuote, direct: 'blocked' }),
+    () => testForm('/contact/', MOBILE, "contact page with the server's address silent", { direct: 'silent' }),
+    () => testForm('/', DESKTOP, 'popup with enquiry.php failing', { open: getQuote, own: 'down' }),
+    () => testForm('/contact/', MOBILE, 'contact page with enquiry.php blocked', { own: 'blocked' }),
+    () => testForm('/', MOBILE, 'form on the page with enquiry.php silent', { own: 'silent' }),
+    () => testForm('/contact/', DESKTOP, 'contact page behind a login page', { own: 'foreign' }),
   );
   // A few at a time
   await Promise.all(Array.from({ length: 4 }, async () => { while (tests.length) await tests.shift()(); }));
@@ -207,4 +238,4 @@ try {
 
 await browser.close();
 server.close();
-console.log(`✓ Quote popup: ${routes.length} pages have Get Quote; popup opened and submitted on ${testRoutes.length} page templates (desktop + mobile), form on the page sent on every one of them; Call, callback and auto-popup OK; failed and blocked sends handled`);
+console.log(`✓ Quote popup: ${routes.length} pages have Get Quote; popup opened and submitted on ${testRoutes.length} page templates (desktop + mobile), form on the page sent on every one of them; Call, callback and auto-popup OK; failed, blocked and silent ways handled`);

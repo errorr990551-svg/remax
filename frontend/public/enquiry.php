@@ -1,7 +1,8 @@
 <?php
-// Second way for the quote form to reach its server. Some company networks block workers.dev addresses, so when the
-// form gets no answer there it sends the enquiry here instead (src/assets/services/enquiry.js). This file passes it on
-// unchanged and returns the server's answer. It stores nothing and sends no mail itself.
+// The first way from the quote form to its server (src/assets/services/api.js): the visitor's network has just loaded
+// the page from this domain, while some networks block the server's own workers.dev address. This file passes the
+// enquiry on to POST /contact unchanged and returns the server's answer. It stores nothing and sends no mail itself.
+// If it fails or stays silent, the form sends the enquiry to the server directly.
 $server = 'https://remax.errorr990551.workers.dev/api/contact';
 $max = 5 * 1024 * 1024;
 
@@ -32,6 +33,9 @@ curl_setopt_array($ch, [
     CURLOPT_TIMEOUT => 30,
 ]);
 $answer = curl_exec($ch);
+$status = $answer === false ? 502 : curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+// For the website's error log: what went wrong, never what the visitor wrote
+if ($status >= 500) error_log("Quote form: the server did not take an enquiry ($status " . curl_error($ch) . ')');
 if ($answer === false) stop(502);
-http_response_code(curl_getinfo($ch, CURLINFO_RESPONSE_CODE));
+http_response_code($status);
 echo $answer;

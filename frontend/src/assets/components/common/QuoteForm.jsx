@@ -88,12 +88,15 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
   const [slow, setSlow] = useState(false);
   const [fileBusy, setFileBusy] = useState(false);
   const [sent, setSent] = useState(null);
+  const [sentFile, setSentFile] = useState(null); // { name, state: 'arrived' | 'lost' | 'sending', percent }
   const form = useRef(null);
   const thanks = useRef(null);
   const box = useRef(null);
   const viewed = useRef(false);
   const started = useRef(false);
   const askedAbout = useRef('');
+  const reading = useRef(null);
+  const turn = useRef(0);
 
   const text = MODES[mode];
   const subject = product || pageSubject(pathname);
@@ -150,24 +153,29 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
   };
 
   const pickFile = async (e) => {
-    const file = e.target.files[0];
+    const picked = e.target.files[0];
     e.target.value = ''; // so the same file can be picked again
-    if (!file) return;
+    if (!picked) return;
     start();
     setFileBusy(true);
     setErrors((all) => ({ ...all, file: '' }));
-    try {
-      updateDraft({ file: await prepareFile(file) });
-    } catch (err) {
+    // submit waits for this: a large photo takes a slow phone a few seconds, and the button may be pressed before
+    reading.current = prepareFile(picked).then((file) => {
+      updateDraft({ file });
+      return file;
+    }, (err) => {
       setErrors((all) => ({ ...all, file: err.message }));
       trackStep('quote_form_error', { form_id: id, reason: 'file' });
-    }
+      return { filename: picked.name, content: '' };
+    });
+    await reading.current;
+    reading.current = null;
     setFileBusy(false);
   };
 
   const submit = async (e) => {
     e.preventDefault();
-    if (busy || fileBusy) return;
+    if (busy) return;
     const found = check(draft);
     setErrors(found);
     const wrong = Object.keys(found);
@@ -193,12 +201,14 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
       // Hidden from people. Marked instead of thrown away, so a browser that fills it in never costs a real enquiry.
       form.current.elements.website_hp.value && '(Possible spam: a hidden field was filled in.)',
     ].filter(Boolean).join('\n');
-    const file = text.ask ? draft.file : null;
 
     setBusy(true);
     setFailed('');
+    const file = text.ask ? await (reading.current || draft.file) : null;
+    const mine = ++turn.current;
+    const update = (changes) => turn.current === mine && setSentFile((was) => ({ ...was, ...changes }));
     try {
-      const { route, fileArrived } = await sendEnquiry({
+      const { route, file: state, rest } = await sendEnquiry({
         name: draft.name.trim(),
         company: draft.company.trim(),
         phone,
@@ -208,16 +218,20 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
         request_type: mode,
         page_url: window.location.href,
         ga_client_id: document.cookie.match(/_ga=([^;]+)/)?.[1] || '',
-      }, file);
+      }, file, (part) => update({ percent: Math.round(part * 100) }));
       if (mode === 'brochure') trackStep('brochure_download', { form_id: id, route });
-      else trackLead(id, { product_name: about, route, with_file: !!fileArrived });
-      setSent({ email: draft.email.trim(), phone, lostFile: fileArrived === false && file.filename });
+      else trackLead(id, { product_name: about, route, with_file: state === 'arrived' || state === 'sending' });
+      setSentFile(state ? { name: file.filename, state, percent: 0 } : null);
+      setSent({ email: draft.email.trim(), phone });
+      rest?.then((end) => {
+        update({ state: end });
+        trackStep('quote_form_file', { form_id: id, result: end });
+      });
       if (text.ask) updateDraft({ message: '', prefill: '', file: null });
       onSent?.();
     } catch (err) {
-      const refused = err.response?.status === 400 && err.response.data?.message;
-      setFailed(refused || 'Your enquiry did not go through. Nothing you typed is lost. Please check your internet connection and press the button again.');
-      trackStep('quote_form_error', { form_id: id, reason: err.response ? `server ${err.response.status}` : 'no connection' });
+      setFailed(err.refusal || 'Your enquiry did not go through. Nothing you typed is lost. Please check your internet connection and press the button again.');
+      trackStep('quote_form_error', { form_id: id, reason: err.status ? `server ${err.status}` : 'no connection' });
     }
     setBusy(false);
   };
@@ -227,21 +241,25 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
     const contact = isUnlocked ? getContactDetails() : null;
     const line = 'flex items-center gap-3 rounded-lg border border-slate-300 px-4 py-3 font-semibold text-slate-900 hover:border-[#D71920]';
     return (
-      <div ref={thanks} tabIndex={-1} role="status" className="space-y-4 py-2 text-[15px] leading-relaxed text-slate-700 outline-none">
-        <h2 id={titleId} className={`flex items-start gap-3 text-2xl font-extrabold leading-tight text-slate-900 ${room}`}>
-          <CheckCircle2 aria-hidden="true" className="mt-0.5 h-7 w-7 shrink-0 text-emerald-600" />
-          {text.done}
-        </h2>
-        {mode === 'callback' && <p>We will call you on <strong className="break-words text-slate-900">{sent.phone}</strong>.</p>}
-        {(mode === 'quote' || mode === 'exit') && (
-          <p>
-            Your written quote goes to <strong className="break-words text-slate-900">{sent.email}</strong>{badges ? ' within 30 minutes' : ''}.
-            {badges && ' Qualified RFQs get an Amazon gift card.'}
-          </p>
-        )}
-        {sent.lostFile && (
-          <p className="rounded-lg border border-amber-300 bg-amber-50 p-3 text-slate-900">
-            Your enquiry arrived, but the file “{sent.lostFile}” did not. Please send the file to the email address below.
+      <div className="space-y-4 py-2 text-[15px] leading-relaxed text-slate-700">
+        <div ref={thanks} tabIndex={-1} role="status" className="space-y-4 outline-none">
+          <h2 id={titleId} className={`flex items-start gap-3 text-2xl font-extrabold leading-tight text-slate-900 ${room}`}>
+            <CheckCircle2 aria-hidden="true" className="mt-0.5 h-7 w-7 shrink-0 text-emerald-600" />
+            {text.done}
+          </h2>
+          {mode === 'callback' && <p>We will call you on <strong className="break-words text-slate-900">{sent.phone}</strong>.</p>}
+          {(mode === 'quote' || mode === 'exit') && (
+            <p>
+              Your written quote goes to <strong className="break-words text-slate-900">{sent.email}</strong>{badges ? ' within 30 minutes' : ''}.
+              {badges && ' Qualified RFQs get an Amazon gift card.'}
+            </p>
+          )}
+        </div>
+        {sentFile && (
+          <p role="status" className={`break-words rounded-lg border p-3 text-slate-900 ${sentFile.state === 'lost' ? 'border-amber-300 bg-amber-50' : 'border-slate-300 bg-slate-50'}`}>
+            {sentFile.state === 'sending' && <>We have your enquiry. Your file “{sentFile.name}” is still being sent<span aria-hidden="true">: {sentFile.percent}%</span>. Please keep this page open until it has arrived.</>}
+            {sentFile.state === 'arrived' && <>Your file “{sentFile.name}” has arrived too.</>}
+            {sentFile.state === 'lost' && <>Your enquiry arrived, but the file “{sentFile.name}” did not. Please send the file to the email address below.</>}
           </p>
         )}
         {contact && (

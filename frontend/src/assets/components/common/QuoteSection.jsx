@@ -2,9 +2,10 @@ import React from 'react';
 import { useLocation } from 'react-router-dom';
 import QuoteForm from './QuoteForm.jsx';
 
-// White card with the quote form, for use inside a page. Buttons can scroll to it by its anchor.
+// White card with the quote form, for use inside a page. Buttons can scroll to it by its anchor. min-w-0: the long name
+// of an attached file must not push the page wider than a phone.
 export const QuoteCard = ({ anchor, className = '', ...form }) => (
-  <div id={anchor} data-sitewide data-nosnippet className={`scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-4 text-left shadow-xl sm:p-7 ${className}`}>
+  <div id={anchor} data-sitewide data-nosnippet className={`min-w-0 scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-4 text-left shadow-xl sm:p-7 ${className}`}>
     <QuoteForm {...form} />
   </div>
 );
