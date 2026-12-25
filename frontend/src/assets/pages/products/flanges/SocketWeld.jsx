@@ -335,6 +335,7 @@ const SocketWeld = () => {
           <div className="mt-4 flex flex-wrap gap-4">
             <a href="/products/flanges/weld-neck-flange/" className="text-sm text-[#D71920] font-bold hover:underline flex items-center gap-1"><ChevronRight size={14} /> View Weld Neck Flange →</a>
             <a href="/products/flanges/slip-on-flange/" className="text-sm text-[#D71920] font-bold hover:underline flex items-center gap-1"><ChevronRight size={14} /> View Slip On Flange →</a>
+            <a href="/blogs/socket-weld-vs-threaded-flange/" className="text-sm text-[#D71920] font-bold hover:underline flex items-center gap-1"><ChevronRight size={14} /> Socket weld or threaded flange: which to order →</a>
           </div>
         </div>
 

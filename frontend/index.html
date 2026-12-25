@@ -39,6 +39,27 @@
       })();
     </script>
 
+    <!-- The page can be read about a second before its script is ready. A button tapped in that gap would do
+         nothing, so the tap is kept and repeated once React runs the page (see RepeatEarlyTap in main.jsx). -->
+    <script>
+      (function () {
+        var tap = null;
+        function name(b) { return b.getAttribute('aria-label') || b.textContent.trim(); }
+        function same(n) { return [].filter.call(document.querySelectorAll('#root button'), function (b) { return name(b) === n; }); }
+        function keep(e) {
+          var b = e.target.closest && e.target.closest('#root button');
+          if (b && !b.form) tap = { name: name(b), index: same(name(b)).indexOf(b) };
+        }
+        document.addEventListener('click', keep, true);
+        window.repeatEarlyTap = function () {
+          document.removeEventListener('click', keep, true);
+          var b = tap && same(tap.name)[tap.index];
+          tap = null;
+          if (b) b.click();
+        };
+      })();
+    </script>
+
     <!-- Defer Microsoft Clarity until window idle to boost First Contentful Paint -->
     <script type="text/javascript">
       if (!window.__PRERENDER__) window.addEventListener('load', function() {

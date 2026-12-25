@@ -247,7 +247,7 @@ One lot, or a part every month: __`,
       { q: 'We need only a few pieces of each size. Will you quote?', a: 'Yes, send the whole list. Sizes that are ready can go in small numbers. If a line has to be forged for you and has a minimum quantity, the quote says so before you order.' },
       { q: 'Our old line has bolt holes that match no chart. Can you still supply?', a: 'Send four measurements: outside diameter, bolt circle, number of holes and hole diameter. Old mill lines were often drilled to the BS 10 tables D, E or F. The new flange is then drilled to match the old one.' },
     ],
-    near: ['vadodara', 'gandhinagar', 'rajkot', ['/products/flanges/non-porous-lined-blind-flange/', 'Lined blind flanges for corrosive lines'], ['/products/flanges/blind-flange-for-pharmaceutical/', 'Blind flanges for pharma plants'], ['/market-area/gujarat/', 'Flange supplier in Gujarat']],
+    near: ['vadodara', 'gandhinagar', 'rajkot', ['/products/flanges/non-porous-lined-blind-flange/', 'Lined blind flanges for corrosive lines'], ['/products/flanges/blind-flange-for-pharmaceutical/', 'Blind flanges for pharma plants'], ['/industries/pharmaceutical/', 'Flanges and fittings for the pharma industry'], ['/market-area/gujarat/', 'Flange supplier in Gujarat']],
     sources: [
       ['https://www.greentribunal.gov.in/sites/default/files/news_updates/Committee%20Report%20in%20O.A.No_.%2007-2020%20(page%20nos.%20541-608).pdf', 'National Green Tribunal, committee report on Naroda (August 2020, PDF)', 'How many industries there are at Naroda, and what they are.'],
       ['https://ebrary.net/338194/engineering/cetps_ahmedabad', 'CETPs in Ahmedabad', 'The members of the effluent plants at Vatva and Odhav.'],

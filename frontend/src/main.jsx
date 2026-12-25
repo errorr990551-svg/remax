@@ -5,6 +5,7 @@ import './index.css'
 import { BrowserRouter, createRoutesFromChildren, matchRoutes } from 'react-router-dom'
 import { QuotePopupProvider } from './assets/context/QuotePopupContext'
 import { ProductMenuProvider } from './assets/context/ProductMenuContext'
+import RepeatEarlyTap from './assets/components/common/RepeatEarlyTap.jsx'
 import { appRoutes } from './routes.jsx'
 
 const render = () => {
@@ -17,6 +18,7 @@ const render = () => {
         <QuotePopupProvider>
           <ProductMenuProvider>
             <App />
+            <RepeatEarlyTap />
           </ProductMenuProvider>
         </QuotePopupProvider>
       </BrowserRouter>
