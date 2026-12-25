@@ -10,8 +10,8 @@ export default {
       title: 'What Vadodara’s plants put on a flange enquiry',
       rows: [
         ['Koyali', 'Indian Oil’s Gujarat Refinery, being enlarged from 13.7 to 18 million tonnes a year', 'The line class. Weld neck in Class 300 to 1500, [ring joint](/products/flanges/rtj-flange-ring-type-joint-for-petrochemical/) where the class says so, F11 or F22 on hot lines, [NACE](/products/flanges/sour-service-nace-flange/) on sour lines'],
-        ['Fertilizernagar', 'GSFC: ammonia, sulphuric acid, caprolactam', 'Lowest temperature for ammonia lines. Acid strength and temperature for acid lines, because the grade depends on both'],
-        ['Ranoli', 'GACL: caustic soda, chloromethanes', 'Caustic strength in per cent, highest temperature, and dry or wet for chlorine'],
+        ['Fertilizer\u00adnagar', 'GSFC: ammonia, sulphuric acid, caprolactam', 'Lowest temperature for ammonia lines. Acid strength and temperature for acid lines, because the grade depends on both'],
+        ['Ranoli', 'GACL: caustic soda, chloro\u00admethanes', 'Caustic strength in per cent, highest temperature, and dry or wet for chlorine'],
         ['Nandesari, Savli, Manjusar', 'Chemical, dye and pharma units', 'SS 316L in Class 150, a PMI check on each heat, pickled finish'],
         ['Makarpura, Waghodia', 'Equipment, skid and machine builders', 'Flanges listed by assembly, marked with your own part number'],
       ],

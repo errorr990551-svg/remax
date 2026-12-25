@@ -17,6 +17,9 @@ export const P = ({ children }) => <p className="max-w-3xl">{React.Children.map(
 
 export const H3 = ({ children }) => <h3 className="text-xl font-bold text-[#0F172A] pt-4">{children}</h3>;
 
+// Side padding of table cells: tighter on phones when up to three columns have to fit without scrolling.
+const cellPad = (cols) => (cols > 3 ? 'px-2.5 sm:px-3' : 'px-1.5 first:pl-2.5 sm:px-3 sm:first:pl-3');
+
 // head: column titles. rows: arrays of cells; the first cell of each row is its heading.
 export const Tbl = ({ label, head, rows, note }) => (
   <div className="py-2">
@@ -26,14 +29,14 @@ export const Tbl = ({ label, head, rows, note }) => (
         <caption className="sr-only">{label}</caption>
         <thead className="bg-[#0F172A] text-white">
           {/* Up to three columns must fit a 360 px phone; wider tables scroll, and the hint above says so. */}
-          <tr>{head.map((h, i) => <th key={i} scope="col" className={`px-2.5 sm:px-3 py-3 font-semibold align-bottom ${head.length > 3 ? 'min-w-[7.5rem]' : 'min-w-[5.5rem] sm:min-w-[7.5rem]'}`}>{h}</th>)}</tr>
+          <tr>{head.map((h, i) => <th key={i} scope="col" className={`${cellPad(head.length)} py-3 font-semibold align-bottom ${head.length > 3 ? 'min-w-[7.5rem]' : 'min-w-[5.5rem] sm:min-w-[7.5rem]'}`}>{h}</th>)}</tr>
         </thead>
         <tbody>
           {rows.map((r, i) => (
             <tr key={i} className={`border-t border-slate-200 align-top ${i % 2 ? 'bg-slate-50' : 'bg-white'}`}>
               {r.map((c, j) => (j === 0
-                ? <th key={j} scope="row" className="px-2.5 sm:px-3 py-2.5 font-semibold text-[#0F172A]">{unit(c)}</th>
-                : <td key={j} className="px-2.5 sm:px-3 py-2.5 text-slate-700">{unit(c)}</td>))}
+                ? <th key={j} scope="row" className={`${cellPad(head.length)} py-2.5 font-semibold text-[#0F172A]`}>{unit(c)}</th>
+                : <td key={j} className={`${cellPad(head.length)} py-2.5 text-slate-700`}>{unit(c)}</td>))}
             </tr>
           ))}
         </tbody>
