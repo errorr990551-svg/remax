@@ -56,3 +56,18 @@ Each fact is taken from the live site source. Add a new fact only with a source.
 - SSAB sells Hardox itself in the UAE (its own centre in Hamriyah Free Zone, Sharjah) and opened a centre of its own in the
   Mumbai area in March 2026 (https://www.ssab.com/en/news/2026/03/ssab-opens-new-steel-service-center-in-mumbai). Say that
   honestly where it helps the buyer. Never suggest we are part of SSAB, and never print SSAB's contact details.
+
+## Writing about flanges for buyers in India (checked 2026-12-24 and 25)
+
+- **IBR:** never say that we are IBR approved. Flanges and fittings on steam lines above 3.5 kg/cm2 need Form IV (Part D) of the Indian
+  Boiler Regulations, 2026, called Form III-C before October 2026. Write both names. The quote will say if we can supply it.
+- **EN 10204:** a 3.2 is signed by the maker's inspector and by the buyer's inspector or one named by official rules. A trader passes on the
+  maker's certificate unchanged. Loose flanges are not normally pressure tested, so don't promise that test on a certificate.
+- **A105:** for standard flanges heat treatment is compulsory only above Class 300. A105N has to be ordered for Class 150 and 300.
+- **Class limits in ASME B16.5:** socket weld up to Class 1500 and NPS 3 (NPS 2-1/2 in Class 400, 900 and 1500), no slip-on and no socket weld in Class
+  2500, threaded above Class 900 only up to NPS 2-1/2, Class 2500 up to NPS 12. The full list is in `data/pageGuides.js`.
+- **Not confirmed by the owner:** studs, gaskets, RTJ rings, stub ends, alloy overlay, copper nickel, forged blanks, discs and rings. Write
+  "quote if you can supply", never "we supply".
+- **Plants and tender rules** may be named to help with specifications, never as our customers.
+- **Weights** are worked out in `data/flangeWeight.js`. Never type one by hand.
+- The quote form cannot take a file. Don't write "attached". The email address appears in the footer after the form is sent.

@@ -2893,7 +2893,7 @@ export const marketAreaData = {
       },
       {
         "q": "Are threaded flanges suitable for higher-pressure lines in a tea factory?",
-        "a": "Threaded flanges suit small-bore, low-pressure service. ASME B16.5 lists them up to Class 900, but for steam above Class 300 or for lines that cycle in temperature, a socket weld or weld neck flange is the safer choice."
+        "a": "Threaded flanges suit small-bore, low-pressure service. ASME B16.5 lists them in every class, but above Class 900 only up to NPS 2-1/2. For steam above Class 300 or for lines that cycle in temperature, a socket weld or weld neck flange is the safer choice."
       },
       {
         "q": "Can one RFQ cover several tea estates in Cachar?",
@@ -2988,7 +2988,7 @@ export const marketAreaData = {
             "name": "Are threaded flanges suitable for higher-pressure lines in a tea factory?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Threaded flanges suit small-bore, low-pressure service. ASME B16.5 lists them up to Class 900, but for steam above Class 300 or for lines that cycle in temperature, a socket weld or weld neck flange is the safer choice."
+              "text": "Threaded flanges suit small-bore, low-pressure service. ASME B16.5 lists them in every class, but above Class 900 only up to NPS 2-1/2. For steam above Class 300 or for lines that cycle in temperature, a socket weld or weld neck flange is the safer choice."
             }
           },
           {

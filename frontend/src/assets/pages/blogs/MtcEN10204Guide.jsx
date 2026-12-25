@@ -108,7 +108,7 @@ const sections = [
     body: (
       <>
         <P>A trader may pass on the maker’s certificate, as the original or as a copy, but may not change it. Only the quantity may be replaced by the part that you receive.</P>
-        <P>So ask for the maker’s own paper. A new certificate on the trader’s letterhead is not a 3.1. The same check works for a <A to="/blogs/forged-flange-vs-plate-flange/">flange that may be cut from plate</A>: the maker’s paper says how it was made.</P>
+        <P>So ask for the maker’s own paper. A new certificate on the trader’s letterhead is not a 3.1. Read the steel standard on it too: A105 is for forgings, A516 is for plate. That is how you spot a <A to="/blogs/forged-flange-vs-plate-flange/">flange that was cut from plate</A>.</P>
       </>
     ),
   },
