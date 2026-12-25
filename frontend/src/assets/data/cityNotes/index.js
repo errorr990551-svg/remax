@@ -18,8 +18,13 @@ import { INDIA_STATES } from '../indiaStates.js';
 import { flangeWeight, kgText } from '../flangeWeight.js';
 import { B47 } from '../flangeTools.js';
 import gujarat from './gujarat.js';
+import chhattisgarh from './chhattisgarh.js';
+import east from './east.js';
+import bihar from './bihar.js';
+import centralNorth from './centralNorth.js';
+import south from './south.js';
 
-const ALL = { ...gujarat };
+const ALL = { ...gujarat, ...chhattisgarh, ...east, ...bihar, ...centralNorth, ...south };
 
 const TYPES = { W: 'weld neck', S: 'slip-on', T: 'threaded', K: 'socket weld', L: 'lap joint', B: 'blind' };
 const DENSITY = [[/304|316|317|321|347|904|254|Alloy 20/, 8], [/duplex|2205|2507|F51|F53|F60/i, 7.8], [/C276/, 8.89], [/625/, 8.44], [/Monel/, 8.8]];
@@ -53,7 +58,8 @@ const makeLot = ({ title, intro, lines, text }) => {
   const rows = lines.map((l) => ({ ...line(l), pcs: l.pcs }));
   const total = rows.reduce((s, r) => s + r.kg * r.pcs, 0);
   const pieces = rows.reduce((s, r) => s + r.pcs, 0);
-  const totalText = total < 950 ? `${whole(total / 10) * 10} kg` : `${(total / 1000).toFixed(1).replace('.0', '')} tonnes`;
+  const tonnes = (total / 1000).toFixed(1).replace('.0', '');
+  const totalText = total < 950 ? `${whole(total / 10) * 10} kg` : `${tonnes} ${tonnes === '1' ? 'tonne' : 'tonnes'}`;
   return {
     title,
     intro,
@@ -68,7 +74,7 @@ const makeDelivery = ({ km, via, time, local, extra = [] }) => {
     ['By road', `About ${km.toLocaleString('en-US')} km${via ? ` ${via}` : ''}`],
     ['Time on the road', time],
     ['Leaves the works', 'Common sizes in 24 to 48 hours. Custom forgings in 7 to 15 working days. The quote gives the date for your list.'],
-    ['E-way bill', `${days === 1 ? 'Valid for 1 day' : `Valid for ${days} days`}: one day for each 200 km, or part of it`],
+    ['E-way bill', `Valid for about ${days} days: one day for each 200 km, or part of it`],
     ['GST on the invoice', `18% on HSN 7307, as ${local ? 'CGST and SGST, because the goods stay in Maharashtra' : 'IGST, because the goods leave Maharashtra'}`],
     ...extra,
   ];
