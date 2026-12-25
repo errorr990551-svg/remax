@@ -1,6 +1,6 @@
 const { Resend } = require("resend");
 
-exports.sendMail = async ({ to, cc, subject, html, attachments = [] }) => {
+exports.sendMail = async ({ to, cc, replyTo, subject, html, attachments = [] }) => {
   try {
     const apiKey = process.env.RESEND_API_KEY || (globalThis.process && globalThis.process.env && globalThis.process.env.RESEND_API_KEY);
     if (!apiKey) {
@@ -17,6 +17,7 @@ exports.sendMail = async ({ to, cc, subject, html, attachments = [] }) => {
           ? cc
           : [cc]
         : undefined,
+      replyTo,
       subject,
       html,
       attachments: attachments.map((file) => ({

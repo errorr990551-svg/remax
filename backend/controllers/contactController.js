@@ -1,5 +1,26 @@
 const { sendMail } = require("../services/emailService");
 
+// Whatever a visitor typed is shown in the mail as text, never as HTML
+const escapeHtml = (value) =>
+  String(value).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+const firstText = (...values) => String(values.find(Boolean) || "").trim();
+
+const EMAIL = /^[\w.%+-]+@[a-z\d-]+(\.[a-z\d-]+)+$/i;
+
+// The one file a buyer can attach to the quote form: { filename, content (base64) }. Returns null for anything else.
+const FILE_TYPES = /\.(pdf|xlsx?|csv|docx?|txt|jpe?g|png|webp|dwg|dxf|stp|step)$/i;
+const MAX_BASE64 = 4.2 * 1024 * 1024; // 3 MB
+const readAttachment = (file) => {
+  if (!file || typeof file.filename !== "string" || typeof file.content !== "string") return null;
+  const filename = file.filename.replace(/[^\p{L}\p{N}.()_ -]/gu, "_").slice(-100);
+  if (!FILE_TYPES.test(filename) || !file.content || file.content.length > MAX_BASE64) return null;
+  return { filename, content: file.content };
+};
+
+// How the mail's subject starts. Quote requests keep "New RFQ" / "New Website Inquiry".
+const REQUESTS = new Map([["callback", "Callback request"], ["contact", "Contact request"], ["brochure", "Brochure download"]]);
+
 exports.submitContactForm = async (req, res) => {
   try {
     const {
@@ -22,6 +43,8 @@ exports.submitContactForm = async (req, res) => {
       quantity,
       requirements,
       page_url,
+      request_type,
+      attachment,
       website_hp,
     } = req.body || {};
 
@@ -33,12 +56,12 @@ exports.submitContactForm = async (req, res) => {
       });
     }
 
-    const contactName = (name || fullName || "").trim();
-    const contactEmail = (email || emailAddress || "").trim();
-    const contactPhone = (phone || phoneNumber || mobile || "").trim();
-    const contactCompany = (company || companyName || "Not Provided").trim();
-    const contactLocation = (location || city || "Not Provided").trim();
-    const resolvedProduct = product_name || product || "";
+    const contactName = firstText(name, fullName);
+    const contactEmail = firstText(email, emailAddress);
+    const contactPhone = firstText(phone, phoneNumber, mobile);
+    const contactCompany = firstText(company, companyName);
+    const contactLocation = firstText(location, city);
+    const resolvedProduct = firstText(product_name, product);
 
     // Require name and at least email or phone so we can follow up
     if (!contactName || (!contactEmail && !contactPhone)) {
@@ -48,19 +71,16 @@ exports.submitContactForm = async (req, res) => {
       });
     }
 
-    // Server-side phone format validation (Fixes M1)
-    if (contactPhone) {
-      const cleanPhone = contactPhone.replace(/[\s\-\+\(\)]/g, "");
-      if (cleanPhone.length < 7 || !/^\d+$/.test(cleanPhone)) {
-        return res.status(400).json({ 
-          success: false, 
-          message: "Please enter a valid contact phone number (at least 7 digits)" 
-        });
-      }
+    // Two numbers, an extension or a word beside the number are fine: only the digits count
+    if (contactPhone && contactPhone.replace(/\D/g, "").length < 7) {
+      return res.status(400).json({ 
+        success: false, 
+        message: "Please enter a valid contact phone number (at least 7 digits)" 
+      });
     }
 
     // Build human-readable message combining all provided context
-    let msgBody = (req.body.message || "").trim();
+    let msgBody = firstText(req.body.message);
     const extraDetails = [];
     if (requirements) extraDetails.push(`Requirements: ${requirements}`);
     if (quantity) extraDetails.push(`Quantity: ${quantity}`);
@@ -78,15 +98,25 @@ exports.submitContactForm = async (req, res) => {
       msgBody = "Official Quote / Inquiry Request";
     }
 
+    const request = REQUESTS.get(request_type);
     const emailSubject = resolvedProduct 
-      ? `New RFQ: ${resolvedProduct} - ${contactName}` 
-      : `New Website Inquiry from ${contactName}`;
+      ? `${request || "New RFQ"}: ${resolvedProduct} - ${contactName}` 
+      : `${request || "New Website Inquiry"} from ${contactName}`;
 
-    await sendMail({
+    const row = (label, value) =>
+      value
+        ? `<tr><td style="padding: 8px 0; font-weight: bold; width: 140px; color: #475569;">${label}:</td><td style="padding: 8px 0; color: #0f172a;">${escapeHtml(value)}</td></tr>`
+        : "";
+    const link = (label, href, value) =>
+      `<tr><td style="padding: 8px 0; font-weight: bold; width: 140px; color: #475569;">${label}:</td><td style="padding: 8px 0;"><a href="${escapeHtml(href)}" style="color: #D71920;">${escapeHtml(value)}</a></td></tr>`;
+    const pageUrl = /^https?:\/\//.test(page_url) ? page_url : "";
+
+    const file = readAttachment(attachment);
+    const mail = {
       to: ["akshat99055@gmail.com"],
       cc: ["errorr990551@gmail.com", ], 
       
-      subject: emailSubject,
+      subject: emailSubject.replace(/\s+/g, " ").slice(0, 200),
       html: `
         <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
           <div style="background-color: #0F172A; padding: 20px; color: #ffffff; text-align: center;">
@@ -95,34 +125,20 @@ exports.submitContactForm = async (req, res) => {
           </div>
           <div style="padding: 24px;">
             <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
-              <tr>
-                <td style="padding: 8px 0; font-weight: bold; width: 140px; color: #475569;">Name:</td>
-                <td style="padding: 8px 0; color: #0f172a; font-weight: 600;">${contactName}</td>
-              </tr>
-              <tr>
-                <td style="padding: 8px 0; font-weight: bold; color: #475569;">Email:</td>
-                <td style="padding: 8px 0;"><a href="mailto:${contactEmail}" style="color: #D71920; text-decoration: none;">${contactEmail || "Not Provided"}</a></td>
-              </tr>
-              <tr>
-                <td style="padding: 8px 0; font-weight: bold; color: #475569;">Phone:</td>
-                <td style="padding: 8px 0; color: #0f172a;">${contactPhone || "Not Provided"}</td>
-              </tr>
-              <tr>
-                <td style="padding: 8px 0; font-weight: bold; color: #475569;">Company:</td>
-                <td style="padding: 8px 0; color: #0f172a;">${contactCompany}</td>
-              </tr>
-              <tr>
-                <td style="padding: 8px 0; font-weight: bold; color: #475569;">Location:</td>
-                <td style="padding: 8px 0; color: #0f172a;">${contactLocation}</td>
-              </tr>
-              ${resolvedProduct ? `<tr><td style="padding: 8px 0; font-weight: bold; color: #475569;">Product:</td><td style="padding: 8px 0; color: #0f172a;">${resolvedProduct}</td></tr>` : ""}
-              ${material ? `<tr><td style="padding: 8px 0; font-weight: bold; color: #475569;">Material:</td><td style="padding: 8px 0; color: #0f172a;">${material}</td></tr>` : ""}
-              ${standard ? `<tr><td style="padding: 8px 0; font-weight: bold; color: #475569;">Standard:</td><td style="padding: 8px 0; color: #0f172a;">${standard}</td></tr>` : ""}
-              ${page_url ? `<tr><td style="padding: 8px 0; font-weight: bold; color: #475569;">Page:</td><td style="padding: 8px 0;"><a href="${page_url}" style="color: #64748b; font-size: 13px;">${page_url}</a></td></tr>` : ""}
+              ${row("Name", contactName)}
+              ${contactEmail ? link("Email", `mailto:${contactEmail}`, contactEmail) : row("Email", "Not Provided")}
+              ${row("Phone", contactPhone || "Not Provided")}
+              ${row("Company", contactCompany)}
+              ${row("Location", contactLocation)}
+              ${row("Product", resolvedProduct)}
+              ${row("Material", material)}
+              ${row("Standard", standard)}
+              ${pageUrl ? link("Page", pageUrl, pageUrl) : ""}
+              ${row("Attached file", file && file.filename)}
             </table>
             <div style="background-color: #f8fafc; border-left: 4px solid #D71920; padding: 16px; border-radius: 4px;">
               <h4 style="margin: 0 0 8px; color: #0f172a; font-size: 14px;">Requirement / Message:</h4>
-              <p style="margin: 0; white-space: pre-wrap; font-size: 14px; color: #334155;">${msgBody}</p>
+              <p style="margin: 0; white-space: pre-wrap; font-size: 14px; color: #334155;">${escapeHtml(msgBody)}</p>
             </div>
           </div>
           <div style="background-color: #f1f5f9; padding: 12px 24px; text-align: center; font-size: 12px; color: #64748b;">
@@ -130,11 +146,27 @@ exports.submitContactForm = async (req, res) => {
           </div>
         </div>
       `,
-    });
+    };
 
-    // Respond immediately to the user
+    // "Reply" in the mail program answers the buyer. If the mail service refuses the reply address or the file, the
+    // enquiry still goes out without them.
+    const extras = {
+      replyTo: EMAIL.test(contactEmail) ? contactEmail : undefined,
+      attachments: file ? [file] : [],
+    };
+    let attached = Boolean(file);
+    try {
+      await sendMail({ ...mail, ...extras });
+    } catch (err) {
+      if (!extras.replyTo && !file) throw err;
+      attached = false;
+      await sendMail(mail);
+    }
+
+    // Respond immediately to the user. attachment tells the form whether the file is in the mail.
     return res.status(200).json({ 
       success: true, 
+      attachment: attached,
       message: "Quote request received! Our team will get back to you within 30 minutes." 
     });
 
