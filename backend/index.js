@@ -104,6 +104,7 @@ export default {
 
     const url = new URL(request.url);
     const req = requestToNodeReq(request, url);
+    req.waitUntil = (promise) => ctx.waitUntil(promise); // work that may go on after the answer is sent
     const res = createNodeRes();
 
     const responsePromise = new Promise((resolve) => {
