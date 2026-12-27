@@ -1,0 +1,45 @@
+name: IndexNow
+
+# Once a day (this site is published by hand, not by a workflow), tells Bing and the other IndexNow search engines
+# which pages of remaxforge.com are new, changed or gone. How it works: .github/scripts/indexnow.mjs
+# The key is public by design. Its file is frontend/public/4cb4c0ef1f83e1c58e75dcbd0a214e85.txt; do not delete it.
+
+on:
+  schedule:
+    - cron: "43 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
+      # What was submitted last time
+      - uses: actions/cache/restore@v4
+        with:
+          path: indexnow-state.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-
+
+      - name: Submit new and changed pages
+        env:
+          SITE: https://remaxforge.com
+          SITEMAP: /sitemap.xml
+          KEY: 4cb4c0ef1f83e1c58e75dcbd0a214e85
+          COMPARE: lastmod
+        run: node .github/scripts/indexnow.mjs
+
+      - uses: actions/cache/save@v4
+        with:
+          path: indexnow-state.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
