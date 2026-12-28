@@ -53,5 +53,7 @@ export const getContactDetails = () => {
     landlineHref: ['tel', d.landline].join(':'),
     emailHref: ['mailto', d.email].join(':'),
     careersEmailHref: ['mailto', d.careersEmail].join(':'),
+    // Only for the thank-you after a sent form (CLAUDE.md "WhatsApp only after the form"). Add ?text= for the message.
+    whatsappHref: ['https://wa.me', d.phone.replace(/\D/g, '')].join('/'),
   };
 };

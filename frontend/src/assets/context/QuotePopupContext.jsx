@@ -90,8 +90,9 @@ export const QuotePopupProvider = ({ children }) => {
     const handleDocumentClick = (e) => {
       const el = e.target.closest("button, a");
       if (!el) return;
-      // Phone links exist only after a form was sent (contact gate). data-thanks: the form whose thank-you showed it.
-      if (el.protocol === "tel:") trackStep("phone_call_click", { link_location: el.closest("[data-thanks]")?.dataset.thanks || "page" });
+      // Phone and WhatsApp links exist only after a form was sent (contact gate). data-thanks: the form whose thank-you showed it.
+      const contactClick = el.protocol === "tel:" ? "phone_call_click" : el.hostname === "wa.me" ? "whatsapp_click" : "";
+      if (contactClick) trackStep(contactClick, { link_location: el.closest("[data-thanks]")?.dataset.thanks || "page" });
       const label = (el.getAttribute("aria-label") || el.textContent || "").trim();
       // Only for a popup that this very click opens
       lastButton.current = label.slice(0, 60);

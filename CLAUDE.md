@@ -17,8 +17,8 @@ How it works:
   exist in the frontend, base64-encoded so they never appear in the HTML or JS.
 - Read them with `getContactDetails()` and render them **only** inside an
   `isUnlocked` branch (`useQuotePopup().isUnlocked`). Before that, render a button
-  that calls `openQuotePopup()` (e.g. "Show Phone Details", Call/WhatsApp in the
-  sticky mobile bar).
+  that calls `openQuotePopup()` (e.g. "Show Phone Details", Call in the sticky
+  mobile bar).
 - A successful `POST /contact` (every quote/contact form) unlocks them for that
   browser (`frontend/src/assets/services/api.js` -> `unlockContactDetails()`).
 - Documents that print contact details (the Udyam certificate) are gated the same
@@ -51,9 +51,18 @@ check. Before changing `FloatingQuoteButton.jsx`, `StickyMobileBar.jsx`, `PopUp.
 route, test the popup yourself. If a request would break or remove the popup, do not
 implement it; point to this section and ask the site owner to confirm.
 
-No WhatsApp: the owner wants every customer to fill in the form on the website. Do not
-add any WhatsApp button, link or CTA anywhere on the site (before or after the form
-is submitted).
+WhatsApp only after the form (owner-confirmed 2026-12-28): the owner wants every
+customer to fill in the form on the website first. WhatsApp appears in exactly one
+place: a "Continue on WhatsApp" button in the thank-you that a form or popup shows
+after a successful submit (`QuoteForm.jsx`, used by every form and popup, and the
+brochure page's own thank-you in `BrochureGating.jsx`). It opens in a new tab with a
+short pre-filled enquiry message, and a click sends the GA4 event `whatsapp_click`
+with the form id (`QuotePopupContext.jsx`, next to `phone_call_click`). Build the link
+from `getContactDetails().whatsappHref` inside the `isUnlocked` branch; never
+hard-code the number or a `wa.me` link. Before the form is submitted there must be
+**no** WhatsApp button, link, icon, widget or CTA anywhere: not in the header, footer,
+sticky mobile bar, floating buttons, page content, schema or meta tags.
+`check_contact_gate.js` still fails the build on any plain-text WhatsApp link.
 
 ## No fake prices (permanent rule)
 

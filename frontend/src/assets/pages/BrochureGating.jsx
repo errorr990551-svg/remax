@@ -1,11 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Download, FileCheck, CheckCircle2, Phone } from 'lucide-react';
+import { Download, FileCheck, CheckCircle2, MessageCircle, Phone } from 'lucide-react';
 import TrustBar from '../components/common/TrustBar.jsx';
 import MetaTags from '../components/common/MetaTags.jsx';
 import PageGuide from '../components/common/PageGuide.jsx';
 import QuoteForm from '../components/common/QuoteForm.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
 import { getContactDetails } from '../data/contactDetails.js';
+import { useQuoteDraft } from '../services/quoteDraft.js';
 
 const PDF = '/remax-forge-fittings-brochure.pdf';
 
@@ -13,6 +14,7 @@ const BrochureGating = () => {
   const { openQuotePopup, isUnlocked } = useQuotePopup();
   // Unlocked by the form that was just sent (services/api.js)
   const contact = isUnlocked ? getContactDetails() : null;
+  const draft = useQuoteDraft(); // the name the visitor just sent, for the WhatsApp message
   const [downloadStarted, setDownloadStarted] = useState(false);
   const thanks = useRef(null);
 
@@ -90,7 +92,11 @@ const BrochureGating = () => {
                 </a>
                 {contact && (
                   <p className="mt-6 text-[15px] text-slate-700">
-                    Questions about the catalogue? Call us:
+                    Questions about the catalogue? WhatsApp or call us:
+                    {/* The site's only WhatsApp link: after a sent form (CLAUDE.md) */}
+                    <a href={`${contact.whatsappHref}?text=${encodeURIComponent(`Hello Remax Forge, I have just downloaded your catalogue on remaxforge.com. My name is ${draft.name.trim()}.`)}`} target="_blank" rel="noopener noreferrer" className="mx-auto mt-2 flex w-fit items-center gap-2 rounded-lg bg-emerald-700 px-4 py-3 font-bold text-white hover:bg-emerald-800">
+                      <MessageCircle size={18} aria-hidden="true" className="shrink-0" />Continue on WhatsApp<span className="sr-only"> (opens in a new tab)</span>
+                    </a>
                     <a href={contact.phoneHref} className="mx-auto mt-2 flex w-fit items-center gap-3 rounded-lg border border-slate-300 px-4 py-3 font-semibold text-slate-900 hover:border-[#D71920]">
                       <Phone size={18} aria-hidden="true" className="shrink-0 text-[#D71920]" />{contact.phoneDisplay}
                     </a>

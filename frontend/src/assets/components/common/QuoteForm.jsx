@@ -1,5 +1,5 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { CheckCircle2, Loader2, Lock, Mail, Paperclip, Phone, X } from 'lucide-react';
+import { CheckCircle2, Loader2, Lock, Mail, MessageCircle, Paperclip, Phone, X } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import { useQuotePopup } from '../../context/QuotePopupContext.jsx';
 import { getContactDetails } from '../../data/contactDetails.js';
@@ -225,7 +225,7 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
       if (mode === 'brochure') trackStep('brochure_download', { form_id: id, route });
       trackLead(id, { product_name: about, route, with_file: state === 'arrived' || state === 'sending' });
       setSentFile(state ? { name: file.filename, state, percent: 0 } : null);
-      setSent({ email: draft.email.trim(), phone });
+      setSent({ email: draft.email.trim(), phone, name: draft.name.trim() });
       rest?.then((end) => {
         update({ state: end });
         trackStep('quote_form_file', { form_id: id, result: end });
@@ -242,6 +242,7 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
   if (sent) {
     // Unlocked by the enquiry that was just sent (services/api.js)
     const contact = isUnlocked ? getContactDetails() : null;
+    const chat = `Hello Remax Forge, I have just sent an enquiry on remaxforge.com${subject ? ` about ${subject}` : ''}. My name is ${sent.name}.`;
     const line = 'flex items-center gap-3 rounded-lg border border-slate-300 px-4 py-3 font-semibold text-slate-900 hover:border-[#D71920]';
     return (
       <div data-thanks={id} className="space-y-4 py-2 text-[15px] leading-relaxed text-slate-700">
@@ -267,6 +268,10 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
         )}
         {contact && (
           <div className="space-y-2">
+            {/* The site's only WhatsApp link: after a sent form (CLAUDE.md). New tab, so a file still being sent keeps going. */}
+            <a href={`${contact.whatsappHref}?text=${encodeURIComponent(chat)}`} target="_blank" rel="noopener noreferrer" className="mb-4 flex items-center justify-center gap-2 rounded-lg bg-emerald-700 px-4 py-3 font-bold text-white hover:bg-emerald-800">
+              <MessageCircle size={18} aria-hidden="true" className="shrink-0" />Continue on WhatsApp<span className="sr-only"> (opens in a new tab)</span>
+            </a>
             {mode !== 'contact' && <p>Is the {mode === 'callback' ? 'number' : 'address'} wrong, or do you want to add something? Reach us here:</p>}
             <a href={contact.phoneHref} className={line}><Phone size={18} aria-hidden="true" className="shrink-0 text-[#D71920]" />{contact.phoneDisplay}</a>
             <a href={contact.landlineHref} className={line}><Phone size={18} aria-hidden="true" className="shrink-0 text-[#D71920]" />{contact.landlineDisplay}</a>
