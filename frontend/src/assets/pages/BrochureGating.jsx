@@ -1,15 +1,18 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Download, FileCheck, CheckCircle2 } from 'lucide-react';
+import { Download, FileCheck, CheckCircle2, Phone } from 'lucide-react';
 import TrustBar from '../components/common/TrustBar.jsx';
 import MetaTags from '../components/common/MetaTags.jsx';
 import PageGuide from '../components/common/PageGuide.jsx';
 import QuoteForm from '../components/common/QuoteForm.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
+import { getContactDetails } from '../data/contactDetails.js';
 
 const PDF = '/remax-forge-fittings-brochure.pdf';
 
 const BrochureGating = () => {
-  const { openQuotePopup } = useQuotePopup();
+  const { openQuotePopup, isUnlocked } = useQuotePopup();
+  // Unlocked by the form that was just sent (services/api.js)
+  const contact = isUnlocked ? getContactDetails() : null;
   const [downloadStarted, setDownloadStarted] = useState(false);
   const thanks = useRef(null);
 
@@ -72,7 +75,7 @@ const BrochureGating = () => {
           {/* Right Column: Gated Form */}
           <div className="md:col-span-3 p-4 sm:p-6 md:p-10 flex flex-col justify-center">
             {downloadStarted ? (
-              <div ref={thanks} tabIndex={-1} role="status" className="text-center py-8 outline-none">
+              <div ref={thanks} tabIndex={-1} role="status" data-thanks="brochure_form" className="text-center py-8 outline-none">
                 <CheckCircle2 className="w-16 h-16 text-emerald-500 mx-auto mb-4" />
                 <h2 className="text-2xl font-extrabold text-slate-900 mb-2">Your Download Has Started!</h2>
                 <p className="text-sm text-slate-600 mb-6">
@@ -85,6 +88,14 @@ const BrochureGating = () => {
                 >
                   <Download className="w-4 h-4" /> Download PDF Directly
                 </a>
+                {contact && (
+                  <p className="mt-6 text-[15px] text-slate-700">
+                    Questions about the catalogue? Call us:
+                    <a href={contact.phoneHref} className="mx-auto mt-2 flex w-fit items-center gap-3 rounded-lg border border-slate-300 px-4 py-3 font-semibold text-slate-900 hover:border-[#D71920]">
+                      <Phone size={18} aria-hidden="true" className="shrink-0 text-[#D71920]" />{contact.phoneDisplay}
+                    </a>
+                  </p>
+                )}
                 <p className="mt-8 border-t border-slate-200 pt-6 text-[15px] text-slate-700">
                   Need a price? Your name, phone and email are already filled in. Just add what you need.
                 </p>

@@ -3,6 +3,7 @@ import { ShieldCheck, CheckCircle2, ChevronRight, FileText, ArrowRight } from 'l
 import { Link } from 'react-router-dom';
 import TrustBar from '../components/common/TrustBar.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext';
+import { PageSchema, faqSchema } from '../components/common/usePageSchema.js';
 
 const serviceTable = [
   { service: 'Wellhead, flowlines and manifolds', parts: 'Weld neck and blind flanges Class 900–2500, RTJ facing; 3000# / 6000# / 9000# forged fittings', material: 'A105N, A350 LF2 (low temp), A182 F51 / F53 duplex for sour or CO2 service', url: '/products/flanges/high-pressure-flange-manufacturer/' },
@@ -58,6 +59,16 @@ const naceRows = [
   { item: 'What the certificate shows', value: 'EN 10204 3.1 MTC with heat number, chemistry, mechanical properties and the measured hardness, so compliance can be checked line by line.' },
 ];
 
+// Shown on the page and sent as FAQPage schema, so the two cannot differ
+const FAQS = [
+  { q: 'What standards govern oil & gas pipe fittings and flanges?', a: 'Oil & gas piping systems are designed to ASME B16.5 (flanges up to 24"), ASME B16.47 (large diameter flanges 26"-60"), ASME B16.9 (butt weld fittings), and ASME B16.11 (forged socket weld/threaded fittings).' },
+  { q: 'What does NACE MR0175 sour service compliance mean?', a: 'NACE MR0175 / ISO 15156 restricts hardness levels and chemistry in metallic materials to prevent sulfide stress cracking (SSC) and hydrogen-induced cracking (HIC) in environments containing hydrogen sulfide (H2S).' },
+  { q: 'Do you provide third-party inspection (TPI) like SGS or Bureau Veritas?', a: 'Yes, we regularly host TPI agencies (SGS, TUV, Bureau Veritas, DNV) for EN 10204 3.2 inspection witnessing on international oil & gas export orders.' },
+  { q: 'What is the lead time for sour-service flanges and fittings?', a: 'The dispatch date for each line is stated on the written quote. Lots that need NACE hardness testing, HIC testing or impact testing at low temperature take longer, because the tests are done on the actual heat supplied; the lead time is stated on the written quote.' },
+  { q: 'Can one order combine flanges, fittings and pipe in the same grade?', a: 'Yes. Flanges, butt weld fittings, forged fittings and alloy pipe are supplied from the same Mumbai works, so a complete line class can be shipped together with one set of test certificates and one packing list.' },
+  { q: 'Which pressure classes and sizes do you cover?', a: 'Flanges from 1/2" to 48" in Class 150 to 2500 (ASME B16.5 and B16.47), butt weld fittings from 1/2" to 48" in schedules 10 to XXS, and forged socket weld or threaded fittings from 1/8" to 4" in 2000#, 3000#, 6000# and 9000#.' },
+];
+
 const OilGasLanding = () => {
   const { openQuotePopup } = useQuotePopup();
   return (
@@ -77,12 +88,14 @@ const OilGasLanding = () => {
               ISO 9001:2015 certified manufacturer of high-pressure forged flanges, butt weld fittings, and heavy-wall alloy pipe fittings engineered for upstream, midstream, and downstream refinery operations.
             </p>
             <div className="flex flex-wrap gap-4 justify-center md:justify-start">
-              <button
-                onClick={openQuotePopup}
+              {/* A link to the form at the end of the page, so it also works before the script has loaded */}
+              <a
+                href="#rfq"
+                onClick={(e) => { e.preventDefault(); openQuotePopup(); }}
                 className="bg-[#D71920] hover:bg-red-700 text-white font-bold py-3 px-6 rounded-xl transition-all shadow-lg text-sm uppercase tracking-wider"
               >
                 Get Quote
-              </button>
+              </a>
               <Link
                 to="/brochure/"
                 className="bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-6 rounded-xl transition-all text-sm uppercase tracking-wider flex items-center gap-2 border border-slate-700"
@@ -304,32 +317,15 @@ const OilGasLanding = () => {
 
         {/* Frequently Asked Questions */}
         <div>
+          <PageSchema schemas={[faqSchema(FAQS)]} />
           <h2 className="text-2xl font-extrabold text-slate-900 mb-6">Frequently Asked Questions (Oil & Gas Piping)</h2>
           <div className="space-y-4 text-xs md:text-sm">
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">What standards govern oil & gas pipe fittings and flanges?</h3>
-              <p className="text-slate-600">Oil & gas piping systems are designed to ASME B16.5 (flanges up to 24"), ASME B16.47 (large diameter flanges 26"-60"), ASME B16.9 (butt weld fittings), and ASME B16.11 (forged socket weld/threaded fittings).</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">What does NACE MR0175 sour service compliance mean?</h3>
-              <p className="text-slate-600">NACE MR0175 / ISO 15156 restricts hardness levels and chemistry in metallic materials to prevent sulfide stress cracking (SSC) and hydrogen-induced cracking (HIC) in environments containing hydrogen sulfide (H2S).</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">Do you provide third-party inspection (TPI) like SGS or Bureau Veritas?</h3>
-              <p className="text-slate-600">Yes, we regularly host TPI agencies (SGS, TUV, Bureau Veritas, DNV) for EN 10204 3.2 inspection witnessing on international oil & gas export orders.</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">What is the lead time for sour-service flanges and fittings?</h3>
-              <p className="text-slate-600">The dispatch date for each line is stated on the written quote. Lots that need NACE hardness testing, HIC testing or impact testing at low temperature take longer, because the tests are done on the actual heat supplied; the lead time is stated on the written quote.</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">Can one order combine flanges, fittings and pipe in the same grade?</h3>
-              <p className="text-slate-600">Yes. Flanges, butt weld fittings, forged fittings and alloy pipe are supplied from the same Mumbai works, so a complete line class can be shipped together with one set of test certificates and one packing list.</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">Which pressure classes and sizes do you cover?</h3>
-              <p className="text-slate-600">Flanges from 1/2" to 48" in Class 150 to 2500 (ASME B16.5 and B16.47), butt weld fittings from 1/2" to 48" in schedules 10 to XXS, and forged socket weld or threaded fittings from 1/8" to 4" in 2000#, 3000#, 6000# and 9000#.</p>
-            </div>
+            {FAQS.map((faq) => (
+              <div key={faq.q} className="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-1">{faq.q}</h3>
+                <p className="text-slate-600">{faq.a}</p>
+              </div>
+            ))}
           </div>
         </div>
 

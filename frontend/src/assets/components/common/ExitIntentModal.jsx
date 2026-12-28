@@ -3,8 +3,8 @@ import { useLocation } from 'react-router-dom';
 import { useQuotePopup } from '../../context/QuotePopupContext.jsx';
 
 // Opens the quote form once when the mouse leaves a product or data page towards the tabs or the address bar.
-// Computers only: phones have no such moment.
-const PAGES = /^\/(products|product-details|tech-info|materials|standards|industries)\//;
+// Computers only: phones have no such moment. Of the export pages only the USA and Singapore hubs, not the town pages.
+const PAGES = /^\/(products|product-details|tech-info|materials|standards|industries)\/|^\/(oil-gas-pipe-fittings|export\/(usa|singapore))\/?$/;
 let shown = false;
 
 const ExitIntentModal = () => {

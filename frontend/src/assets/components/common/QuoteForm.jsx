@@ -219,8 +219,9 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
         page_url: window.location.href,
         ga_client_id: document.cookie.match(/_ga=([^;]+)/)?.[1] || '',
       }, file, (part) => update({ percent: Math.round(part * 100) }));
+      // Every sent form is a lead, the brochure form too (it sends name, phone and email)
       if (mode === 'brochure') trackStep('brochure_download', { form_id: id, route });
-      else trackLead(id, { product_name: about, route, with_file: state === 'arrived' || state === 'sending' });
+      trackLead(id, { product_name: about, route, with_file: state === 'arrived' || state === 'sending' });
       setSentFile(state ? { name: file.filename, state, percent: 0 } : null);
       setSent({ email: draft.email.trim(), phone });
       rest?.then((end) => {
@@ -241,7 +242,7 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
     const contact = isUnlocked ? getContactDetails() : null;
     const line = 'flex items-center gap-3 rounded-lg border border-slate-300 px-4 py-3 font-semibold text-slate-900 hover:border-[#D71920]';
     return (
-      <div className="space-y-4 py-2 text-[15px] leading-relaxed text-slate-700">
+      <div data-thanks={id} className="space-y-4 py-2 text-[15px] leading-relaxed text-slate-700">
         <div ref={thanks} tabIndex={-1} role="status" className="space-y-4 outline-none">
           <h2 id={titleId} className={`flex items-start gap-3 text-2xl font-extrabold leading-tight text-slate-900 ${room}`}>
             <CheckCircle2 aria-hidden="true" className="mt-0.5 h-7 w-7 shrink-0 text-emerald-600" />

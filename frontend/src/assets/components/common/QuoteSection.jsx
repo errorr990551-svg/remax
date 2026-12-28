@@ -23,7 +23,7 @@ const QuoteSection = () => {
   return (
     <section data-sitewide data-nosnippet className="border-t border-slate-200 bg-slate-100 py-10 font-sans sm:py-16">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-5 lg:gap-14 lg:px-8">
-        <QuoteCard id="page_quote_form" badges={badges} className="lg:order-2 lg:col-span-3" />
+        <QuoteCard anchor="rfq" id="page_quote_form" badges={badges} className="lg:order-2 lg:col-span-3" />
         <div className="lg:col-span-2 lg:pt-7">
           <p className="text-2xl font-extrabold leading-tight text-[#0F172A] sm:text-3xl">Send your list. We answer in writing.</p>
           <ol className="mt-6 space-y-5">

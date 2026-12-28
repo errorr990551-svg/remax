@@ -107,12 +107,14 @@ const ExportHubPage = ({ slugOverride }) => {
               </p>
 
               <div className="flex flex-wrap gap-4 pt-4">
-                <button
-                  onClick={() => openQuotePopup()}
+                {/* A link to the form at the end of the page, so it also works before the script has loaded */}
+                <a
+                  href="#rfq"
+                  onClick={(e) => { e.preventDefault(); openQuotePopup(); }}
                   className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2"
                 >
                   Get Flange Quote for {hub.country} <ArrowRight size={18} />
-                </button>
+                </a>
                 <button
                   onClick={openProductMenu}
                   className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-lg transition-all"

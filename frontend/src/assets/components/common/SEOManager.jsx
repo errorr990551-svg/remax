@@ -6,6 +6,31 @@ import { marketAreaMeta } from '../../data/marketAreaMeta.js';
 import { INDIA_STATES } from '../../data/indiaStates.js';
 import flangeFaqs from '../../data/flange_faqs.json';
 
+// The 20 pages of the top-20 upgrade also carry the Organization schema (the product schema points to it).
+// shortcut: only these pages for now; for every page, push orgSchema in all branches (each page then gets a new sitemap date once).
+const ORG_PAGES = new Set([
+  '/products/flanges/spectacle-blind-flange/',
+  '/standards/en-1092-1/',
+  '/products/flanges/blind-flange/',
+  '/products/flanges/threaded-flange/',
+  '/standards/din-2501/',
+  '/products/flanges/socket-weld-flange/',
+  '/products/flanges/weld-neck-flange/',
+  '/products/flanges/lap-joint-flange/',
+  '/oil-gas-pipe-fittings/',
+  '/materials/stainless-steel-316-flanges/',
+  '/products/flanges/long-weld-neck-flange/',
+  '/products/flanges/slip-on-flange/',
+  '/materials/alloy-steel-f11-f22-flanges/',
+  '/materials/super-duplex-2507-flanges/',
+  '/products/flanges/custom-special-flange-manufacturer/',
+  '/products/buttweld-fittings/concentric-reducer/',
+  '/products/buttweld-fittings/eccentric-reducer/',
+  '/products/socket-weld-fittings/socket-weld-nipple-fittings/',
+  '/export/usa/',
+  '/export/singapore/',
+]);
+
 const SEOManager = () => {
   const { pathname } = useLocation();
 
@@ -259,6 +284,8 @@ const SEOManager = () => {
         { name: pageMeta.h1 || formatName(parts[parts.length - 1] || 'Page'), path: canonicalPath }
       ]));
     }
+
+    if (ORG_PAGES.has(canonicalPath)) schemas.unshift(orgSchema);
 
     const knownStaticPaths = new Set([
       '/', '/contact/', '/about-us/', '/quality/', '/certification/', '/certificates/',

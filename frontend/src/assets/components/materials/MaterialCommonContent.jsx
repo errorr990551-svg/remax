@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle, ShieldCheck, ArrowRight, FileText, Send, Layers } from 'lucide-react';
+import { PageSchema, faqSchema } from '../common/usePageSchema.js';
 
 const MaterialCommonContent = ({ material }) => {
   return (
@@ -174,8 +175,9 @@ const MaterialCommonContent = ({ material }) => {
         </section>
       )}
 
-      {/* FAQs */}
+      {/* FAQs, also as FAQPage schema */}
       <section className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200">
+        <PageSchema schemas={[faqSchema(material.faqs)]} />
         <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Procurement Questions</h2>
         <div className="space-y-4">
           {material.faqs.map((faq, idx) => (

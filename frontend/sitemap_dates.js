@@ -75,7 +75,8 @@ export function pageContent(html) {
       level += 1;
       if (level === 3) keep = name !== 'nav' && name !== 'footer' && !/class="(?:[^"]*\s)?fixed[\s"]/.test(attrs);
       if (!shared && /\sdata-sitewide/.test(attrs)) shared = level;
-      if (keep && !shared && name === 'a') links.push(attrs.match(/href="([^"]*)"/)?.[1] ?? '');
+      // #rfq: the quote buttons' link to the form at the end of every page, not content of the page
+      if (keep && !shared && name === 'a' && !/href="#rfq"/.test(attrs)) links.push(attrs.match(/href="([^"]*)"/)?.[1] ?? '');
     }
   }
   return { title, description, schemas, text: text.replace(/\s+/g, ' ').trim(), links };

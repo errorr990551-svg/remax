@@ -91,12 +91,13 @@ export const Fig = ({ src, alt, caption, width = 1200, height = 900 }) => (
   </figure>
 );
 
+// A link to the form at the end of the page (#rfq, QuoteSection), so it also works before the script has loaded
 export const QuoteButton = ({ product, message, label = 'Get a written quote' }) => {
   const openQuotePopup = useQuotePopup()?.openQuotePopup;
   return (
-    <button type="button" onClick={() => openQuotePopup?.(product, message)} className="rounded-lg bg-[#D71920] px-6 py-3.5 font-bold text-white shadow-md hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D71920]">
+    <a href="#rfq" onClick={(e) => { if (openQuotePopup) { e.preventDefault(); openQuotePopup(product, message); } }} className="inline-block rounded-lg bg-[#D71920] px-6 py-3.5 text-center font-bold text-white shadow-md hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D71920]">
       {label}
-    </button>
+    </a>
   );
 };
 
@@ -141,7 +142,8 @@ const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related,
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <header className="bg-[#0F172A] text-white">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12">
+        {/* Phones: the quote button straight under the heading (order), so it is in the first screen however long the answer */}
+        <div className="max-w-5xl mx-auto flex flex-col px-4 sm:block sm:px-6 lg:px-8 pt-10 pb-12">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-slate-300 mb-6">
             <Link to="/" aria-label="Home" className="hover:text-white"><Home size={14} aria-hidden="true" /></Link>
             {crumbs.map(([to, name]) => (
@@ -154,12 +156,12 @@ const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related,
             <span aria-current="page" className="font-medium text-white">{crumb}</span>
           </nav>
           <h1 className="max-w-4xl text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">{h1}</h1>
-          <p className="mt-6 max-w-3xl text-lg md:text-xl leading-relaxed text-slate-100">{unit(answer)}</p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <p className="order-1 mt-6 max-w-3xl text-lg md:text-xl leading-relaxed text-slate-100">{unit(answer)}</p>
+          <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
             <QuoteButton product={quote.product} message={quote.message} label={quote.label} />
             <p className="text-sm text-slate-300">{quote.note || 'You get a written quote within 30 minutes of sending the form.'}</p>
           </div>
-          <p className="mt-8 text-sm text-slate-300">
+          <p className="order-1 mt-8 text-sm text-slate-300">
             By Remax Forge &amp; Fittings, Mumbai. Facts checked <time dateTime={checked[0]}>{checked[1]}</time>, with <a href="#sources" className="underline hover:text-white">sources listed below</a>.
           </p>
         </div>
