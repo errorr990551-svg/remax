@@ -1,9 +1,7 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-import { Play } from 'lucide-react';
 import BuyerGuide, { A, P, Tbl, Ticks, OrderText } from '../../../components/common/BuyerGuide.jsx';
 import { figureSection } from '../../../components/products/flanges/FlangeFigures.jsx';
-import SpectacleBlindVideo from '../../../components/products/flanges/SpectacleBlindVideo.jsx';
 import { flangeApplicationContent } from '../../../data/flangeApplicationContent.js';
 import { flangeNotes } from '../../../data/flangeNotes/index.js';
 import flangeSources from '../../../data/flangeNotes/sources.js';
@@ -22,13 +20,6 @@ const Written = ({ sec }) => (
     {sec.table && <Tbl label={sec.h2} head={sec.table.head} rows={sec.table.rows} />}
     {(sec.paras || []).map((p) => <P key={p}>{p}</P>)}
     {sec.list && <Ticks items={sec.list} />}
-    {sec.videoLink && (
-      <p>
-        <a href={sec.videoLink[0]} className="inline-flex items-center gap-2 font-bold text-[#B3141A] hover:underline"><Play size={16} fill="currentColor" aria-hidden="true" /> {sec.videoLink[1]}</a>
-      </p>
-    )}
-    {/* The player breaks out of a wide card; this padding stops it at the edge of the screen on a phone. */}
-    {sec.video && <div className="px-4 pt-4 md:px-0"><SpectacleBlindVideo stepsLink /></div>}
   </>
 );
 

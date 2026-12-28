@@ -5,31 +5,24 @@ import { newFlangePagesData } from '../../data/newFlangePagesData.js';
 import { marketAreaMeta } from '../../data/marketAreaMeta.js';
 import { INDIA_STATES } from '../../data/indiaStates.js';
 import flangeFaqs from '../../data/flange_faqs.json';
+import { mdPages } from '../../content/pages.js';
 
-// The 20 pages of the top-20 upgrade also carry the Organization schema (the product schema points to it).
-// shortcut: only these pages for now; for every page, push orgSchema in all branches (each page then gets a new sitemap date once).
-const ORG_PAGES = new Set([
-  '/products/flanges/spectacle-blind-flange/',
-  '/standards/en-1092-1/',
-  '/products/flanges/blind-flange/',
-  '/products/flanges/threaded-flange/',
-  '/standards/din-2501/',
-  '/products/flanges/socket-weld-flange/',
-  '/products/flanges/weld-neck-flange/',
-  '/products/flanges/lap-joint-flange/',
-  '/oil-gas-pipe-fittings/',
-  '/materials/stainless-steel-316-flanges/',
-  '/products/flanges/long-weld-neck-flange/',
-  '/products/flanges/slip-on-flange/',
-  '/materials/alloy-steel-f11-f22-flanges/',
-  '/materials/super-duplex-2507-flanges/',
-  '/products/flanges/custom-special-flange-manufacturer/',
-  '/products/buttweld-fittings/concentric-reducer/',
-  '/products/buttweld-fittings/eccentric-reducer/',
-  '/products/socket-weld-fittings/socket-weld-nipple-fittings/',
-  '/export/usa/',
-  '/export/singapore/',
-]);
+// The pages written in markdown (the top-20 upgrade) also carry the Organization schema (the product schema points to it);
+// their FAQPage comes from their own questions (MarkdownPage). shortcut: only these pages for now; for every page,
+// push orgSchema in all branches (each page then gets a new sitemap date once).
+const MD_PAGES = new Set(Object.keys(mdPages));
+
+// Intermediate levels that are real, indexable hub pages (/products/, /materials/ etc. are 301s); MarkdownPage shows the same breadcrumb
+// eslint-disable-next-line react-refresh/only-export-components
+export const hubNames = {
+  '/blogs/': 'Blogs',
+  '/export/': 'Export',
+  '/market-area/': 'Market Area',
+  '/products/flanges/': 'Flanges',
+  '/products/socket-weld-fittings/': 'Socket Weld Fittings',
+  '/products/buttweld-fittings/': 'Butt Weld Fittings',
+  '/products/forged-fittings/': 'Forged Fittings'
+};
 
 const SEOManager = () => {
   const { pathname } = useLocation();
@@ -94,16 +87,6 @@ const SEOManager = () => {
       return [{ name: 'Market Area', path: '/market-area/' }, ...(st.hubUrl ? [{ name: st.name, path: st.hubUrl }] : [])];
     };
 
-    // Intermediate levels that are real, indexable hub pages (/products/, /materials/ etc. are 301s)
-    const hubNames = {
-      '/blogs/': 'Blogs',
-      '/export/': 'Export',
-      '/market-area/': 'Market Area',
-      '/products/flanges/': 'Flanges',
-      '/products/socket-weld-fittings/': 'Socket Weld Fittings',
-      '/products/buttweld-fittings/': 'Butt Weld Fittings',
-      '/products/forged-fittings/': 'Forged Fittings'
-    };
     const hubCrumbs = (path) => {
       const segs = path.split('/').filter(Boolean);
       const crumbs = [];
@@ -230,7 +213,7 @@ const SEOManager = () => {
 
       const rawFaqs = flangeFaqs[productSlug]; // CommercialFlangePage pages emit their own through BuyerGuide
       // Fitting pages emit their visible FAQs via FittingBuyerGuide; these would be a second, invisible FAQPage.
-      if (rawFaqs && rawFaqs.length > 0 && !/^\/products\/(buttweld|socket-weld)-fittings\//.test(canonicalPath)) {
+      if (rawFaqs && rawFaqs.length > 0 && !/^\/products\/(buttweld|socket-weld)-fittings\//.test(canonicalPath) && !MD_PAGES.has(canonicalPath)) {
         schemas.push({
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
@@ -245,7 +228,7 @@ const SEOManager = () => {
       schemas.push(makeBreadcrumbs([
         breadcrumbsHome,
         ...hubCrumbs(canonicalPath),
-        { name: productName, path: canonicalPath }
+        { name: pageMeta.crumb || productName, path: canonicalPath }
       ]));
 
     } else if ((canonicalPath.startsWith('/blogs/') && parts.length > 1) || pageMeta.guide) {
@@ -281,11 +264,11 @@ const SEOManager = () => {
       schemas.push(makeBreadcrumbs([
         breadcrumbsHome,
         ...(cityStateCrumbs(canonicalPath) || hubCrumbs(canonicalPath)),
-        { name: pageMeta.h1 || formatName(parts[parts.length - 1] || 'Page'), path: canonicalPath }
+        { name: pageMeta.crumb || pageMeta.h1 || formatName(parts[parts.length - 1] || 'Page'), path: canonicalPath }
       ]));
     }
 
-    if (ORG_PAGES.has(canonicalPath)) schemas.unshift(orgSchema);
+    if (MD_PAGES.has(canonicalPath)) schemas.unshift(orgSchema);
 
     const knownStaticPaths = new Set([
       '/', '/contact/', '/about-us/', '/quality/', '/certification/', '/certificates/',

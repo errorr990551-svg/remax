@@ -127,9 +127,10 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/products/flanges/spectacle-blind-flange/": {
-    "title": "Spectacle Blind Dimensions Chart: ASME B16.48, All Classes",
-    "description": "Need figure-8 blind sizes fast? Full ASME B16.48 table, NPS 1/2 to 24, Class 150-2500, RF/FF/RTJ, plus how to swing one safely and spectacle vs paddle blind.",
-    "h1": "Spectacle Blind Flange Manufacturer (Figure-8 Blind, ASME B16.48)",
+    "crumb": "Spectacle Blind Flange",
+    "title": "Spectacle Blind Flange Manufacturer India | ASME B16.48",
+    "description": "ISO 9001:2015 spectacle blind flange manufacturer in India. ASME B16.48 NPS 1/2\" to 24\", Class 150-2500, RF/FF/RTJ, EN 10204 3.1 MTC. Request an RFQ.",
+    "h1": "Spectacle Blind Flange Manufacturer in India — ASME B16.48 Line Blanks",
     "product": {
       "name": "Spectacle Blind Flange (Figure-8 Blind)",
       "alternateName": ["Figure-8 Blind", "Spec Blind", "Spectacle Plate", "Line Blind"],
@@ -146,9 +147,10 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/blind-flange/": {
-    "title": "Blind Flange (BL/BLRF) Thickness & Weight Chart | ASME B16.5",
-    "description": "BL, BLRF, BLFF, BLRTJ blind flanges: thickness and weight (kg) charts for Class 150 and 300, NPS ½\"-24\" to Class 2500, A105, 316L, duplex. Quote in 30 min.",
-    "h1": "Blind Flange Manufacturer in India (ASME B16.5 / B16.47)",
+    "crumb": "Blind Flange",
+    "title": "Blind Flange Manufacturer India | ASME B16.5 & B16.47",
+    "description": "Forged blind flange manufacturer in India (BLRF, BLFF, BLRTJ). ASME B16.5 & B16.47, NPS 1/2\" to 60\", Class 150-2500, EN 10204 3.1 MTC. Request a quote.",
+    "h1": "Blind Flange Manufacturer in India — ASME B16.5 & B16.47 Forged Blinds",
     "product": {
       "name": "Blind Flange (ASME B16.5 / B16.47)",
       "alternateName": ["Blank Flange", "BLRF Flange", "Blind Plate Flange"],
@@ -165,9 +167,10 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/weld-neck-flange/": {
-    "title": "Weld Neck Flange Manufacturer | ASME B16.5 Dimensions Chart",
-    "description": "ASME B16.5 weld neck flange dimensions, hub & bore chart and pressure-temperature ratings, NPS 1/2\"-24\", Class 150-2500, A105, SS 316L, duplex. 3.1 MTC.",
-    "h1": "Weld Neck Flange Manufacturer in India (WNRF, ASME B16.5 / B16.47)",
+    "crumb": "Weld Neck Flange",
+    "title": "Weld Neck Flange Manufacturer India | ASME B16.5 & B16.47",
+    "description": "Forged weld neck flange manufacturer in India (WNRF, WNRTJ). ASME B16.5 & B16.47, NPS 1/2\" to 60\", Class 150-2500, Sch 10S-XXS bore, 3.1 MTC. Get a quote.",
+    "h1": "Weld Neck Flange Manufacturer in India — ASME B16.5 & B16.47 WNRF / WNRTJ",
     "product": {
       "name": "Weld Neck Flange (WNRF / WNRTJ)",
       "alternateName": ["Welding Neck Flange", "WN Flange", "WNRF Flange", "WNRTJ Flange"],
@@ -184,33 +187,38 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/slip-on-flange/": {
-    "title": "Slip On Flange (SORF) | ASME B16.5 Dimensions & Grades",
-    "description": "Slip-on flanges (SORF) to ASME B16.5, Class 150-1500, in A105, SS 304/316L and alloys: dimensions table, uses and limits. 3.1 MTC. Written quote in 30 minutes.",
-    "h1": "Slip On Flange Manufacturer (SORF) - ASME B16.5",
+    "crumb": "Slip On Flange",
+    "title": "Slip On Flange Manufacturer India | SORF & SOFF, ASME B16.5",
+    "description": "Slip on flange manufacturer in Mumbai. SORF and SOFF flanges to ASME B16.5, Class 150 to 1500, in A105, LF2, SS 316L, duplex and alloy steel. Request a quote.",
+    "h1": "Slip On Flange Manufacturer in India: SORF and SOFF Flanges to ASME B16.5",
     "priority": "P1"
   },
   "/products/flanges/socket-weld-flange/": {
-    "title": "Socket Weld Flange Manufacturer | ASME B16.5 SW | Remax",
-    "description": "ASME B16.5 socket weld (SW) flanges, Class 150-1500, in carbon, stainless and duplex steel. EN 10204 3.1 MTC, PMI tested. Get a written quote.",
-    "h1": "Socket Weld Flange Manufacturer (SWRF)",
+    "crumb": "Socket Weld Flange",
+    "title": "Socket Weld Flange Manufacturer India | ASME B16.5 SWRF",
+    "description": "Forged socket weld flange manufacturer in India (SWRF/SWFF). ASME B16.5 NPS 1/2\" to 3\" (4\" on request), Class 150-1500, EN 10204 3.1 MTC. Request an RFQ.",
+    "h1": "Socket Weld Flange Manufacturer in India — ASME B16.5 Small-Bore SWRF",
     "priority": "P1"
   },
   "/products/flanges/threaded-flange/": {
-    "title": "Threaded (Screwed) Flange NPT & BSPT | ASME B16.5 Dimensions",
-    "description": "Screwed flanges to ASME B16.5, NPT (ASME B1.20.1) or BSPT (ISO 7-1) threads, Class 150-1500, A105 and SS 316L: dimensions, uses, limits. Quote in 30 min.",
-    "h1": "Threaded Flange Manufacturer (NPT / BSP)",
+    "crumb": "Threaded Flange",
+    "title": "Threaded Flange Manufacturer India | NPT & BSP ASME B16.5",
+    "description": "Forged threaded flange manufacturer in India (THRF/THFF). ASME B16.5 Class 150-900, NPT (ASME B1.20.1) & BSP/BSPT threads, EN 10204 3.1 MTC. Request a quote.",
+    "h1": "Threaded Flange Manufacturer in India — NPT & BSP Screwed Flanges",
     "priority": "P1"
   },
   "/products/flanges/lap-joint-flange/": {
-    "title": "LJ / LJFF Flange: Lap Joint Flange & Stub End | ASME B16.5",
-    "description": "LJ = lap joint flange, LJFF = lap joint flat face. How it works with a stub end, B16.5 Class 150-2500, A105 backing flange, SS or duplex stub end. 3.1 MTC.",
-    "h1": "Lap Joint Flange (LJ / LJFF) Manufacturer",
+    "crumb": "Lap Joint Flange",
+    "title": "Lap Joint Flange Manufacturer India | LJFF Stub Ends",
+    "description": "Lap joint flange manufacturer in India for LJFF backing flanges and stub ends. ASME B16.5 Class 150-2500, B16.9 and MSS SP-43 stub ends, 3.1 MTC. Get a quote.",
+    "h1": "Lap Joint Flange Manufacturer in India",
     "priority": "P1"
   },
   "/products/flanges/long-weld-neck-flange/": {
-    "title": "Long Weld Neck (LWN) Flanges for Vessel & Exchanger Nozzles",
-    "description": "LWN long weld neck flanges for vessel and exchanger nozzles: barrel and heavy-barrel, A105, F316L, F11, to Class 2500, made to your neck length and bore.",
-    "h1": "Long Weld Neck Flange Manufacturer (LWN)",
+    "crumb": "Long Weld Neck Flange",
+    "title": "Long Weld Neck Flange Manufacturer India | LWN Nozzles",
+    "description": "Long weld neck flange manufacturer in Mumbai for vessel and heat exchanger nozzles. ASME B16.5 Class 150–2500, LWN, HB and E barrels. Request a written quote.",
+    "h1": "Long Weld Neck Flange Manufacturer in India for Vessel and Heat Exchanger Nozzles",
     "priority": "P1"
   },
   "/products/buttweld-fittings/": {
@@ -225,15 +233,17 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/buttweld-fittings/concentric-reducer/": {
-    "title": "Concentric Reducer Manufacturer | ASME B16.9 | Remax Forge",
-    "description": "Concentric reducers seamless & welded, ASME B16.9, SS 304/316L, CS A234 WPB, alloy. 1/2\"-48\", all schedules. Mumbai factory-direct, MTC 3.1.",
-    "h1": "Concentric Reducer Manufacturer (ASME B16.9)",
+    "crumb": "Concentric Reducer",
+    "title": "Concentric Reducer Manufacturer India | ASME B16.9",
+    "description": "ASME B16.9 concentric reducer manufacturer in India. Seamless & welded 1/2\"–48\", Sch 10S–XXS in CS, SS 304/316L, Alloy & Duplex with 3.1 MTC. Request quote.",
+    "h1": "Concentric Reducer Manufacturer in India (ASME B16.9)",
     "priority": "P1"
   },
   "/products/buttweld-fittings/eccentric-reducer/": {
-    "title": "Eccentric Reducer Manufacturer | GAD Drawing | Remax Forge",
-    "description": "Eccentric reducers ASME B16.9 with free GAD/dimension drawings. Flat-side-up/down guidance, SS/CS/alloy, 1/2\"-48\". Written quote from Mumbai.",
-    "h1": "Eccentric Reducer Manufacturer (with GAD Drawing)",
+    "crumb": "Eccentric Reducer",
+    "title": "Eccentric Reducer Manufacturer India | ASME B16.9",
+    "description": "ASME B16.9 eccentric reducer manufacturer in India. Flat-on-top (FOT) pump suction & flat-on-bottom (FOB) rack transitions, 1/2\"–48\", 3.1 MTC. Request quote.",
+    "h1": "Eccentric Reducer Manufacturer in India (ASME B16.9)",
     "priority": "P1"
   },
   "/products/buttweld-fittings/reducing-tee/": {
@@ -516,9 +526,10 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/stainless-steel-316-flanges/": {
-    "title": "SS 316/316L Flanges: A182 F316 vs F316L, Class 150-2500",
-    "description": "ASTM A182 F316, F316L and dual-certified 316/316L flanges in every flange type, Class 150-2500, 3.1 MTC. Which grade to order, and when to move to duplex.",
-    "h1": "Stainless Steel 316/316L Flanges — ASTM A182 F316/F316L",
+    "crumb": "SS 316L Flanges",
+    "title": "SS 316L Forged Flanges Manufacturer India | A182",
+    "description": "SS 316L forged flanges manufacturer in India. ASTM A182 F316, F316L and dual-certified 316/316L, Class 150-2500, ASME B16.5, B16.47 and EN 1092-1. Get a quote.",
+    "h1": "SS 316L Forged Flanges Manufacturer in India",
     "priority": "P1"
   },
   "/materials/stainless-steel-321-347-flanges/": {
@@ -534,9 +545,10 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/super-duplex-2507-flanges/": {
-    "title": "F53 Super Duplex 2507 Flanges (UNS S32750), Class 150-2500",
-    "description": "ASTM A182 F53 (UNS S32750) super duplex flanges, PREN 40+, for sour gas, subsea tie-ins, firewater and warm seawater lines. Class 150-2500, 3.1 MTC.",
-    "h1": "Super Duplex 2507 Flanges — ASTM A182 F53 (S32750)",
+    "crumb": "Super Duplex 2507 Flanges",
+    "title": "ASTM A182 F53 Super Duplex 2507 Flanges Manufacturer",
+    "description": "ASTM A182 F53 super duplex 2507 flange manufacturer in Mumbai. UNS S32750 chemistry, strength and PREN vs F51 2205 and 316L, for offshore and SWRO service.",
+    "h1": "ASTM A182 F53 Super Duplex 2507 Flanges Manufacturer (UNS S32750)",
     "priority": "P1"
   },
   "/materials/super-duplex-zeron-100-flanges/": {
@@ -546,9 +558,10 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/alloy-steel-f11-f22-flanges/": {
-    "title": "F11 & F22 Alloy Steel Flanges for Power Plant Steam Lines",
-    "description": "ASTM A182 F11 (1.25Cr-0.5Mo) and F22 (2.25Cr-1Mo) flanges for main steam lines, boiler nozzles and hydrocrackers up to 593°C. Class 150-2500, 3.1 MTC.",
-    "h1": "Alloy Steel F11/F22 Flanges — Cr-Mo High-Temperature Grade",
+    "crumb": "F11 and F22 Alloy Steel Flanges",
+    "title": "ASTM A182 F11 F22 Alloy Steel Flanges Manufacturer",
+    "description": "ASTM A182 F11 and F22 alloy steel flange manufacturer in Mumbai. 1.25Cr-0.5Mo and 2.25Cr-1Mo, Class 1, 2 and 3 chemistry and strength tables, EN 10204 3.1 MTC.",
+    "h1": "ASTM A182 F11 and F22 Alloy Steel Flanges Manufacturer",
     "priority": "P1"
   },
   "/materials/alloy-steel-f91-flanges/": {
@@ -588,15 +601,17 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/standards/en-1092-1/": {
-    "title": "EN 1092-1 Flanges | PN Ratings, Types & Grades | Remax",
-    "description": "EN 1092-1 flanges Type 01 to 13, PN 2.5 to PN 400: DIN equivalents, P250GH and 1.4404 grades, PN-to-ASME cross-reference and RFQ checklist.",
-    "h1": "EN 1092-1 European Flange Standard — PN Rating Explained",
+    "crumb": "EN 1092-1 Flanges",
+    "title": "EN 1092-1 Flange Manufacturer & Exporter | PN6-PN100",
+    "description": "EN 1092-1 flange manufacturer and exporter in Mumbai. Types 01, 02, 05, 11, 12 and 13, PN6 to PN100, facings A to H, 3.1 MTC. Request a written quote.",
+    "h1": "EN 1092-1 Flange Manufacturer and Exporter",
     "priority": "P1"
   },
   "/standards/din-2501/": {
-    "title": "DIN 2501 Flanges | PN6-PN40 & EN 1092-1 Equivalents",
-    "description": "DIN 2501 flanges PN 6 to PN 40, DN 10-1000. DIN 2633, 2527 and 2576 mapped to EN 1092-1 types, drilling checks and 3.1 MTC supply. Get a quote.",
-    "h1": "DIN 2501 Flange Standard — Legacy German Reference",
+    "crumb": "DIN 2501 Flanges",
+    "title": "DIN 2501 Flange Manufacturer & Exporter | PN6-PN40",
+    "description": "DIN 2501 flange manufacturer and exporter in Mumbai. PN6 to PN40 mating and bolt-circle reference, DIN 2527, 2576 and 2633 mapped to EN 1092-1. Request a quote.",
+    "h1": "DIN 2501 Flange Manufacturer and Exporter",
     "priority": "P1"
   },
   "/standards/jis-b2220/": {
@@ -1173,14 +1188,16 @@ export const sheet4MetaData = {
     "h1": "NACE Flanges for Sour (H2S) Service"
   },
   "/products/flanges/custom-special-flange-manufacturer/": {
-    "title": "Custom Flange Manufacturer | Made to Drawing | Remax",
-    "description": "Custom and special forged flanges machined to your drawing in Mumbai: special drilling, facing and thickness. EN 10204 3.1 MTC. Get a written quote.",
-    "h1": "Custom and Special Flanges Made to Your Drawing"
+    "crumb": "Custom and Special Flanges",
+    "title": "Custom Forged Flange Manufacturer India | Made to Drawing",
+    "description": "Custom forged flange manufacturer in Mumbai. Non-standard OD, bore, bolt circle and thickness, special drilling and facing, tapped blinds, made to your drawing.",
+    "h1": "Custom Forged Flange Manufacturer in India: Special Flanges Made to Your Drawing"
   },
   "/products/flanges/custom-special-flange-manufacturer": {
-    "title": "Custom Flange Manufacturer | Made to Drawing | Remax",
-    "description": "Custom and special forged flanges machined to your drawing in Mumbai: special drilling, facing and thickness. EN 10204 3.1 MTC. Get a written quote.",
-    "h1": "Custom and Special Flanges Made to Your Drawing"
+    "crumb": "Custom and Special Flanges",
+    "title": "Custom Forged Flange Manufacturer India | Made to Drawing",
+    "description": "Custom forged flange manufacturer in Mumbai. Non-standard OD, bore, bolt circle and thickness, special drilling and facing, tapped blinds, made to your drawing.",
+    "h1": "Custom Forged Flange Manufacturer in India: Special Flanges Made to Your Drawing"
   },
   "/products/flanges/subsea-offshore-flange-manufacturer/": {
     "title": "Flanges for Subsea & Offshore Piping | Remax",
@@ -1229,14 +1246,16 @@ export const sheet4MetaData = {
     "h1": "Forged Socket Weld Fittings Manufacturer"
   },
   "/products/socket-weld-fittings/socket-weld-nipple-fittings/": {
-    "title": "Socket Weld Nipple Fittings | ASME B16.11 | Remax Forge",
-    "description": "High-pressure forged socket weld nipple fittings in carbon steel, stainless steel, and alloy steel. Class 3000# & 6000#, EN 10204 3.1 MTC, factory direct.",
-    "h1": "Socket Weld Nipple Fittings"
+    "crumb": "Socket Weld and Swage Nipples",
+    "title": "Socket Weld Nipple Manufacturer India | ASME B16.11",
+    "description": "ASME B16.11 & MSS SP-95 socket weld and swage nipple manufacturer in India. Class 3000/6000/9000, Sch 80–XXS, PBE/TBE/TOE in A105, F316L, LF2. Get a quote.",
+    "h1": "Socket Weld & Swage Nipple Manufacturer in India (ASME B16.11 / MSS SP-95)"
   },
   "/products/socket-weld-fittings/socket-weld-nipple-fittings": {
-    "title": "Socket Weld Nipple Fittings | ASME B16.11 | Remax Forge",
-    "description": "High-pressure forged socket weld nipple fittings in carbon steel, stainless steel, and alloy steel. Class 3000# & 6000#, EN 10204 3.1 MTC, factory direct.",
-    "h1": "Socket Weld Nipple Fittings"
+    "crumb": "Socket Weld and Swage Nipples",
+    "title": "Socket Weld Nipple Manufacturer India | ASME B16.11",
+    "description": "ASME B16.11 & MSS SP-95 socket weld and swage nipple manufacturer in India. Class 3000/6000/9000, Sch 80–XXS, PBE/TBE/TOE in A105, F316L, LF2. Get a quote.",
+    "h1": "Socket Weld & Swage Nipple Manufacturer in India (ASME B16.11 / MSS SP-95)"
   },
   "/products/socket-weld-fittings/socket-weld-reducer-insert-fittings/": {
     "title": "Socket Weld Reducer Insert Fittings | Remax Forge",
@@ -1399,24 +1418,34 @@ export const sheet4MetaData = {
     "h1": "Import Forged Flanges from India to the UAE"
   },
   "/export/usa/": {
-    "title": "Import Flanges from India to the USA | Remax Forge",
-    "description": "Buying forged flanges from India for US delivery: AD/CVD duty check, HTS 7307 codes, origin marking, inspection and documents. Get a written quote.",
-    "h1": "Import Forged Flanges from India to the USA"
+    "crumb": "USA",
+    "title": "ANSI ASME Forged Flange Exporter to USA | Remax Forge",
+    "description": "Forged ANSI/ASME B16.5 & B16.47 flange exporter from India to the USA. EN 10204 3.1 MTC, HTS 7307, ISPM-15 crating & die-stamped INDIA origin. Request quote.",
+    "h1": "ANSI / ASME Forged Flange Exporter from India to the USA"
   },
   "/export/usa": {
-    "title": "Import Flanges from India to the USA | Remax Forge",
-    "description": "Buying forged flanges from India for US delivery: AD/CVD duty check, HTS 7307 codes, origin marking, inspection and documents. Get a written quote.",
-    "h1": "Import Forged Flanges from India to the USA"
+    "crumb": "USA",
+    "title": "ANSI ASME Forged Flange Exporter to USA | Remax Forge",
+    "description": "Forged ANSI/ASME B16.5 & B16.47 flange exporter from India to the USA. EN 10204 3.1 MTC, HTS 7307, ISPM-15 crating & die-stamped INDIA origin. Request quote.",
+    "h1": "ANSI / ASME Forged Flange Exporter from India to the USA"
+  },
+  "/export/singapore/": {
+    "crumb": "Singapore",
+    "title": "Forged Flanges Exporter to Singapore | ASME, EN & JIS",
+    "description": "Forged flanges exporter from India to Singapore for Jurong Island plants, Tuas shipyards & stockists. ASME B16.5, EN 1092-1, JIS B2220, 3.1 MTC. Get quote.",
+    "h1": "Forged Flanges Manufacturer & Exporter to Singapore"
   },
   "/oil-gas-pipe-fittings/": {
-    "title": "Oil & Gas and Refinery Pipe Fittings & Flanges | NACE",
-    "description": "Pipe fittings and flanges for oil & gas fields, pipelines and refineries: what to order per unit, NACE MR0175 vs MR0103, Class 150-2500. Quote in 30 min.",
-    "h1": "Oil & Gas and Refinery Pipe Fittings & Flanges"
+    "crumb": "Oil and Gas Pipe Fittings",
+    "title": "Oil and Gas Pipe Fittings Manufacturer India | Remax",
+    "description": "Oil and gas pipe fittings manufacturer in India for forged flanges, butt weld and socket weld fittings. A105, LF2, A182, A234 and A420, 3.1 MTC. Get a quote.",
+    "h1": "Oil and Gas Pipe Fittings Manufacturer in India"
   },
   "/oil-gas-pipe-fittings": {
-    "title": "Oil & Gas and Refinery Pipe Fittings & Flanges | NACE",
-    "description": "Pipe fittings and flanges for oil & gas fields, pipelines and refineries: what to order per unit, NACE MR0175 vs MR0103, Class 150-2500. Quote in 30 min.",
-    "h1": "Oil & Gas and Refinery Pipe Fittings & Flanges"
+    "crumb": "Oil and Gas Pipe Fittings",
+    "title": "Oil and Gas Pipe Fittings Manufacturer India | Remax",
+    "description": "Oil and gas pipe fittings manufacturer in India for forged flanges, butt weld and socket weld fittings. A105, LF2, A182, A234 and A420, 3.1 MTC. Get a quote.",
+    "h1": "Oil and Gas Pipe Fittings Manufacturer in India"
   },
   "/tech-info/pipe-dimensions/": {
     "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",

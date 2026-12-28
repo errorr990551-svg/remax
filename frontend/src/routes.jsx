@@ -5,6 +5,19 @@ import { newFlangePagesData } from './assets/data/newFlangePagesData.js';
 import { lazyPage } from './lazyPage.jsx';
 import { loadExportCountry } from './assets/data/exportCities.js';
 import { loadIndiaCity } from './assets/data/indiaCities.js';
+import { mdPages } from './assets/content/pages.js';
+
+// Pages written in markdown (assets/content): the text is loaded with the page chunk, so the first render never suspends.
+const mdPage = (path) => {
+  let page; // one promise, so the page keeps one component identity
+  return lazyPage(() => (page ||= Promise.all([import('./assets/pages/MarkdownPage.jsx'), mdPages[path]()])
+    .then(([mod, markdown]) => {
+      const MarkdownPage = mod.default;
+      return { default: () => <MarkdownPage markdown={markdown} /> };
+    })));
+};
+const ExportSingapore = mdPage('/export/singapore/');
+const CustomSpecialFlange = mdPage('/products/flanges/custom-special-flange-manufacturer/');
 
 // Every page is its own chunk so a visit only downloads the code (and data files) that page needs.
 const Home = lazyPage(() => import('./assets/pages/Home.jsx'));
@@ -23,14 +36,14 @@ const ExportCityPage = lazyPage((p) => Promise.all([
   import('./assets/pages/ExportCityPage.jsx'),
   p?.countrySlug && loadExportCountry(p.countrySlug),
 ]).then(([m]) => m));
-const WeldNeck = lazyPage(() => import('./assets/pages/products/flanges/WeldNeck.jsx'));
-const SlipOn = lazyPage(() => import('./assets/pages/products/flanges/SlipOn.jsx'));
-const SocketWeld = lazyPage(() => import('./assets/pages/products/flanges/SocketWeld.jsx'));
-const Threaded = lazyPage(() => import('./assets/pages/products/flanges/Threaded.jsx'));
-const Blind = lazyPage(() => import('./assets/pages/products/flanges/Blind.jsx'));
-const LapJoint = lazyPage(() => import('./assets/pages/products/flanges/LapJoint.jsx'));
-const LongWeldNeck = lazyPage(() => import('./assets/pages/products/flanges/LongWeldNeck.jsx'));
-const SpectacleBlind = lazyPage(() => import('./assets/pages/products/flanges/SpectacleBlind.jsx'));
+const WeldNeck = mdPage('/products/flanges/weld-neck-flange/');
+const SlipOn = mdPage('/products/flanges/slip-on-flange/');
+const SocketWeld = mdPage('/products/flanges/socket-weld-flange/');
+const Threaded = mdPage('/products/flanges/threaded-flange/');
+const Blind = mdPage('/products/flanges/blind-flange/');
+const LapJoint = mdPage('/products/flanges/lap-joint-flange/');
+const LongWeldNeck = mdPage('/products/flanges/long-weld-neck-flange/');
+const SpectacleBlind = mdPage('/products/flanges/spectacle-blind-flange/');
 const FlangesCategoryHub = lazyPage(() => import('./assets/pages/products/flanges/FlangesCategoryHub.jsx'));
 const CommercialFlangePage = lazyPage(() => import('./assets/pages/products/flanges/CommercialFlangePage.jsx'));
 const AboutUs = lazyPage(() => import('./assets/pages/AboutUs.jsx'));
@@ -63,10 +76,10 @@ const SeriesAVsSeriesB = lazyPage(() => import('./assets/pages/blogs/SeriesAVsSe
 const DinVsEn = lazyPage(() => import('./assets/pages/blogs/DinVsEn.jsx'));
 const DuplexVs316 = lazyPage(() => import('./assets/pages/blogs/DuplexVs316.jsx'));
 const ForgedVsWrought = lazyPage(() => import('./assets/pages/blogs/ForgedVsWrought.jsx'));
-const OilGasLanding = lazyPage(() => import('./assets/pages/OilGasLanding.jsx'));
+const OilGasLanding = mdPage('/oil-gas-pipe-fittings/');
 const PipeDimensions = lazyPage(() => import('./assets/pages/tech-info/PipeDimensions.jsx'));
 const ExportUAE = lazyPage(() => import('./assets/pages/ExportUAE.jsx'));
-const ExportUSA = lazyPage(() => import('./assets/pages/ExportUSA.jsx'));
+const ExportUSA = mdPage('/export/usa/');
 const BrochureGating = lazyPage(() => import('./assets/pages/BrochureGating.jsx'));
 const Quality = lazyPage(() => import('./assets/pages/Quality.jsx'));
 const ChemicalComposition = lazyPage(() => import('./assets/pages/tech-info/ChemicalComposition.jsx'));
@@ -91,8 +104,8 @@ const ButtWeldTeeFittings = lazyPage(() => import('./assets/pages/products/buttW
 const ReducingTee = lazyPage(() => import('./assets/pages/products/buttWeldFittings/ReducingTee.jsx'));
 const StraightTee = lazyPage(() => import('./assets/pages/products/buttWeldFittings/StraightTee.jsx'));
 const ButtWeldReducersFittings = lazyPage(() => import('./assets/pages/products/buttWeldFittings/ButtWeldReducersFittings.jsx'));
-const ConcentricReducer = lazyPage(() => import('./assets/pages/products/buttWeldFittings/ConcentricReducer.jsx'));
-const EccentricReducer = lazyPage(() => import('./assets/pages/products/buttWeldFittings/EccentricReducer.jsx'));
+const ConcentricReducer = mdPage('/products/buttweld-fittings/concentric-reducer/');
+const EccentricReducer = mdPage('/products/buttweld-fittings/eccentric-reducer/');
 const OvalCaps = lazyPage(() => import('./assets/pages/products/buttWeldFittings/OvalCaps.jsx'));
 const SocketWeldCoupling = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldCoupling.jsx'));
 const SocketWeldUnion = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldUnion.jsx'));
@@ -102,7 +115,7 @@ const SocketWeldLateralTee = lazyPage(() => import('./assets/pages/products/sock
 const SocketWeldCross = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldCross.jsx'));
 const SocketWeldCap = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldCap.jsx'));
 const SocketWeldReducerInsert = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldReducerInsert.jsx'));
-const SocketWeldNipple = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldNipple.jsx'));
+const SocketWeldNipple = mdPage('/products/socket-weld-fittings/socket-weld-nipple-fittings/');
 const SocketWeldBushing = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldBushing.jsx'));
 const SocketWeldPlug = lazyPage(() => import('./assets/pages/products/socketWeldFittings/SocketWeldPlug.jsx'));
 const MarketArea = lazyPage(() => import('./assets/pages/MarketArea.jsx'));
@@ -117,20 +130,20 @@ const IndiaStateHub = lazyPage(() => import('./assets/pages/IndiaStateHub.jsx'))
 const MarketAreaIndex = lazyPage(() => import('./assets/pages/MarketAreaIndex.jsx'));
 const CarbonSteelFlanges = lazyPage(() => import('./assets/pages/materials/CarbonSteelFlanges.jsx'));
 const SS304Flanges = lazyPage(() => import('./assets/pages/materials/SS304Flanges.jsx'));
-const SS316Flanges = lazyPage(() => import('./assets/pages/materials/SS316Flanges.jsx'));
+const SS316Flanges = mdPage('/materials/stainless-steel-316-flanges/');
 const SS321347Flanges = lazyPage(() => import('./assets/pages/materials/SS321347Flanges.jsx'));
 const Duplex2205Flanges = lazyPage(() => import('./assets/pages/materials/Duplex2205Flanges.jsx'));
-const SuperDuplex2507Flanges = lazyPage(() => import('./assets/pages/materials/SuperDuplex2507Flanges.jsx'));
+const SuperDuplex2507Flanges = mdPage('/materials/super-duplex-2507-flanges/');
 const SuperDuplexZeron100Flanges = lazyPage(() => import('./assets/pages/materials/SuperDuplexZeron100Flanges.jsx'));
-const AlloySteelF11F22Flanges = lazyPage(() => import('./assets/pages/materials/AlloySteelF11F22Flanges.jsx'));
+const AlloySteelF11F22Flanges = mdPage('/materials/alloy-steel-f11-f22-flanges/');
 const AlloySteelF91Flanges = lazyPage(() => import('./assets/pages/materials/AlloySteelF91Flanges.jsx'));
 const Inconel625Flanges = lazyPage(() => import('./assets/pages/materials/Inconel625Flanges.jsx'));
 const HastelloyC276Flanges = lazyPage(() => import('./assets/pages/materials/HastelloyC276Flanges.jsx'));
 const Monel400Flanges = lazyPage(() => import('./assets/pages/materials/Monel400Flanges.jsx'));
 const AsmeB165Standard = lazyPage(() => import('./assets/pages/standards/AsmeB165Standard.jsx'));
 const AsmeB1647Standard = lazyPage(() => import('./assets/pages/standards/AsmeB1647Standard.jsx'));
-const En10921Standard = lazyPage(() => import('./assets/pages/standards/En10921Standard.jsx'));
-const Din2501Standard = lazyPage(() => import('./assets/pages/standards/Din2501Standard.jsx'));
+const En10921Standard = mdPage('/standards/en-1092-1/');
+const Din2501Standard = mdPage('/standards/din-2501/');
 const JisB2220Standard = lazyPage(() => import('./assets/pages/standards/JisB2220Standard.jsx'));
 const Bs10Bs4504Standard = lazyPage(() => import('./assets/pages/standards/Bs10Bs4504Standard.jsx'));
 const OilAndGasIndustry = lazyPage(() => import('./assets/pages/industries/OilAndGasIndustry.jsx'));
@@ -305,6 +318,8 @@ export const appRoutes = (
     <Route path='/export/uae/' element={<ExportUAE />} />
     <Route path='/export/usa' element={<ExportUSA />} />
     <Route path='/export/usa/' element={<ExportUSA />} />
+    <Route path='/export/singapore' element={<ExportSingapore />} />
+    <Route path='/export/singapore/' element={<ExportSingapore />} />
 
     {/* Categories */}
     <Route path='/products/socket-weld-fittings' element={<SocketWeldFittingsCategory />} />
@@ -425,8 +440,11 @@ export const appRoutes = (
     <Route path='/products/flanges/spectacle-blind-flange' element={<SpectacleBlind />} />
     <Route path='/products/flanges/spectacle-blind-flange/' element={<SpectacleBlind />} />
 
-    {/* 52 New Commercial Flange Pages */}
-    {Object.keys(newFlangePagesData).map((pathKey) => {
+    <Route path='/products/flanges/custom-special-flange-manufacturer' element={<CustomSpecialFlange />} />
+    <Route path='/products/flanges/custom-special-flange-manufacturer/' element={<CustomSpecialFlange />} />
+
+    {/* 52 New Commercial Flange Pages (the ones now written in markdown have their own routes above) */}
+    {Object.keys(newFlangePagesData).filter((pathKey) => !mdPages[pathKey.replace(/\/?$/, '/')]).map((pathKey) => {
       const noSlash = pathKey.endsWith('/') ? pathKey.slice(0, -1) : pathKey;
       const slash = pathKey.endsWith('/') ? pathKey : `${pathKey}/`;
       return (

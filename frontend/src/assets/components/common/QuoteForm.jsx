@@ -8,6 +8,7 @@ import { exampleFor, pageSubject, slugWords } from '../../services/pageSubject.j
 import { updateDraft, useQuoteDraft } from '../../services/quoteDraft.js';
 import { trackLead, trackStep } from '../../services/trackLead.js';
 import QuoteIncentive, { IncentiveTerms } from './QuoteIncentive.jsx';
+import { isMdPage } from '../../content/pages.js';
 
 // The one quote form of the site: in the popup, on the pages, on the contact page. A fix here works everywhere.
 // Only name, phone and email are required (CLAUDE.md: a submit must send these three). Everything the buyer has to do
@@ -78,8 +79,9 @@ const check = ({ name, phone, email }) => {
 };
 
 // title: '' where the page around the form already has a heading
-const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClose, badges = true }) => {
+const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClose, badges: promo = true }) => {
   const { pathname } = useLocation();
+  const badges = promo && !isMdPage(pathname);
   const { isUnlocked } = useQuotePopup();
   const draft = useQuoteDraft();
   const [errors, setErrors] = useState({});

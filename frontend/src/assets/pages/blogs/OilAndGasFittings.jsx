@@ -141,7 +141,7 @@ const OilAndGasFittings = () => {
               <li><strong>Chemistry:</strong> Restrictions on Carbon Equivalent (CE), sulfur, and phosphorus.</li>
             </ul>
             <p className="text-slate-600 leading-relaxed -mt-6 mb-10">
-              Inside a refinery the governing document is usually <strong>NACE MR0103 / ISO 17945</strong>, not MR0175. It covers refinery equipment and piping, puts more weight on welding, and decides whether a stream is sour by different rules, so a fitting certified to MR0175 is not automatically compliant with MR0103. See <Link to="/oil-gas-pipe-fittings/#refinery" className="text-[#D71920] font-semibold hover:underline">what each refinery unit needs</Link>.
+              Inside a refinery the governing document is usually <strong>NACE MR0103 / ISO 17945</strong>, not MR0175. It covers refinery equipment and piping, puts more weight on welding, and decides whether a stream is sour by different rules, so a fitting certified to MR0175 is not automatically compliant with MR0103. See <Link to="/oil-gas-pipe-fittings/" className="text-[#D71920] font-semibold hover:underline">what each refinery unit needs</Link>.
             </p>
 
 
