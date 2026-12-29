@@ -107,6 +107,10 @@ async function run() {
     urls.push(match[1] || '/');
   }
 
+  // Live pages left out of the sitemap because their canonical is another page
+  const { exportCitiesData } = await import('./src/assets/data/exportCitiesData.js');
+  for (const c of Object.values(exportCitiesData)) if (c.canonicalUrl && !urls.includes(c.url)) urls.push(c.url);
+
   console.log(`Found ${urls.length} URLs in sitemap to pre-render.`);
 
   // Support fast skip if SKIP_PRERENDER is enabled

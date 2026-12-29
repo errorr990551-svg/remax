@@ -20802,6 +20802,8 @@ export const exportCitiesData = {
     "countrySlug": "singapore",
     "citySlug": "singapore",
     "url": "/export/singapore/singapore/",
+    "canonicalUrl": "/export/singapore/",
+    "primaryLabel": "Export to Singapore",
     "h1": "Flange Supplier in Singapore, Singapore",
     "metaTitle": "Flange Supplier in Singapore, Singapore | Remax Forge",
     "metaDescription": "Flanges for Singapore's marine, offshore and process industries: weld neck, slip-on and blind flanges to ASME B16.5 with 3.1 MTC. Get a quote.",

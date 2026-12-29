@@ -103,6 +103,11 @@ const ExportHubPage = ({ slugOverride }) => {
             <h1 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white leading-tight">
               {hub.h1}
             </h1>
+            {hub.primaryUrl && (
+              <Link to={hub.primaryUrl} className="mt-4 inline-flex justify-self-start items-center gap-2 px-4 py-2 rounded-lg bg-white/10 border border-white/20 text-sm font-semibold text-white hover:bg-white/20 transition-colors">
+                Main page: {hub.primaryLabel} <ArrowRight size={16} />
+              </Link>
+            )}
             <HeroQuote />
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl">
               {content?.intro || `ISO 9001:2015 certified manufacturer supplying ASME B16.5, B16.47 and EN 1092-1 forged flanges from our Mumbai works to industrial projects in ${hub.country}.`}

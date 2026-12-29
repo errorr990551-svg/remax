@@ -43,7 +43,7 @@ const PipeFittingsManufacturerinIndia = () => {
     { label: "Pressure Classes", value: "Up to Class 2500 for flanges; 2000#, 3000#, 6000# and 9000# for forged fittings" },
     { label: "Certification & Testing", value: "ISO 9001:2015 quality system; EN 10204 3.1 MTC with every lot; 100% PMI on alloy and stainless lots; hydrostatic, UT, RT and MPI on request; NACE MR0175 hardness-controlled material on request; third-party inspection (SGS, BV, TUV) witnessed on request" },
     { label: "Lead Time", value: "Ex-stock sizes dispatched in 24–48 hours; made-to-order and special grades typically 7–14 days" },
-    { label: "Export Markets", value: "UAE, Saudi Arabia, Qatar, USA, UK, Germany, Singapore, Australia and more" },
+    { label: "Export Markets", value: <>UAE, Saudi Arabia, Qatar, USA, UK, Germany, <Link to="/export/singapore/" className="text-[#B3141A] hover:underline">Singapore</Link>, Australia and more</> },
   ];
 
   return (

@@ -76,6 +76,7 @@ const MetaTags = ({
     }
     setLinkTag('canonical', targetCanonical);
     setPropertyTag('og:url', targetCanonical);
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((l) => l.setAttribute('href', targetCanonical));
 
   }, [title, description, canonical, robots, author, publisher]);
 

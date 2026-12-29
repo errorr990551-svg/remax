@@ -73,7 +73,7 @@ function generateSitemap() {
       .filter(city => !redirectedCities.includes(city.toLowerCase()))
       .map(city => normalizeUrl(`/${city}`));
     const exportHubRoutes = Object.values(exportHubsData).map(h => normalizeUrl(h.url));
-    const exportCityRoutes = Object.values(exportCitiesData).map(c => normalizeUrl(c.url));
+    const exportCityRoutes = Object.values(exportCitiesData).filter(c => !c.canonicalUrl).map(c => normalizeUrl(c.url));
     
     // Combine all URLs, filter out any redirected routes and thank-you pages, and deduplicate into canonical set
     const allNormUrls = [...routes, ...newFlangeRoutes, ...cityRoutes, ...exportHubRoutes, ...exportCityRoutes]

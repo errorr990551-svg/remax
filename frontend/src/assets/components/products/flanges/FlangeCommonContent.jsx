@@ -459,7 +459,7 @@ export const ExportMarkets = () => {
     { region: "Middle East", countries: "UAE (Dubai, Abu Dhabi), Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Iraq, Iran" },
     { region: "Africa", countries: "Nigeria (Lagos, Port Harcourt), Ghana, South Africa, Egypt, Kenya, Libya" },
     { region: "Europe", countries: "Germany, Italy, Netherlands, Norway (Stavanger), Spain, France, UK" },
-    { region: "Asia-Pacific", countries: "Singapore, Malaysia, Indonesia, Vietnam, Australia, South Korea, Japan" },
+    { region: "Asia-Pacific", countries: <><Link to="/export/singapore/" className="text-[#B3141A] hover:underline">Singapore</Link>, Malaysia, Indonesia, Vietnam, Australia, South Korea, Japan</> },
     { region: "Central Asia", countries: "Kazakhstan, Azerbaijan, Turkmenistan" }
   ];
 

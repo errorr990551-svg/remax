@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { ShieldCheck, ArrowRight, CheckCircle2, Factory, Award, Truck, ChevronDown, ChevronUp, Home, HelpCircle, Calculator, FileText, MapPin, ClipboardList, Scale } from 'lucide-react';
 import MetaTags from '../components/common/MetaTags.jsx';
+import { exportHubsData } from '../data/exportHubsData.js';
 import { PageSchema } from '../components/common/usePageSchema.js';
 import { getExportCountry } from '../data/exportCities.js';
 import flangeDimensions from '../data/flange_dimensions.json';
@@ -68,7 +69,7 @@ const ExportCityPage = () => {
 
   return (
     <div className="w-full font-sans bg-slate-50 min-h-screen text-slate-800">
-      <MetaTags title={cityData.metaTitle} description={cityData.metaDescription} keywords={cityData.keywords} robots="index, follow" />
+      <MetaTags title={cityData.metaTitle} description={cityData.metaDescription} keywords={cityData.keywords} robots="index, follow" canonical={cityData.canonicalUrl && `https://remaxforge.com${cityData.canonicalUrl}`} />
       <PageSchema schemas={[faqSchema]} />
 
       {/* Hero */}
@@ -90,6 +91,11 @@ const ExportCityPage = () => {
               <Truck size={14} /> Factory-direct flanges for {cityData.city}
             </div>
             <h1 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white leading-tight">{cityData.h1}</h1>
+            {cityData.canonicalUrl && (
+              <Link to={cityData.canonicalUrl} className="mt-4 inline-flex justify-self-start items-center gap-2 px-4 py-2 rounded-lg bg-white/10 border border-white/20 text-sm font-semibold text-white hover:bg-white/20 transition-colors">
+                Main page: {cityData.primaryLabel} <ArrowRight size={16} />
+              </Link>
+            )}
             <HeroQuote />
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl">
               {cityData.intro || `Buy forged flanges for projects in ${cityData.city}, ${cityData.country} direct from the manufacturer. Remax Forge & Fittings forges and machines flanges at its Mumbai works to ${cityData.standards || 'ASME B16.5 / B16.47'}, and ships them with EN 10204 3.1 mill test certificates.`}
@@ -253,7 +259,7 @@ const ExportCityPage = () => {
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3">
               <h2 className="font-bold text-slate-900 text-sm">Related</h2>
               <ul className="space-y-2 text-sm">
-                <li><Link to={`/export/${cityData.countrySlug}/`} className="text-red-700 hover:underline">Flange supplier in {cityData.country}</Link></li>
+                <li><Link to={exportHubsData[cityData.countrySlug]?.primaryUrl || `/export/${cityData.countrySlug}/`} className="text-red-700 hover:underline">Flange supplier in {cityData.country}</Link></li>
                 <li><Link to="/standards/asme-b16-5/" className="text-red-700 hover:underline">ASME B16.5 flange standard</Link></li>
                 <li><Link to="/standards/asme-b16-47/" className="text-red-700 hover:underline">ASME B16.47 large-diameter flanges</Link></li>
                 <li><Link to="/products/flanges/sour-service-nace-flange/" className="text-red-700 hover:underline">NACE MR0175 sour service flanges</Link></li>

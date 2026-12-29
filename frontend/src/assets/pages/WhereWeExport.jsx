@@ -95,7 +95,7 @@ const WhereWeExport = () => {
                       {countryCities.slice(0, 4).map(c => (
                         <Link
                           key={c.citySlug}
-                          to={c.url}
+                          to={c.canonicalUrl || c.url}
                           className="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2 py-0.5 rounded transition-colors"
                         >
                           {c.city}
@@ -109,7 +109,7 @@ const WhereWeExport = () => {
                 </div>
 
                 <Link
-                  to={hub.url}
+                  to={hub.primaryUrl || hub.url}
                   className="mt-2 w-full py-2.5 bg-slate-900 hover:bg-red-600 text-white text-xs font-semibold rounded-xl flex items-center justify-center gap-1.5 transition-colors"
                 >
                   Explore {hub.country} Hub <ArrowRight size={14} />

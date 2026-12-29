@@ -18,7 +18,7 @@ function exportCitiesSplit() {
       const part = id.slice(V.length + 1)
       const countries = [...new Set(Object.keys(all).map((k) => k.split('/')[0]))]
       if (part === 'index') {
-        const index = Object.values(all).map(({ city, citySlug, countrySlug, url }) => ({ city, citySlug, countrySlug, url }))
+        const index = Object.values(all).map(({ city, citySlug, countrySlug, url, canonicalUrl }) => ({ city, citySlug, countrySlug, url, canonicalUrl }))
         return `export const exportCityIndex = ${JSON.stringify(index)};`
       }
       if (part === 'loaders') {

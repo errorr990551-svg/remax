@@ -38,7 +38,7 @@ const ButtweldFittingsExporterinIndia = () => {
   const specsRows = [
     { label: "Size Range", value: '1/2" to 48" NB, Schedule 10 to XXS; seamless up to 24", welded above' },
     { label: "Export Standards", value: "ASME B16.9, MSS SP-75, MSS SP-43, EN 10253, DIN 2605 / 2615 / 2616" },
-    { label: "Key Markets", value: "UAE, Saudi Arabia, Qatar, Oman, Kuwait, USA, UK, Germany, Netherlands, Singapore, Australia" },
+    { label: "Key Markets", value: <>UAE, Saudi Arabia, Qatar, Oman, Kuwait, USA, UK, Germany, Netherlands, <Link to="/export/singapore/" className="text-[#B3141A] hover:underline">Singapore</Link>, Australia</> },
     { label: "Payment Terms", value: "Letter of credit at sight, or advance with balance against bill of lading copy; T/T for repeat customers" },
     { label: "Incoterms", value: "EXW Mumbai, FOB / FCA Nhava Sheva, CFR or CIF destination port" },
     { label: "Testing", value: "100% PMI on alloy and stainless lots, dimensional and visual inspection on every lot; hydrostatic, UT, RT, MPI, hardness and impact tests when the order specifies them" },
