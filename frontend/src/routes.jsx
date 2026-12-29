@@ -44,6 +44,7 @@ const AlloySteelPowerGen = lazyPage(() => import('./assets/pages/blogs/AlloyStee
 const Hardox400Vs450 = lazyPage(() => import('./assets/pages/blogs/Hardox400Vs450.jsx'));
 const FlangePressureClassGuide = lazyPage(() => import('./assets/pages/blogs/FlangePressureClassGuide.jsx'));
 const WeldNeckVsSlipOn = lazyPage(() => import('./assets/pages/blogs/WeldNeckVsSlipOn.jsx'));
+const LapJointVsWeldNeck = lazyPage(() => import('./assets/pages/blogs/LapJointVsWeldNeck.jsx'));
 const AsmeB165VsB1647 = lazyPage(() => import('./assets/pages/blogs/AsmeB165VsB1647.jsx'));
 const A105VsA350LF2 = lazyPage(() => import('./assets/pages/blogs/A105VsA350LF2.jsx'));
 const MtcEN10204Guide = lazyPage(() => import('./assets/pages/blogs/MtcEN10204Guide.jsx'));
@@ -67,6 +68,7 @@ const OilGasLanding = lazyPage(() => import('./assets/pages/OilGasLanding.jsx'))
 const PipeDimensions = lazyPage(() => import('./assets/pages/tech-info/PipeDimensions.jsx'));
 const ExportUAE = lazyPage(() => import('./assets/pages/ExportUAE.jsx'));
 const ExportUSA = lazyPage(() => import('./assets/pages/ExportUSA.jsx'));
+const ExportDuqm = lazyPage(() => import('./assets/pages/ExportDuqm.jsx'));
 const BrochureGating = lazyPage(() => import('./assets/pages/BrochureGating.jsx'));
 const Quality = lazyPage(() => import('./assets/pages/Quality.jsx'));
 const ChemicalComposition = lazyPage(() => import('./assets/pages/tech-info/ChemicalComposition.jsx'));
@@ -352,6 +354,8 @@ export const appRoutes = (
     <Route path='/blogs/flange-pressure-class-guide/' element={<FlangePressureClassGuide />} />
     <Route path='/blogs/weld-neck-vs-slip-on-flange' element={<WeldNeckVsSlipOn />} />
     <Route path='/blogs/weld-neck-vs-slip-on-flange/' element={<WeldNeckVsSlipOn />} />
+    <Route path='/blogs/lap-joint-vs-weld-neck-flange' element={<LapJointVsWeldNeck />} />
+    <Route path='/blogs/lap-joint-vs-weld-neck-flange/' element={<LapJointVsWeldNeck />} />
     <Route path='/blogs/asme-b16-5-vs-b16-47' element={<AsmeB165VsB1647 />} />
     <Route path='/blogs/asme-b16-5-vs-b16-47/' element={<AsmeB165VsB1647 />} />
     <Route path='/blogs/a105-vs-a350-lf2' element={<A105VsA350LF2 />} />
@@ -548,6 +552,8 @@ export const appRoutes = (
     {/* Global Export Routes */}
     <Route path='/export' element={<WhereWeExport />} />
     <Route path='/export/' element={<WhereWeExport />} />
+    <Route path='/export/oman/duqm' element={<ExportDuqm />} />
+    <Route path='/export/oman/duqm/' element={<ExportDuqm />} />
     <Route path='/export/:countrySlug' element={<ExportHubPage />} />
     <Route path='/export/:countrySlug/' element={<ExportHubPage />} />
     <Route path='/export/:countrySlug/:citySlug' element={<ExportCityPage />} />

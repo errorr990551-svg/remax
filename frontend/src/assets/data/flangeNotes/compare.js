@@ -107,33 +107,6 @@ Certificate: EN 10204 3.1`,
     ],
     src: ['b165', 'npt'],
   },
-  '/blogs/lap-joint-vs-weld-neck-flange/': {
-    h1: 'Lap Joint or Weld Neck Flange?',
-    facts: [
-      ['Carbon steel line', 'Weld neck. A lap joint has nothing to save.'],
-      ['Stainless or duplex, low pressure', 'Lap joint from about NPS 4 up'],
-      ['High pressure, heat cycles, vibration', 'Weld neck'],
-      ['Line opened often for cleaning', 'Lap joint: the holes turn to line up'],
-      ['Parts per joint side', 'One for a weld neck, two for a lap joint'],
-    ],
-    alloySaving: { cls: '150', nps: ['2', '3', '4', '6', '8', '10', '12', '16'] },
-    after: 'The stub end adds back some stainless, and its weight depends on the schedule and the length. In thin schedules it is a small part of the weld neck\'s weight.',
-    bulk: ['Work out the saving on your own list', [
-      'Take the large stainless sizes first. For each one ask for two prices: a weld neck in the pipe grade, and a carbon steel lap joint flange with a stub end. The small sizes rarely change the answer.',
-      'Add one more thing to the lap joint side: the coating of the carbon steel ring. Bare steel next to stainless rusts and stains the pipe, and food and pharma plants may not accept it. Where fire is a risk, ask if zinc is allowed, because molten zinc can crack stainless steel.',
-      'If the project has a fixed piping specification, ask for the change in writing. A lap joint is a change of design and not only of price.',
-    ]],
-    order: `1. Weld neck flange, NPS 8, Class 150, RF, Sch 10S, ASTM A182 F316L, ASME B16.5: 40 pcs
-Alternative:
-2. Lap joint flange, NPS 8, Class 150, ASTM A105, finish: painted / galvanised, ASME B16.5: 40 pcs
-3. Stub end, NPS 8, Sch 10S, ASTM A403 WP316L, ASME B16.9: 40 pcs (quote if you can supply)
-Certificate: EN 10204 3.1 for all`,
-    check: [
-      'Lap joint: the flange turns freely behind the stub.',
-      'Weld neck: bore equals the pipe bore.',
-    ],
-    src: ['b165', 'b169', 'lme'],
-  },
   '/blogs/blind-flange-vs-blank-flange/': {
     h1: 'Blind Flange or Blank Flange: Is It the Same Part?',
     facts: [

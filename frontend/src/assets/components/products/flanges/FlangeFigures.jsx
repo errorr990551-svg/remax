@@ -80,20 +80,12 @@ const ratings = ({ cls, temps, groups }) => {
   };
 };
 
-const alloySaving = ({ cls, nps }) => ({
-  title: `Stainless steel in each joint, Class ${cls}`,
-  label: `Weight of a stainless weld neck flange and of a carbon steel lap joint ring, Class ${cls}`,
-  head: ['NPS', 'Weld neck in stainless, kg', 'Lap joint ring in carbon steel, kg'],
-  rows: nps.map((n) => [n, cell('kg', { type: 'W', cls, nps: n, sch: '40', density: 8 }), cell('kg', { type: 'L', cls, nps: n })]),
-  note: 'Weight per flange, worked out from ASME B16.5 dimensions. The lap joint also needs a stub end in stainless, which is not in the table.',
-});
-
 const custom = ({ title, head, rows }) => ({ title, label: title, head, rows });
 
 /** The figures of one page as a BuyerGuide section, or null when the page has none. */
 export const figureSection = (notes) => {
   const make = notes.table ? weights(notes.table) : notes.rings ? ringNumbers(notes.rings) : notes.ratings ? ratings(notes.ratings)
-    : notes.alloySaving ? alloySaving(notes.alloySaving) : notes.custom ? custom(notes.custom) : null;
+    : notes.custom ? custom(notes.custom) : null;
   if (!make) return null;
   const { title, ...t } = make;
   return { id: 'figures', title, body: <><Tbl {...t} />{notes.after && <P>{notes.after}</P>}</> };

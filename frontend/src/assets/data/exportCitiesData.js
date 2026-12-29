@@ -15363,46 +15363,7 @@ export const exportCitiesData = {
     "countrySlug": "oman",
     "citySlug": "duqm",
     "url": "/export/oman/duqm/",
-    "h1": "Flange Supplier in Duqm, Oman",
-    "metaTitle": "Flange Supplier in Duqm, Oman | Remax Forge",
-    "metaDescription": "Flange supplier in Duqm: weld neck, slip-on, blind and RTJ flanges to ASME B16.5 for SEZAD plants and port work, 3.1 MTC. Get a quote.",
-    "keywords": "flange supplier duqm; flange manufacturer for duqm; flange price duqm; flange exporter to oman",
-    "standards": "ASME B16.5 / B16.47",
-    "faqQ2": "How can I get a flange price quote for a project in Duqm?",
-    "faqQ3": "What quality testing is performed before export to Oman?",
-    "calculator": "Yes - flange weight calc",
-    "intro": "Remax Forge supplies forged flanges for plant, port and town building work in Duqm and its Special Economic Zone (SEZAD).",
-    "local": {
-      "region": "Al Wusta Governorate (Wilayat of Duqm)",
-      "paragraphs": [
-        "Duqm is a wilayat of Al Wusta about 550 km from Muscat, with about 12,000 people in 2017. The Special Economic Zone at Duqm (SEZAD) holds the Duqm Refinery site of 900 ha and a 600 ha fishing port with 10 m depth, completed in 2021, and Duqm Airport opened in 2014. Duqm is far from both main cargo ports; the nearest is Port of Salalah, Raysut, roughly 490 km south-west in a straight line.",
-        "Refinery and process work needs Class 300 to 1500, ring-joint faces, A350 LF2 for cold service and hardness limits for sour lines; state them on the RFQ. Fishing port and town work is Class 150 with seawater grades at the quay. Camp and housing contractors need Class 150 water and fire lines, ordered with the plant list."
-      ],
-      "industries": [
-        "Refining and process",
-        "Fishing port services",
-        "Town and camp building"
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Duqm",
-        "https://en.wikipedia.org/wiki/Port_of_Salalah"
-      ],
-      "port": "Port of Salalah, Raysut, roughly 490 km south-west in a straight line (sea freight)"
-    },
-    "faqs": [
-      {
-        "q": "Can you supply RTJ flanges for refinery lines in Duqm?",
-        "a": "Yes. Ring-joint weld necks to ASME B16.5 in Class 600 and above, with the ring number marked. Give the hardness limit for sour service and any impact test temperature."
-      },
-      {
-        "q": "What are the main dimensions of an NPS 6 Class 900 flange?",
-        "a": "Per ASME B16.5 it is 380 mm across with a minimum thickness of 55.6 mm, and takes 12 studs of 1-1/8 in on a 317.5 mm bolt circle; the ring-joint version takes ring R45. Check these against the mating flange before you order."
-      },
-      {
-        "q": "What pressure is an A105 Class 900 flange rated for at 300 °C?",
-        "a": "ASME B16.5 rates it 119.5 bar at 300 °C (material group 1.1), against 153.2 bar up to 38 °C. Rate each joint on the hottest design temperature on its line."
-      }
-    ]
+    "h1": "Flanges and Pipe Fittings Supplier in Duqm, Oman"
   },
   "oman/adam": {
     "tier": "3",

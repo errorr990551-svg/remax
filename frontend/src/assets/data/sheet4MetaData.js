@@ -1115,32 +1115,40 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/lap-joint-vs-weld-neck-flange/": {
-    "title": "Lap Joint vs Weld Neck Flange — When to Choose Each | Remax",
-    "description": "Lap joint vs weld neck flange engineering guide. Stub end mating, cost savings with carbon steel backing on exotic alloy pipe, and bolt alignment ease.",
-    "h1": "Lap Joint or Weld Neck Flange?",
+    "title": "Lap Joint vs Weld Neck Flange: Fit, Cost and When to Use",
+    "description": "Can a lap joint flange bolt to a weld neck? Yes, in the same size and class. See the stainless steel saved per size, heat limits and how to order.",
+    "h1": "Lap Joint vs Weld Neck Flange: Which One Do You Need?",
     "article": {
       "datePublished": "2026-08-19",
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-29"
     }
   },
   "/blogs/lap-joint-vs-weld-neck-flange": {
-    "title": "Lap Joint vs Weld Neck Flange — When to Choose Each | Remax",
-    "description": "Lap joint vs weld neck flange engineering guide. Stub end mating, cost savings with carbon steel backing on exotic alloy pipe, and bolt alignment ease.",
-    "h1": "Lap Joint or Weld Neck Flange?",
+    "title": "Lap Joint vs Weld Neck Flange: Fit, Cost and When to Use",
+    "description": "Can a lap joint flange bolt to a weld neck? Yes, in the same size and class. See the stainless steel saved per size, heat limits and how to order.",
+    "h1": "Lap Joint vs Weld Neck Flange: Which One Do You Need?",
     "article": {
       "datePublished": "2026-08-19",
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-29"
     }
   },
   "/blogs/weld-neck-vs-slip-on-flange/": {
-    "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
-    "description": "Weld neck (WNRF) vs slip-on (SORF): hub design, fatigue strength, cost to buy and to weld, ASME B16.5 pressure limits, and when to specify each.",
-    "h1": "Weld Neck vs. Slip-On Flange: Strength, Fatigue & Cost Analysis"
+    "title": "Weld Neck vs Slip On Flange (WNRF vs SORF): Which to Buy",
+    "description": "WNRF vs SORF flanges: strength, weight chart, welding details, sizes and cost. Can they bolt together? Yes, in the same size and class. Get both quoted.",
+    "h1": "Weld Neck vs Slip On Flange: WNRF or SORF?",
+    "article": {
+      "datePublished": "2026-08-17",
+      "dateModified": "2026-12-29"
+    }
   },
   "/blogs/weld-neck-vs-slip-on-flange": {
-    "title": "Weld Neck vs Slip-On Flange: Strength & Cost Guide | Remax",
-    "description": "Compare Weld Neck (WNRF) vs Slip-On (SORF) flanges. Analysis of fatigue strength, welding costs, pressure limits (ASME B16.5), and engineering selection.",
-    "h1": "Weld Neck vs. Slip-On Flange: Strength, Fatigue & Cost Analysis"
+    "title": "Weld Neck vs Slip On Flange (WNRF vs SORF): Which to Buy",
+    "description": "WNRF vs SORF flanges: strength, weight chart, welding details, sizes and cost. Can they bolt together? Yes, in the same size and class. Get both quoted.",
+    "h1": "Weld Neck vs Slip On Flange: WNRF or SORF?",
+    "article": {
+      "datePublished": "2026-08-17",
+      "dateModified": "2026-12-29"
+    }
   },
   "/blogs/blind-flange-vs-blank-flange/": {
     "title": "Blind Flange vs Blank Flange — Is There a Difference | Remax",
@@ -1395,6 +1403,11 @@ export const sheet4MetaData = {
     "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
     "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
+  },
+  "/export/oman/duqm/": {
+    "title": "Flanges & Pipe Fittings Supplier in Duqm, Oman | Remax",
+    "description": "Flanges and pipe fittings for Duqm, Oman: ASME, PN and JIS sizes, 3.1 certificates, zero duty under CEPA and shipping explained. Get a written quote.",
+    "h1": "Flanges and Pipe Fittings Supplier in Duqm, Oman"
   },
   "/export/uae/": {
     "title": "Import Flanges from India to the UAE | Remax Forge",

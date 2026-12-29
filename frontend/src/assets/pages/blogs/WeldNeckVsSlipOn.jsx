@@ -1,208 +1,284 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { Home, ChevronRight, Clock, User, ArrowLeft, CheckCircle2, AlertTriangle, ShieldCheck } from 'lucide-react';
-import MetaTags from '../../components/common/MetaTags.jsx';
-import TrustBar from '../../components/common/TrustBar.jsx';
-import HeroQuote from '../../components/common/HeroQuote.jsx';
+import BuyerGuide, { A, P, H3, Tbl, Ticks, Steps, Choose, Callout, Fig, OrderText } from '../../components/common/BuyerGuide.jsx';
+import { flangeWeight, kgText, WALL } from '../../data/flangeWeight.js';
+import { B16 } from '../../data/flangeTools.js';
 
-const WeldNeckVsSlipOn = () => {
-  return (
-    <div className="min-h-screen bg-slate-50 pt-20 font-sans">
-      <MetaTags 
-        title="Weld Neck vs Slip On Flange: Differences & When to Use"
-        description="Weld neck (WNRF) vs slip-on (SORF): hub design, fatigue strength, cost to buy and to weld, ASME B16.5 pressure limits, and when to specify each."
-        keywords="weld neck vs slip on flange, WNRF vs SORF, ASME B16.5 flanges, flange fatigue strength, flange cost comparison, piping engineering"
-      />
-      
-      {/* Breadcrumb Header */}
-      <div className="bg-[#0F172A] text-white py-12">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2 text-sm text-slate-400 mb-6">
-            <Link to="/" aria-label="Home" className="hover:text-[#D71920] transition-colors"><Home size={14} aria-hidden="true" /></Link>
-            <ChevronRight size={14} />
-            <Link to="/blogs/" className="hover:text-[#D71920] transition-colors">Blogs</Link>
-            <ChevronRight size={14} />
-            <span className="text-[#f87171] font-medium truncate">Weld Neck vs Slip-On Flange</span>
-          </div>
-          <div className="inline-block bg-[#D71920] text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
-            Flange Engineering & Selection
-          </div>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            Weld Neck vs. Slip-On Flange: Strength, Fatigue, Cost & Application Analysis
-          </h1>
-          <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
-            <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings Technical Team</span>
-            <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME B16.5 Reference</span>
-          </div>
-          <HeroQuote className="mt-6 hidden lg:flex" />
-        </div>
-      </div>
+// Weights and heights come from the ASME B16.5 dimensions in data/flangeTools.js and data/flangeWeight.js.
+// Weld sizes follow ASME B31.3 Figure 328.5.2B, as quoted in the sources below.
 
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        <div className="bg-white rounded-2xl shadow-lg p-6 md:p-12">
-          
-          <div className="prose prose-slate max-w-none">
-            <p className="text-lg text-slate-700 leading-relaxed font-medium mb-6">
-              When designing piping systems under ASME B31.3 or ASME B16.5, selecting between a <strong>Weld Neck Flange (WNRF)</strong> and a <strong>Slip-On Flange (SORF)</strong> is one of the most critical engineering and procurement decisions. While both connect pipes to valves, vessels, and equipment, their mechanical performance, fatigue endurance, welding labor, and total installation costs differ substantially.
-            </p>
-
-            <TrustBar className="my-8" />
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              1. Fundamental Design Differences
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              The primary physical difference lies in the hub geometry and the method of pipe attachment:
-            </p>
-            <div className="grid md:grid-cols-2 gap-6 my-6 not-prose">
-              <div className="bg-slate-50 p-6 rounded-xl border border-slate-200">
-                <h3 className="text-lg font-bold text-[#0F172A] mb-2">Weld Neck Flange (WN)</h3>
-                <p className="text-sm text-slate-600 mb-3">
-                  Features a long, tapered hub that matches the outer diameter and schedule (bore) of the connecting pipe. It is attached via a single full-penetration butt weld.
-                </p>
-                <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Smooth stress transition from flange to pipe</li>
-                  <li>100% volumetric NDT (radiography/ultrasonic) inspectable</li>
-                  <li>Matches pipe ID, eliminating turbulent flow erosion</li>
-                </ul>
-              </div>
-
-              <div className="bg-slate-50 p-6 rounded-xl border border-slate-200">
-                <h3 className="text-lg font-bold text-[#0F172A] mb-2">Slip-On Flange (SO)</h3>
-                <p className="text-sm text-slate-600 mb-3">
-                  Slides over the outside of the pipe. The pipe end is set back approximately 1/4" to 3/8" from the flange face and secured by two fillet welds (one inside, one outside).
-                </p>
-                <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Simpler alignment during field fit-up</li>
-                  <li>Fillet welds cannot be radiographed (PT/MT only)</li>
-                  <li>Crevice between pipe OD and flange bore invites corrosion</li>
-                </ul>
-              </div>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              2. Structural Strength and Fatigue Life Comparison
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Under internal hydrostatic pressure, a slip-on flange has calculated burst strength roughly comparable to a weld neck flange. However, under <strong>external bending moments, mechanical vibration, thermal cycling, and pressure pulsation</strong>, their fatigue behaviors diverge drastically:
-            </p>
-            <div className="overflow-x-auto my-6 not-prose">
-              <table className="w-full text-sm text-left border border-slate-200 rounded-lg overflow-hidden">
-                <thead className="bg-[#0F172A] text-white">
-                  <tr>
-                    <th className="p-3">Mechanical Parameter</th>
-                    <th className="p-3">Weld Neck Flange (WNRF)</th>
-                    <th className="p-3">Slip-On Flange (SORF)</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-200">
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Fatigue Endurance</td>
-                    <td className="p-3 font-bold text-emerald-700">1.0 (Baseline Reference)</td>
-                    <td className="p-3 text-amber-700 font-medium">~0.33 (1/3 of Weld Neck)</td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">Stress Concentration Factor</td>
-                    <td className="p-3 text-slate-700">Low (gradual tapered hub transition)</td>
-                    <td className="p-3 text-slate-700">High (sharp corner at fillet weld toe)</td>
-                  </tr>
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Bending Moment Resistance</td>
-                    <td className="p-3 text-slate-700">Superior across Class 150 to 2500#</td>
-                    <td className="p-3 text-slate-700">Limited; generally restricted to Class 150-300#</td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">Radiographic Examination (RT)</td>
-                    <td className="p-3 text-slate-700">Fully compliant with ASME B31.3 100% RT</td>
-                    <td className="p-3 text-slate-700">Not possible; relies on Magnetic Particle (MT) or Dye Penetrant (PT)</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              3. Procurement vs. Installation Cost Analysis
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Piping estimators frequently make the mistake of looking only at the initial purchase price of the forging. A true Total Installed Cost (TIC) calculation reveals the full economics:
-            </p>
-            <ul className="list-disc pl-6 mb-6 space-y-3 text-slate-600">
-              <li>
-                <strong>Initial Purchase Price:</strong> A slip-on flange forging is typically 20% to 35% cheaper than a weld neck flange of the same nominal size and pressure rating because it uses less raw forged steel.
-              </li>
-              <li>
-                <strong>Welding Labor & Consumables:</strong> A slip-on flange requires <em>two fillet welds</em> (inner bore fillet and outer hub fillet). A weld neck flange requires only <em>one butt weld</em>. In larger pipe sizes (DN 200 / 8" and above), the double fillet welding labor frequently wipes out the initial material savings.
-              </li>
-              <li>
-                <strong>Fit-up & Alignment:</strong> Slip-on flanges require less precision in pipe cutting since the pipe slides inside. Weld neck flanges require precise beveling and pipe squareness to give an even root opening, often 2 to 3 mm. The welding procedure (WPS) sets the exact gap.
-              </li>
-            </ul>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              4. Engineering Selection Guidelines: When to Choose Which
-            </h2>
-            <div className="space-y-4 my-6 not-prose">
-              <div className="p-5 rounded-xl border-l-4 border-emerald-500 bg-emerald-50/50">
-                <h4 className="font-bold text-slate-900 mb-1 flex items-center gap-2">
-                  <CheckCircle2 className="text-emerald-600 w-5 h-5" /> Mandatory Applications for Weld Neck Flanges
-                </h4>
-                <p className="text-sm text-slate-600">
-                  ASME Class 600#, 900#, 1500#, and 2500# systems; severe cyclic temperature or pressure swings; cryogenic and elevated temperature service (&gt; 400°C); hazardous, lethal, or toxic fluids (Category M fluid service under ASME B31.3); high vibration lines near pump discharges or compressor manifolds.
-                </p>
-              </div>
-
-              <div className="p-5 rounded-xl border-l-4 border-blue-500 bg-blue-50/50">
-                <h4 className="font-bold text-slate-900 mb-1 flex items-center gap-2">
-                  <CheckCircle2 className="text-blue-600 w-5 h-5" /> Recommended Applications for Slip-On Flanges
-                </h4>
-                <p className="text-sm text-slate-600">
-                  Low-pressure utility lines (firewater, cooling water, compressed air, low-pressure steam); ASME Class 150# and 300# non-critical services; compact space installations where straight pipe run does not permit a long tapered hub; budget-sensitive commercial HVAC and municipal piping.
-                </p>
-              </div>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              Frequently Asked Questions
-            </h2>
-            <div className="space-y-6 my-6 not-prose">
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">Can you mix weld neck and slip-on flanges on the same pipeline?</h3>
-                <p className="text-sm text-slate-600">
-                  Yes, provided each flange meets the design pressure, temperature, and joint rating of its specific piping class. For example, a weld neck flange is commonly used on a high-pressure pump discharge nozzle, transitioning into slip-on flanges further downstream where operating pressures and vibrations dissipate.
-                </p>
-              </div>
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">Does choosing slip-on vs weld neck affect gasket selection?</h3>
-                <p className="text-sm text-slate-600">
-                  Both flange types use standard ASME B16.5 facing dimensions (Raised Face 125-250 AARH or Ring Type Joint). Spiral wound gaskets, Kammprofile, and ring joint gaskets function identically on both, provided the flange face finish and bolt torque adhere to ASME PCC-1 guidelines.
-                </p>
-              </div>
-            </div>
-
-            {/* CTAs */}
-            <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">
-              <h3 className="text-2xl font-bold mb-3">Order ASME B16.5 Forged Flanges Factory-Direct</h3>
-              <p className="text-slate-300 text-sm max-w-xl mx-auto mb-6">
-                Remax Forge & Fittings manufactures both Weld Neck and Slip-On forged flanges in Carbon Steel (A105), Low-Temp (A350 LF2), Stainless Steel (304/316L), and Duplex with 100% PMI and EN 10204 3.1 certification.
-              </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <Link to="/products/flanges/weld-neck-flange/" className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Weld Neck Flanges
-                </Link>
-                <Link to="/products/flanges/slip-on-flange/" className="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors border border-slate-700">
-                  Slip-On Flanges
-                </Link>
-                <Link to="/contact/" className="bg-white hover:bg-slate-100 text-slate-900 font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Request Custom Quote
-                </Link>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+const QUOTE = {
+  product: 'Weld neck (WNRF) and slip-on (SORF) flanges',
+  message: 'Weld neck (WNRF) / slip-on (SORF) / please quote both: __\nNPS: __, class: __, face: RF / FF / RTJ\nMaterial: ASTM A105 / A182 F304L / A182 F316L / other: __\nFor weld necks, pipe schedule: __\nQuantity: __ pcs\nCertificate: EN 10204 3.1\nDelivery place: __',
+  label: 'Get a quote for WNRF or SORF',
 };
+
+const ORDER = `1. Weld neck flange (WNRF), NPS 8, Class 150, Sch 40, ASTM A105, ASME B16.5: 40 pcs
+2. Slip-on flange (SORF), NPS 8, Class 150, ASTM A105, ASME B16.5: 60 pcs
+3. Slip-on flange (SORF), NPS 4, Class 150, ASTM A105, ASME B16.5: 100 pcs
+For item 1 please also quote the same quantity as SORF.
+Certificate: EN 10204 3.1
+Delivery place:`;
+
+const mm = (nps, key) => Math.round(B16['150'][nps][key][1]);
+const kg = (type, cls, nps) => kgText(flangeWeight({ type, cls, nps }));
+const WEIGHTS = ['1', '2', '3', '4', '6', '8', '10', '12', '16', '20', '24'].map((n) => [`NPS ${n}`, kg('W', '150', n), kg('S', '150', n), kg('W', '300', n), kg('S', '300', n)]);
+
+// Smallest fillets of a slip-on: hub side 1.4 × pipe wall (or the hub thickness, if less), face side the pipe wall or 6 mm
+const FILLETS = ['1', '2', '3', '4', '6', '8', '10', '12'].map((n) => {
+  const wall = WALL[n][0] * 25.4;
+  const { X, A: od } = B16['150'][n];
+  const hub = ((X[0] - od[0]) / 2) * 25.4;
+  return [`NPS ${n}`, wall.toFixed(1), Math.min(1.4 * wall, hub).toFixed(1), Math.min(wall, 6).toFixed(1)];
+});
+
+const sections = [
+  {
+    id: 'compare',
+    title: 'WNRF vs SORF: the differences',
+    body: (
+      <>
+        <P>
+          The letters give the flange type and the face. <strong>WNRF</strong> is a weld neck flange with a raised face. <strong>SORF</strong> is a slip-on flange with a raised face. With a flat face they are called WNFF and SOFF.
+        </P>
+        <Tbl
+          label="Weld neck flange (WNRF) compared with slip-on flange (SORF)"
+          head={['', 'Weld neck (WNRF)', 'Slip-on (SORF)']}
+          rows={[
+            ['How it joins the pipe', 'Butt welded to the end of the pipe', 'Slides over the pipe, then welded'],
+            ['Welds', 'One butt weld', 'Two fillet welds, outside and inside'],
+            ['Weld test', 'Can be radiographed', 'Surface test: dye penetrant or magnetic particle'],
+            ['Bore', 'The same as the inside of the pipe, so you must give the schedule', 'Fits over the outside of the pipe, whatever the schedule'],
+            ['Pressure rating', 'Set by the class and the steel', 'The same, in the same class and steel'],
+            ['Bending, vibration and heat cycles', 'The strongest common type', 'Weaker, with a shorter fatigue life'],
+            ['Classes in ASME B16.5', '150 to 2500', '150 to 1500'],
+            ['Weight, NPS 8 Class 150', `${kg('W', '150', '8')} kg`, `${kg('S', '150', '8')} kg`],
+          ]}
+        />
+        <P>
+          Piping handbooks repeat one rule of thumb. Under internal pressure a slip-on has about two-thirds of the strength of a weld neck, and about one-third of its fatigue life. The class rating is still the same for both. The gap shows when the line bends, shakes, or heats up and cools down again.
+        </P>
+      </>
+    ),
+  },
+  {
+    id: 'connect',
+    title: 'Can SORF and WNRF flanges connect?',
+    body: (
+      <>
+        <Fig
+          src="/images/guides/sorf-slip-on-bolted-to-wnrf-weld-neck-flange.webp"
+          alt="A weld neck flange bolted to a slip-on flange, cut through the middle. The weld neck has one butt weld at the top of its hub. The slip-on has a fillet weld outside at the hub and another inside near the face."
+          caption="A weld neck above and a slip-on below, with one gasket between them."
+        />
+        <P>
+          <strong>Yes.</strong> The bolt circle, the holes, the bolts and the raised face depend on the size and the class, not on the flange type. An NPS 4 Class 150 slip-on and an NPS 4 Class 150 weld neck both have eight 19 mm holes on a 190.5 mm circle.
+        </P>
+        <P>Check these before you bolt the two together:</P>
+        <Ticks
+          items={[
+            'The same NPS and the same class.',
+            <>The same standard. A PN 16 flange does not fit a Class 150 flange. The <A to="/tech-info/flange-compatibility-checker/">compatibility checker</A> shows which pairs do.</>,
+            'The same face, raised face to raised face.',
+            'The steels. If one is carbon steel and the other is stainless, ask your engineer about an insulating gasket.',
+          ]}
+        />
+        <P>
+          You see this joint at pumps and valves, where the maker has already chosen the type on their side. The joint is only as good as its slip-on half, so use the slip-on’s limits for vibration and heat cycles.
+        </P>
+      </>
+    ),
+  },
+  {
+    id: 'when',
+    title: 'Design criteria: when to use WNRF or SORF',
+    body: (
+      <>
+        <Choose cards={[
+          ['Buy a weld neck (WNRF)', [
+            'High pressure. ASME B16.5 has no slip-on in Class 2500, and in Class 1500 only up to NPS 2-1/2',
+            'Lines that heat up and cool down often, such as steam lines that start and stop',
+            'Vibration, next to pumps and compressors',
+            'Any joint that must be radiographed',
+            'Any line where your piping specification asks for it',
+          ]],
+          ['Buy a slip-on (SORF)', [
+            'Cooling water, fire water, compressed air and other utility lines at a steady temperature',
+            'Class 150 and 300 lines where your specification allows it',
+            `Tight places. At NPS 8 Class 150 the slip-on is ${mm('8', 'Yso')} mm high and the weld neck ${mm('8', 'Ywn')} mm`,
+            'Pipe that is cut on site, because the flange slides to where you need it',
+            'Large orders for low-pressure lines, where weight and freight count',
+          ]],
+        ]} />
+        <H3>What ASME B31.3 says about slip-on flanges</H3>
+        <P>The process piping code sets these limits for slip-on flanges:</P>
+        <Ticks
+          items={[
+            'Weld it on both sides if the fluid is flammable, toxic or harmful to people, if erosion, crevice corrosion or cyclic loading is severe, or if the line runs below −101 °C.',
+            'Avoid it where many large temperature cycles are expected, most of all on lines without insulation.',
+            'Under severe cyclic conditions use a weld neck, unless the joint is safeguarded.',
+          ]}
+        />
+        <Callout title="Changing the type is a change of design">
+          <p>If your specification names a weld neck, a cheaper slip-on is not an equal offer. Get your engineer’s approval in writing before you accept it.</p>
+        </Callout>
+      </>
+    ),
+  },
+  {
+    id: 'weight',
+    title: 'WNRF and SORF weight chart, Class 150 and 300',
+    body: (
+      <>
+        <Tbl
+          label="Weight of weld neck and slip-on flanges in kg, Class 150 and Class 300"
+          head={['Size', 'WNRF Class 150', 'SORF Class 150', 'WNRF Class 300', 'SORF Class 300']}
+          rows={WEIGHTS}
+          note="Weight in kg for one flange, worked out from ASME B16.5 dimensions for carbon steel. Weld necks are bored to Sch 40. Use it to plan freight and lifting. The packing list has the real weights."
+        />
+        <P>
+          On 100 flanges of NPS 8 Class 150, slip-ons weigh about 600 kg less than weld necks. On 100 flanges of NPS 2 the difference is only about 60 kg. So on a bulk order, look at the large sizes first.
+        </P>
+        <P>Other types, classes and steels are in the <A to="/tech-info/weight-chart/">flange weight chart</A>.</P>
+      </>
+    ),
+  },
+  {
+    id: 'welding',
+    title: 'SORF welding details to ASME B31.3',
+    body: (
+      <>
+        <P>A weld neck takes one butt weld, which joins the hub and the pipe through the full wall. A slip-on takes two fillet welds: one on the outside at the hub, and one on the inside next to the face.</P>
+        <Steps
+          items={[
+            'Cut the pipe end square and clean it.',
+            'Slide the flange on. Keep the pipe end back from the flange face, so that the inner weld stays below the face. The code gives no figure for this gap.',
+            'Turn the flange until the bolt holes sit on either side of the centre line, and set the face square to the pipe.',
+            'Weld the hub side and the face side to your approved welding procedure.',
+            'Test both welds with dye penetrant or magnetic particles, as your procedure asks.',
+          ]}
+        />
+        <H3>Class 150 SORF: flange to pipe weld size</H3>
+        <Tbl
+          label="Smallest fillet welds of a Class 150 slip-on flange on Schedule 40 pipe to ASME B31.3"
+          head={['Size', 'Pipe wall, mm', 'Hub side, mm', 'Face side, mm']}
+          rows={FILLETS}
+          note="Smallest leg length of each weld on Sch 40 pipe. Hub side: 1.4 times the pipe wall, or the hub thickness if that is less. Face side: the pipe wall or 6 mm, whichever is less. Your welding procedure comes first."
+        />
+        <P>
+          Do not expect a slip-on to save weld metal. At NPS 8 the two fillets above take a little more than one butt weld with a normal 37.5° bevel and a 3 mm gap. The slip-on saves time in another way: it needs no bevel, and it forgives a pipe that was cut a few millimetres short.
+        </P>
+      </>
+    ),
+  },
+  {
+    id: 'cost',
+    title: 'Cost: slip-on vs weld neck vs threaded',
+    body: (
+      <>
+        <P>The price of the flange is only one part of the joint. This table shows where the rest of the money goes.</P>
+        <Tbl
+          label="What drives the cost of a weld neck, slip-on and threaded flange joint"
+          head={['', 'Weld neck', 'Slip-on', 'Threaded']}
+          rows={[
+            ['Steel in the flange, Class 150', 'Most', 'About a fifth to a third less', 'About the same as a slip-on'],
+            ['Pipe end', 'Bevelled, cut to the exact length', 'Cut square', 'Threaded with a die'],
+            ['Welding', 'One butt weld', 'Two fillet welds', 'None, so no hot work permit'],
+            ['Testing', 'Radiograph or ultrasonic test, if asked', 'Surface test', 'No weld to test'],
+            ['Items in the store', 'One for every pipe schedule', 'One for all schedules', 'One for NPT and one for BSPT'],
+            ['Limits', 'None by class', 'Heat cycles and vibration', 'Heat cycles, vibration and leaks at the thread'],
+          ]}
+        />
+        <P>
+          In small sizes the type hardly changes the total. For hundreds of low-pressure joints in NPS 6 and larger, ask for a slip-on price as well. If every weld must be radiographed, the weld neck wins, because a fillet weld cannot give you that picture.
+        </P>
+        <P>For small lines, see <A to="/blogs/socket-weld-vs-threaded-flange/">socket weld or threaded flange</A>.</P>
+      </>
+    ),
+  },
+  {
+    id: 'sizes',
+    title: 'SORF and WNRF standard sizes',
+    body: (
+      <>
+        <Tbl
+          label="Sizes of weld neck and slip-on flanges in ASME B16.5 by class"
+          head={['Class', 'Weld neck (WNRF)', 'Slip-on (SORF)']}
+          rows={[
+            ['150, 300, 400, 600 and 900', 'NPS 1/2 to 24', 'NPS 1/2 to 24'],
+            ['1500', 'NPS 1/2 to 24', 'NPS 1/2 to 2-1/2'],
+            ['2500', 'NPS 1/2 to 12', 'Not made'],
+          ]}
+          note="NPS 24 is DN 600. Above it, ASME B16.47 covers weld necks and blinds up to NPS 60, but no slip-ons."
+        />
+        <P>
+          For the outside diameter, bolt circle and holes of any size, use the <A to="/tech-info/flange-dimension-finder/">flange dimension finder</A>. The pressure each class allows at your temperature is in the <A to="/tech-info/flange-pressure-temperature-rating/">pressure and temperature chart</A>.
+        </P>
+      </>
+    ),
+  },
+  {
+    id: 'order',
+    title: 'How to order WNRF and SORF flanges',
+    body: (
+      <>
+        <Ticks
+          items={[
+            <><strong>Weld neck:</strong> give the pipe schedule. The bore is machined to it.</>,
+            <><strong>Slip-on:</strong> no schedule needed.</>,
+            <><strong>Both:</strong> NPS, class, face, steel, standard, quantity and certificate.</>,
+            <><strong>Not sure?</strong> Ask for both on the same line. The quote then shows the two side by side.</>,
+          ]}
+        />
+        <OrderText product={QUOTE.product} text={ORDER} />
+      </>
+    ),
+  },
+];
+
+const faqs = [
+  { q: 'What is the difference between SORF and WNRF flanges?', a: 'SORF is a slip-on flange with a raised face. It slides over the pipe and takes two fillet welds. WNRF is a weld neck flange with a raised face. Its hub is butt welded to the end of the pipe. The weld neck is stronger under bending and heat cycles, and its weld can be radiographed. The slip-on is lighter and easier to fit.' },
+  { q: 'Can a SORF flange be bolted to a WNRF flange?', a: 'Yes, if the size, class, standard and face are the same. The bolt circle and the holes do not depend on the flange type.' },
+  { q: 'Is SORF the same as a slip-on flange?', a: 'SORF is the slip-on flange with a raised face. A slip-on with a flat face is called SOFF, and is used against flat cast iron flanges.' },
+  { q: 'Is a slip-on flange weaker than a weld neck flange?', a: 'The pressure rating is the same in the same class and steel. Under bending, vibration and heat cycles the slip-on is weaker. A common rule of thumb gives it about one-third of the fatigue life of a weld neck.' },
+  { q: 'Does a slip-on flange have to be welded on both sides?', a: 'ASME B31.3 asks for both welds if the fluid is flammable, toxic or harmful, if erosion, crevice corrosion or cyclic loading is severe, and below −101 °C. Many plant specifications ask for both welds on every slip-on.' },
+  { q: 'Can a SORF weld be radiographed?', a: 'A fillet weld does not give a useful radiograph, so it gets a surface test instead: dye penetrant or magnetic particle. If your job needs radiographs of every weld, order weld necks.' },
+  { q: 'Can I use a slip-on flange in Class 600 or 900?', a: 'ASME B16.5 lists slip-ons up to NPS 24 in both classes. Many plant specifications still ask for weld necks there, so check yours before you order.' },
+  { q: 'Which costs less: slip-on, weld neck or threaded?', a: 'Slip-on and threaded flanges have less steel in them than weld necks. The threaded joint needs no welding, the slip-on needs two fillet welds, and the weld neck needs one butt weld and often a radiograph. For the total, ask for two flange prices and add your own welding and testing.' },
+  { q: 'Can I replace a weld neck flange with a slip-on?', a: `It will bolt up, but it is a change of design, so your engineer has to agree. The pipe must also be longer. At NPS 8 Class 150 the weld neck is ${mm('8', 'Ywn')} mm high, and with a slip-on the pipe itself has to fill most of that length.` },
+];
+
+const related = [
+  ['/products/flanges/weld-neck-flange/', 'Weld neck flanges', 'Sizes, classes and steels we quote.'],
+  ['/products/flanges/slip-on-flange/', 'Slip-on flanges', 'ASME and EN slip-ons, with their uses and limits.'],
+  ['/blogs/lap-joint-vs-weld-neck-flange/', 'Lap joint vs weld neck flange', 'For stainless and alloy lines at low pressure.'],
+  ['/blogs/socket-weld-vs-threaded-flange/', 'Socket weld vs threaded flange', 'For lines up to NPS 2.'],
+  ['/blogs/forged-flange-vs-plate-flange/', 'Forged or plate flange', 'How to tell a slip-on from a flat ring cut from plate.'],
+  ['/products/flanges/bulk-flange-orders/', 'Bulk flange orders', 'What to send for a large mixed order.'],
+];
+
+const sources = [
+  ['https://pipedata.org/compare/weld-neck-vs-slip-on-flange/', 'PipeData, Weld neck vs slip-on flange', 'Same bolting in the same size and class.'],
+  ['https://www.energy.gov/sites/default/files/2024-08/Report%20-%20EN%2013480,%20ASME%20B31%20Comparison%20-%2021%20A.pdf', 'US Department of Energy, comparison of EN 13480 and ASME B31', 'The ASME B31.3 rules for slip-on flanges and severe cyclic conditions.'],
+  ['https://www.eng-tips.com/threads/weld-size-requirement-on-a-slip-on-flange.356253/', 'Eng-Tips, Weld size on a slip-on flange', 'Fillet weld sizes from ASME B31.3.'],
+  ['https://www.eng-tips.com/threads/slip-on-flange-to-pipe-engagement-code-requirement.502936/', 'Eng-Tips, Slip-on flange to pipe engagement', 'The code gives no figure for the gap at the pipe end.'],
+  ['https://www.theprocesspiping.com/introduction-to-flanges/', 'The Process Piping, Introduction to flanges', 'The rule of thumb for strength and fatigue life.'],
+  ['https://whatispiping.com/types-of-flanges-pipe-flange-types/', 'What Is Piping, Types of flanges', 'The same rule of thumb, and where each type is used.'],
+];
+
+const WeldNeckVsSlipOn = () => (
+  <BuyerGuide
+    crumbs={[['/blogs/', 'Blogs']]}
+    crumb="Weld neck vs slip on"
+    h1="Weld Neck vs Slip On Flange: WNRF or SORF?"
+    answer="Choose a weld neck flange (WNRF) for high pressure, heat that comes and goes, vibration, or any joint that must be radiographed. Choose a slip-on flange (SORF) for steady low and medium pressure lines, where its lower weight and easier fit-up save money. The two bolt together if the size, class and face are the same."
+    quote={QUOTE}
+    sections={sections}
+    faqs={faqs}
+    related={related}
+    sources={sources}
+    checked={['2026-12-29', '29 December 2026']}
+    closing={{ title: 'Need WNRF, SORF or both?', text: 'Send your list with the size, class, steel and quantity, and the schedule for the weld necks. If both types are allowed, say so, and the quote will show both.' }}
+  />
+);
 
 export default WeldNeckVsSlipOn;

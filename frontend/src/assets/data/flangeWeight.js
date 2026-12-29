@@ -17,12 +17,13 @@ const disc = (d, h) => (Math.PI / 4) * d * d * h;
 const cone = (a, b, h) => (Math.PI / 12) * h * (a * a + a * b + b * b);
 
 // type: W weld neck, S slip-on, T threaded, K socket weld, L lap joint, B blind. density in kg/litre.
-export const flangeWeight = ({ type, cls, nps, sch = '40', face = 'RF', density = 7.85 }) => {
+// pipeWall: wall in inches for a schedule that is not in WALL, such as 10S; otherwise sch decides the bore.
+export const flangeWeight = ({ type, cls, nps, sch = '40', face = 'RF', density = 7.85, pipeWall }) => {
   const r = B16[cls]?.[nps];
   if (!r || !r.ty.includes(type)) return null;
   const tf = type === 'L' && r.tfL ? r.tfL[0] : r.tf[0];
   const od = r.A[0]; // pipe outside diameter
-  const wall = WALL[nps]?.[SCHEDULES.indexOf(sch)] ?? WALL[nps]?.[1] ?? 0;
+  const wall = pipeWall ?? WALL[nps]?.[SCHEDULES.indexOf(sch)] ?? WALL[nps]?.[1] ?? 0;
   let v = disc(r.O[0], tf) - r.n * disc(r.h, tf);
   if (face === 'RF' && type !== 'L') v += disc(RF[nps][0], +cls >= 400 ? 0.25 : 0.06);
   if (type === 'W') {
