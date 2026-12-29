@@ -162,13 +162,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Visakhapatnam",
-            "item": "https://remaxforge.com/visakhapatnam"
+            "item": "https://remaxforge.com/visakhapatnam/"
           }
         ]
       },
@@ -196,7 +196,7 @@ export const marketAreaData = {
             "name": "Andhra Pradesh"
           }
         },
-        "url": "https://remaxforge.com/visakhapatnam"
+        "url": "https://remaxforge.com/visakhapatnam/"
       },
       {
         "@context": "https://schema.org",
@@ -418,13 +418,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Vijayawada",
-            "item": "https://remaxforge.com/vijayawada"
+            "item": "https://remaxforge.com/vijayawada/"
           }
         ]
       },
@@ -452,7 +452,7 @@ export const marketAreaData = {
             "name": "Andhra Pradesh"
           }
         },
-        "url": "https://remaxforge.com/vijayawada"
+        "url": "https://remaxforge.com/vijayawada/"
       },
       {
         "@context": "https://schema.org",
@@ -670,13 +670,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Guntur",
-            "item": "https://remaxforge.com/guntur"
+            "item": "https://remaxforge.com/guntur/"
           }
         ]
       },
@@ -704,7 +704,7 @@ export const marketAreaData = {
             "name": "Andhra Pradesh"
           }
         },
-        "url": "https://remaxforge.com/guntur"
+        "url": "https://remaxforge.com/guntur/"
       },
       {
         "@context": "https://schema.org",
@@ -918,13 +918,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Nellore",
-            "item": "https://remaxforge.com/nellore"
+            "item": "https://remaxforge.com/nellore/"
           }
         ]
       },
@@ -952,7 +952,7 @@ export const marketAreaData = {
             "name": "Andhra Pradesh"
           }
         },
-        "url": "https://remaxforge.com/nellore"
+        "url": "https://remaxforge.com/nellore/"
       },
       {
         "@context": "https://schema.org",
@@ -1170,13 +1170,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Kurnool",
-            "item": "https://remaxforge.com/kurnool"
+            "item": "https://remaxforge.com/kurnool/"
           }
         ]
       },
@@ -1204,7 +1204,7 @@ export const marketAreaData = {
             "name": "Andhra Pradesh"
           }
         },
-        "url": "https://remaxforge.com/kurnool"
+        "url": "https://remaxforge.com/kurnool/"
       },
       {
         "@context": "https://schema.org",
@@ -1398,13 +1398,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Itanagar",
-            "item": "https://remaxforge.com/itanagar"
+            "item": "https://remaxforge.com/itanagar/"
           }
         ]
       },
@@ -1432,7 +1432,7 @@ export const marketAreaData = {
             "name": "Arunachal Pradesh"
           }
         },
-        "url": "https://remaxforge.com/itanagar"
+        "url": "https://remaxforge.com/itanagar/"
       },
       {
         "@context": "https://schema.org",
@@ -1626,13 +1626,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Naharlagun",
-            "item": "https://remaxforge.com/naharlagun"
+            "item": "https://remaxforge.com/naharlagun/"
           }
         ]
       },
@@ -1660,7 +1660,7 @@ export const marketAreaData = {
             "name": "Arunachal Pradesh"
           }
         },
-        "url": "https://remaxforge.com/naharlagun"
+        "url": "https://remaxforge.com/naharlagun/"
       },
       {
         "@context": "https://schema.org",
@@ -1854,13 +1854,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Pasighat",
-            "item": "https://remaxforge.com/pasighat"
+            "item": "https://remaxforge.com/pasighat/"
           }
         ]
       },
@@ -1888,7 +1888,7 @@ export const marketAreaData = {
             "name": "Arunachal Pradesh"
           }
         },
-        "url": "https://remaxforge.com/pasighat"
+        "url": "https://remaxforge.com/pasighat/"
       },
       {
         "@context": "https://schema.org",
@@ -2098,13 +2098,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Tawang",
-            "item": "https://remaxforge.com/tawang"
+            "item": "https://remaxforge.com/tawang/"
           }
         ]
       },
@@ -2132,7 +2132,7 @@ export const marketAreaData = {
             "name": "Arunachal Pradesh"
           }
         },
-        "url": "https://remaxforge.com/tawang"
+        "url": "https://remaxforge.com/tawang/"
       },
       {
         "@context": "https://schema.org",
@@ -2326,13 +2326,13 @@ export const marketAreaData = {
             "@type": "ListItem",
             "position": 2,
             "name": "Market Area",
-            "item": "https://remaxforge.com/market-area"
+            "item": "https://remaxforge.com/market-area/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Ziro",
-            "item": "https://remaxforge.com/ziro"
+            "item": "https://remaxforge.com/ziro/"
           }
         ]
       },
@@ -2360,7 +2360,7 @@ export const marketAreaData = {
             "name": "Arunachal Pradesh"
           }
         },
-        "url": "https://remaxforge.com/ziro"
+        "url": "https://remaxforge.com/ziro/"
       },
       {
         "@context": "https://schema.org",
