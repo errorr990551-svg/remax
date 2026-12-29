@@ -17,6 +17,9 @@ export const TOOLS = [
 const RELATED = [
   ['/standards/asme-b16-5/', 'ASME B16.5 standard overview'],
   ['/standards/en-1092-1/', 'EN 1092-1 flanges'],
+  ['/standards/din-2501/', 'DIN 2501 flange dimensions'],
+  ['/standards/jis-b2220/', 'JIS B2220 flange dimensions'],
+  ['/standards/bs-10-bs-4504/', 'BS 10 Table D and E sizes'],
   ['/tech-info/dimensions/', 'Class 150 and 300 dimension charts'],
   ['/products/flanges/weld-neck-flange/', 'Weld neck flanges'],
 ];

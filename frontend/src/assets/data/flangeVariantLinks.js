@@ -29,6 +29,7 @@ export const flangeVariantLinks = {
       [`${F}high-pressure-flange-manufacturer/`, 'High-pressure flanges, Class 900 to 2500', 'Ratings by material, RTJ facing, and the studs these joints need.'],
       [`${F}ss316-weld-neck-flange-manufacturer/`, 'SS 316 and 316L weld neck flanges', 'F316 and F316L ratings compared, thin-wall bores and weld purging.'],
       [`${F}alloy-weld-neck-flange-manufacturer/`, 'Alloy steel weld neck flanges', 'F11, F22 and F91 for hot service: heat treatment, welding and PMI.'],
+      ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck or slip on flange? WNRF vs SORF', 'Weights, welds and ASME B31.3 limits, and where the lighter slip-on is enough.'],
     ],
   },
   'slip-on-flange': {
@@ -39,6 +40,7 @@ export const flangeVariantLinks = {
       [`${F}slip-on-flange-for-water-infrastructure/`, 'Slip-on flanges for water projects', 'Flat faces against cast iron valves, PN drilling, and grades by water type.'],
       [`${F}carbon-slip-on-flange-manufacturer/`, 'Carbon steel A105 slip-on flanges', 'Ratings from 38 °C to 300 °C, and where not to use a slip-on.'],
       [`${F}ss304-slip-on-flange-manufacturer/`, 'SS 304 slip-on flanges', '304, 304L or 304H, dual certification, and sealing the crevice when welding.'],
+      ['/blogs/weld-neck-vs-slip-on-flange/', 'SORF vs WNRF: slip on or weld neck?', 'Weight chart, fillet weld sizes, and the lines where a slip-on is not allowed.'],
       ['/blogs/forged-flange-vs-plate-flange/', 'Slip-on or plate flange?', 'How to tell a forged slip-on from a flat ring cut from plate, and where each is right.'],
     ],
   },
@@ -64,6 +66,15 @@ export const flangeVariantLinks = {
       [`${F}lap-joint-flange-for-oil-and-gas/`, 'Lap joint flanges for oil and gas', 'Duplex stub ends with carbon steel backing flanges on produced water and injection lines.'],
       [`${F}lap-joint-flange-for-petrochemical/`, 'Lap joint flanges for petrochemical plants', 'Stub end and backing flange combinations by service, and when to use a weld neck instead.'],
       [`${F}lap-joint-flange-for-water-infrastructure/`, 'Lap joint flanges for water projects', 'Stainless or duplex stub ends on treated water, dosing, seawater and brine lines.'],
+      ['/blogs/lap-joint-vs-weld-neck-flange/', 'Lap joint vs weld neck flange', 'If the two bolt together, and how much stainless steel a lap joint saves.'],
     ],
   },
 };
+
+// Size charts for flanges that are not drilled to ASME. Shown on every flange type page and the flanges page.
+export const flangeStandardLinks = [
+  ['/standards/din-2501/', 'DIN 2501 flange dimensions', 'PN 6, 10, 16, 25 and 40: outside diameter, bolt circle, holes and bolts, DN 10 to DN 600.'],
+  ['/standards/en-1092-1/', 'EN 1092-1 flange types and weights', 'Types 01, 02, 05, 11, 12 and 13, with PN 16 and PN 40 sizes and steel grades.'],
+  ['/standards/jis-b2220/', 'JIS B2220 flange dimensions', '5K, 10K, 16K and 20K, with the type codes SOP, SOH, WN and BL.'],
+  ['/standards/bs-10-bs-4504/', 'BS 10 Table D, E, F and H flange sizes', 'In inches and mm, and the BS 4504 PN sizes that replaced them.'],
+];

@@ -1406,7 +1406,7 @@ export const sheet4MetaData = {
   },
   "/export/oman/duqm/": {
     "title": "Flanges & Pipe Fittings Supplier in Duqm, Oman | Remax",
-    "description": "Flanges and pipe fittings for Duqm, Oman: ASME, PN and JIS sizes, 3.1 certificates, zero duty under CEPA and shipping explained. Get a written quote.",
+    "description": "Flanges and pipe fittings for Duqm, Oman, and flanges to match your valves: ASME, PN or JIS, 3.1 certificates, CEPA duty and shipping. Get a quote.",
     "h1": "Flanges and Pipe Fittings Supplier in Duqm, Oman"
   },
   "/export/uae/": {

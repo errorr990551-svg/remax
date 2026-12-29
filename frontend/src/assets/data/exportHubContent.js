@@ -154,7 +154,7 @@ export const exportHubContent = {
       { q: 'Can you supply flanges for PED equipment?', a: 'Tell us in the RFQ that the flanges are for equipment under the Pressure Equipment Directive 2014/68/EU. The quotation then states exactly which material certification we provide, so your notified body can confirm it is acceptable.' },
       { q: 'Do you make both EN 1092-1 and ASME B16.5 flanges?', a: 'Yes. Both are quoted from the same forged and machined production. Say which standard each line item follows, because PN and Class flanges do not share bolt patterns.' },
     ],
-    related: [['/standards/en-1092-1/', 'EN 1092-1 flange standard'], ['/standards/din-2501/', 'DIN 2501 (legacy) flanges']],
+    related: [['/standards/en-1092-1/', 'EN 1092-1 flange types, sizes and weights'], ['/standards/din-2501/', 'DIN 2501 flange dimensions, PN 6 to PN 40']],
     sources: [
       'https://www.dinmedia.de/de/norm/din-en-1092-1/110951500',
       'https://store.accuristech.com/atis/products/preview/1854296',
@@ -199,7 +199,7 @@ export const exportHubContent = {
       { q: 'Can I get spectacle blinds for a turnaround?', a: 'Yes. Spectacle blinds are quoted to ASME B16.48 or to your drawing, in the same material as the piping class. Give size, class, facing and material.' },
       { q: 'Do you supply duplex flanges for seawater cooling?', a: 'Yes, duplex A182 F51 and super duplex F53 or F55 flanges are supplied with an EN 10204 3.1 MTC. State any corrosion test or ferrite measurement your specification requires.' },
     ],
-    related: [['/standards/en-1092-1/', 'EN 1092-1 flange standard'], ['/products/flanges/spectacle-blind-flange/', 'Spectacle blind flanges']],
+    related: [['/standards/en-1092-1/', 'EN 1092-1 flange types, sizes and weights'], ['/products/flanges/spectacle-blind-flange/', 'Spectacle blind flanges']],
     sources: [
       'https://www.portofrotterdam.com/en/doing-business/setting/industry-in-the-port-of-rotterdam',
       'https://www.chemelot.nl/en',
@@ -244,7 +244,7 @@ export const exportHubContent = {
       { q: 'Which flanges do Jurong Island plants usually order?', a: 'Mostly ASME B16.5 and B16.47 flanges in A105, A350 LF2, A182 F316L and chrome-moly grades, plus blinds and spectacle blinds for shutdowns. The plant\'s line class decides the exact grade and facing.' },
       { q: 'Do you supply super duplex flanges for offshore seawater lines?', a: 'Yes, A182 F53 (2507) and F55 (Zeron 100) flanges with an EN 10204 3.1 MTC. State any corrosion test or ferrite requirement in your specification.' },
     ],
-    related: [['/standards/jis-b2220/', 'JIS B2220 flange standard'], ['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 flanges']],
+    related: [['/standards/jis-b2220/', 'JIS B2220 flange dimensions, 5K to 20K'], ['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 flanges']],
     sources: [
       "https://www.customs.gov.sg/businesses/importing-goods/import-procedures",
       'https://www.jtc.gov.sg/find-space/jurong-island',
@@ -289,7 +289,7 @@ export const exportHubContent = {
       { q: 'Can Korean EPC contractors order ASME flanges for overseas projects?', a: 'Yes. ASME B16.5 and B16.47 flanges are quoted to the project specification, with third-party inspection by the agency you nominate if the end user requires it.' },
       { q: 'Do K-rated flanges fit ASME Class 150 flanges?', a: 'No. Bolt circles and bolt counts differ, so a 10K flange does not mate with a Class 150 flange. Each line must state its standard.' },
     ],
-    related: [['/standards/jis-b2220/', 'JIS B2220 flange standard'], ['/materials/stainless-steel-316-flanges/', '316/316L stainless flanges']],
+    related: [['/standards/jis-b2220/', 'JIS B2220 flange dimensions, 5K to 20K'], ['/materials/stainless-steel-316-flanges/', '316/316L stainless flanges']],
     sources: [
       'https://www.komachine.com/en/companies/noksan-flange',
       'https://standards.globalspec.com/std/1584433/jis-b-2220',
@@ -336,7 +336,7 @@ export const exportHubContent = {
       { q: 'Which port should I name for delivery to İzmir or Aliağa?', a: 'İzmir port, or the Aliağa terminals where your forwarder works. Name the port and Incoterm and the quotation states freight to that point.' },
       { q: 'Can a third-party inspector witness tests before shipment?', a: 'Yes. Nominate the agency with the order and agree the inspection test plan, and inspection takes place at our Mumbai works before dispatch.' },
     ],
-    related: [['/standards/en-1092-1/', 'EN 1092-1 flange standard'], ['/materials/alloy-steel-f91-flanges/', 'Alloy steel F91 flanges']],
+    related: [['/standards/en-1092-1/', 'EN 1092-1 flange types, sizes and weights'], ['/materials/alloy-steel-f91-flanges/', 'Alloy steel F91 flanges']],
     sources: [
       "https://www.offshore-technology.com/projects/sakarya-gas-field-development-black-sea-turkey/",
       'https://www.petkim.com.tr/en',
@@ -480,7 +480,7 @@ export const exportHubContent = {
       { q: 'Can you supply JIS B2220 flanges?', a: 'Yes. JIS B2220 flanges are quoted by size (A) and K rating. Give the type and material.' },
       { q: 'Can you deliver to Batam?', a: 'Yes. Name the Batam port or yard and the Incoterm, and the quotation states the delivery basis.' },
     ],
-    related: [['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 (F53) flanges'], ['/standards/jis-b2220/', 'JIS B2220 flange standard']],
+    related: [['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 (F53) flanges'], ['/standards/jis-b2220/', 'JIS B2220 flange dimensions, 5K to 20K']],
     sources: [
       "https://kpi.pertamina.com/en/profil-perusahaan/bisnis-kami",
       'https://www.tci-pnp.com/en/blog/permenperin-1-2024-23-2025-why-epcs-in-2026-must-design-compliance-into-projects-from-the-tender-stage',
@@ -528,7 +528,7 @@ export const exportHubContent = {
       { q: 'Do you supply spectacle blinds for refinery turnarounds?', a: 'Yes, spectacle blinds to ASME B16.48 or to your drawing, in the piping class material. Give the shutdown date in the RFQ.' },
       { q: 'Can a Vietnamese EPC nominate a third-party inspector?', a: 'Yes. The inspector witnesses the agreed tests at our Mumbai works before dispatch, and EN 10204 3.2 certificates are issued when ordered.' },
     ],
-    related: [['/standards/jis-b2220/', 'JIS B2220 flange standard'], ['/products/flanges/spectacle-blind-flange/', 'Spectacle blind flanges']],
+    related: [['/standards/jis-b2220/', 'JIS B2220 flange dimensions, 5K to 20K'], ['/products/flanges/spectacle-blind-flange/', 'Spectacle blind flanges']],
     sources: [
       "https://theinvestor.vn/vietnams-first-lng-fueled-power-plants-inaugurated-d17858.html",
       "https://www.pvn.vn/nhon-trach-3-and-4-combined-cycle-power-project-vietnam-31825",
@@ -672,7 +672,7 @@ export const exportHubContent = {
       { q: 'Which flanges suit power-station steam lines?', a: 'Weld neck flanges in A182 F11, F22 or F91, in the ASME class your piping specification gives, with the bore matched to the pipe schedule.' },
       { q: 'Can you deliver to Durban?', a: 'Yes. Name Durban or another South African port and the Incoterm, and the quotation states the freight basis.' },
     ],
-    related: [['/standards/bs-10-bs-4504/', 'BS 10 and BS 4504 flanges'], ['/materials/alloy-steel-f11-f22-flanges/', 'Alloy steel F11 / F22 flanges']],
+    related: [['/standards/bs-10-bs-4504/', 'BS 10 Table D, E, F and H and BS 4504 flange sizes'], ['/materials/alloy-steel-f11-f22-flanges/', 'Alloy steel F11 / F22 flanges']],
     sources: [
       'https://www.jfeindia.com/sabs-sans-1123-flanges.html',
       'https://www.transnetnationalportsauthority.net/',
@@ -814,7 +814,7 @@ export const exportHubContent = {
       { q: 'Can you supply ring type joint flanges for high-pressure field lines?', a: 'Yes. The ring grooves are machined to ASME B16.5 dimensions for the ring number on your data sheet, in A105, A350 LF2 or another grade your specification names.' },
       { q: 'Can an inspector witness tests before the flanges leave for Oman?', a: 'Yes. Nominate the inspection agency with the order. Hydrostatic testing, UT, PMI and dimensional checks can then be witnessed at our Mumbai works, and the witnessed results are certified on EN 10204 3.2.' },
     ],
-    related: [['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 (F53) flanges'], ['/products/flanges/rtj-face-flange-manufacturer/', 'Ring type joint (RTJ) flanges']],
+    related: [['/export/oman/duqm/', 'Flanges and pipe fittings for Duqm'], ['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 (F53) flanges'], ['/products/flanges/rtj-face-flange-manufacturer/', 'Ring type joint (RTJ) flanges']],
     sources: [
       'https://en.wikipedia.org/wiki/Economy_of_Oman',
       'https://en.wikipedia.org/wiki/SOHAR_Port_and_Freezone',

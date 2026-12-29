@@ -50,7 +50,7 @@ const sections = [
     body: (
       <>
         <P>
-          BS 10 is in inches. Instead of a Class or a PN, it gives each flange a <strong>table letter</strong>. The letter is the pressure class: A is the lightest, then D, E, F and H, and on through J, K, R, S and T. Most old valves, pumps and water lines have Table D or E.
+          BS 10 is in inches. Instead of a Class or a PN, it gives each flange a <strong>table letter</strong>. The letter is the pressure class: A is the lightest, then D, E, F and H, and on through J, K, R, S and T. Old valves, pumps and water lines often have Table D or E.
         </P>
         <Tbl
           label="BS 10 flange tables and the pressure of each"
@@ -119,7 +119,7 @@ const sections = [
           So “24 inch BS 10 Table D FF PSO” is a 24 inch plate slip-on flange with a flat face and Table D holes: 826 mm outside, 756 mm bolt circle and 16 holes for 1 inch bolts.
         </P>
         <P>
-          BS 10 covered the whole flange, not only the holes: the types, steels, thickness and bolts. Today most orders use it for the <strong>holes</strong>, so that a new flange fits an old valve. Say in the order if the thickness has to follow BS 10 too.
+          BS 10 covered the whole flange, not only the holes: the types, steels, thickness and bolts. Today it is mainly used for the <strong>holes</strong>, so that a new flange fits an old valve. Say in the order if the thickness has to follow BS 10 too.
         </P>
       </>
     ),

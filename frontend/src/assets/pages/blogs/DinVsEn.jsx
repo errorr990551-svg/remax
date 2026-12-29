@@ -177,8 +177,8 @@ const faqs = [
 ];
 
 const related = [
-  ['/standards/en-1092-1/', 'EN 1092-1 flanges', 'Types, PN ratings and the range we quote.'],
-  ['/standards/din-2501/', 'DIN 2501', 'The old bolt pattern, by DN and PN.'],
+  ['/standards/en-1092-1/', 'EN 1092-1 flanges', 'Types, PN 16 and PN 40 weights, steels, and the pressure each rating allows when hot.'],
+  ['/standards/din-2501/', 'DIN 2501 flange dimensions', 'Bolt circle, holes and bolts for PN 6, 10, 16, 25 and 40.'],
   ['/tech-info/flange-compatibility-checker/', 'Flange compatibility checker', 'See if two flanges from different standards bolt together.'],
   ['/products/flanges/weld-neck-flange/', 'Weld neck flanges', 'ASME and EN weld neck flanges.'],
   ['/standards/asme-b16-5/', 'ASME B16.5', 'The inch system used in the US, the Gulf and India.'],

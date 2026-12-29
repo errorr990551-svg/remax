@@ -162,6 +162,7 @@ const faqs = [
 const related = [
   ['/blogs/flange-face-types/', 'All flange face types', 'Raised face, flat face, ring joint, and tongue and groove.'],
   ['/tech-info/flange-bolt-gasket-chart/', 'Bolt and gasket chart', 'Stud count, size and length, and the gasket for each flange.'],
+  ['/blogs/weld-neck-vs-slip-on-flange/', 'WNRF vs SORF flange', 'Weld neck or slip on: strength, weight and welds.'],
   ['/products/flanges/slip-on-flange/', 'Slip on flanges', 'Common on low-pressure lines, with raised or flat face.'],
   ['/products/flanges/blind-flange/', 'Blind flanges', 'For closing a pump, valve or line end.'],
   ['/products/flanges/bulk-flange-orders/', 'Bulk flange orders', 'Build a flange list, see its weight and send it for a quote.'],

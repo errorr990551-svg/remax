@@ -14,6 +14,7 @@ import {
   HowToOrder 
 } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import { newFlangePagesData } from '../../../data/newFlangePagesData.js';
+import { FlangeStandardLinks } from '../../../components/products/flanges/FlangeVariantLinks.jsx';
 
 const coreFlanges = [
   {
@@ -138,6 +139,9 @@ const FlangesCategoryHub = () => {
             Build a bulk flange order <ArrowRight size={16} aria-hidden="true" />
           </a>
         </div>
+
+        {/* Size charts for flanges that are not drilled to ASME */}
+        <FlangeStandardLinks main />
 
         {/* Specialized / Commercial Flange Solutions */}
         <div className="mb-16 bg-white rounded-2xl shadow-sm border border-slate-200 p-8">

@@ -125,7 +125,7 @@ const sections = [
             ['DN 10 to DN 50, and DN 80', 'PN 10, PN 16, PN 25 and PN 40', 'PN 6 is smaller'],
             ['DN 65', 'PN 10 with PN 16, and PN 25 with PN 40', 'Old DIN: 4 holes in PN 10 and 16, but 8 in PN 25 and 40'],
             ['DN 100, 125 and 150', 'PN 10 with PN 16, and PN 25 with PN 40', 'PN 16 does not fit PN 25'],
-            ['DN 200 and larger', 'None', 'Every rating has its own holes'],
+            ['DN 200 and larger', 'None', 'Every rating has its own holes. At DN 600, PN 16 and PN 25 share the circle, but not the hole size'],
           ]}
           note="Worked out from the charts above."
         />

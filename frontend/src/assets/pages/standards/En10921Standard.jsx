@@ -60,7 +60,7 @@ const sections = [
         <Fig
           src="/images/guides/en-1092-1-flange-types-01-02-05-11-12-13.webp"
           alt="Six EN 1092-1 flange types cut through the middle: 01 plate, 02 loose plate with collar, 05 blind, 11 weld neck, 12 hubbed slip-on and 13 hubbed threaded."
-          caption="The six types buyers ask for most, cut through the middle. Blue is the pipe or the collar, red is the weld."
+          caption="The six types in common use, cut through the middle. Blue is the pipe or the collar, red is the weld."
         />
         <Tbl
           label="EN 1092-1 flange types with the nearest ASME type and typical use"
@@ -140,7 +140,7 @@ const sections = [
           note="Nearest is not the same. The specifications differ in chemistry, strength and tests, so the certificate must name the one your project asks for."
         />
         <P>
-          P235GH is a plate and tube steel. It is often the pipe, while the forged flange is P245GH or P250GH. Plate flanges in carbon steel are often P265GH (1.0425). Buyers ask us most for P250GH, 1.4301, 1.4404 and 1.4462. The quote says if we can supply another grade.
+          P235GH is a plate and tube steel. It is often the pipe, while the forged flange is P245GH or P250GH. Plate flanges in carbon steel are often P265GH (1.0425). The usual grades on an order are P250GH, 1.4301, 1.4404 and 1.4462. The quote says if we can supply another one.
         </P>
         <P>More on the grades: <A to="/materials/carbon-steel-flanges/">carbon steel flanges</A>, <A to="/materials/stainless-steel-316-flanges/">316 and 316L flanges</A> and <A to="/materials/duplex-2205-flanges/">duplex 2205 flanges</A>.</P>
       </>

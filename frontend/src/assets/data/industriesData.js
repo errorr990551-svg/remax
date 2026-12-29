@@ -388,6 +388,14 @@ export const industriesData = {
         "url": "/standards/asme-b16-47/"
       },
       {
+        "title": "BS 10 Table D, E, F and H Flange Sizes",
+        "url": "/standards/bs-10-bs-4504/"
+      },
+      {
+        "title": "DIN 2501 Flange Dimensions, PN 10 and PN 16",
+        "url": "/standards/din-2501/"
+      },
+      {
         "title": "Slip-On Flanges for Water Projects",
         "url": "/products/flanges/slip-on-flange-for-water-infrastructure/"
       },
@@ -510,7 +518,7 @@ export const industriesData = {
         "url": "/materials/monel-400-flanges/"
       },
       {
-        "title": "JIS B2220 Standard",
+        "title": "JIS B2220 Flange Dimensions, 5K to 20K",
         "url": "/standards/jis-b2220/"
       },
       {

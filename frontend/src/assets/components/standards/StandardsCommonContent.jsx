@@ -27,37 +27,6 @@ const StandardsCommonContent = ({ standard }) => {
         </div>
       </section>
 
-      {standard.sections && standard.sections.map((sec) => (
-        <section key={sec.title} className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200">
-          <h2 className="text-2xl font-bold text-slate-900 mb-4">{sec.title}</h2>
-          {sec.body.map((t, i) => <p key={i} className="text-slate-600 leading-relaxed mb-3">{t}</p>)}
-        </section>
-      ))}
-
-      {(standard.crossRef || standard.typeCodes) && (
-        <section className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200">
-          <h2 className="text-2xl font-bold text-slate-900 mb-4">{standard.crossRef ? 'DIN to EN 1092-1 Flange Type Cross Reference' : 'JIS B2220 Flange Type Codes'}</h2>
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm text-left border-collapse border border-slate-200">
-              <thead className="bg-slate-100 text-slate-900">
-                <tr>
-                  <th className="px-4 py-3 border border-slate-200">{standard.crossRef ? 'Legacy DIN Standard' : 'Code'}</th>
-                  <th className="px-4 py-3 border border-slate-200">{standard.crossRef ? 'EN 1092-1 Equivalent' : 'Flange Type'}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {(standard.crossRef || standard.typeCodes).map((r, idx) => (
-                  <tr key={idx} className={idx % 2 === 0 ? 'bg-slate-50' : 'bg-white'}>
-                    <td className="px-4 py-3 border border-slate-200 font-semibold text-slate-900">{r.din || r.code}</td>
-                    <td className="px-4 py-3 border border-slate-200 text-slate-600">{r.en || r.desc}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      )}
-
       {/* Comparison / Cross Reference Table */}
       {standard.comparisonTable && (
         <section className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200">
@@ -119,11 +88,7 @@ const StandardsCommonContent = ({ standard }) => {
           <div className="space-y-3">
             <h3 className="text-base font-bold text-slate-900">Facing Finishes & Gasket Compatibility</h3>
             <p>
-              {standard.slug.startsWith('asme')
-                ? 'Raised face (RF) and flat face (FF) flanges are machined with a concentric or spiral serrated finish of 125 to 250 µin (3.2 to 6.3 µm Ra). The grooves help to hold spiral wound and sheet gaskets in place.'
-                : ['en-1092-1', 'din-2501'].includes(standard.slug)
-                  ? 'EN 1092-1 gives flat faces (Type A) and standard raised faces (Type B1) a turned finish of 3.2 to 12.5 µm Ra. Type B2 is a finer raised face of 0.8 to 3.2 µm Ra. State the facing type on the order.'
-                  : 'The face finish has to suit the gasket. If your gasket maker or pipe specification asks for a certain finish, write it on the order in µm Ra.'}
+              Raised face (RF) and flat face (FF) flanges are machined with a concentric or spiral serrated finish of 125 to 250 µin (3.2 to 6.3 µm Ra). The grooves help to hold spiral wound and sheet gaskets in place.
             </p>
             <p>
               Ring type joint (RTJ) grooves are cut to the dimensions in ASME B16.5 or B16.47, for oval or octagonal ring gaskets made to ASME B16.20. The groove walls are finished to 63 µin (1.6 µm Ra) or smoother, so that the metal ring can seal.

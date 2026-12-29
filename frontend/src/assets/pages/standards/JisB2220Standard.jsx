@@ -170,7 +170,7 @@ const sections = [
           ]}
         />
         <P>
-          In most sizes they do not fit. In a few they come close: 10K and PN 16 share a bolt circle at 125A, 150A and 250A, and 10K is within about 1 mm of Class 150 at 50A, 65A and 150A. If the bolts go through, that still does not make it a rated joint. The holes, faces and thickness are different, and so is the pressure each side allows. The safe way is to change both flanges to one standard.
+          In most sizes they do not fit. In a few they come close: 10K and PN 16 share a bolt circle at 20A, 32A, 125A, 150A and 250A, and 10K is within about 1 mm of Class 150 at 50A, 65A and 150A. If the bolts go through, that still does not make it a rated joint. The holes, faces and thickness are different, and so is the pressure each side allows. The safe way is to change both flanges to one standard.
         </P>
         <P>For any other pair, use the <A to="/tech-info/flange-compatibility-checker/">flange compatibility checker</A>.</P>
       </>

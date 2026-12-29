@@ -14,7 +14,9 @@ const STANDARD_LINKS = [
   ['/standards/asme-b16-5/', 'ASME B16.5'],
   ['/standards/asme-b16-47/', 'ASME B16.47'],
   ['/standards/en-1092-1/', 'EN 1092-1'],
+  ['/standards/din-2501/', 'DIN 2501'],
   ['/standards/jis-b2220/', 'JIS B2220'],
+  ['/standards/bs-10-bs-4504/', 'BS 10 and BS 4504'],
 ];
 
 const ExportHubPage = ({ slugOverride }) => {
