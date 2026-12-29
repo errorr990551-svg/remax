@@ -9,8 +9,8 @@ app.use(cors({
   allowedHeaders: ["Content-Type", "Authorization"],
 }));
 
-// Room for one attached file of 3 MB in the quote form (base64 makes it a third larger)
-app.use(express.json({ limit: "5mb" }));
+// Room for one attached file of 10 MB in the quote form (base64 makes it a third larger)
+app.use(express.json({ limit: "15mb" }));
 
 app.get("/health", (req, res) => {
   res.status(200).send("OK");

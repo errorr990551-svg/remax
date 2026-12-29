@@ -99,7 +99,7 @@ const QuoteForm = ({ id, mode = 'quote', product, title, intro, titleId, onSent,
   const [slow, setSlow] = useState(false);
   const [fileBusy, setFileBusy] = useState(false);
   const [sent, setSent] = useState(null);
-  const [sentFile, setSentFile] = useState(null); // { name, state: 'arrived' | 'lost' | 'sending', percent }
+  const [sentFile, setSentFile] = useState(null); // { name, state: 'arrived' | 'lost' | 'sending', percent, reason }
   const form = useRef(null);
   const thanks = useRef(null);
   const box = useRef(null);
@@ -236,7 +236,7 @@ const QuoteForm = ({ id, mode = 'quote', product, title, intro, titleId, onSent,
     const mine = ++turn.current;
     const update = (changes) => turn.current === mine && setSentFile((was) => ({ ...was, ...changes }));
     try {
-      const { route, file: state, rest } = await sendEnquiry({
+      const { route, file: state, reason, rest } = await sendEnquiry({
         name: draft.name.trim(),
         company: draft.company.trim(),
         phone,
@@ -259,10 +259,10 @@ const QuoteForm = ({ id, mode = 'quote', product, title, intro, titleId, onSent,
         route,
         with_file: state === 'arrived' || state === 'sending',
       });
-      setSentFile(state ? { name: file.filename, state, percent: 0 } : null);
+      setSentFile(state ? { name: file.filename, state, percent: 0, reason } : null);
       setSent({ email: draft.email.trim(), phone, name: draft.name.trim() });
-      rest?.then((end) => {
-        update({ state: end });
+      rest?.then(({ file: end, reason: why }) => {
+        update({ state: end, reason: why });
         trackStep('quote_form_file', { form_id: id, result: end });
       });
       if (text.ask) updateDraft({ message: '', prefill: '', file: null });
@@ -302,7 +302,7 @@ const QuoteForm = ({ id, mode = 'quote', product, title, intro, titleId, onSent,
           <p role="status" className={`break-words rounded-lg border p-3 text-slate-900 ${sentFile.state === 'lost' ? 'border-amber-300 bg-amber-50' : 'border-slate-300 bg-slate-50'}`}>
             {sentFile.state === 'sending' && <>We have your enquiry. Your file “{sentFile.name}” is still being sent<span aria-hidden="true">: {sentFile.percent}%</span>. Please keep this page open until it has arrived.</>}
             {sentFile.state === 'arrived' && <>Your file “{sentFile.name}” has arrived too.</>}
-            {sentFile.state === 'lost' && <>Your enquiry arrived, but the file “{sentFile.name}” did not. Please send the file to the email address below.</>}
+            {sentFile.state === 'lost' && <>Your enquiry arrived, but the file “{sentFile.name}” did not.{sentFile.reason && ` ${sentFile.reason}`} Please send the file to the email address below.</>}
           </p>
         )}
         {contact && (

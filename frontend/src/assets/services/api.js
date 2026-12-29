@@ -102,13 +102,21 @@ export const postContact = async (payload, second = payload) => {
 };
 
 // Sends a file after its enquiry, however long the network needs, as long as it keeps moving. It starts on the way that
-// has just worked for the enquiry. Resolves to true when it has arrived.
+// has just worked for the enquiry. Resolves to { arrived, reason }: reason is the server's word on a file it did not
+// take (wrong type, too large), to show to the visitor, or ''.
 export const postFile = async (payload, worked, onProgress) => {
   const body = JSON.stringify(payload);
+  let reason = '';
   for (const way of [worked, worked === 'own' ? 'direct' : 'own', worked]) {
-    const sent = await request(way, body, 30000, onProgress).answer.catch(() => null);
-    if (sent) return sent.data.attachment === true;
+    try {
+      const { data } = await request(way, body, 30000, onProgress).answer;
+      return { arrived: data.attachment === true, reason: data.file_message || '' };
+    } catch ({ status, data }) {
+      if (status === 400 || status === 413) reason ||= data?.message || '';
+      // Refused for what it is: the other way checks the file the same way, so it is not sent again for nothing
+      if (status === 400 && data?.message) break;
+    }
     await wait(1000);
   }
-  return false;
+  return { arrived: false, reason };
 };

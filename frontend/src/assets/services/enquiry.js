@@ -95,7 +95,8 @@ let enquiryId = '';
 // file: { filename, content }, content '' when it could not be read. Resolves as soon as the enquiry itself is through:
 //   route  'own' or 'direct', see api.js
 //   file   '' (none), 'arrived', 'lost' or 'sending'
-//   rest   only for 'sending': resolves to 'arrived' or 'lost'. onProgress gets the part that is through (0 to 1).
+//   reason why the server did not take the file ('' when it did or does not say), for the visitor
+//   rest   only for 'sending': resolves to { file: 'arrived' or 'lost', reason }. onProgress gets the part that is through (0 to 1).
 export const sendEnquiry = async (payload, file, onProgress) => {
   enquiryId ||= `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
   const enquiry = { ...payload, enquiry_id: enquiryId };
@@ -109,7 +110,7 @@ export const sendEnquiry = async (payload, file, onProgress) => {
   enquiryId = '';
 
   if (!file) return { route: way, file: '' };
-  if (!long) return { route: way, file: data.attachment === true ? 'arrived' : 'lost' };
+  if (!long) return { route: way, file: data.attachment === true ? 'arrived' : 'lost', reason: data.file_message || '' };
   const { name, company, phone, email, product_name, page_url } = payload;
   const rest = postFile({
     name, company, phone, email, product_name, page_url,
@@ -117,6 +118,6 @@ export const sendEnquiry = async (payload, file, onProgress) => {
     enquiry_id: `${enquiry.enquiry_id}-file`,
     message: `This is the file "${file.filename}" for the enquiry from ${name} that came a moment ago. If nothing is attached here, please ask the buyer for the file.`,
     attachment: file,
-  }, way, onProgress).then((arrived) => (arrived ? 'arrived' : 'lost'));
+  }, way, onProgress).then(({ arrived, reason }) => ({ file: arrived ? 'arrived' : 'lost', reason }));
   return { route: way, file: 'sending', rest };
 };
