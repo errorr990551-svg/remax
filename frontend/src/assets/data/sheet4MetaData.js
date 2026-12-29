@@ -588,28 +588,36 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/standards/en-1092-1/": {
-    "title": "EN 1092-1 Flanges | PN Ratings, Types & Grades | Remax",
-    "description": "EN 1092-1 flanges Type 01 to 13, PN 2.5 to PN 400: DIN equivalents, P250GH and 1.4404 grades, PN-to-ASME cross-reference and RFQ checklist.",
-    "h1": "EN 1092-1 European Flange Standard — PN Rating Explained",
-    "priority": "P1"
+    "title": "EN 1092-1 Flanges: Types, PN 16 Sizes, Weights & Steel",
+    "description": "EN 1092-1 flange types 01 to 13, PN 16 and PN 40 dimensions with weights, steel grades, facings and the pressure allowed when hot. Get a written quote.",
+    "h1": "EN 1092-1 Flanges: Types, Sizes, Weights and Steel Grades",
+    "priority": "P1",
+    "guide": true,
+    "article": { "datePublished": "2026-08-17", "dateModified": "2026-12-27" }
   },
   "/standards/din-2501/": {
-    "title": "DIN 2501 Flanges | PN6-PN40 & EN 1092-1 Equivalents",
-    "description": "DIN 2501 flanges PN 6 to PN 40, DN 10-1000. DIN 2633, 2527 and 2576 mapped to EN 1092-1 types, drilling checks and 3.1 MTC supply. Get a quote.",
-    "h1": "DIN 2501 Flange Standard — Legacy German Reference",
-    "priority": "P1"
+    "title": "DIN 2501 Flange Dimensions: PN 6, 10, 16, 25, 40 Chart",
+    "description": "DIN 2501 flange sizes in PN 6, PN 10, PN 16, PN 25 and PN 40, DN 10 to DN 600: outside diameter, bolt circle, holes and bolts. Get a quote by size.",
+    "h1": "DIN 2501 Flange Dimensions: PN 6, PN 10, PN 16, PN 25 and PN 40",
+    "priority": "P1",
+    "guide": true,
+    "article": { "datePublished": "2026-08-17", "dateModified": "2026-12-27" }
   },
   "/standards/jis-b2220/": {
-    "title": "JIS B2220 Flange Standard | 5K 10K 16K 20K Explained",
-    "description": "JIS B2220 Japanese flange standard: 5K/10K/16K/20K pressure classes explained, with dimensions for buyers supplying into Japanese-spec projects.",
-    "h1": "JIS B2220 Flange Standard — Japanese Reference",
-    "priority": "P1"
+    "title": "JIS B2220 Flange Dimensions: 5K, 10K, 16K, 20K Chart",
+    "description": "JIS B2220 flange dimensions for 5K, 10K, 16K and 20K up to 600A: bolt circle, holes, bolts, thickness and pressure. Get a quote for your size.",
+    "h1": "JIS B2220 Flange Dimensions: 5K, 10K, 16K and 20K",
+    "priority": "P1",
+    "guide": true,
+    "article": { "datePublished": "2026-08-17", "dateModified": "2026-12-27" }
   },
   "/standards/bs-10-bs-4504/": {
-    "title": "BS 10 BS 4504 Flange Standard | Table D E F Explained",
-    "description": "BS 10 and BS 4504 British flange standards explained: Table D/E/F classes, and the fact that BS 4504 is now superseded by EN 1092-1.",
-    "h1": "BS 10 & BS 4504 Flange Standards — British Reference",
-    "priority": "P1"
+    "title": "BS 10 Table D, E, F, H Flange Sizes & BS 4504 PN 16",
+    "description": "BS 10 Table D, E, F and H flange dimensions in mm and inches, what FF PSO means, Table D vs E, and how BS 4504 PN 16 matches EN 1092-1.",
+    "h1": "BS 10 Flange Tables D, E, F and H, and BS 4504",
+    "priority": "P1",
+    "guide": true,
+    "article": { "datePublished": "2026-08-17", "dateModified": "2026-12-27" }
   },
   "/industries/oil-and-gas/": {
     "title": "Oil & Gas Flange Supplier India | NACE MR0175 Sour Service",

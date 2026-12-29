@@ -7,7 +7,8 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const { B47, EN, PT } = await import(`${ROOT}/frontend/src/assets/data/flangeTools.js`);
+const { B16, B47, EN, PT } = await import(`${ROOT}/frontend/src/assets/data/flangeTools.js`);
+const { JIS_K, BS10, BS10_HOLE, inchMm } = await import(`${ROOT}/frontend/src/assets/data/standardSizes.js`);
 const { GRADES, checkSize } = await import(`${ROOT}/frontend/src/assets/data/hardoxSizes.js`);
 const OUT = `${ROOT}/frontend/public/images/guides`;
 
@@ -196,8 +197,92 @@ const forgedPlate = T(310, 92, 'Forged slip-on', 54, { w: 800 }) + T(890, 92, 'C
   + T(310, 706, 'Certificate says', 38, { c: GREY }) + T(310, 760, 'A105, A182 or A350', 46, { w: 700 })
   + T(890, 706, 'Certificate says', 38, { c: GREY }) + T(890, 760, 'IS 2062, A36 or A516', 46, { w: 700 }) + site;
 
+// 14. The four sizes in a bolt pattern, on DN 100 PN 16
+const jis = (k, a) => { const [, D, K, n, L, b] = JIS_K[k].find((r) => r[0] === a); return { D, K, n, L, b }; };
+const face = (cx, cy, d, px, bore, o = {}) => { // front view of a flange, px pixels across
+  const s = px / d.D, k = (d.K / 2) * s;
+  return C(cx, cy, px / 2, STEEL, { s: LINE, sw: 4 }) + C(cx, cy, (bore / 2) * s, '#fff', { s: LINE, sw: 4 })
+    + C(cx, cy, k, 'none', { s: o.ring || GREY, sw: o.ring ? 5 : 2, d: '12 9' })
+    + holes(cx, cy, k, d.n, (d.L / 2) * s, 180 / d.n, (x, y, r) => C(x, y, r, NAVY))
+    + (o.ghost ? holes(cx, cy, k, o.ghost, (d.L / 2) * s, 180 / o.ghost, (x, y, r) => C(x, y, r, 'rgba(255,255,255,.75)', { s: RED, sw: 5, d: '9 6' })) : '');
+};
+const d100 = EN['16']['100'];
+const arrow = (x1, x2, y, c) => L(x1, y, x2, y, c, 5) + `<path d="M ${x1} ${y} l 20 -11 v 22 z M ${x2} ${y} l -20 -11 v 22 z" fill="${c}"/>`;
+const din = T(40, 78, 'The sizes that must match: DN 100, PN 16', 50, { a: 'start', w: 800 })
+  + face(370, 440, d100, 600, 114.3, { ring: RED })
+  + L(70, 440, 70, 822, BLUE, 3, '12 8') + L(670, 440, 670, 822, BLUE, 3, '12 8') + arrow(70, 670, 808, BLUE)
+  + [['Outside diameter', `${d100.D} mm`, BLUE], ['Bolt circle', `${d100.K} mm`, RED], ['Holes', `${d100.n} of ${d100.L} mm`, NAVY], ['Bolts', `${d100.n} × ${d100.b}`, NAVY]].map(([a, b, c], i) => T(740, 200 + i * 170, a, 42, { a: 'start', c }) + T(740, 262 + i * 170, b, 62, { a: 'start', w: 800, c })).join('') + site;
+
+// 15. EN 1092-1 types, cut through the middle: flange grey, pipe or collar blue, welds red
+const type = (cx, y, t, name) => { // y = sealing face, the pipe goes up
+  const B = 46, P = 60, W = 160, H = 46;
+  const poly = (m, pts, fill) => `<path d="M ${pts.map(([x, h]) => `${cx + m * x} ${y - h}`).join(' L ')} Z" fill="${fill}" stroke="${fill === RED ? RED : LINE}" stroke-width="3" stroke-linejoin="round"/>`;
+  const half = (m) => ({
+    '01': poly(m, [[P, 0], [W, 0], [W, H], [P, H]], STEEL) + poly(m, [[B, 14], [P, 14], [P, 190], [B, 190]], BLUE) + poly(m, [[P, H], [P + 22, H], [P, H + 22]], RED) + poly(m, [[P, 2], [P, 14], [B, 14]], RED),
+    '02': poly(m, [[P + 10, 20], [W, 20], [W, 20 + H], [P + 10, 20 + H]], STEEL) + poly(m, [[B, 0], [112, 0], [112, 18], [P + 6, 18], [P, 26], [P, 190], [B, 190]], BLUE),
+    '05': m > 0 ? poly(1, [[-W, 0], [W, 0], [W, H], [-W, H]], STEEL) : '',
+    '11': poly(m, [[B, 0], [W, 0], [W, H], [96, H], [P, 112], [P, 122], [B, 122]], STEEL) + poly(m, [[B, 122], [P, 122], [P, 132], [B, 132]], RED) + poly(m, [[B, 132], [P, 132], [P, 190], [B, 190]], BLUE),
+    '12': poly(m, [[P, 0], [W, 0], [W, H], [96, H], [90, 78], [P, 78]], STEEL) + poly(m, [[B, 14], [P, 14], [P, 190], [B, 190]], BLUE) + poly(m, [[P, 78], [P + 20, 78], [P, 98]], RED) + poly(m, [[P, 2], [P, 14], [B, 14]], RED),
+    '13': poly(m, [[P, 0], [W, 0], [W, H], [98, H], [92, 82], [P, 82]], STEEL) + poly(m, [[B, 8], [P, 8], [P, 190], [B, 190]], BLUE) + [16, 28, 40, 52, 64, 76].map((h) => L(cx + m * (P - 5), y - h, cx + m * (P + 7), y - h - 5, NAVY, 4)).join(''),
+  }[t]) + (t === '02' ? poly(m, [[126, 20], [144, 20], [144, 20 + H], [126, 20 + H]], '#fff') : poly(m, [[122, 0], [140, 0], [140, H], [122, H]], '#fff'));
+  return half(1) + half(-1) + T(cx, y + 62, t, 54, { w: 800 }) + T(cx, y + 108, name, 38, { c: GREY });
+};
+const types = T(600, 72, 'EN 1092-1 flange types, cut through the middle', 48, { w: 800 })
+  + [['01', 'Plate'], ['02', 'Loose, on a collar'], ['05', 'Blind']].map(([t, n], i) => type(210 + i * 390, 330, t, n)).join('')
+  + [['11', 'Weld neck'], ['12', 'Slip-on with hub'], ['13', 'Threaded']].map(([t, n], i) => type(210 + i * 390, 730, t, n)).join('') + T(1160, 884, 'remaxforge.com', 26, { a: 'end', c: GREY });
+
+// 16. JIS 50A: 4 holes in 10K, 8 in 16K and 20K on the same circle
+const j10 = jis('10K', '50'), j16 = jis('16K', '50');
+const jis50 = T(600, 84, 'JIS 50A: same size, different holes', 50, { w: 700 }) + face(310, 420, j10, 480, 61.1) + face(890, 420, j16, 480, 61.1, { ghost: 4 })
+  + T(310, 752, `10K: ${j10.n} holes`, 50, { w: 800 }) + T(890, 752, `16K and 20K: ${j16.n} holes`, 50, { w: 800 })
+  + T(310, 808, `${j10.D} mm across`, 38, { c: GREY }) + T(890, 808, 'Red: where the 10K holes sit', 38, { c: GREY }) + site;
+
+// 17. Three flanges for one pipe, at one scale
+const a4 = B16['150']['4'];
+const three = [['JIS 10K', '100A', jis('10K', '100')], ['PN 16', 'DN 100', d100], ['Class 150', '4 inch', { D: a4.O[0] * 25.4, K: a4.W * 25.4, n: a4.n, L: a4.h * 25.4 }]];
+const four = T(600, 84, 'Three flanges for the same 4 inch pipe', 50, { w: 800 })
+  + three.map(([a, b, d], i) => {
+    const cx = 205 + i * 395;
+    return face(cx, 390, d, d.D * 1.62, 114.3, { ring: RED }) + T(cx, 650, a, 52, { w: 800 }) + T(cx, 700, b, 40, { c: GREY })
+      + T(cx, 766, `${+d.K.toFixed(1)} mm circle`, 44, { c: RED, w: 700 }) + T(cx, 820, `${d.n} holes of ${Math.round(d.L)} mm`, 38);
+  }).join('') + site;
+
+// 18. BS 10, 4 inch: Table D against Table E
+const bs = (t, size) => { const [, D, K, n, b] = BS10[t].find((r) => r[0] === size); return { D: inchMm(D, 1), K: inchMm(K, 1), n, L: inchMm(BS10_HOLE[b], 1), b }; };
+const bD = bs('D', '4'), bE = bs('E', '4');
+const bs4 = T(600, 84, 'BS 10, 4 inch: same circle, different bolts', 50, { w: 700 }) + face(310, 420, bD, 480, 114.3) + face(890, 420, bE, 480, 114.3, { ghost: 4 })
+  + T(310, 752, `Table D: ${bD.n} bolts`, 50, { w: 800 }) + T(890, 752, `Table E: ${bE.n} bolts`, 50, { w: 800 })
+  + T(310, 808, '8-1/2 in across, 7 in circle', 38, { c: GREY }) + T(890, 808, 'Red: where the Table D holes sit', 38, { c: GREY }) + site;
+
+// 19 and 20. A weld neck on top, bolted to a slip-on or to a lap joint ring on a stub end
+const AMBER = '#F59E0B';
+const joint = (lower) => {
+  const cx = 380, cy = 452, B = 104, P = 124, RFX = 196, BC = 256, W = 322, g = 9, step = 15, H = 72, k = g + step + H;
+  const poly = (m, s, pts, fill) => `<path d="M ${pts.map(([x, h]) => `${cx + m * x} ${cy + s * h}`).join(' L ')} Z" fill="${fill}" stroke="${fill === RED ? RED : LINE}" stroke-width="4" stroke-linejoin="round"/>`;
+  const up = (m) => poly(m, -1, [[B, g], [RFX, g], [RFX, g + step], [W, g + step], [W, k], [184, k], [P, k + 92], [P, k + 106], [B, k + 106]], STEEL)
+    + poly(m, -1, [[B, k + 106], [P, k + 106], [P, k + 122], [B, k + 122]], RED) + poly(m, -1, [[B, k + 122], [P, k + 122], [P, 318], [B, 318]], BLUE);
+  const slip = (m) => poly(m, 1, [[P + 2, g], [RFX, g], [RFX, g + step], [W, g + step], [W, k], [178, k], [172, k + 44], [P + 2, k + 44]], STEEL)
+    + poly(m, 1, [[B, 40], [P, 40], [P, 318], [B, 318]], BLUE) + poly(m, 1, [[P, k + 44], [P + 32, k + 44], [P, k + 78]], RED) + poly(m, 1, [[P, 12], [P, 40], [B, 40]], RED);
+  const lap = (m) => poly(m, 1, [[P + 12, 36], [W, 36], [W, 36 + H], [184, 36 + H], [178, 36 + H + 44], [P + 12, 36 + H + 44]], STEEL)
+    + poly(m, 1, [[B, g], [RFX, g], [RFX, 32], [P + 10, 32], [P, 44], [P, 318], [B, 318]], BLUE);
+  const end = lower === 'slip' ? k : 36 + H;
+  const side = (m) => up(m) + (lower === 'slip' ? slip(m) : lap(m)) + R(Math.min(cx + m * B, cx + m * RFX), cy - g, RFX - B, 2 * g, AMBER)
+    + R(cx + m * BC - 16, cy - k - 36, 32, k + end + 72, '#64748B', { s: NAVY, sw: 3 }) + R(cx + m * BC - 32, cy - k - 32, 64, 32, '#94A3B8', { s: NAVY, sw: 3, rx: 4 }) + R(cx + m * BC - 32, cy + end, 64, 32, '#94A3B8', { s: NAVY, sw: 3, rx: 4 });
+  return side(1) + side(-1);
+};
+const note = (y, a, b, c = NAVY, tx = 0) => (tx ? L(tx, y - 14, 742, y - 14, c, 4) + C(tx, y - 14, 9, c) : '') + T(756, y, a, 46, { a: 'start', w: 800, c }) + T(756, y + 48, b, 38, { a: 'start', c: GREY });
+const wnso = T(40, 72, 'A slip-on bolts to a weld neck', 52, { a: 'start', w: 800 }) + joint('slip')
+  + note(224, 'Weld neck (WNRF)', 'one butt weld', NAVY) + note(420, 'Gasket', 'same raised face size', NAVY) + note(652, 'Slip-on (SORF)', 'two fillet welds', NAVY)
+  + T(40, 826, 'Same size, class and face: the bolt holes meet.', 42, { a: 'start', w: 700 }) + T(40, 878, 'Red: welds', 36, { a: 'start', c: RED, w: 700 }) + T(260, 878, 'Blue: pipe', 36, { a: 'start', c: BLUE, w: 700 }) + site;
+const wnlj = T(40, 72, 'A lap joint bolts to a weld neck', 52, { a: 'start', w: 800 }) + joint('lap')
+  + note(224, 'Weld neck', 'all in the line’s alloy', NAVY) + note(420, 'Gasket', 'sits on the stub end', NAVY) + note(560, 'Loose ring', 'can be carbon steel', NAVY) + note(700, 'Stub end', 'in the line’s alloy', BLUE)
+  + T(40, 826, 'The loose ring never touches the fluid.', 42, { a: 'start', w: 700 }) + site;
+
 const DRAW = {
   'forged-flange-vs-plate-flange': forgedPlate,
+  'din-2501-flange-bolt-circle-dn100-pn16': din, 'en-1092-1-flange-types-01-02-05-11-12-13': types,
+  'jis-10k-vs-16k-20k-50a-flange-holes': jis50, 'jis-10k-100a-vs-pn16-dn100-vs-class-150-4-inch-flange': four,
+  'bs-10-table-d-vs-table-e-4-inch-flange': bs4, 'sorf-slip-on-bolted-to-wnrf-weld-neck-flange': wnso, 'lap-joint-stub-end-bolted-to-weld-neck-flange': wnlj,
   'raised-face-vs-flat-face-flange': rfff, 'asme-b16-47-series-a-vs-series-b': series, 'hardox-vs-ar400-ar450-ar500-hardness': hard,
   'strenx-chassis-hardox-body-tipper': tipper, 'dn65-pn16-4-hole-vs-8-hole-flange': dn65, 'duplex-f51-vs-316l-flange-pressure-rating': rating,
   'flange-marking-heat-number-traceability': trace, 'plate-width-by-road-india': width, 'hardox-plate-20-ft-container-weight-limit': crate,
