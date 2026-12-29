@@ -62,7 +62,7 @@ Outside diameter, thickness, bolt circle and drilling are the same for slip-on, 
 | 20 | 698 | 41.1 | 584.2 | 635.0 | 20 | 31.8 (1-1/4 in) |
 | 24 | 813 | 46.0 | 692.2 | 749.3 | 20 | 34.9 (1-3/8 in) |
 
-Class 300 and higher dimensions are in the [flange dimension chart](/tech-info/dimension-chart/). Older charts sometimes show Class 150 thickness with the 1.5 mm raised face included, which is why a thickness on another chart can be 1.5 mm larger.
+Class 300 and higher dimensions are in the [flange dimension chart](/tech-info/dimensions/). Older charts sometimes show Class 150 thickness with the 1.5 mm raised face included, which is why a thickness on another chart can be 1.5 mm larger.
 
 ## Slip-On vs Weld Neck Flange
 

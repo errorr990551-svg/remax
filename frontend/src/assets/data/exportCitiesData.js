@@ -21039,6 +21039,7 @@ export const exportCitiesData = {
     "countrySlug": "malaysia",
     "citySlug": "bintulu",
     "url": "/export/malaysia/bintulu/",
+    "hubAnchor": "alloy steel flange supplier malaysia",
     "h1": "Flange Supplier in Bintulu, Malaysia",
     "metaTitle": "Flange Supplier in Bintulu, Malaysia | Remax Forge",
     "metaDescription": "Flanges for Bintulu's LNG, gas-to-liquids and power plants: weld neck, blind and slip-on flanges to ASME B16.5 with 3.1 MTC. Get a quote.",

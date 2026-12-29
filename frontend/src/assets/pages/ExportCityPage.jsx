@@ -259,7 +259,7 @@ const ExportCityPage = () => {
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3">
               <h2 className="font-bold text-slate-900 text-sm">Related</h2>
               <ul className="space-y-2 text-sm">
-                <li><Link to={exportHubsData[cityData.countrySlug]?.primaryUrl || `/export/${cityData.countrySlug}/`} className="text-red-700 hover:underline">Flange supplier in {cityData.country}</Link></li>
+                <li><Link to={exportHubsData[cityData.countrySlug]?.primaryUrl || `/export/${cityData.countrySlug}/`} className="text-red-700 hover:underline">{cityData.hubAnchor || `Flange supplier in ${cityData.country}`}</Link></li>
                 <li><Link to="/standards/asme-b16-5/" className="text-red-700 hover:underline">ASME B16.5 flange standard</Link></li>
                 <li><Link to="/standards/asme-b16-47/" className="text-red-700 hover:underline">ASME B16.47 large-diameter flanges</Link></li>
                 <li><Link to="/products/flanges/sour-service-nace-flange/" className="text-red-700 hover:underline">NACE MR0175 sour service flanges</Link></li>
