@@ -4,6 +4,7 @@ import { Home, ChevronRight, MapPin } from 'lucide-react';
 import { INDIA_STATE_HUBS } from '../data/indiaStateHubs.js';
 import { INDIA_STATES } from '../data/indiaStates.js';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 import FlangeRfqBlock from '../components/common/FlangeRfqBlock.jsx';
 import { PageSchema, faqSchema } from '../components/common/usePageSchema.js';
 
@@ -51,6 +52,7 @@ const IndiaStateHub = ({ slug }) => {
       <section className="bg-[#0F172A] text-white">
         <div className="max-w-6xl mx-auto px-4 py-12">
           <h1 className="text-3xl md:text-4xl font-extrabold mb-4">{hub.h1}</h1>
+          <HeroQuote />
           <p className="text-slate-200 max-w-3xl leading-relaxed mb-6">{hub.intro}</p>
           <button onClick={openQuotePopup} className="bg-[#D71920] hover:bg-[#B3141A] text-white font-bold px-6 py-3 rounded-lg">
             Get a Written Quote

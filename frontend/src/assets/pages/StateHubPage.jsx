@@ -17,6 +17,7 @@ import {
 import { cityStrategyData } from '../data/cityStrategyData.js';
 import useStrategySeo from '../components/common/useStrategySeo.js';
 import { QuoteCard } from '../components/common/QuoteSection.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 
 const StateHubPage = ({ forcedKey }) => {
   const { stateSlug } = useParams();
@@ -94,46 +95,40 @@ const StateHubPage = ({ forcedKey }) => {
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            
-            <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 bg-[#D71920]/20 border border-[#D71920]/40 px-3.5 py-1.5 rounded-full text-xs font-bold text-red-200 tracking-wide uppercase">
-                <ShieldCheck size={14} className="text-[#D71920]" />
-                Statewide Supply Hub · Mumbai Manufacturing Facility
-              </div>
-
-              {/* Single H1 Tag */}
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white">
-                {pageData.h1}
-              </h1>
-
-              <p className="text-base sm:text-lg text-slate-200 font-medium leading-relaxed">
-                {heroSubline}
-              </p>
-
-              <div className="p-4 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm text-sm text-slate-300 leading-relaxed">
-                {heroIntro}
-              </div>
-
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-                <div className="bg-white/5 p-3 rounded-lg border border-white/10">
-                  <div className="text-xs text-slate-400">Dispatch Speed</div>
-                  <div className="text-sm font-bold text-white">24–48 h from Mumbai</div>
-                </div>
-                <div className="bg-white/5 p-3 rounded-lg border border-white/10">
-                  <div className="text-xs text-slate-400">Road Transit</div>
-                  <div className="text-sm font-bold text-white">~{pageData.transit} statewide</div>
-                </div>
-                <div className="bg-white/5 p-3 rounded-lg border border-white/10 col-span-2 sm:col-span-1">
-                  <div className="text-xs text-slate-400">Inspection & QA</div>
-                  <div className="text-sm font-bold text-white">EN 10204 3.1 MTC</div>
-                </div>
-              </div>
-
+          {/* One column: the quote form (HeroQuote) comes straight under the heading on phones, index.css puts it on the right on wide screens */}
+          <div>
+            <div className="inline-flex justify-self-start items-center gap-2 bg-[#D71920]/20 border border-[#D71920]/40 px-3.5 py-1.5 rounded-full text-xs font-bold text-red-200 tracking-wide uppercase">
+              <ShieldCheck size={14} className="text-[#D71920]" />
+              Statewide Supply Hub · Mumbai Manufacturing Facility
             </div>
 
-            <div className="lg:col-span-5 w-full">
-              <QuoteCard id="city_hero_form" />
+            {/* Single H1 Tag */}
+            <h1 className="mt-6 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white">
+              {pageData.h1}
+            </h1>
+            <HeroQuote />
+
+            <p className="mt-6 text-base sm:text-lg text-slate-200 font-medium leading-relaxed">
+              {heroSubline}
+            </p>
+
+            <div className="mt-6 p-4 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm text-sm text-slate-300 leading-relaxed">
+              {heroIntro}
+            </div>
+
+            <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+              <div className="bg-white/5 p-3 rounded-lg border border-white/10">
+                <div className="text-xs text-slate-400">Dispatch Speed</div>
+                <div className="text-sm font-bold text-white">24–48 h from Mumbai</div>
+              </div>
+              <div className="bg-white/5 p-3 rounded-lg border border-white/10">
+                <div className="text-xs text-slate-400">Road Transit</div>
+                <div className="text-sm font-bold text-white">~{pageData.transit} statewide</div>
+              </div>
+              <div className="bg-white/5 p-3 rounded-lg border border-white/10 col-span-2 sm:col-span-1">
+                <div className="text-xs text-slate-400">Inspection & QA</div>
+                <div className="text-sm font-bold text-white">EN 10204 3.1 MTC</div>
+              </div>
             </div>
 
           </div>

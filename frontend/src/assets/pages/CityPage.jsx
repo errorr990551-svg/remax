@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowRight, Globe, CheckCircle2, Factory, Award, Truck, PenTool, ChevronRight, ChevronDown, Home } from 'lucide-react';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 import { useProductMenu } from '../context/ProductMenuContext.jsx';
 import MetaTags from '../components/common/MetaTags.jsx';
 import NotFound from './NotFound.jsx';
@@ -45,7 +46,7 @@ const CityTemplate = ({ slug: lowercaseCity, data }) => {
         robots="index, follow"
       />
       {/* Hero Section */}
-      <div className="relative w-full min-h-[600px] md:h-[700px] flex items-center pt-24 md:pt-0">
+      <div className="relative w-full min-h-[600px] md:min-h-[700px] flex items-center pt-24">
         <div 
           className="absolute inset-0 z-0 hero-banner bg-cover bg-top"
           title={data.banner.imageAlt}
@@ -86,6 +87,7 @@ const CityTemplate = ({ slug: lowercaseCity, data }) => {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6 drop-shadow-lg uppercase tracking-tight">
               {data.banner.h1}
             </h1>
+            <HeroQuote />
 
             <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl leading-relaxed drop-shadow-md">
               {data.banner.subheadline}

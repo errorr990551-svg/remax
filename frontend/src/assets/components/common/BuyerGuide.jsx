@@ -4,6 +4,7 @@ import { Home, ChevronRight, CheckCircle2, Copy, Check } from 'lucide-react';
 import { useQuotePopup } from '../../context/QuotePopupContext.jsx';
 import usePageSchema, { faqSchema } from './usePageSchema.js';
 import { unit } from './richText.js';
+import HeroQuote from './HeroQuote.jsx';
 
 // Shared layout for the buyer guides: the answer first, then the tables, what to write on the
 // order, common questions and the sources. Titles and dates live in data/sheet4MetaData.js.
@@ -157,10 +158,13 @@ const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related,
           </nav>
           <h1 className="max-w-4xl text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">{h1}</h1>
           <p className="order-1 mt-6 max-w-3xl text-lg md:text-xl leading-relaxed text-slate-100">{unit(answer)}</p>
-          <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
-            <QuoteButton product={quote.product} message={quote.message} label={quote.label} />
-            <p className="text-sm text-slate-300">{quote.note || 'You get a written quote within 30 minutes of sending the form.'}</p>
-          </div>
+          {/* The short quote form on product and town pages, this button on the others (HeroQuote) */}
+          <HeroQuote title={quote.label} note={quote.note || 'You get a written quote within 30 minutes of sending the form.'}>
+            <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
+              <QuoteButton product={quote.product} message={quote.message} label={quote.label} />
+              <p className="text-sm text-slate-300">{quote.note || 'You get a written quote within 30 minutes of sending the form.'}</p>
+            </div>
+          </HeroQuote>
           <p className="order-1 mt-8 text-sm text-slate-300">
             By Remax Forge &amp; Fittings, Mumbai. Facts checked <time dateTime={checked[0]}>{checked[1]}</time>, with <a href="#sources" className="underline hover:text-white">sources listed below</a>.
           </p>

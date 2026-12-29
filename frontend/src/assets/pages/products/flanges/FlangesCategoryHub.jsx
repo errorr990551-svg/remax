@@ -2,6 +2,7 @@ import React from 'react';
 import PageGuide from '../../../components/common/PageGuide.jsx';
 import { Home, ChevronRight, CheckCircle2, ArrowRight } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
+import HeroQuote from '../../../components/common/HeroQuote.jsx';
 import { 
   MaterialGradesTable, 
   StandardsTable, 
@@ -87,6 +88,7 @@ const FlangesCategoryHub = () => {
           <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight text-white leading-tight mb-3">
             Forged Flanges Manufacturer in India
           </h1>
+          <HeroQuote product="Flanges" />
           <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
             ASME B16.5, B16.47 & EN 1092-1 forged flanges manufactured in Mumbai. Stocking Carbon Steel (A105), Stainless Steel (304/316/321), Duplex 2205, Super Duplex, Alloy Steel & Nickel Alloys. Complete EN 10204 3.1 MTC & 3rd-party inspection.
           </p>

@@ -32,3 +32,23 @@
   visibility: hidden;
   opacity: 0;
 }
+/* The RFQ form in a page header (HeroQuote.jsx, right after the h1): on wide screens it goes to the right of the
+   header, whose other parts keep their order on the left. On phones it stays under the h1. div: one class more than
+   Tailwind's sm:block / flex on the same element, which Tailwind puts at the end of the CSS. */
+@media (min-width: 1024px) {
+  div:has(> .rfq-card) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 22rem;
+    grid-template-rows: repeat(8, auto) 1fr;
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+  div:has(> .rfq-card) > * {
+    grid-column: 1;
+  }
+  div:has(> .rfq-card) > .rfq-card {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    margin-top: 0;
+  }
+}

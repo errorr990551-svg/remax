@@ -69,3 +69,30 @@ export const exampleFor = (pathname) => {
   if (/(socket-weld|forged)-fittings/.test(pathname)) return 'Example: 200 nos socket weld coupling, NPS 1, Class 3000, A105';
   return 'Example: 50 nos weld neck flange, NPS 4, Class 150, SS 316';
 };
+
+// The kind of page, for the RFQ block in the header (HeroQuote.jsx) and the generate_lead event
+const LANDING = ['oil-gas-pipe-fittings', 'buttweld-fittings-exporter-india', 'pipe-fittings-manufacturer-india'];
+export const pageType = (pathname) => {
+  const [section, ...rest] = pathname.split('/').filter(Boolean);
+  if (!section) return 'home';
+  if (LANDING.includes(section)) return 'product';
+  switch (section) {
+    case 'products':
+    case 'product-details': return rest.length ? 'product' : 'product_index';
+    case 'materials': return rest.length ? 'material' : 'material_index';
+    case 'standards': return 'standard';
+    case 'export': return ['export_index', 'export_country', 'export_city'][rest.length] || 'other';
+    case 'market-area': return rest.length ? 'region' : 'region_index';
+    case 'industries': return rest.length ? 'industry' : 'industry_index';
+    case 'blogs': return 'blog';
+    case 'tech-info': return 'tech_info';
+    default: return rest.length ? 'other' : NOT_A_TOWN.includes(section) ? 'company' : 'city';
+  }
+};
+
+// Where the goods go, as far as the page tells: the export country, India on the Indian town and state pages
+export const pageCountry = (pathname) => {
+  const [section, country] = pathname.split('/').filter(Boolean);
+  if (section === 'export') return country ? slugWords(country) : '';
+  return ['city', 'region'].includes(pageType(pathname)) ? 'India' : '';
+};

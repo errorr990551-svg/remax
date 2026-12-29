@@ -27,8 +27,13 @@ export const suggestEmail = (v) => {
   return right === typed.toLowerCase() ? '' : `${user}@${right}`;
 };
 
-const MAX_FILE_MB = 3;
-export const FILE_TYPES = ['pdf', 'xls', 'xlsx', 'csv', 'doc', 'docx', 'txt', 'jpg', 'jpeg', 'png', 'webp', 'dwg', 'dxf', 'stp', 'step'];
+// The server takes these and nothing else, and checks their content too (enquiry.php, the Worker's contactController).
+// Photos in other formats are turned into JPG below.
+const MAX_FILE_MB = 10;
+export const FILE_TYPES = ['pdf', 'xlsx', 'jpg', 'jpeg'];
+// What a browser may call a file of each type. '' (it does not know) passes: the server reads the first bytes.
+const XLSX = ['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/octet-stream', 'application/zip', 'application/x-zip-compressed'];
+const MIME = { pdf: ['application/pdf', 'application/x-pdf'], xlsx: XLSX, jpg: ['image/jpeg', 'image/pjpeg'], jpeg: ['image/jpeg', 'image/pjpeg'] };
 
 const UNREADABLE = 'This file could not be read. Please choose it again, or send the form without it.';
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -58,7 +63,7 @@ const shrinkPhoto = async (file) => {
 const prepare = async (file) => {
   let blob = file;
   let filename = file.name;
-  if (/^image\//.test(file.type) && (file.size > 700 * 1024 || !/\.(jpe?g|png|webp)$/i.test(filename))) {
+  if (/^image\//.test(file.type) && (file.size > 700 * 1024 || !/\.jpe?g$/i.test(filename))) {
     try {
       blob = await shrinkPhoto(file);
       filename = `${filename.replace(/\.[^.]+$/, '')}.jpg`;
@@ -66,15 +71,16 @@ const prepare = async (file) => {
       blob = file; // the browser cannot open this photo: the checks below decide
     }
   }
-  if (!FILE_TYPES.includes(filename.split('.').pop().toLowerCase())) throw new Error('This type of file does not work here. Please attach an Excel, PDF, Word, DWG, JPG or PNG file.');
+  const type = filename.split('.').pop().toLowerCase();
+  if (!FILE_TYPES.includes(type) || (blob.type && !MIME[type].includes(blob.type))) throw new Error('This type of file does not work here. Please attach a PDF, an Excel file (.xlsx) or a JPG photo.');
   if (!blob.size) throw new Error('This file is empty. Please choose another one.');
   if (blob.size > MAX_FILE_MB * 1024 * 1024) {
     throw new Error(`This file is larger than ${MAX_FILE_MB} MB. Send the form without it: our email address then appears, and you can send the file there.`);
   }
-  return { filename, content: await readBase64(blob) };
+  return { filename, content: await readBase64(blob), type: blob.type };
 };
 
-// Resolves to { filename, content } for the server, or rejects with an Error whose message can be shown to the visitor.
+// Resolves to { filename, content, type } for the server, or rejects with an Error whose message can be shown to the visitor.
 // A phone that cannot cope with its own photo must not hold up the form for ever.
 export const prepareFile = (file) => Promise.race([prepare(file), wait(15000).then(() => { throw new Error(UNREADABLE); })]);
 

@@ -8,6 +8,7 @@ import { exportHubContent } from '../data/exportHubContent.js';
 import { exportCityIndex } from 'virtual:export-cities/index';
 import { FLANGE_TYPES, MATERIALS, RFQ_CHECKLIST, PRICE_FACTORS } from '../data/exportShared.js';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 import { useProductMenu } from '../context/ProductMenuContext.jsx';
 
 const STANDARD_LINKS = [
@@ -94,37 +95,37 @@ const ExportHubPage = ({ slugOverride }) => {
             <span className="text-red-400 font-medium">{hub.country}</span>
           </nav>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
-            <div className="lg:col-span-2 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-red-600/20 text-red-400 rounded-full text-xs font-semibold uppercase tracking-wider border border-red-500/30">
-                <Globe size={14} /> Flange Export to {hub.country}
-              </div>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white leading-tight">
-                {hub.h1}
-              </h1>
-              <p className="text-base sm:text-lg text-slate-300 max-w-2xl">
-                {content?.intro || `ISO 9001:2015 certified manufacturer supplying ASME B16.5, B16.47 and EN 1092-1 forged flanges from our Mumbai works to industrial projects in ${hub.country}.`}
-              </p>
+          {/* One column: the quote form (HeroQuote) comes straight under the heading on phones, index.css puts it on the right on wide screens */}
+          <div>
+            <div className="inline-flex justify-self-start items-center gap-2 px-3 py-1 bg-red-600/20 text-red-400 rounded-full text-xs font-semibold uppercase tracking-wider border border-red-500/30">
+              <Globe size={14} /> Flange Export to {hub.country}
+            </div>
+            <h1 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white leading-tight">
+              {hub.h1}
+            </h1>
+            <HeroQuote />
+            <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl">
+              {content?.intro || `ISO 9001:2015 certified manufacturer supplying ASME B16.5, B16.47 and EN 1092-1 forged flanges from our Mumbai works to industrial projects in ${hub.country}.`}
+            </p>
 
-              <div className="flex flex-wrap gap-4 pt-4">
-                {/* A link to the form at the end of the page, so it also works before the script has loaded */}
-                <a
-                  href="#rfq"
-                  onClick={(e) => { e.preventDefault(); openQuotePopup(); }}
-                  className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2"
-                >
-                  Get Flange Quote for {hub.country} <ArrowRight size={18} />
-                </a>
-                <button
-                  onClick={openProductMenu}
-                  className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-lg transition-all"
-                >
-                  Browse Flange Range
-                </button>
-              </div>
+            <div className="mt-4 flex flex-wrap gap-4 pt-4">
+              {/* A link to the form at the end of the page, so it also works before the script has loaded */}
+              <a
+                href="#rfq"
+                onClick={(e) => { e.preventDefault(); openQuotePopup(); }}
+                className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2"
+              >
+                Get Flange Quote for {hub.country} <ArrowRight size={18} />
+              </a>
+              <button
+                onClick={openProductMenu}
+                className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-lg transition-all"
+              >
+                Browse Flange Range
+              </button>
             </div>
 
-            <div className="bg-slate-800/90 border border-slate-700 rounded-2xl p-6 shadow-xl space-y-4">
+            <div className="mt-8 max-w-2xl bg-slate-800/90 border border-slate-700 rounded-2xl p-6 shadow-xl space-y-4">
               <h2 className="text-lg font-bold text-white flex items-center gap-2 border-b border-slate-700 pb-3">
                 <ShieldCheck className="text-red-500" size={20} /> Export Capabilities Overview
               </h2>

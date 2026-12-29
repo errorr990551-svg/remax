@@ -6,6 +6,7 @@ import { PageSchema } from '../components/common/usePageSchema.js';
 import { getExportCountry } from '../data/exportCities.js';
 import flangeDimensions from '../data/flange_dimensions.json';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
+import HeroQuote from '../components/common/HeroQuote.jsx';
 import { useProductMenu } from '../context/ProductMenuContext.jsx';
 import { FLANGE_TYPES, MATERIALS, RFQ_CHECKLIST, PRICE_FACTORS } from '../data/exportShared.js';
 
@@ -83,26 +84,26 @@ const ExportCityPage = () => {
             <span className="text-red-400 font-medium">{cityData.city}</span>
           </nav>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
-            <div className="lg:col-span-2 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-red-600/20 text-red-400 rounded-full text-xs font-semibold uppercase tracking-wider border border-red-500/30">
-                <Truck size={14} /> Factory-direct flanges for {cityData.city}
-              </div>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white leading-tight">{cityData.h1}</h1>
-              <p className="text-base sm:text-lg text-slate-300 max-w-2xl">
-                {cityData.intro || `Buy forged flanges for projects in ${cityData.city}, ${cityData.country} direct from the manufacturer. Remax Forge & Fittings forges and machines flanges at its Mumbai works to ${cityData.standards || 'ASME B16.5 / B16.47'}, and ships them with EN 10204 3.1 mill test certificates.`}
-              </p>
-              <div className="flex flex-wrap gap-4 pt-4">
-                <button onClick={() => openQuotePopup()} className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2">
-                  Get Flange Price for {cityData.city} <ArrowRight size={18} />
-                </button>
-                <button onClick={openProductMenu} className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-lg transition-all">
-                  Browse Flange Range
-                </button>
-              </div>
+          {/* One column: the quote form (HeroQuote) comes straight under the heading on phones, index.css puts it on the right on wide screens */}
+          <div>
+            <div className="inline-flex justify-self-start items-center gap-2 px-3 py-1 bg-red-600/20 text-red-400 rounded-full text-xs font-semibold uppercase tracking-wider border border-red-500/30">
+              <Truck size={14} /> Factory-direct flanges for {cityData.city}
+            </div>
+            <h1 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white leading-tight">{cityData.h1}</h1>
+            <HeroQuote />
+            <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl">
+              {cityData.intro || `Buy forged flanges for projects in ${cityData.city}, ${cityData.country} direct from the manufacturer. Remax Forge & Fittings forges and machines flanges at its Mumbai works to ${cityData.standards || 'ASME B16.5 / B16.47'}, and ships them with EN 10204 3.1 mill test certificates.`}
+            </p>
+            <div className="mt-4 flex flex-wrap gap-4 pt-4">
+              <button onClick={() => openQuotePopup()} className="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-red-600/30 transition-all flex items-center gap-2">
+                Get Flange Price for {cityData.city} <ArrowRight size={18} />
+              </button>
+              <button onClick={openProductMenu} className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold rounded-lg transition-all">
+                Browse Flange Range
+              </button>
             </div>
 
-            <div className="bg-slate-800/90 border border-slate-700 rounded-2xl p-6 shadow-xl space-y-4">
+            <div className="mt-8 max-w-2xl bg-slate-800/90 border border-slate-700 rounded-2xl p-6 shadow-xl space-y-4">
               <h2 className="text-lg font-bold text-white flex items-center gap-2 border-b border-slate-700 pb-3">
                 <ShieldCheck className="text-red-500" size={20} /> Supply facts: {cityData.city}
               </h2>
