@@ -50,7 +50,7 @@ const sections = [
     body: (
       <>
         <P>
-          BS 10 is in inches. Instead of a Class or a PN, it gives each flange a <strong>table letter</strong>. The letter is the pressure class: A is the lightest, then D, E, F and H, and on through J, K, R, S and T. Old valves, pumps and water lines often have Table D or E.
+          BS 10 (or BS10) is in inches. Instead of a Class or a PN, it gives each flange a <strong>table letter</strong>. The letter is the pressure class: A is the lightest, then D, E, F and H, and on through J, K, R, S and T. Old valves, pumps and water lines often have Table D or E.
         </P>
         <Tbl
           label="BS 10 flange tables and the pressure of each"
@@ -129,26 +129,42 @@ const sections = [
     title: 'Does BS 10 Table D or E fit PN 16?',
     body: (
       <>
-        <Tbl
+        <P>
+          <strong>Not in most sizes.</strong> The bolt circle (PCD) or the number of holes is different. Two sizes do line up: 5 inch in Tables D and E, and 10 inch in Table E. A 4 inch Table E flange is about 2 mm out.
+        </P>
+        <SizeTable
           label="Bolt circle and holes of BS 10 Table D, Table E and PN 16 flanges"
           head={['Size', 'Table D', 'Table E', 'PN 16']}
           rows={[
-            ['2 in, DN 50', '114 mm, 4 holes', '114 mm, 4 holes', '125 mm, 4 holes'],
-            ['3 in, DN 80', '146 mm, 4 holes', '146 mm, 4 holes', '160 mm, 8 holes'],
-            ['4 in, DN 100', '178 mm, 4 holes', '178 mm, 8 holes', '180 mm, 8 holes'],
-            ['5 in, DN 125', '210 mm, 8 holes', '210 mm, 8 holes', '210 mm, 8 holes'],
-            ['6 in, DN 150', '235 mm, 8 holes', '235 mm, 8 holes', '240 mm, 8 holes'],
-            ['8 in, DN 200', '292 mm, 8 holes', '292 mm, 8 holes', '295 mm, 12 holes'],
-            ['10 in, DN 250', '356 mm, 8 holes', '356 mm, 12 holes', '355 mm, 12 holes'],
-            ['12 in, DN 300', '406 mm, 12 holes', '406 mm, 12 holes', '410 mm, 12 holes'],
+            [['2 in', 'DN 50'], ['114 mm', '4 holes'], ['114 mm', '4 holes'], ['125 mm', '4 holes']],
+            [['3 in', 'DN 80'], ['146 mm', '4 holes'], ['146 mm', '4 holes'], ['160 mm', '8 holes']],
+            [['4 in', 'DN 100'], ['178 mm', '4 holes'], ['178 mm', '8 holes'], ['180 mm', '8 holes']],
+            [['5 in', 'DN 125'], ['210 mm', '8 holes'], ['210 mm', '8 holes'], ['210 mm', '8 holes']],
+            [['6 in', 'DN 150'], ['235 mm', '8 holes'], ['235 mm', '8 holes'], ['240 mm', '8 holes']],
+            [['8 in', 'DN 200'], ['292 mm', '8 holes'], ['292 mm', '8 holes'], ['295 mm', '12 holes']],
+            [['10 in', 'DN 250'], ['356 mm', '8 holes'], ['356 mm', '12 holes'], ['355 mm', '12 holes']],
+            [['12 in', 'DN 300'], ['406 mm', '12 holes'], ['406 mm', '12 holes'], ['410 mm', '12 holes']],
           ]}
         />
         <P>
-          Not in most sizes. Two do line up: 5 inch in Tables D and E, and 10 inch in Table E. A 4 inch Table E flange is about 2 mm out. Even where the holes meet, the bolts and the thickness are different, so ask your engineer before you join the two.
+          Even where the holes meet, the bolts and the thickness are different, so ask your engineer before you join the two.
         </P>
-        <P>
-          With ASME there are two exact matches. The holes of 4 inch Table F and H are those of a 4 inch Class 150 flange, and the holes of 5 inch Table F and H are those of a 5 inch Class 300 flange. For other pairs, use the <A to="/tech-info/flange-compatibility-checker/">flange compatibility checker</A>.
-        </P>
+        <H3>Does BS 10 fit ASME Class 150 or 300?</H3>
+        <P>Only in a few sizes. In these the bolt circle, the number of holes and the bolt size are the same:</P>
+        <Tbl
+          label="BS 10 flanges with the same bolt circle, holes and bolts as an ASME B16.5 flange"
+          head={['BS 10', 'ASME B16.5', 'Bolts and circle']}
+          rows={[
+            ['1/2 inch, Table D, E or F', 'NPS 1/2, Class 300', '4 of 1/2 inch, 2-5/8 inch'],
+            ['3/4 inch, Table H', 'NPS 3/4, Class 300', '4 of 5/8 inch, 3-1/4 inch'],
+            ['1-1/4 inch, Table F or H', 'NPS 1-1/4, Class 300', '4 of 5/8 inch, 3-7/8 inch'],
+            ['1-1/2 inch, Table D or E', 'NPS 1-1/2, Class 150', '4 of 1/2 inch, 3-7/8 inch'],
+            ['4 inch, Table F or H', 'NPS 4, Class 150', '8 of 5/8 inch, 7-1/2 inch'],
+            ['5 inch, Table F or H', 'NPS 5, Class 300', '8 of 3/4 inch, 9-1/4 inch'],
+          ]}
+          note="Worked out from the BS 10 charts above and ASME B16.5, up to 24 inch. The thickness and the pressure rating still differ."
+        />
+        <P>For other pairs, use the <A to="/tech-info/flange-compatibility-checker/">flange compatibility checker</A>.</P>
       </>
     ),
   },
@@ -158,7 +174,7 @@ const sections = [
     body: (
       <>
         <P>
-          BS 4504 brought metric flanges with PN ratings to Britain. It is withdrawn, and BS EN 1092 has replaced it part by part.
+          BS 4504 (or BS4504) brought metric flanges with PN ratings to Britain. It is withdrawn, and BS EN 1092 has replaced it part by part.
         </P>
         <Tbl
           label="Parts of BS 4504 and the BS EN 1092 parts that replaced them"
@@ -166,7 +182,7 @@ const sections = [
           rows={[
             [nw('BS 4504-3.1'), 'Steel flanges', nw('BS EN 1092-1')],
             [nw('BS 4504-3.2'), 'Cast iron flanges', nw('BS EN 1092-2')],
-            [nw('BS 4504-3.3'), 'Copper alloy flanges', nw('BS EN 1092-3')],
+            [<>{nw('BS 4504-3.3')}, before it {nw('BS 4504-2')}</>, 'Copper alloy flanges', nw('BS EN 1092-3')],
           ]}
         />
         <H3>Do BS 4504 PN 16 and EN 1092-1 PN 16 holes match?</H3>
@@ -223,6 +239,7 @@ const faqs = [
   { q: 'Is BS 10 still valid?', a: 'The 1962 edition is withdrawn. BSI published BS 10 again in 2009, with the tables kept for guidance. Lists differ on its present status, so check with BSI if your contract depends on it.' },
   { q: 'Is BS 4504 the same as BS EN 1092-1?', a: 'BS EN 1092-1 replaced BS 4504 for steel flanges and kept its PN sizes. The holes match, except at DN 65 in PN 10 and PN 16.' },
   { q: 'Which edition of BS 4504 should I use?', a: 'For a repair, the one on the drawing or on the old flange. For new work, order to BS EN 1092-1 and note the old BS 4504 reference.' },
+  { q: 'Does a BS 10 Table D or E flange fit an ASME Class 150 flange?', a: 'Only at 1-1/2 inch, where both have four 1/2 inch bolts on a 3-7/8 inch circle. In every other size up to 24 inch the bolt circle is different.' },
   { q: 'Is BS 10 Table E the same as AS 2129 Table E?', a: 'The Australian standard took over the table letters and uses metric bolts. At 24 inch, for example, both have a 756 mm circle with 16 bolts. Compare your own size before you order.' },
   { q: 'Can BS 10 flanges be made in stainless steel?', a: 'Yes. Name the table for the holes and the grade for the steel, for example BS 10 Table E in 316L.' },
 ];
@@ -256,7 +273,7 @@ const Bs10Bs4504Standard = () => (
     faqs={faqs}
     related={related}
     sources={sources}
-    checked={['2026-12-27', '27 December 2026']}
+    checked={['2026-12-29', '29 December 2026']}
     closing={{ title: 'Need a flange for old British equipment?', text: 'Send the table or PN, the size, type, face, steel and quantity. If you are not sure of the table, send the outside diameter, bolt circle and number of holes.' }}
   />
 );

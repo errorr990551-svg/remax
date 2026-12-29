@@ -42,12 +42,15 @@ const chart = (pn, types, note) => (
   />
 );
 
+// A table cell with small print under it, to save a column on phones
+const two = (main, small) => <>{main}<small className="block text-xs font-normal text-slate-600">{small}</small></>;
+
 const bar = (x) => x.toFixed(1);
 const pressure = (pn) => (
-  <Tbl
+  <SizeTable
     label={`Highest working pressure of EN 1092-1 PN ${pn} flanges in bar, by steel and temperature`}
     head={['Steel', ...EN_PT.temps.slice(0, 5).map((t, i) => (i ? `${t} °C` : 'Up to 50 °C'))]}
-    rows={EN_PT[pn].map(([steel, v]) => [steel, ...v.slice(0, 5).map(bar)])}
+    rows={EN_PT[pn].map(([steel, v]) => [steel.split(/, | \(|\)/).filter(Boolean), ...v.slice(0, 5).map(bar)])}
   />
 );
 
@@ -64,18 +67,18 @@ const sections = [
         />
         <Tbl
           label="EN 1092-1 flange types with the nearest ASME type and typical use"
-          head={['EN type', 'Flange', 'Nearest ASME type', 'Often used for']}
+          head={['EN type', 'Nearest ASME type', 'Often used for']}
           rows={[
-            ['Type 01', 'Plate flange for welding', 'None. ASME slip-ons have a hub.', 'Water and other low-pressure lines'],
-            ['Type 02', 'Loose plate flange over a collar', 'Lap joint', 'Stainless lines with a carbon steel ring'],
-            ['Type 05', 'Blind flange', 'Blind', 'Closing a line or a nozzle'],
-            ['Type 11', 'Weld neck flange', 'Weld neck', 'Hot, high-pressure and critical lines'],
-            ['Type 12', 'Hubbed slip-on for welding', 'Slip-on', 'General service'],
-            ['Type 13', 'Hubbed threaded flange', 'Threaded', 'Small lines where you cannot weld'],
+            [two('Type 01', 'Plate flange for welding'), 'None. ASME slip-ons have a hub.', 'Water and other low-pressure lines'],
+            [two('Type 02', 'Loose plate flange over a collar'), 'Lap joint', 'Stainless lines with a carbon steel ring'],
+            [two('Type 05', 'Blind flange'), 'Blind', 'Closing a line or a nozzle'],
+            [two('Type 11', 'Weld neck flange'), 'Weld neck', 'Hot, high-pressure and critical lines'],
+            [two('Type 12', 'Hubbed slip-on for welding'), 'Slip-on', 'General service'],
+            [two('Type 13', 'Hubbed threaded flange'), 'Threaded', 'Small lines where you cannot weld'],
           ]}
         />
         <P>
-          In one DN and PN, every type has the same outside diameter, bolt circle and holes. A Type 01 plate flange therefore bolts to a Type 11 weld neck. We quote these six types in PN 6 to PN 40, and higher PN ratings on request.
+          In one DN and PN, every type has the same outside diameter, bolt circle (PCD) and holes. A Type 01 plate flange therefore bolts to a Type 11 weld neck. We quote these six types in PN 6 to PN 40, and higher PN ratings on request.
         </P>
       </>
     ),
@@ -125,17 +128,17 @@ const sections = [
       <>
         <P>EN 1092-1 puts the steels into groups. The group sets the pressure table, so the steel is as much a part of the order as the PN.</P>
         <Tbl
-          label="EN 1092-1 material groups with the nearest ASTM forging grade"
-          head={['Group', 'Steel and number', 'Nearest ASTM grade', 'Typical line']}
+          label="EN 1092-1 material groups with the nearest ASTM equivalent"
+          head={['EN steel and group', 'Nearest ASTM equivalent', 'Typical line']}
           rows={[
-            ['3E0', 'P245GH (1.0352), P250GH (1.0460)', 'A105', 'Water, steam, oil and gas'],
-            ['4E0', '16Mo3 (1.5415)', 'A182 F1', 'Hot steam'],
-            ['5E0', '13CrMo4-5 (1.7335)', 'A182 F12', 'Hotter steam'],
-            ['10E0', '1.4307', 'A182 F304L', 'Food, water and mild chemicals'],
-            ['11E0', '1.4301', 'A182 F304', 'Food, water and mild chemicals'],
-            ['13E0', '1.4404', 'A182 F316L', 'Chemicals and salty air'],
-            ['15E0', '1.4571', 'A182 F316Ti', 'Chemicals, on older German plants'],
-            ['16E0', '1.4462', 'A182 F51 or F60', 'Salty water and chlorides'],
+            [two('P245GH (1.0352), P250GH (1.0460)', 'Group 3E0'), 'A105', 'Water, steam, oil and gas'],
+            [two('16Mo3 (1.5415)', 'Group 4E0'), 'A182 F1', 'Hot steam'],
+            [two('13CrMo4-5 (1.7335)', 'Group 5E0'), 'A182 F12', 'Hotter steam'],
+            [two('1.4307', 'Group 10E0'), 'A182 F304L', 'Food, water and mild chemicals'],
+            [two('1.4301', 'Group 11E0'), 'A182 F304', 'Food, water and mild chemicals'],
+            [two('1.4404', 'Group 13E0'), 'A182 F316L', 'Chemicals and salty air'],
+            [two('1.4571', 'Group 15E0'), 'A182 F316Ti', 'Chemicals, on older German plants'],
+            [two('1.4462', 'Group 16E0'), 'A182 F51 or F60', 'Salty water and chlorides'],
           ]}
           note="Nearest is not the same. The specifications differ in chemistry, strength and tests, so the certificate must name the one your project asks for."
         />
@@ -155,8 +158,8 @@ const sections = [
           label="EN 1092-1 facing types and surface finish"
           head={['Facing', 'What it is', 'Finish, Ra']}
           rows={[
-            ['A', 'Flat face', '3.2 to 12.5 µm'],
-            ['B1', 'Raised face, the usual one', '3.2 to 12.5 µm'],
+            ['A', 'Flat face (FF)', '3.2 to 12.5 µm'],
+            ['B1', 'Raised face (RF), the usual one', '3.2 to 12.5 µm'],
             ['B2', 'Raised face, smoother. Order it by name.', '0.8 to 3.2 µm'],
             ['C and D', 'Tongue and groove', '0.8 to 3.2 µm'],
             ['E and F', 'Spigot (male) and recess (female)', '3.2 to 12.5 µm'],
@@ -217,7 +220,7 @@ const sections = [
 ];
 
 const faqs = [
-  { q: 'What is EN 1092-1?', a: 'It is the European standard for circular steel flanges with PN ratings. It covers the types, sizes, facings, steels, marking and pressure tables. DIN EN 1092-1 and BS EN 1092-1 are the same standard, published in Germany and in the UK.' },
+  { q: 'What is EN 1092-1?', a: 'It is the European standard for circular steel flanges with PN ratings. It covers the types, sizes, facings, steels, marking and pressure tables. You also see it written EN1092-1, DIN EN 1092-1 or BS EN 1092-1. The last two are the same standard, published in Germany and in the UK. The current edition is from 2018.' },
   { q: 'What is the difference between Type 01 and Type 11?', a: 'Type 01 is a flat plate ring that slides over the pipe and takes two fillet welds. Type 11 is a weld neck flange with a tapered hub that is butt welded to the pipe. They bolt together in the same DN and PN, but Type 11 suits hot, high-pressure and vibrating lines better.', more: ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck or slip-on: how to choose'] },
   { q: 'Is P250GH the same as A105?', a: 'No, but it is the nearest European steel. Both are carbon steel forgings for flanges. They differ in the limits for chemistry, strength and testing, so order the one your specification names and check it on the certificate.' },
   { q: 'What pressure can a PN 16 flange take at 200 °C?', a: 'In P250GH up to 50 mm thick, 13.3 bar. In 1.4404 (316L) it is 12.7 bar, in 1.4307 (304L) 11.2 bar and in duplex 1.4462 still 16 bar.' },
@@ -258,7 +261,7 @@ const En10921Standard = () => (
     faqs={faqs}
     related={related}
     sources={sources}
-    checked={['2026-12-27', '27 December 2026']}
+    checked={['2026-12-29', '29 December 2026']}
     closing={{ title: 'Need EN 1092-1 flanges?', text: 'Send the type, DN, PN, facing, steel, pipe size and quantity. If your list uses old DIN numbers, send it as it is and ask for the EN types on the quotation.' }}
   />
 );

@@ -55,7 +55,10 @@ const sections = [
           caption="The four sizes that decide whether two flanges bolt together, shown on a DN 100 PN 16 flange."
         />
         <P>
-          DIN 2501 gives the sizes that two flanges must share to bolt together: the <strong>outside diameter</strong>, the <strong>bolt circle</strong> through the middle of the holes, the <strong>number and size of the holes</strong>, and the <strong>bolt</strong>. It does not say if the flange is a weld neck, a plate or a blind. Those had their own DIN numbers.
+          DIN 2501 gives the sizes that two flanges must share to bolt together: the <strong>outside diameter</strong> (OD), the <strong>bolt circle</strong> through the middle of the holes (also called PCD), the <strong>number and size of the holes</strong>, and the <strong>bolt</strong>. It does not say if the flange is a weld neck, a plate or a blind. Those had their own DIN numbers.
+        </P>
+        <P>
+          You meet the number on old drawings, and on the data sheets of valves, pumps and expansion bellows: “flanged to DIN 2501 PN 16”. It tells you which companion flange the pipe needs.
         </P>
         <P>
           DN is the nominal size in millimetres, the same number as NB. A DN 100 flange is 100 NB, or 4 inch. The sizes below are the EN 1092-1 ones, which kept the DIN pattern. Only DN 65 in PN 10 and PN 16 changed, and there the charts show the old DIN with 4 holes.
@@ -141,7 +144,7 @@ const sections = [
     body: (
       <>
         <P>
-          DIN 2501 is withdrawn. For steel flanges, DIN names EN 1092-1 as its replacement, and EN 1092-2 for cast iron. You can still ask for the old number on the order and the marking. The flange itself is made to the EN type that matches.
+          DIN 2501, also written DIN 2501-1, is withdrawn. For steel flanges, DIN names EN 1092-1 as its replacement, and EN 1092-2 for cast iron. You can still ask for the old number on the order and the marking. The flange itself is made to the EN type that matches.
         </P>
         <Tbl
           label="What each DIN flange number means and the EN 1092-1 type to order"
@@ -171,8 +174,8 @@ const sections = [
           label="Old DIN sealing face forms and the EN 1092-1 facing type"
           head={['Old DIN form', 'What it is', 'EN 1092-1']}
           rows={[
-            ['A and B', 'Flat face', 'Type A'],
-            ['C and D', 'Raised face, normal finish', 'Type B1'],
+            ['A and B', 'Flat face (FF)', 'Type A'],
+            ['C and D', 'Raised face (RF), normal finish', 'Type B1'],
             ['E', 'Raised face, smoother finish', 'Type B2'],
             ['F (DIN 2512)', 'Tongue', 'Type C'],
             ['N (DIN 2512)', 'Groove', 'Type D'],
@@ -218,14 +221,14 @@ const sections = [
 
 const faqs = [
   { q: 'What does DIN 2501 mean?', a: 'DIN is the German standards body, and 2501 is the number of its standard for flange connecting sizes. It sets the outside diameter, bolt circle, holes and bolts for each DN and PN.' },
-  { q: 'Is DIN 2501 withdrawn?', a: 'Yes. EN 1092-1 has replaced it for steel flanges and EN 1092-2 for cast iron flanges. The number is still used on drawings and spare parts lists, and flanges can still be made and marked to match.' },
-  { q: 'Is EN 1092-1 the same as DIN 2501?', a: 'The bolt pattern is the same, except at DN 65 in PN 10 and PN 16, where DIN has 4 holes and EN 1092-1 has 8. EN 1092-1 also covers what DIN kept in other standards: the flange types, thickness, faces and steels.' },
+  { q: 'Is DIN 2501 withdrawn or superseded?', a: 'Both. EN 1092-1 has replaced it for steel flanges and EN 1092-2 for cast iron flanges. The number is still used on older drawings and spare parts lists, and flanges can still be made and marked to match.' },
+  { q: 'Are DIN 2501 and EN 1092-1 flanges interchangeable?', a: 'Yes, in the same DN and PN, except at DN 65 in PN 10 and PN 16. There DIN has 4 holes and EN 1092-1 has 8. In all other sizes up to DN 600 the bolt pattern did not change. EN 1092-1 also covers what DIN kept in other standards: the flange types, thickness, faces and steels.' },
   { q: 'What is the difference between DIN 2501, DIN 2576 and DIN 2633?', a: 'DIN 2501 is only the bolt pattern. DIN 2576 is a plate flange in PN 10 and DIN 2633 is a weld neck flange in PN 16. Both used the DIN 2501 pattern.' },
   { q: 'What is the outside diameter of a 250 NB PN 10 flange?', a: '395 mm, with 12 holes of 22 mm on a 350 mm bolt circle for M20 bolts. In PN 16 it is 405 mm, with 12 holes of 26 mm on a 355 mm circle for M24 bolts.' },
   { q: 'Are DN 10 and DN 25 flanges the same in PN 10, PN 16, PN 25 and PN 40?', a: 'The bolt pattern is the same: 90 mm outside and a 60 mm circle at DN 10, and 115 mm outside and an 85 mm circle at DN 25, with 4 holes of 14 mm. The joint is rated to the lower PN.' },
   { q: 'Does an AS 4087 PN 16 flange fit a DIN 2501 PN 16 flange?', a: 'No. At DN 50 the Australian flange is 150 mm across with a 114 mm bolt circle. The DIN flange is 165 mm across with a 125 mm circle.' },
   { q: 'Will a DIN 2501 flange bolt to an ASME Class 150 flange?', a: 'No. At 4 inch, Class 150 has a 190.5 mm bolt circle and DIN 2501 PN 16 has 180 mm. Both have 8 holes, so they look alike until you try to bolt them.', more: ['/tech-info/flange-compatibility-checker/', 'Check two flanges in the compatibility checker'] },
-  { q: 'What certificates come with a DIN 2501 flange?', a: 'An EN 10204 3.1 certificate with the heat number, chemistry and strength of the steel. If you need a 3.2 certificate, inspection by SGS, BV, TUV or DNV, or a PMI report, say so in the enquiry.' },
+  { q: 'What certificates come with a DIN 2501 flange?', a: 'An EN 10204 3.1 certificate with the heat number, chemistry and strength of the steel. The same heat number is stamped on the flange, so each piece can be traced to its certificate. If you need a 3.2 certificate, inspection by SGS, BV, TUV or DNV, or a PMI report, say so in the enquiry.' },
 ];
 
 const related = [
@@ -257,7 +260,7 @@ const Din2501Standard = () => (
     faqs={faqs}
     related={related}
     sources={sources}
-    checked={['2026-12-27', '27 December 2026']}
+    checked={['2026-12-29', '29 December 2026']}
     closing={{ title: 'Need flanges with DIN 2501 holes?', text: 'Send the size, PN, type, facing, steel and quantity, or a photo of the marking on the old flange. A list with many sizes is welcome.' }}
   />
 );

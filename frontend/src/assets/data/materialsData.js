@@ -157,6 +157,10 @@ export const materialsData = {
     ],
     "relatedLinks": [
       {
+        "title": "Weld Neck vs Slip On Flange (WNRF vs SORF)",
+        "url": "/blogs/weld-neck-vs-slip-on-flange/"
+      },
+      {
         "title": "Slip On Flange",
         "url": "/products/flanges/slip-on-flange/"
       },
@@ -302,6 +306,10 @@ export const materialsData = {
     ],
     "relatedLinks": [
       {
+        "title": "Lap Joint vs Weld Neck: Save Stainless Steel",
+        "url": "/blogs/lap-joint-vs-weld-neck-flange/"
+      },
+      {
         "title": "Stainless Steel Grades Explained (304 vs 316 vs Duplex)",
         "url": "/blogs/stainless-steel-grades-explained/"
       },
@@ -432,6 +440,10 @@ export const materialsData = {
       {"q": "What is 316L UG (urea grade)?", "a": "A 316L made for urea plants: fully austenitic (ferrite about 0.5 to 0.6% maximum), with tighter chemistry and a Huey test (ASTM A262 Practice C) whose limits come from the urea licensor. Order it as A182 F316L to the licensor's specification, not as plain F316L."}
     ],
     "relatedLinks": [
+      {
+        "title": "Lap Joint vs Weld Neck: Save Stainless Steel",
+        "url": "/blogs/lap-joint-vs-weld-neck-flange/"
+      },
       {
         "title": "Duplex 2205 vs 316L: Which to Buy",
         "url": "/blogs/duplex-vs-316-stainless-steel/"
@@ -681,6 +693,10 @@ export const materialsData = {
       }
     ],
     "relatedLinks": [
+      {
+        "title": "Lap Joint vs Weld Neck: Save Duplex Steel",
+        "url": "/blogs/lap-joint-vs-weld-neck-flange/"
+      },
       {
         "title": "Duplex 2205 vs 316L: Which to Buy",
         "url": "/blogs/duplex-vs-316-stainless-steel/"
@@ -1452,6 +1468,10 @@ export const materialsData = {
       }
     ],
     "relatedLinks": [
+      {
+        "title": "Lap Joint vs Weld Neck: Save Nickel Alloy",
+        "url": "/blogs/lap-joint-vs-weld-neck-flange/"
+      },
       {
         "title": "Inconel 625 Flanges",
         "url": "/materials/inconel-625-flanges/"

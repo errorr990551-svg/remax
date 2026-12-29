@@ -47,7 +47,7 @@ const sections = [
     body: (
       <>
         <P>
-          JIS flanges are the usual flange on Japanese and Korean built ships and on machines from Japan. A full call-out looks like this: <strong>JIS B2220 SOH RF 20K 50A SUS316L</strong>.
+          JIS flanges are the usual flange on ships built in Japan and Korea, and on machines from Japan. A full call-out looks like this: <strong>JIS B2220 SOH RF 20K 50A SUS316L</strong>.
         </P>
         <Ticks
           items={[
@@ -131,7 +131,7 @@ const sections = [
         <P>
           The K comes from an old unit, kgf/cm², which is close to 1 bar. Today it is the name of a class and not the limit. The standard allows more than the number at low temperature, and less as the line gets hotter.
         </P>
-        <Tbl
+        <SizeTable
           label="Highest working pressure of JIS B2220 flanges in bar by class and temperature"
           head={['Class', 'Up to 120 °C', '220 °C', '300 °C']}
           rows={[
@@ -153,24 +153,27 @@ const sections = [
     title: 'Does a JIS 10K flange fit Class 150 or PN 16?',
     body: (
       <>
+        <P>
+          <strong>In most sizes, no.</strong> The bolt circle (PCD) or the number of holes is different. The drawing shows it for 4 inch pipe, and the table for five common sizes.
+        </P>
         <Fig
           src="/images/guides/jis-10k-100a-vs-pn16-dn100-vs-class-150-4-inch-flange.webp"
           alt="Three flanges for the same 4 inch pipe drawn to one scale: JIS 10K 100A with a 175 mm bolt circle, PN 16 DN 100 with 180 mm and Class 150 NPS 4 with 190.5 mm. All have 8 holes."
           caption="Three flanges for the same pipe. All have 8 holes, but no two bolt circles match."
         />
-        <Tbl
+        <SizeTable
           label="Bolt circle and number of holes of JIS 10K, PN 16 and ASME Class 150 flanges"
           head={['Size', 'JIS 10K', 'PN 16', 'Class 150']}
           rows={[
-            ['50A, 2 in', '120 mm, 4 holes', '125 mm, 4 holes', '120.7 mm, 4 holes'],
-            ['80A, 3 in', '150 mm, 8 holes', '160 mm, 8 holes', '152.4 mm, 4 holes'],
-            ['100A, 4 in', '175 mm, 8 holes', '180 mm, 8 holes', '190.5 mm, 8 holes'],
-            ['150A, 6 in', '240 mm, 8 holes', '240 mm, 8 holes', '241.3 mm, 8 holes'],
-            ['200A, 8 in', '290 mm, 12 holes', '295 mm, 12 holes', '298.5 mm, 8 holes'],
+            [['50A', '2 in'], ['120 mm', '4 holes'], ['125 mm', '4 holes'], ['120.7 mm', '4 holes']],
+            [['80A', '3 in'], ['150 mm', '8 holes'], ['160 mm', '8 holes'], ['152.4 mm', '4 holes']],
+            [['100A', '4 in'], ['175 mm', '8 holes'], ['180 mm', '8 holes'], ['190.5 mm', '8 holes']],
+            [['150A', '6 in'], ['240 mm', '8 holes'], ['240 mm', '8 holes'], ['241.3 mm', '8 holes']],
+            [['200A', '8 in'], ['290 mm', '12 holes'], ['295 mm', '12 holes'], ['298.5 mm', '8 holes']],
           ]}
         />
         <P>
-          In most sizes they do not fit. In a few they come close: 10K and PN 16 share a bolt circle at 20A, 32A, 125A, 150A and 250A, and 10K is within about 1 mm of Class 150 at 50A, 65A and 150A. If the bolts go through, that still does not make it a rated joint. The holes, faces and thickness are different, and so is the pressure each side allows. The safe way is to change both flanges to one standard.
+          In a few sizes they come close: 10K and PN 16 share a bolt circle at 20A, 32A, 125A, 150A and 250A, and 10K is within about 1 mm of Class 150 at 50A, 65A and 150A. If the bolts go through, that still does not make it a rated joint. The holes, faces and thickness are different, and so is the pressure each side allows. The safe way is to change both flanges to one standard.
         </P>
         <P>For any other pair, use the <A to="/tech-info/flange-compatibility-checker/">flange compatibility checker</A>.</P>
       </>
@@ -183,7 +186,7 @@ const sections = [
       <>
         <H3>JIS flanges take metric bolts</H3>
         <P>
-          They run from M10 on the smallest 5K flanges to M36 on a 600A flange in 16K. An inch bolt of about the same size does not replace them. Bolts of M30 and larger for JIS flanges often have a fine thread (M30 × 3), so check the pitch before you buy nuts.
+          They run from M10 on the smallest 5K flanges to M36 on a 600A flange in 16K and 20K. An inch bolt of about the same size does not replace them. Bolts of M30 and larger for JIS flanges often have a fine thread (M30 × 3), so check the pitch before you buy nuts.
         </P>
         <H3>Face types</H3>
         <Ticks
@@ -265,7 +268,7 @@ const JisB2220Standard = () => (
     faqs={faqs}
     related={related}
     sources={sources}
-    checked={['2026-12-27', '27 December 2026']}
+    checked={['2026-12-29', '29 December 2026']}
     closing={{ title: 'Need JIS flanges?', text: 'Send the class, size, type code, face, steel and quantity. A photo of the marking on the old flange also helps.' }}
   />
 );

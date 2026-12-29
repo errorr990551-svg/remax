@@ -53,6 +53,7 @@ export const flangeApplicationContent = {
       ['/products/flanges/sour-service-nace-flange/', 'Sour service NACE flanges'],
       ['/products/flanges/rtj-face-flange-manufacturer/', 'RTJ face flanges'],
       ['/materials/stainless-steel-321-347-flanges/', 'SS 321 / 347 flanges'],
+      ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck vs slip on flange (WNRF vs SORF)'],
     ],
   },
 
@@ -312,6 +313,7 @@ export const flangeApplicationContent = {
       ['/products/flanges/lap-joint-flange/', 'Lap joint flange (all sizes)'],
       ['/materials/stainless-steel-316-flanges/', 'SS 316 / 316L flanges'],
       ['/materials/duplex-2205-flanges/', 'Duplex 2205 flanges'],
+      ['/blogs/lap-joint-vs-weld-neck-flange/', 'Lap joint vs weld neck flange: cost and limits'],
     ],
   },
 
@@ -363,6 +365,7 @@ export const flangeApplicationContent = {
       ['/products/flanges/lap-joint-flange/', 'Lap joint flange (all sizes)'],
       ['/standards/en-1092-1/', 'EN 1092-1 flange standard'],
       ['/materials/super-duplex-2507-flanges/', 'Super duplex 2507 flanges'],
+      ['/blogs/lap-joint-vs-weld-neck-flange/', 'Lap joint vs weld neck flange: cost and limits'],
     ],
   },
 

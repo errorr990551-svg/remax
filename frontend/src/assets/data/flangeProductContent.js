@@ -1155,6 +1155,7 @@ export const flangeProductContent = {
       ['/products/flanges/lap-joint-flange-for-petrochemical/', 'Lap joint flanges for petrochemical'],
       ['/materials/super-duplex-2507-flanges/', 'UNS S32750 flange properties'],
       ['/products/flanges/weld-neck-flange-for-oil-and-gas/', 'Oil and gas weld neck flanges'],
+      ['/blogs/lap-joint-vs-weld-neck-flange/', 'Lap joint vs weld neck flange: cost and limits'],
     ],
   },
 
@@ -1199,6 +1200,7 @@ export const flangeProductContent = {
       ['/products/flanges/weld-neck-flange-for-oil-and-gas/', 'WN flanges for hydrocarbon lines'],
       ['/products/flanges/carbon-slip-on-flange-manufacturer/', 'Carbon steel slip-ons for utilities'],
       ['/products/flanges/sour-service-nace-flange/', 'H2S service flange requirements'],
+      ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck vs slip on flange (WNRF vs SORF)'],
     ],
   },
 
@@ -1245,6 +1247,7 @@ export const flangeProductContent = {
       ['/products/flanges/socket-weld-flange-for-power-generation/', 'Socket weld flanges for power generation'],
       ['/materials/stainless-steel-304-flanges/', 'F304 forged flange material page'],
       ['/blogs/forged-flange-vs-plate-flange/', 'Forged or plate for large water lines'],
+      ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck vs slip on flange (WNRF vs SORF)'],
     ],
   },
 
@@ -1292,6 +1295,7 @@ export const flangeProductContent = {
       ['/products/flanges/threaded-flange-for-water-infrastructure/', 'Threaded flanges for water lines'],
       ['/materials/duplex-2205-flanges/', 'UNS S31803 / S32205 flanges'],
       ['/blogs/forged-flange-vs-plate-flange/', 'When a flange cut from plate is fine'],
+      ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck vs slip on flange (WNRF vs SORF)'],
     ],
   },
 
@@ -1565,6 +1569,7 @@ export const flangeProductContent = {
       ['/products/flanges/blind-flange-for-marine/', 'Blind flanges for ship piping'],
       ['/materials/super-duplex-2507-flanges/', 'Super duplex flange material page'],
       ['/products/flanges/subsea-offshore-flange-manufacturer/', 'Flanges for offshore piping'],
+      ['/standards/jis-b2220/', 'JIS B2220 flange sizes for ship systems'],
     ],
   },
 
@@ -1614,6 +1619,7 @@ export const flangeProductContent = {
       ['/products/flanges/rtj-flange-ring-type-joint-for-oil-and-gas/', 'Oil and gas ring type joint flanges'],
       ['/products/flanges/sour-service-nace-flange/', 'Sour-service forged flanges'],
       ['/products/flanges/blind-flange-for-oil-and-gas/', 'High-class blinds for hydrocarbon lines'],
+      ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck vs slip on flange (WNRF vs SORF)'],
     ],
   },
   '/products/flanges/custom-special-flange-manufacturer/': {

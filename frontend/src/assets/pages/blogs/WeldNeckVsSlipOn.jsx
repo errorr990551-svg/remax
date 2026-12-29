@@ -1,5 +1,6 @@
 import React from 'react';
 import BuyerGuide, { A, P, H3, Tbl, Ticks, Steps, Choose, Callout, Fig, OrderText } from '../../components/common/BuyerGuide.jsx';
+import SizeTable from '../../components/standards/SizeTable.jsx';
 import { flangeWeight, kgText, WALL } from '../../data/flangeWeight.js';
 import { B16 } from '../../data/flangeTools.js';
 
@@ -38,7 +39,7 @@ const sections = [
     body: (
       <>
         <P>
-          The letters give the flange type and the face. <strong>WNRF</strong> is a weld neck flange with a raised face. <strong>SORF</strong> is a slip-on flange with a raised face. With a flat face they are called WNFF and SOFF.
+          The letters give the flange type and the face. <strong>WNRF</strong> is a weld neck flange (WN) with a raised face (RF). <strong>SORF</strong> is a slip-on flange (SO) with a raised face. With a flat face they are called WNFF and SOFF.
         </P>
         <Tbl
           label="Weld neck flange (WNRF) compared with slip-on flange (SORF)"
@@ -129,7 +130,7 @@ const sections = [
     title: 'WNRF and SORF weight chart, Class 150 and 300',
     body: (
       <>
-        <Tbl
+        <SizeTable
           label="Weight of weld neck and slip-on flanges in kg, Class 150 and Class 300"
           head={['Size', 'WNRF Class 150', 'SORF Class 150', 'WNRF Class 300', 'SORF Class 300']}
           rows={WEIGHTS}
@@ -158,7 +159,7 @@ const sections = [
           ]}
         />
         <H3>Class 150 SORF: flange to pipe weld size</H3>
-        <Tbl
+        <SizeTable
           label="Smallest fillet welds of a Class 150 slip-on flange on Schedule 40 pipe to ASME B31.3"
           head={['Size', 'Pipe wall, mm', 'Hub side, mm', 'Face side, mm']}
           rows={FILLETS}

@@ -260,7 +260,7 @@ const sections = [
           head={['', 'Range']}
           rows={[
             ['Types', <><A to="/products/flanges/weld-neck-flange/">Weld neck</A>, <A to="/products/flanges/slip-on-flange/">slip on</A>, <A to="/products/flanges/blind-flange/">blind</A>, <A to="/products/flanges/socket-weld-flange/">socket weld</A>, <A to="/products/flanges/threaded-flange/">threaded</A>, <A to="/products/flanges/lap-joint-flange/">lap joint</A>, <A to="/products/flanges/long-weld-neck-flange/">long weld neck</A> and <A to="/products/flanges/spectacle-blind-flange/">spectacle blind</A></>],
-            ['Standards', <><A to="/standards/asme-b16-5/">ASME B16.5</A>, <A to="/standards/asme-b16-47/">ASME B16.47 Series A and B</A>, <A to="/standards/en-1092-1/">EN 1092-1</A></>],
+            ['Standards', <><A to="/standards/asme-b16-5/">ASME B16.5</A>, <A to="/standards/asme-b16-47/">ASME B16.47 Series A and B</A>, <A to="/standards/en-1092-1/">EN 1092-1</A>, <A to="/standards/din-2501/">DIN 2501</A>, <A to="/standards/jis-b2220/">JIS B2220</A>, <A to="/standards/bs-10-bs-4504/">BS 10</A></>],
             ['Materials', <><A to="/materials/carbon-steel-flanges/">Carbon steel</A>, <A to="/materials/stainless-steel-316-flanges/">stainless steel</A>, <A to="/materials/alloy-steel-f11-f22-flanges/">alloy steel</A>, <A to="/materials/duplex-2205-flanges/">duplex</A> and <A to="/materials/inconel-625-flanges/">nickel alloys</A></>],
             ['Certificates', 'EN 10204 3.1 with the order. 3.2 with an outside inspector on request.'],
           ]}
@@ -283,6 +283,8 @@ const related = [
   ['/products/flanges/', 'All flanges', 'Every type we make, with its own page.'],
   ['/about/iso-9001-certified-flange-manufacturer/', 'ISO 9001 certified flanges', 'What our certificate covers and how to check any supplier’s.'],
   ['/blogs/class-150-vs-class-300-flange/', 'Class 150 vs Class 300', 'Avoid paying for a class you don’t need.'],
+  ['/blogs/weld-neck-vs-slip-on-flange/', 'Weld neck vs slip on flange', 'WNRF or SORF: what it does to the weight of a large order.'],
+  ['/blogs/lap-joint-vs-weld-neck-flange/', 'Lap joint vs weld neck flange', 'Buy less stainless steel for the same line.'],
   ['/blogs/a105-vs-a350-lf2/', 'A105 vs A350 LF2', 'Which carbon steel suits cold lines.'],
   ['/blogs/raised-face-vs-flat-face-flange/', 'Raised face vs flat face', 'The facing mistake that cracks cast iron.'],
   ['/blogs/forged-flange-vs-plate-flange/', 'Forged or plate flange', 'Why two quotes for one list can be far apart.'],

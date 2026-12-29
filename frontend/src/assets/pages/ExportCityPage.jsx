@@ -253,6 +253,7 @@ const ExportCityPage = () => {
               <h2 className="font-bold text-slate-900 text-sm">Related</h2>
               <ul className="space-y-2 text-sm">
                 <li><Link to={`/export/${cityData.countrySlug}/`} className="text-red-700 hover:underline">Flange supplier in {cityData.country}</Link></li>
+                {cityData.countrySlug === 'oman' && <li><Link to="/export/oman/duqm/" className="text-red-700 hover:underline">Flanges and fittings for Duqm, with customs duty and papers for Oman</Link></li>}
                 <li><Link to="/standards/asme-b16-5/" className="text-red-700 hover:underline">ASME B16.5 flange standard</Link></li>
                 <li><Link to="/standards/asme-b16-47/" className="text-red-700 hover:underline">ASME B16.47 large-diameter flanges</Link></li>
                 <li><Link to="/products/flanges/sour-service-nace-flange/" className="text-red-700 hover:underline">NACE MR0175 sour service flanges</Link></li>

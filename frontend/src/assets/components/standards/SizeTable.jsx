@@ -12,7 +12,7 @@ const cell = (c) => (Array.isArray(c) ? <>{c[0]}<small className="block text-xs 
 
 // Tight enough for five columns and the button on a 360 px phone
 const TABLE = 'w-full text-left text-[13px] leading-tight tabular-nums min-[380px]:text-[14px] sm:text-[15px] '
-  + '[&_th]:px-1 [&_td]:px-1 [&_td]:py-1.5 [&_td]:whitespace-nowrap min-[380px]:[&_th]:px-1.5 min-[380px]:[&_td]:px-1.5 sm:[&_th]:px-3 sm:[&_td]:px-3 '
+  + '[&_th]:px-1 [&_td]:px-1 [&_td]:py-1.5 [&_tbody_th]:py-1.5 [&_td]:whitespace-nowrap min-[380px]:[&_th]:px-1.5 min-[380px]:[&_td]:px-1.5 sm:[&_th]:px-3 sm:[&_td]:px-3 '
   + '[&_tr>:first-child]:pl-2.5 sm:[&_tr>:first-child]:pl-4 [&_tr>:last-child]:pr-2.5 sm:[&_tr>:last-child]:pr-4';
 
 const SizeTable = ({ label, head, rows, ask, note, swipe }) => {

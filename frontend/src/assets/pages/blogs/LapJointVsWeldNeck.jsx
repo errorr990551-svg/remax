@@ -1,5 +1,6 @@
 import React from 'react';
 import BuyerGuide, { A, P, H3, Tbl, Ticks, Choose, Callout, Fig, OrderText } from '../../components/common/BuyerGuide.jsx';
+import SizeTable from '../../components/standards/SizeTable.jsx';
 import { flangeWeight, kgText } from '../../data/flangeWeight.js';
 import { B16, RF } from '../../data/flangeTools.js';
 
@@ -42,7 +43,7 @@ const sections = [
       <>
         <Tbl
           label="Lap joint flange compared with weld neck flange"
-          head={['', 'Lap joint', 'Weld neck']}
+          head={['', 'Lap joint (LJ)', 'Weld neck (WN)']}
           rows={[
             ['What you buy', 'Two parts: a loose ring and a stub end', 'One flange'],
             ['Welding', 'One butt weld, stub end to pipe', 'One butt weld, flange to pipe'],
@@ -122,7 +123,7 @@ const sections = [
     title: 'Cost: how much stainless steel does a lap joint save?',
     body: (
       <>
-        <Tbl
+        <SizeTable
           label="Weight of stainless and carbon steel in a Class 150 weld neck joint and lap joint, Schedule 10S"
           head={['Class 150, Sch 10S', 'Weld neck, stainless, kg', 'Stub end, stainless, kg', 'Loose ring, carbon steel, kg']}
           rows={SAVING}
@@ -188,7 +189,7 @@ const faqs = [
   { q: 'What is the difference between a lap joint and a weld neck flange?', a: 'A weld neck flange is one piece, butt welded to the pipe. A lap joint flange is a loose ring behind a stub end, and only the stub end is welded to the pipe. The weld neck is far stronger under vibration and heat cycles. The lap joint saves alloy steel and its bolt holes always line up.' },
   { q: 'Can a lap joint flange be fitted with a weld neck flange?', a: 'Yes, if both have the same size and class and both are made to ASME B16.5. The gasket sits between the stub end and the raised face of the weld neck.' },
   { q: 'Lap joint or weld neck for high temperature and low pressure?', a: 'Weld neck if the line heats up and cools down, because a lap joint can lose gasket load and leak. At a steady temperature a lap joint can work, as long as the steel of the ring is also allowed at that temperature.' },
-  { q: 'Is a lap joint flange the same as a slip-on flange?', a: 'No. A slip-on is welded to the pipe. A lap joint flange is never welded: it turns freely behind the stub end, and its bore has a rounded edge to clear the lap.' },
+  { q: 'Is a lap joint flange the same as a slip-on flange?', a: 'No. A slip-on is welded to the pipe. A lap joint flange, also called a lapped or loose flange, is never welded: it turns freely behind the stub end, and its bore has a rounded edge to clear the lap.' },
   { q: 'Can the loose ring be carbon steel on a stainless line?', a: 'Yes, and this is the main reason to use one. The fluid touches only the stub end. Coat the ring, because bare carbon steel next to stainless rusts and stains it.' },
   { q: 'Can a lap joint flange be used in Class 600?', a: 'ASME B16.5 lists lap joint flanges in every class, but most are used in Class 150 and 300. Above Class 600 the weld neck is the usual choice.' },
   { q: 'Do lap joint flanges need a gasket?', a: 'Yes, the same gasket as a raised face flange of that size and class. It seals on the face of the stub end, so check that face for scratches.' },

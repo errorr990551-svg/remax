@@ -123,6 +123,7 @@ const sections = [
           note="Minimum heights from ASME B16.5. Weights are worked out from those dimensions for A105, raised face, weld neck in Sch 40."
         />
         <P>An NPS 8 slip-on is {mm('8', 'Yso')} mm high. If the certificate is for 28 mm plate, the hub did not come from that plate. Ask how it got there.</P>
+        <P>Which of the two types should you buy? See <A to="/blogs/weld-neck-vs-slip-on-flange/">weld neck vs slip on flange</A>.</P>
       </>
     ),
   },
