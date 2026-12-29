@@ -23,7 +23,7 @@ const FlangeBoltGasketChart = () => {
   const ring = f === 'RTJ' && d.ring;
   const g = ring && RINGS[ring];
   const shared = ring ? CLASSES.flatMap((c) => NPS.filter((x) => B16[c][x] && B16[c][x].ring === ring && !(String(c) === cls && x === s)).map((x) => `NPS ${x} Class ${c}`)) : [];
-  const rfH = ['150', '300'].includes(cls) ? '2 mm (0.06 in)' : '7 mm (0.25 in)';
+  const rfH = ['150', '300'].includes(cls) ? '1.6 mm (0.06 in)' : '6.4 mm (0.25 in)';
   const msg = `Flanges for ${N} joint${N > 1 ? 's' : ''}: ASME B16.5 NPS ${s} Class ${cls}, ${f === 'RTJ' ? `RTJ (${ring})` : f === 'MF' ? 'male-female / tongue-groove' : 'RF'}, ${2 * N} pcs. Flange type: __. Material grade: __.`;
 
   return (

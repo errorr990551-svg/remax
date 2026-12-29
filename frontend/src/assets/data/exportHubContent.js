@@ -609,7 +609,7 @@ export const exportHubContent = {
           head: ['Service', 'Usual grades and facing'],
           rows: [
             ['Wellhead and flowlines (ASME scope)', 'A105, A350 LF2, RTJ at Class 900 and above'],
-            ['Sour service', 'NACE MR0175 / ISO 15156 hardness limits, when specified'],
+            ['Sour service', 'NACE MR0175 / ISO 15156 hardness limits, on request'],
             ['Produced water, seawater', 'Duplex F51, super duplex F53'],
             ['Refinery process', 'A105, A182 F316L, F11 / F22'],
           ],
@@ -624,7 +624,7 @@ export const exportHubContent = {
       { q: 'Do flanges need a SONCAP certificate to enter Nigeria?', a: 'SONCAP applies to products on the SON regulated list, and steel products are covered by the scheme. Ask your clearing agent to confirm for your flange HS code, and send us their document list before shipment.' },
       { q: 'Can you deliver to Onne for Niger Delta projects?', a: 'Yes. Name Onne or the Lagos port you use and the Incoterm, and the quotation states the freight basis.' },
       { q: 'Do you supply RTJ flanges?', a: 'Yes, ring type joint flanges machined to ASME B16.5 groove dimensions. State the class, size, ring number and material.' },
-      { q: 'Can you supply sour-service flanges?', a: 'Yes, when the order specifies NACE MR0175 / ISO 15156, the flanges are supplied within its hardness limits and the MTC reports hardness.' },
+      { q: 'Can you supply sour-service flanges?', a: 'Yes, on request: when the order specifies NACE MR0175 / ISO 15156, the flanges are supplied within its hardness limits and the MTC reports hardness.' },
     ],
     related: [['/products/flanges/rtj-face-flange-manufacturer/', 'Ring type joint (RTJ) flanges'], ['/materials/duplex-2205-flanges/', 'Duplex 2205 (F51) flanges']],
     sources: [

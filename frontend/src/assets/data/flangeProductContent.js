@@ -1026,7 +1026,7 @@ export const flangeProductContent = {
   },
 
   '/products/flanges/sour-service-nace-flange/': {
-    intro: 'Remax Forge & Fittings supplies forged flanges for sour (H2S) service from its Mumbai works. They are made and tested to the hardness and material requirements of NACE MR0175 / ISO 15156 for oil and gas production, or NACE MR0103 for refining. Grades include A105, A350 LF2, F316L and duplex, in all ASME B16.5 and B16.47 types, with hardness results on the EN 10204 3.1 certificate.',
+    intro: 'Remax Forge & Fittings supplies forged flanges for sour (H2S) service from its Mumbai works. They are made and tested, on request, to the hardness and material requirements of NACE MR0175 / ISO 15156 for oil and gas production, or NACE MR0103 for refining. Grades include A105, A350 LF2, F316L and duplex, in all ASME B16.5 and B16.47 types, with hardness results on the EN 10204 3.1 certificate.',
     sections: [
       {
         h2: 'Is your line sour? Check the pressure and the H2S',
@@ -1190,7 +1190,7 @@ export const flangeProductContent = {
     faqs: [
       { q: 'Can slip-on flanges be used on hydrocarbon lines?', a: 'Only where the project piping specification allows it, usually Class 150 and 300 non-cyclic service. High-pressure, toxic and cyclic hydrocarbon lines normally require weld neck flanges.' },
       { q: 'Which slip-on flange material suits offshore firewater?', a: 'Duplex F51 or super duplex F53, which resist seawater pitting. Carbon steel needs internal lining or coating and still corrodes at the welds.' },
-      { q: 'Can I get NACE slip-on flanges?', a: 'Yes. The flanges are supplied with hardness controlled to NACE MR0175 / ISO 15156 and reported on the EN 10204 3.1 certificate. The fillet welds must also meet the hardness limits.' },
+      { q: 'Can I get NACE slip-on flanges?', a: 'Yes, on request. The flanges are supplied with hardness controlled to NACE MR0175 / ISO 15156 and reported on the EN 10204 3.1 certificate. The fillet welds must also meet the hardness limits.' },
       { q: 'Are slip-on flanges cheaper than weld neck?', a: 'Usually yes. They use less material and need less precise fit-up. The trade-off is lower strength and fatigue life, which is why their use is limited to utility service.' },
     ],
     related: [
@@ -1606,7 +1606,7 @@ export const flangeProductContent = {
       { q: 'Why are weld neck flanges preferred for pipelines?', a: 'They carry bending and vibration loads well, their butt welds can be radiographed, and their bore matches the pipe so pigs pass without obstruction.' },
       { q: 'Can a weld neck flange be welded to API 5L X-grade pipe?', a: 'Yes, when the flange hub and material suit the pipe wall and the welding procedure. Send the pipe grade and wall thickness so the bore and hub can be matched.' },
       { q: 'Raised face or RTJ for an oil and gas weld neck?', a: 'Raised face is common up to Class 600 on oil and moderate gas service. RTJ is normal from Class 900, and it is often specified at Class 600 on gas.' },
-      { q: 'Do you supply NACE weld neck flanges?', a: 'Yes. For NACE MR0175 / ISO 15156, A105 weld necks are held to 187 HBW and LF2 to 22 HRC. The readings are printed on the EN 10204 3.1 certificate.' },
+      { q: 'Do you supply NACE weld neck flanges?', a: 'Yes, on request. For NACE MR0175 / ISO 15156, A105 weld necks are held to 187 HBW and LF2 to 22 HRC. The readings are printed on the EN 10204 3.1 certificate.' },
     ],
     related: [
       ['/products/flanges/weld-neck-flange/', 'Compare weld neck flange options'],

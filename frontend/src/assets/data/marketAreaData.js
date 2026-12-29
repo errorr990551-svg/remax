@@ -36143,7 +36143,7 @@ export const marketAreaData = {
       },
       {
         "q": "Can you meet NACE sour-service specs for upstream work near Agartala?",
-        "a": "Yes. For upstream and gas-gathering service around ONGC Tripura gas fields we supply weld neck flanges, butt-weld elbows and spectacle blinds compliant with NACE MR0175, in A105 and SS 316L, with 3.2 third-party inspection available. Documentation is aligned to operator vendor-approval formats."
+        "a": "Yes, on request. For upstream and gas-gathering service around ONGC Tripura gas fields we supply weld neck flanges, butt-weld elbows and spectacle blinds compliant with NACE MR0175, in A105 and SS 316L, with 3.2 third-party inspection available. Documentation is aligned to operator vendor-approval formats."
       },
       {
         "q": "How long does delivery to Agartala actually take?",
@@ -36234,7 +36234,7 @@ export const marketAreaData = {
             "name": "Can you meet NACE sour-service specs for upstream work near Agartala?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. For upstream and gas-gathering service around ONGC Tripura gas fields we supply weld neck flanges, butt-weld elbows and spectacle blinds compliant with NACE MR0175, in A105 and SS 316L, with 3.2 third-party inspection available. Documentation is aligned to operator vendor-approval formats."
+              "text": "Yes, on request. For upstream and gas-gathering service around ONGC Tripura gas fields we supply weld neck flanges, butt-weld elbows and spectacle blinds compliant with NACE MR0175, in A105 and SS 316L, with 3.2 third-party inspection available. Documentation is aligned to operator vendor-approval formats."
             }
           },
           {

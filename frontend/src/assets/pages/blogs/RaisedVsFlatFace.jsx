@@ -35,7 +35,7 @@ const sections = [
           head={['', 'Raised face (RF)', 'Flat face (FF)']}
           rows={[
             ['Gasket surface', 'A ring that stands above the bolt circle', 'Level across the whole face'],
-            ['Height of the step', '1/16 in (2 mm) in Class 150 and 300, 1/4 in (7 mm) in Class 400 and up', 'None'],
+            ['Height of the step', '1/16 in (1.6 mm) in Class 150 and 300, 1/4 in (6.4 mm) in Class 400 and up', 'None'],
             ['Usual gasket', 'Ring gasket that sits inside the bolts', 'Full-face gasket with holes for the bolts'],
             ['What the bolts do', 'Press on a small area, so the gasket seals with less bolt load', 'Press on the whole face, so the flange hardly bends'],
             ['Usually bolts to', 'Steel valves, pumps and flanges', 'Cast iron, fibreglass (FRP) and plastic flanges'],

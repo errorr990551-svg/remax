@@ -20,7 +20,7 @@ export const exportHubsData = {
     "primaryLabel": "Export to UAE",
     "h1": "Flange Supplier & Exporter to United Arab Emirates | Remax Forge",
     "metaTitle": "Flange Supplier in UAE (United Arab Emirates) | Remax Forge",
-    "metaDescription": "Forged flanges shipped to the UAE: Weld Neck, Slip On, Blind, Socket Weld. ASME B16.5 & ADNOC/EPC specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
+    "metaDescription": "Forged flanges shipped to the UAE: Weld Neck, Slip On, Blind, Socket Weld. ASME B16.5, EN 10204 3.1 MTC, factory-direct from Mumbai.",
     "keywords": "flange supplier united arab emirates; flange manufacturer serving united arab emirates; flange exporter to united arab emirates; flange wholesaler united arab emirates",
     "linksDownTo": "22 city pages"
   },
@@ -30,7 +30,7 @@ export const exportHubsData = {
     "url": "/export/saudi-arabia/",
     "h1": "Flange Supplier & Exporter to Saudi Arabia | Remax Forge",
     "metaTitle": "Flange Supplier Saudi Arabia | ASME B16.5 | Remax Forge",
-    "metaDescription": "Forged flanges shipped to Saudi Arabia: Weld Neck, Slip On, Blind, Socket Weld. ASME B16.5, SASO & Aramco specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
+    "metaDescription": "Forged flanges shipped to Saudi Arabia: Weld Neck, Slip On, Blind, Socket Weld. ASME B16.5, EN 10204 3.1 MTC, factory-direct from Mumbai.",
     "keywords": "flange supplier saudi arabia; flange manufacturer serving saudi arabia; flange exporter to saudi arabia; flange wholesaler saudi arabia",
     "linksDownTo": "117 city pages"
   },

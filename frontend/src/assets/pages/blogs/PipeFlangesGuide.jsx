@@ -455,7 +455,7 @@ const PipeFlangesGuide = () => {
 
             <h3 className="text-xl font-bold mb-3 text-[#0F172A]">Sour Service Stainless Forged Flanges & NACE MR0175 Compliance</h3>
             <p className="text-slate-600 leading-relaxed mb-4">
-              In upstream oil & gas production, sour gas and wet hydrogen sulfide (H₂S) streams represent one of the most hazardous operating environments. At Remax Forge, our sour service forged flanges are engineered to fully comply with <strong>NACE MR0175 / ISO 15156</strong> standards:
+              In upstream oil & gas production, sour gas and wet hydrogen sulfide (H₂S) streams represent one of the most hazardous operating environments. At Remax Forge, our sour service forged flanges are engineered, on request, to fully comply with <strong>NACE MR0175 / ISO 15156</strong> standards:
             </p>
             <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 mb-8 space-y-3">
               <h4 className="font-bold text-slate-800 text-sm uppercase tracking-wide">Key Technical Specifications for Sour Service Flanges:</h4>

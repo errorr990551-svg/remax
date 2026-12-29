@@ -45,7 +45,7 @@ const WeightChart = () => {
         {/* Formulas Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
             {[
-                { title: "Stainless Steel Pipes & Tubes", formula: "OD (mm) - W.T. (mm) x W.T. (mm) x 0.02466 = Kg per meter" },
+                { title: "Stainless Steel Pipes & Tubes", formula: "OD (mm) - W.T. (mm) x W.T. (mm) x 0.02513 = Kg per meter" },
                 { title: "Sheet Width for Rolled & Welded Pipes", formula: "OD (mm) - THK (mm) x 3.14 = Sheet Width" },
                 { title: "Stainless Steel Sheets", formula: "Length (mtr) x Width (mtr) x Thk (mm) x 8 = Kg per sheet" },
                 { title: "Stainless Steel Circle & Blanks", formula: "OD (mm) x OD (mm) x Thk (mm) / 160 / 1000 = Kg per piece" },

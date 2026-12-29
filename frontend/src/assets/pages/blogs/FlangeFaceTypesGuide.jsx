@@ -61,8 +61,8 @@ const FlangeFaceTypesGuide = () => {
                   The most widely used facing in process plants. The gasket surface is elevated above the bolting circle face:
                 </p>
                 <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li><strong>Class 150# and 300#:</strong> 1/16 inch (2 mm) raised face height.</li>
-                  <li><strong>Class 400# through 2500#:</strong> 1/4 inch (7 mm) raised face height.</li>
+                  <li><strong>Class 150# and 300#:</strong> 1/16 inch (1.6 mm) raised face height.</li>
+                  <li><strong>Class 400# through 2500#:</strong> 1/4 inch (6.4 mm) raised face height.</li>
                   <li><strong>Sealing Mechanism:</strong> Concentrates bolt load onto a smaller gasket area, creating high sealing stress without excessive bolt torque.</li>
                 </ul>
               </div>

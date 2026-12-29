@@ -374,7 +374,7 @@ export const sheet4MetaData = {
   },
   "/quality/": {
     "title": "Quality Policy | Zero-Defect Manufacturing | Remax Forge",
-    "description": "Our zero-defect QMS: hydrostatic, UT, RT, PMI & spectro testing in-house. ISO 9001:2015 certified. EN 10204 3.1/3.2 MTC with every order.",
+    "description": "Our zero-defect QMS: hydrostatic, UT, RT, PMI & spectro testing in-house. ISO 9001:2015 certified. EN 10204 3.1 MTC with every order; 3.2 on request.",
     "h1": "Quality Assurance & Testing",
     "priority": "P2"
   },
@@ -572,7 +572,7 @@ export const sheet4MetaData = {
   },
   "/materials/inconel-625-flanges/": {
     "title": "Inconel 625 Flange Manufacturer India | ASTM B564 N06625",
-    "description": "Inconel 625 flange manufacturer, Mumbai. ASTM B564, N06625, offshore riser & chemical reactor grade. All flange types. MTC 3.1/3.2. Get a written quote.",
+    "description": "Inconel 625 flange manufacturer, Mumbai. ASTM B564, N06625, offshore riser & chemical reactor grade. All flange types. MTC 3.1, 3.2 on request. Get a written quote.",
     "h1": "Inconel 625 Flanges — ASTM B564 (UNS N06625)",
     "priority": "P1"
   },
@@ -584,7 +584,7 @@ export const sheet4MetaData = {
   },
   "/materials/monel-400-flanges/": {
     "title": "Monel 400 Flanges (ASTM B564 N04400) for HF & Seawater",
-    "description": "Monel 400 (UNS N04400) flanges to ASTM B564 for HF alkylation, flowing seawater, desalination brine heaters and caustic. All flange types, 3.1/3.2 MTC.",
+    "description": "Monel 400 (UNS N04400) flanges to ASTM B564 for HF alkylation, flowing seawater, desalination brine heaters and caustic. All flange types, 3.1 MTC, 3.2 on request.",
     "h1": "Monel 400 Flanges — ASTM B564 (UNS N04400)",
     "priority": "P1"
   },
@@ -1449,12 +1449,12 @@ export const sheet4MetaData = {
   },
   "/tech-info/pipe-dimensions/": {
     "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",
-    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 36.",
+    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 24.",
     "h1": "Pipe Dimensions & Schedule Chart"
   },
   "/tech-info/pipe-dimensions": {
     "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",
-    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 36.",
+    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 24.",
     "h1": "Pipe Dimensions & Schedule Chart"
   },
   "/tech-info/dimension-chart/": {

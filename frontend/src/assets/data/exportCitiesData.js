@@ -386,7 +386,7 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/dammam/",
     "h1": "Flange Supplier in Dammam, Saudi Arabia",
     "metaTitle": "Flange Supplier in Dammam, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges to King Abdulaziz Port, Dammam: weld neck, RTJ and blind flanges to Class 2500, NACE MR0175 statements, EN 10204 3.1/3.2. Get a quote.",
+    "metaDescription": "Flanges to King Abdulaziz Port, Dammam: weld neck, RTJ and blind flanges to Class 2500, EN 10204 3.1; NACE MR0175 statements and 3.2 on request. Get a quote.",
     "keywords": "flange supplier dammam; flange manufacturer for dammam; flange price dammam; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
@@ -397,7 +397,7 @@ export const exportCitiesData = {
       "region": "Eastern Province (provincial seat)",
       "paragraphs": [
         "Dammam is the seat and largest city of Saudi Arabia's Eastern Province, an industrial port on the Persian Gulf coast with 1,386,166 residents in 2022, the fifth-largest city in the kingdom. It is the core of Greater Dammam, which takes in the governorates of Khobar and Qatif and had 2,743,318 residents in 2022, the country's third-largest metropolitan area. King Abdulaziz Port in Dammam, described as the largest port on the Persian Gulf, is where our Eastern Province shipments are discharged.",
-        "Dammam orders often serve oil, gas and petrochemical work across the province, where line classes run higher than in building services. We supply weld neck and RTJ flanges up to Class 2500, NACE MR0175 / ISO 15156 statements for sour service, where A105 is limited to 187 HBW and other carbon steel to 22 HRC, and hardness tests before dispatch when the order asks for them. If the end user's specification requires an approved manufacturer, raise it in the RFQ so it is checked before we quote."
+        "Dammam orders often serve oil, gas and petrochemical work across the province, where line classes run higher than in building services. We supply weld neck and RTJ flanges up to Class 2500 and, on request, NACE MR0175 / ISO 15156 statements for sour service, where A105 is limited to 187 HBW and other carbon steel to 22 HRC, and hardness tests before dispatch when the order asks for them. If the end user's specification requires an approved manufacturer, raise it in the RFQ so it is checked before we quote."
       ],
       "industries": [
         "Oil and gas maintenance contractors",
@@ -413,7 +413,7 @@ export const exportCitiesData = {
     "faqs": [
       {
         "q": "Do you supply sour-service flanges to Dammam?",
-        "a": "Yes, on order. Carbon steel flanges for sour service are heat treated to meet NACE MR0175 / ISO 15156. A105 is normalised, or normalised and tempered, and held to 187 HBW; other carbon steel is held to 22 HRC. A NACE statement goes with the mill test certificate."
+        "a": "Yes, on request. Carbon steel flanges for sour service are heat treated to meet NACE MR0175 / ISO 15156. A105 is normalised, or normalised and tempered, and held to 187 HBW; other carbon steel is held to 22 HRC. A NACE statement goes with the mill test certificate."
       },
       {
         "q": "Can one shipment to Dammam mix flange types and classes?",
@@ -1073,7 +1073,7 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/dhahran/",
     "h1": "Flange Supplier in Dhahran, Saudi Arabia",
     "metaTitle": "Flange Supplier in Dhahran, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Dhahran's oil, gas and building projects: ASME B16.5 weld neck, blind and RTJ flanges, NACE sour service, 3.1/3.2 MTC. Get a quote.",
+    "metaDescription": "Flanges for Dhahran's oil, gas and building projects: ASME B16.5 weld neck, blind and RTJ flanges, 3.1 MTC; NACE and 3.2 on request. Get a quote.",
     "keywords": "flange supplier dhahran; flange manufacturer for dhahran; flange price dhahran; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Saudi Arabia?",
@@ -1394,7 +1394,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What bolting does an NPS 4 Class 150 flange take?",
-        "a": "Eight 5/8 in studs on a 7.5 in (190.5 mm) bolt circle. The flange is 230 mm across and at least 22.3 mm thick, not counting the 2 mm raised face, so order studs long enough for two flanges, the gasket and both nuts."
+        "a": "Eight 5/8 in studs on a 7.5 in (190.5 mm) bolt circle. The flange is 230 mm across and at least 22.3 mm thick, not counting the 1.6 mm raised face, so order studs long enough for two flanges, the gasket and both nuts."
       }
     ]
   },
@@ -1680,7 +1680,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What size is an NPS 4 Class 150 flange?",
-        "a": "230 mm across and at least 22.3 mm thick before the 2 mm raised face, with eight 5/8 in studs on a 190.5 mm bolt circle. Order studs long enough for two flanges, the gasket and both nuts, and note that the Class 300 flange of the same size is drilled differently."
+        "a": "230 mm across and at least 22.3 mm thick before the 1.6 mm raised face, with eight 5/8 in studs on a 190.5 mm bolt circle. Order studs long enough for two flanges, the gasket and both nuts, and note that the Class 300 flange of the same size is drilled differently."
       },
       {
         "q": "Which port serves Hautat Sudair?",
@@ -2117,7 +2117,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What bolting does an NPS 6 Class 600 flange take?",
-        "a": "Twelve 1 in studs. The flange is 355 mm across, and the ring-joint version uses R45, the same ring as NPS 6 Class 300 and 900, though the drilling differs. Size studs for the actual pair: from Class 400 up the raised face is 7 mm high."
+        "a": "Twelve 1 in studs. The flange is 355 mm across, and the ring-joint version uses R45, the same ring as NPS 6 Class 300 and 900, though the drilling differs. Size studs for the actual pair: from Class 400 up the raised face is 6.4 mm high."
       }
     ]
   },
@@ -2514,7 +2514,7 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/khafji/",
     "h1": "Flange Supplier in Khafji, Saudi Arabia",
     "metaTitle": "Flange Supplier in Khafji, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Khafji oil and utility work: weld neck, RTJ and blind flanges to Class 2500, NACE MR0175 on order, 3.1/3.2 MTC, via Jubail. Get a quote.",
+    "metaDescription": "Flanges for Khafji oil and utility work: weld neck, RTJ and blind flanges to Class 2500, NACE MR0175 and 3.2 on request, 3.1 MTC, via Jubail. Get a quote.",
     "keywords": "flange supplier khafji; flange manufacturer for khafji; flange price khafji; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Saudi Arabia projects?",
@@ -3215,7 +3215,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What does raised face mean, and when is flat face needed?",
-        "a": "A raised face is a ring around the bore, 2 mm high on Class 150 and 300 flanges and 7 mm from Class 400 up, where the gasket sits. Against a cast iron pump or valve, a flat-face steel flange with a full-face gasket is the usual choice."
+        "a": "A raised face is a ring around the bore, 1.6 mm high on Class 150 and 300 flanges and 6.4 mm from Class 400 up, where the gasket sits. Against a cast iron pump or valve, a flat-face steel flange with a full-face gasket is the usual choice."
       },
       {
         "q": "What are the dimensions of an NPS 3 Class 150 blind flange?",
@@ -3423,7 +3423,7 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/neom/",
     "h1": "Flange Supplier in Neom, Saudi Arabia",
     "metaTitle": "Flange Supplier in Neom, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for NEOM projects in Tabuk Province: ASME B16.5 weld neck, slip-on, blind and RTJ flanges in A105, F316L and duplex, 3.1/3.2 MTC. Get a quote.",
+    "metaDescription": "Flanges for NEOM projects in Tabuk Province: ASME B16.5 weld neck, slip-on, blind and RTJ flanges in A105, F316L and duplex, 3.1 MTC, 3.2 on request. Get a quote.",
     "keywords": "flange supplier neom; flange manufacturer for neom; flange price neom; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Which flange materials and grades are most common for Saudi Arabia buyers?",
@@ -3650,7 +3650,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What are the drilling details of an NPS 2 Class 300 flange?",
-        "a": "Eight 5/8 in studs on a 5 in bolt circle. The flange is 165 mm across and at least 20.7 mm thick before the 2 mm raised face, and the ring-joint version takes R23. Class 150 at the same size has only four bolts, so the two do not mate."
+        "a": "Eight 5/8 in studs on a 5 in bolt circle. The flange is 165 mm across and at least 20.7 mm thick before the 1.6 mm raised face, and the ring-joint version takes R23. Class 150 at the same size has only four bolts, so the two do not mate."
       }
     ]
   },
@@ -3903,7 +3903,7 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/rabigh/",
     "h1": "Flange Supplier in Rabigh, Saudi Arabia",
     "metaTitle": "Flange Supplier in Rabigh, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Rabigh's refinery, petrochemical and port projects: ASME B16.5 weld neck, RTJ and blind flanges, sour service, 3.1/3.2 MTC. Get a quote.",
+    "metaDescription": "Flanges for Rabigh's refinery, petrochemical and port projects: ASME B16.5 weld neck, RTJ and blind flanges, 3.1 MTC; sour service, 3.2 on request. Get a quote.",
     "keywords": "flange supplier rabigh; flange manufacturer for rabigh; flange price rabigh; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Are your flanges third-party inspected for Saudi Arabia projects (SGS/Lloyd's/DNV/Bureau Veritas)?",
@@ -3983,7 +3983,7 @@ export const exportCitiesData = {
       },
       {
         "q": "Which facing do pump station flanges need?",
-        "a": "Raised face suits most water and utility service: 2 mm high on Class 150 and 300, 7 mm from Class 400 up. Ring-joint facing is used where the specification calls for it on high-pressure lines, and flat face where the flange meets cast iron."
+        "a": "Raised face suits most water and utility service: 1.6 mm high on Class 150 and 300, 6.4 mm from Class 400 up. Ring-joint facing is used where the specification calls for it on high-pressure lines, and flat face where the flange meets cast iron."
       },
       {
         "q": "How do I match a replacement to an old flange?",
@@ -4048,7 +4048,7 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/ras-tanura/",
     "h1": "Flange Supplier in Ras Tanura, Saudi Arabia",
     "metaTitle": "Flange Supplier in Ras Tanura, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Ras Tanura's refinery, terminal and gas plants: ASME B16.5 weld neck, RTJ and blind flanges, NACE sour service, 3.1/3.2 MTC. Get a quote.",
+    "metaDescription": "Flanges for Ras Tanura's refinery, terminal and gas plants: ASME B16.5 weld neck, RTJ and blind flanges, 3.1 MTC; NACE and 3.2 on request. Get a quote.",
     "keywords": "flange supplier ras tanura; flange manufacturer for ras tanura; flange price ras tanura; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What flange standards do you certify to for Saudi Arabia projects?",
@@ -4706,7 +4706,7 @@ export const exportCitiesData = {
       },
       {
         "q": "What does an NPS 4 Class 150 flange take?",
-        "a": "Eight 5/8 in studs on a 7.5 in (190.5 mm) bolt circle. The flange is 230 mm across and at least 22.3 mm thick before the 2 mm raised face."
+        "a": "Eight 5/8 in studs on a 7.5 in (190.5 mm) bolt circle. The flange is 230 mm across and at least 22.3 mm thick before the 1.6 mm raised face."
       },
       {
         "q": "Jubail or Dammam for Shaqra?",
@@ -4723,7 +4723,7 @@ export const exportCitiesData = {
     "url": "/export/saudi-arabia/shaybah/",
     "h1": "Flange Supplier in Shaybah, Saudi Arabia",
     "metaTitle": "Flange Supplier in Shaybah, Saudi Arabia | Remax Forge",
-    "metaDescription": "Flanges for Shaybah oil and gas work: weld neck, RTJ and blind flanges to Class 2500, NACE MR0175 on order, 3.1/3.2 MTC, via Dammam. Get a quote.",
+    "metaDescription": "Flanges for Shaybah oil and gas work: weld neck, RTJ and blind flanges to Class 2500, NACE MR0175 and 3.2 on request, 3.1 MTC, via Dammam. Get a quote.",
     "keywords": "flange supplier shaybah; flange manufacturer for shaybah; flange price shaybah; flange exporter to saudi arabia",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "How can I get a flange price quote for a project in Shaybah?",
@@ -10624,7 +10624,7 @@ export const exportCitiesData = {
     "url": "/export/qatar/mesaieed-industrial-area/",
     "h1": "Flange Supplier in Mesaieed Industrial Area, Qatar",
     "metaTitle": "Flange Supplier, Mesaieed Industrial Area | Remax",
-    "metaDescription": "Flanges for Mesaieed Industrial Area: weld neck, RTJ and blind flanges to Class 2500 for refinery, smelter and port work, 3.1/3.2 MTC. Get a quote.",
+    "metaDescription": "Flanges for Mesaieed Industrial Area: weld neck, RTJ and blind flanges to Class 2500 for refinery, smelter and port work, 3.1 MTC, 3.2 on request. Get a quote.",
     "keywords": "flange supplier mesaieed industrial area; flange manufacturer for mesaieed industrial area; flange price mesaieed industrial area; flange exporter to qatar",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "Do you handle export documentation and customs paperwork for shipments to Qatar?",
@@ -10635,7 +10635,7 @@ export const exportCitiesData = {
       "region": "Al Wakrah Municipality (Zone 93, about 40 km south of Doha)",
       "paragraphs": [
         "Mesaieed Industrial Area lies about 40 km south of Doha in Zone 93 of Al Wakrah Municipality and covers 60.7 km². It is run by Mesaieed Industry City Management, part of QatarEnergy, and part of it passed to Manateq from January 2017. The area hosts the Qatalum aluminium smelter, launched in April 2010 with 585,000 tonnes a year of capacity by September 2011, refineries with a combined 137,000 barrels a day, and Mesaieed Port with 29 active berths. Only 106 people lived there in 2015.",
-        "Plant work here runs at higher pressures and temperatures than building services. We supply Class 600 to 2500 weld neck and RTJ flanges, blinds and spectacle blinds, in A105, A350 LF2, ASTM A182 F11/F22 alloy and stainless grades, with EN 10204 3.1 or third-party 3.2 certificates and NACE MR0175 statements where sour service applies. Cargo can land at Mesaieed Port or come by road from Hamad Port."
+        "Plant work here runs at higher pressures and temperatures than building services. We supply Class 600 to 2500 weld neck and RTJ flanges, blinds and spectacle blinds, in A105, A350 LF2, ASTM A182 F11/F22 alloy and stainless grades, with EN 10204 3.1 or, on request, third-party 3.2 certificates and NACE MR0175 statements where sour service applies. Cargo can land at Mesaieed Port or come by road from Hamad Port."
       ],
       "industries": [
         "Refinery shutdowns and turnarounds",
@@ -12056,7 +12056,7 @@ export const exportCitiesData = {
     "url": "/export/qatar/ras-laffan/",
     "h1": "Flange Supplier in Ras Laffan, Qatar",
     "metaTitle": "Flange Supplier in Ras Laffan, Qatar | Remax Forge",
-    "metaDescription": "Flanges for Ras Laffan Industrial City: weld neck, RTJ and blind flanges to Class 2500, low-temperature LF2 and alloy grades, 3.1/3.2 MTC.",
+    "metaDescription": "Flanges for Ras Laffan Industrial City: weld neck, RTJ and blind flanges to Class 2500, low-temperature LF2 and alloy grades, 3.1 MTC, 3.2 on request.",
     "keywords": "flange supplier ras laffan; flange manufacturer for ras laffan; flange price ras laffan; flange exporter to qatar",
     "standards": "ASME B16.5 / B16.47",
     "faqQ2": "What is the shipping lead time from Mumbai to Ras Laffan?",
@@ -12067,7 +12067,7 @@ export const exportCitiesData = {
       "region": "Al Khor Municipality (Zone 75, 80 km north of Doha)",
       "paragraphs": [
         "Ras Laffan Industrial City lies 80 km north of Doha in Zone 75 of Al Khor Municipality. Commissioned in 1996, it covers 55.5 km² and had a population of 30,000 in 2017. It is Qatar's main centre for liquefied natural gas and gas-to-liquids, and its port is described as the largest artificial harbour in the world. The 16 km Al Huwailah Link Road to Al Khor was widened to four lanes in November 2014.",
-        "Gas processing and LNG plants run cold and high-pressure lines, so orders here go well beyond building services: Class 600 to 2500 weld neck and RTJ flanges, A350 LF2 for low-temperature service, stainless and alloy grades, ASME B16.47 large flanges, and spectacle blinds. We supply NACE MR0175 statements for sour service and arrange third-party inspection with EN 10204 3.2 certificates where the order requires it."
+        "Gas processing and LNG plants run cold and high-pressure lines, so orders here go well beyond building services: Class 600 to 2500 weld neck and RTJ flanges, A350 LF2 for low-temperature service, stainless and alloy grades, ASME B16.47 large flanges, and spectacle blinds. We supply NACE MR0175 statements for sour service on request and arrange third-party inspection with EN 10204 3.2 certificates where the order requires it."
       ],
       "industries": [
         "Gas plant maintenance contractors",

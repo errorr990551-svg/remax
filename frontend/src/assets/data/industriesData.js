@@ -34,7 +34,7 @@ export const industriesData = {
     ],
     "certifications": [
       "ISO 9001:2015",
-      "EN 10204 3.1 / 3.2 MTC",
+      "EN 10204 3.1 MTC, 3.2 on request",
       "NACE MR0175 / ISO 15156 or MR0103 / ISO 17945 on request"
     ],
     "faqs": [
@@ -483,8 +483,8 @@ export const industriesData = {
     ],
     "certifications": [
       "DNV / ABS Third-Party Inspection Available",
-      "EN 10204 3.1 / 3.2 Certified",
-      "NACE MR0175 Compliant"
+      "EN 10204 3.1 Certified, 3.2 on request",
+      "NACE MR0175 Compliant, on request"
     ],
     "faqs": [
       {

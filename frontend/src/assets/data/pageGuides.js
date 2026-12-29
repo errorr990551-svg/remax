@@ -425,7 +425,7 @@ export const pageGuides = {
     {
       "h2": "Facing and thickness details that cause wrong orders",
       "paras": [
-        "In ASME B16.5 the raised face is added on top of the minimum thickness tf: 2 mm (0.06 in) on Class 150 and 300 flanges and 7 mm (0.25 in) on Class 400 and higher. A drawing that shows only tf is therefore thinner over the face than the real flange.",
+        "In ASME B16.5 the raised face is added on top of the minimum thickness tf: 1.6 mm (0.06 in) on Class 150 and 300 flanges and 6.4 mm (0.25 in) on Class 400 and higher. A drawing that shows only tf is therefore thinner over the face than the real flange.",
         "Lap joint flanges are flat faced, because the gasket seats on the stub end, and in Class 150 and 300 they are thicker than the other types of the same size: NPS 6 Class 150 is 25.4 mm against 23.9 mm. Pipe threaded into Class 600 and higher threaded flanges must be Schedule 80 or heavier (B16.5 Mandatory Appendix I).",
         "The bolt circle has a tolerance of plus or minus 1.5 mm and the spacing between adjacent bolt holes plus or minus 0.8 mm, so a measured flange rarely matches the table to the last tenth."
       ]
@@ -443,7 +443,7 @@ export const pageGuides = {
   "faqs": [
     {
       "q": "Does flange thickness include the raised face?",
-      "a": "No. ASME B16.5 gives the minimum thickness tf without the raised face. Class 150 and 300 flanges have a 2 mm (0.06 in) raised face on top of tf, and Class 400 and higher a 7 mm (0.25 in) raised face."
+      "a": "No. ASME B16.5 gives the minimum thickness tf without the raised face. Class 150 and 300 flanges have a 1.6 mm (0.06 in) raised face on top of tf, and Class 400 and higher a 6.4 mm (0.25 in) raised face."
     },
     {
       "q": "Why does the finder show Class 600 dimensions for a small Class 400 flange?",
@@ -662,7 +662,7 @@ export const pageGuides = {
     },
     {
       "q": "Is the stud length the same for raised face and ring joint?",
-      "a": "Often not. Ring-joint flanges stand apart on the ring, so B16.5 lists longer studs for most ring-joint sizes. In Class 400 and above, where the raised face is 7 mm high, the two lengths are often the same."
+      "a": "Often not. Ring-joint flanges stand apart on the ring, so B16.5 lists longer studs for most ring-joint sizes. In Class 400 and above, where the raised face is 6.4 mm high, the two lengths are often the same."
     },
     {
       "q": "Which ring gasket fits a 3 inch Class 600 flange?",

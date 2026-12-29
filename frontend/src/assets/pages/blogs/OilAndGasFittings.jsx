@@ -64,7 +64,7 @@ const OilAndGasFittings = () => {
             <ul className="list-disc pl-6 text-slate-600 mb-6 space-y-2">
               <li><strong>Alloy Steel WP11, WP22 & WP91 Fittings:</strong> Engineered for high-temperature catalytic cracking and steam reformer units where high-temperature creep strength is mandatory.</li>
               <li><strong>ASTM A105 / A234 WPB Carbon Steel Fittings:</strong> Standard workhorses for atmospheric transfer lines, cooling loops, and high-pressure steam utility piping.</li>
-              <li><strong>Sour Service Fittings (NACE MR0175 / ISO 15156 in production, MR0103 / ISO 17945 in refineries):</strong> Forged and butt weld fittings with controlled hardness to resist sulfide stress cracking (SSC) in sour crude, sour water and amine units.</li>
+              <li><strong>Sour Service Fittings, on request (NACE MR0175 / ISO 15156 in production, MR0103 / ISO 17945 in refineries):</strong> Forged and butt weld fittings with controlled hardness to resist sulfide stress cracking (SSC) in sour crude, sour water and amine units.</li>
               <li><strong>ASME B16.48 Spectacle Blinds & Spades:</strong> Positive mechanical isolation devices code-mandated during unit turnarounds and maintenance operations.</li>
             </ul>
 
@@ -153,7 +153,7 @@ const OilAndGasFittings = () => {
 
             <h3 className="text-xl font-bold text-[#D71920] mb-3">Material Test Certificates (MTCs)</h3>
             <p className="text-slate-600 leading-relaxed mb-10">
-              The heat treatment condition and compliance with NACE MR0175 must be documented on the MTC. Remax Forge & Fittings performs Brinell hardness testing on all sour-service fittings, documenting results for full traceability.
+              The heat treatment condition and compliance with NACE MR0175 must be documented on the MTC. On request, Remax Forge & Fittings performs Brinell hardness testing on all sour-service fittings, documenting results for full traceability.
             </p>
 
 

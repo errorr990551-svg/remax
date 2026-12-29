@@ -45,7 +45,7 @@ export const flangeApplicationContent = {
     faqs: [
       { q: 'Which pressure class should I order for a petrochemical weld neck flange?', a: 'Take the design pressure and design temperature of the line and read them against the ASME B16.5 pressure–temperature table for the flange material group. For carbon steel A105 (Group 1.1) at 38 °C, Class 150 is rated 19.6 bar, Class 300 51.1 bar and Class 600 102.1 bar, and the ratings fall as temperature rises. Your piping class sheet normally fixes this already.' },
       { q: 'Can you supply weld neck flanges for hydrogen or high-temperature service?', a: 'Yes. Cr-Mo grades ASTM A182 F11 and F22 and stabilised stainless F321/F347 are supplied for high-temperature and hydrogen lines, with RTJ facing on request. State the design temperature and any licensor specification in your RFQ.' },
-      { q: 'Do you supply NACE-compliant weld neck flanges?', a: 'Yes. Flanges for sour service are made to the hardness limits of NACE MR0175 / ISO 15156, and compliance is stated on the mill test certificate. See our sour service flange page for details.' },
+      { q: 'Do you supply NACE-compliant weld neck flanges?', a: 'Yes, on request. Flanges for sour service are made to the hardness limits of NACE MR0175 / ISO 15156, and compliance is stated on the mill test certificate. See our sour service flange page for details.' },
       { q: 'What documents come with petrochemical flange orders?', a: 'Every order ships with an EN 10204 3.1 mill test certificate showing heat number, chemistry and mechanical results. EN 10204 3.2 certification and third-party inspection by your nominated agency can be arranged before dispatch.' },
     ],
     related: [
@@ -250,7 +250,7 @@ export const flangeApplicationContent = {
     ],
     faqs: [
       { q: 'What is the difference between a spectacle blind and a paddle blank?', a: 'A spectacle blind joins the solid blank and the open ring in one piece and stays in the line permanently. A paddle blank is a solid plate with a handle that is fitted when isolation is needed, and a paddle spacer fills the gap when it is removed. Both are covered by ASME B16.48.' },
-      { q: 'Can spectacle blinds be supplied for sour service?', a: 'Yes. Blinds for wet H2S service are made to NACE MR0175 / ISO 15156 hardness limits, with compliance stated on the EN 10204 3.1 certificate.' },
+      { q: 'Can spectacle blinds be supplied for sour service?', a: 'Yes, on request. Blinds for wet H2S service are made to NACE MR0175 / ISO 15156 hardness limits, with compliance stated on the EN 10204 3.1 certificate.' },
       { q: 'Do you supply RTJ spectacle blinds?', a: 'Yes. RTJ spectacle blinds have ring grooves machined on both faces to suit the mating RTJ flanges and ring gaskets.' },
       { q: 'How should I order blinds for a turnaround?', a: 'Send the blind list through the quote form with the size, class, facing, material and quantity per item, plus your required-on-site date, and the quotation will confirm the production time.' },
     ],

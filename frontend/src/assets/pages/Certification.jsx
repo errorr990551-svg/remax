@@ -155,7 +155,7 @@ const Certification = () => {
             <div className="p-2">
               <span className="text-xs text-slate-500 uppercase tracking-wider block font-semibold">MTC Documentation</span>
               <span className="text-sm font-bold text-slate-800 mt-0.5 block">
-                EN 10204 3.1 / 3.2 Standard
+                EN 10204 3.1 Standard, 3.2 on request
               </span>
             </div>
           </div>
@@ -362,7 +362,7 @@ const Certification = () => {
               <div className="w-10 h-10 bg-red-100 text-[#D71920] rounded-lg flex items-center justify-center mb-3">
                 <FileCheck2 size={20} />
               </div>
-              <h4 className="font-bold text-slate-900 text-sm mb-1">EN 10204 3.1 & 3.2 MTC</h4>
+              <h4 className="font-bold text-slate-900 text-sm mb-1">EN 10204 3.1 MTC, 3.2 on request</h4>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Comprehensive mill test certificates validating original melt heat number, ladle chemical analysis, tensile strength, yield point, and elongation.
               </p>

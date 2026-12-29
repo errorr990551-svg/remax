@@ -1497,7 +1497,7 @@ export const materialsData = {
     "name": "Monel 400 Flanges",
     "h1": "Monel 400 Flanges — ASTM B564 UNS N04400",
     "metaTitle": "Monel 400 Flanges (ASTM B564 N04400) for HF & Seawater",
-    "metaDesc": "Monel 400 (UNS N04400) flanges to ASTM B564 for HF alkylation, flowing seawater, desalination brine heaters and caustic. All flange types, 3.1/3.2 MTC.",
+    "metaDesc": "Monel 400 (UNS N04400) flanges to ASTM B564 for HF alkylation, flowing seawater, desalination brine heaters and caustic. All flange types, 3.1 MTC, 3.2 on request.",
     "unsNumber": "N04400",
     "governingStandard": "ASTM B564 / ASME SB-564 UNS N04400",
     "chemicalComposition": [

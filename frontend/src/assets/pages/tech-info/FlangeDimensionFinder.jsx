@@ -36,7 +36,7 @@ const FlangeDimensionFinder = () => {
     : [['RF', 'Raised face (RF)'], ['FF', 'Flat face (FF)'], ...(is5 && d.ring ? [['RTJ', `Ring joint (RTJ, ${d.ring})`]] : [])];
   const f = faces.some(([v]) => v === face) ? face : faces[0][0];
   const hub = t !== 'B';
-  const rfH = is5 && !['150', '300'].includes(c) ? '7 mm (0.25 in)' : '2 mm (0.06 in)';
+  const rfH = is5 && !['150', '300'].includes(c) ? '6.4 mm (0.25 in)' : '1.6 mm (0.06 in)';
   const holes = (x) => `${x.n} × ${x.h.toFixed(3).replace(/0$/, '')} in${unit === 'mm' ? ` (${(x.h * 25.4).toFixed(1)} mm)` : ''}`;
   const avail = is5 ? sizes.filter((x) => B16[c][x].ty.includes(t)) : sizes;
   const stdName = is5 ? 'ASME B16.5' : `ASME B16.47 Series ${std}`;

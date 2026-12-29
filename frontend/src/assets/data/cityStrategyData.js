@@ -1340,7 +1340,7 @@ export const cityStrategyData = {
       "id": "V4",
       "title": "RTJ Groove and Hardness Inspection",
       "duration": "1:45",
-      "transcript": "Inspection procedures: Ring Type Joint (RTJ) groove profile and surface finish verification per ASME B16.5 standards. Hardness testing to NACE MR0175 / MR0103 sour gas service specifications."
+      "transcript": "Inspection procedures: Ring Type Joint (RTJ) groove profile and surface finish verification per ASME B16.5 standards. Hardness testing to NACE MR0175 / MR0103 sour gas service specifications on request."
     },
     "name": "Nellore",
     "canonical": "https://remaxforge.com/nellore/",

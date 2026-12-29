@@ -22,7 +22,7 @@ const exportDocs = [
   'EN 10204 3.1 mill test certificate for every heat; 3.2 with third-party witness on request',
   'Certificate of origin from the Chamber of Commerce',
   'Third-party inspection release note (SGS, Bureau Veritas, TUV, DNV) when specified',
-  'NACE MR0175 / ISO 15156 compliance statement for sour-service material',
+  'NACE MR0175 / ISO 15156 compliance statement for sour-service material, on request',
   'Fumigation certificate for wooden packing (ISPM 15) and bill of lading or airway bill',
 ];
 
