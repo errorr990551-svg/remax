@@ -2,7 +2,7 @@ import React, { createContext, useCallback, useContext, useEffect, useRef, useSt
 import { useLocation } from "react-router-dom";
 import PopUp from "../pages/PopUp.jsx";
 import { isContactUnlocked, CONTACT_UNLOCKED_EVENT } from "../data/contactDetails.js";
-import { dropUntouchedPrefill, prefillMessage } from "../services/quoteDraft.js";
+import { dropUntouchedPrefill, fillEmptyFields, prefillMessage } from "../services/quoteDraft.js";
 import { trackStep } from "../services/trackLead.js";
 
 const QuotePopupContext = createContext();
@@ -59,6 +59,11 @@ export const QuotePopupProvider = ({ children }) => {
   const openQuotePopup = useCallback((product, message) => {
     open("quote", typeof product === "string" ? product : "", typeof message === "string" ? message : "");
   }, [open]);
+  // For an AI assistant in the visitor's browser (services/agentTools.js). The visitor still has to send the form.
+  const openFilledQuotePopup = useCallback((enquiry, person) => {
+    fillEmptyFields(person);
+    open("quote", "", enquiry, "AI assistant");
+  }, [open]);
   const openCallbackPopup = useCallback(() => open("callback"), [open]);
   const openContactPopup = useCallback(() => open("contact"), [open]);
   const openExitPopup = useCallback(() => open("exit", "", "", "leaving the page"), [open]);
@@ -86,6 +91,7 @@ export const QuotePopupProvider = ({ children }) => {
   useEffect(() => {
     window.openQuotePopup = openQuotePopup;
     window.openCallbackPopup = openCallbackPopup;
+    window.openFilledQuotePopup = openFilledQuotePopup;
 
     const handleDocumentClick = (e) => {
       const el = e.target.closest("button, a");
@@ -115,7 +121,7 @@ export const QuotePopupProvider = ({ children }) => {
     return () => {
       document.removeEventListener("click", handleDocumentClick, true);
     };
-  }, [openQuotePopup, openCallbackPopup]);
+  }, [openQuotePopup, openCallbackPopup, openFilledQuotePopup]);
 
   // Auto-show Instant RFQ Popup for first-time visitors (Home page or any other landing page)
   useEffect(() => {

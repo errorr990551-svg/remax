@@ -57,9 +57,27 @@ function indiaCitiesSplit() {
   }
 }
 
+// Tools for AI assistants in the visitor's browser: a file of its own that index.html loads only where it is of use.
+// It runs before the page does, so it must not pull in any part of the page.
+const AGENT_TOOLS = '/src/assets/services/agentTools.js'
+function agentTools() {
+  return {
+    name: 'agent-tools',
+    apply: 'build',
+    buildStart() {
+      this.emitFile({ type: 'chunk', id: path.resolve(`.${AGENT_TOOLS}`), name: 'agentTools' })
+    },
+    transformIndexHtml(html, { bundle }) {
+      const file = Object.values(bundle).find((f) => f.name === 'agentTools')
+      if (file.imports.length || !html.includes(AGENT_TOOLS)) throw new Error(`agent-tools: ${file.fileName} must stand alone and be named in index.html`)
+      return html.replace(AGENT_TOOLS, `/${file.fileName}`)
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), exportCitiesSplit(), indiaCitiesSplit()],
+  plugins: [react(), exportCitiesSplit(), indiaCitiesSplit(), agentTools()],
   build: {
     target: 'es2020',
     cssCodeSplit: true,

@@ -30,6 +30,12 @@ export const updateDraft = (changes) => {
   listeners.forEach((notify) => notify());
 };
 
+// Name, company, phone and email from an AI assistant (agentTools.js). Whatever the visitor typed stays.
+export const fillEmptyFields = (fields) => {
+  const now = read();
+  updateDraft(Object.fromEntries(Object.entries(fields).filter(([key, value]) => value && !now[key])));
+};
+
 // Text a page or tool puts into "What do you need?". Whatever the visitor typed stays.
 export const prefillMessage = (text) => {
   if (!text) return;

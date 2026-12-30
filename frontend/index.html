@@ -77,6 +77,15 @@
       })();
     </script>
 
+    <!-- Tools for AI assistants in the visitor's browser (WebMCP). Only a browser that has navigator.modelContext, or
+         the newer document.modelContext, loads the file. It calls registerTool() for each tool before the page counts
+         as loaded. vite.config.js puts in the name of the built file. -->
+    <script>
+      if (!window.__PRERENDER__ && (document.modelContext || navigator.modelContext)) {
+        document.head.appendChild(Object.assign(document.createElement('script'), { type: 'module', src: '/src/assets/services/agentTools.js' }));
+      }
+    </script>
+
     <!-- Defer Microsoft Clarity until window idle to boost First Contentful Paint -->
     <script type="text/javascript">
       if (!window.__PRERENDER__) window.addEventListener('load', function() {
