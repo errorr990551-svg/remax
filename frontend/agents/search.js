@@ -12,11 +12,13 @@ export const words = (text) => ` ${text.replace(/[½¼¾]/g, (c) => HALVES[c]).t
 
 const headings = (markdown) => [...markdown.matchAll(/^#{2,4} (.+)$/gm)].map(([, h]) => h.replace(/\]\([^)]*\)/g, ' ')).join(' ');
 
-// Main pages come first. Pages of single towns are for a search that names the town.
-const TOWN = /^\/(market-area\/|export\/[^/]+\/[^/]+\/)/;
-const weight = (page) => (MAIN_PAGES.has(page) ? 1.3 : TOWN.test(page) ? 0.8 : 1);
+// Main pages come first. Pages of single states and towns are for a search that names the place. Indian towns have
+// their page at the top level (/rajkot/).
+const PLACE = /^\/(market-area\/.*|export\/[^/]+\/[^/]+\/|[^/]+\/)$/;
+const weight = (page) => (page.startsWith('/market-area/') ? 0.7 : MAIN_PAGES.has(page) ? 1.3 : PLACE.test(page) ? 0.7 : 1);
 
-/** [address, title, description, weight, words of the title, the H1, the headings and the description] */
+/** [address, title, description, weight, words of the title, the H1, the headings, the description and the address name] */
 export const pageIndex = (pages) => pages.map(({ page, title, h1, description, text }) => [
   page, title, description, weight(page), words(title), words(h1), words(headings(text)), words(description),
+  words(page.split('/').at(-2)),
 ]);

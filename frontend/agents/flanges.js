@@ -22,6 +22,7 @@ const rows = (list) => list.filter(([, value]) => value);
 
 const b165 = () => Object.fromEntries(Object.entries(B16).map(([cls, sizes]) => [cls, Object.fromEntries(Object.entries(sizes).map(([nps, r]) => {
   const type = (t) => {
+    const bored = t === 'W' || t === 'K';
     const kg = flangeWeight({ type: t, cls, nps, sch: '40' });
     const hub = { W: r.Ywn, S: r.Yso, T: r.Yso, K: r.Yso, L: r.Ylj }[t];
     return rows([
@@ -31,7 +32,8 @@ const b165 = () => Object.fromEntries(Object.entries(B16).map(([cls, sizes]) => 
       ['Length through hub', hub && dim(hub)],
       ['Socket depth', t === 'K' && dim(r.D)],
       ['Minimum thread length', t === 'T' && dim(r.T)],
-      [`Approximate weight in steel${t === 'W' || t === 'K' ? ', Schedule 40 bore' : ''}`, kg && `${kgText(kg)} kg`],
+      [`Approximate weight in steel${bored ? ', Schedule 40 bore' : ''}`, kg && `${kgText(kg)} kg`],
+      ['To order', bored && 'also give the pipe schedule'],
     ]);
   };
   return [nps, {
@@ -62,8 +64,9 @@ const b1647 = (series) => Object.fromEntries(Object.entries(B47[series]).map(([c
       ['Hub diameter at base', dim(r.X)],
       ['Hub diameter at weld', dim(r.A)],
       ['Length through hub', dim(r.Y)],
+      ['To order', 'also give the pipe wall thickness'],
     ]),
-    blind: [['Minimum thickness', 'not in this table: the standard gives blind flanges their own thickness, which can be more than that of the weld neck']],
+    blind: [['Minimum thickness', 'not in this table. The standard gives blind flanges their own, which can be more than that of the weld neck']],
   },
   note: `Series ${series} does not bolt to Series ${series === 'A' ? 'B' : 'A'} of the same size and class.`,
 }]))]));
@@ -104,16 +107,14 @@ const bs10 = () => Object.fromEntries(Object.entries(BS10).map(([table, sizes]) 
   ] }];
 }))]));
 
-const asmeNote = 'An order for a weld neck or socket weld flange also needs the pipe schedule.';
-
 /** DN number -> NPS, for the sizes of every table here */
-export const DN_NPS = { ...INCH, ...Object.fromEntries(Object.keys(B47.A['150']).map((nps) => [`${+nps * 25}`, nps])) };
+export const DN_NPS = { ...INCH, 90: '3-1/2', 175: '7', 225: '9', ...Object.fromEntries(Object.keys(B47.A['150']).map((nps) => [`${+nps * 25}`, nps])) };
 
 /** { standard: { rating word, size word, chart, note, sizes: { rating: { size: { rows, types, note } } } } } */
 export const flangeTable = () => ({
-  'ASME B16.5': { rating: 'Class', size: 'NPS', chart: '/tech-info/flange-dimension-finder/', note: asmeNote, sizes: b165() },
-  'ASME B16.47 Series A': { rating: 'Class', size: 'NPS', chart: '/tech-info/flange-dimension-finder/', note: asmeNote, sizes: b1647('A') },
-  'ASME B16.47 Series B': { rating: 'Class', size: 'NPS', chart: '/tech-info/flange-dimension-finder/', note: asmeNote, sizes: b1647('B') },
+  'ASME B16.5': { rating: 'Class', size: 'NPS', chart: '/tech-info/flange-dimension-finder/', sizes: b165() },
+  'ASME B16.47 Series A': { rating: 'Class', size: 'NPS', chart: '/tech-info/flange-dimension-finder/', sizes: b1647('A') },
+  'ASME B16.47 Series B': { rating: 'Class', size: 'NPS', chart: '/tech-info/flange-dimension-finder/', sizes: b1647('B') },
   'EN 1092-1': { rating: 'PN', size: 'DN', chart: '/standards/en-1092-1/', note: 'DIN 2501 uses the same bolt pattern, except DN 65 in PN 10 and PN 16.', sizes: en() },
   'JIS B2220': { rating: 'JIS', size: 'A', chart: '/standards/jis-b2220/', note: '16K and 20K have the same bolt pattern. Only the thickness is different.', sizes: jis() },
   'BS 10': { rating: 'Table', size: 'inch', chart: '/standards/bs-10-bs-4504/', note: 'BS 10 is an old standard. Measure the flange that the new one bolts to.', sizes: bs10() },

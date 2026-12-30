@@ -59,9 +59,13 @@ function words(string $text): string
 }
 
 const FILLER = ['a', 'an', 'the', 'of', 'for', 'in', 'to', 'and', 'or', 'is', 'are', 'what', 'which', 'how', 'do', 'does', 'you', 'i', 'we',
-    'my', 'our', 'need', 'want', 'with', 'at', 'by', 'from', 'can', 'me', 'please', 'near', 'about', 'find', 'remax', 'forge'];
-const ALSO = ['sorf' => 'slip on', 'wnrf' => 'weld neck', 'blrf' => 'blind', 'swrf' => 'socket weld', 'ljrf' => 'lap joint', 'ljff' => 'lap joint',
-    'screwed' => 'threaded', 'ss' => 'stainless steel', 'cs' => 'carbon steel', 'ansi' => 'asme', 'uae' => 'united arab emirates', 'usa' => 'united states'];
+    'my', 'our', 'need', 'want', 'with', 'at', 'by', 'from', 'can', 'me', 'please', 'near', 'about', 'find', 'buy', 'remax', 'forge'];
+// other words for the same thing (1), or words that a good answer often has (0.5)
+const ALSO = ['sorf' => ['slip on', 1], 'wnrf' => ['weld neck', 1], 'blrf' => ['blind', 1], 'swrf' => ['socket weld', 1], 'ljrf' => ['lap joint', 1],
+    'ljff' => ['lap joint', 1], 'screwed' => ['threaded', 1], 'ss' => ['stainless steel', 1], 'cs' => ['carbon steel', 1], 'ansi' => ['asme', 1],
+    'uae' => ['united arab emirates', 1], 'usa' => ['united states', 1], 'quote' => ['contact', 1], 'quotation' => ['contact', 1], 'enquiry' => ['contact', 1],
+    'inquiry' => ['contact', 1], 'phone' => ['contact', 1], 'email' => ['contact', 1], 'price' => ['contact', 0.5], 'cost' => ['contact', 0.5],
+    'company' => ['about', 1], 'supplier' => ['manufacturer', 0.5], 'manufacturer' => ['supplier', 0.5]];
 
 /** [address, title, description] of the best pages for a question */
 function find_pages(string $query, int $limit): array
@@ -74,9 +78,9 @@ function find_pages(string $query, int $limit): array
     for ($i = 1; $i < count($row); $i++) {
         $terms[" {$row[$i - 1]} {$row[$i]} "] = 0.7;
     }
-    foreach ($asked as $word) {
+    foreach ($single as $word) {
         if (isset(ALSO[$word])) {
-            $terms[words(ALSO[$word])] = 1.0;
+            $terms += [words(ALSO[$word][0]) => ALSO[$word][1]];
         }
     }
     $pages = data('pages');
@@ -101,9 +105,10 @@ function find_pages(string $query, int $limit): array
             $found[$n] = ($found[$n] ?? 0) + $rare;
         }
     }
-    // a page with every word goes before a page with one of them
+    // a page with every word goes before a page with one of them, and so does a page that is about just this ("cuttack")
     foreach ($score as $n => $points) {
-        $score[$n] = $points * $pages[$n][3] * (0.2 + 0.8 * $found[$n] / $all);
+        $name = explode(' ', trim($pages[$n][8]));
+        $score[$n] = $points * $pages[$n][3] * (0.2 + 0.8 * $found[$n] / $all) * ($name !== [''] && !array_diff($name, $single) ? 1.5 : 1);
     }
     arsort($score);
     return array_map(fn($n) => $pages[$n], array_slice(array_keys($score), 0, $limit));
@@ -128,11 +133,15 @@ function search_pages(array $input): string
 function read_page(array $input): string
 {
     $url = text_input($input, 'url', 300);
-    $parts = parse_url(preg_match('~^(https?://|/)~i', $url) ? $url : "/$url");
+    $parts = parse_url(match (true) {
+        (bool) preg_match('~^(https?://|/)~i', $url) => $url,
+        (bool) preg_match('~^(www\.)?remaxforge\.com(/|$)~i', $url) => "https://$url",
+        default => "/$url",
+    });
     if (!$parts || !in_array(strtolower($parts['host'] ?? 'remaxforge.com'), ['remaxforge.com', 'www.remaxforge.com'], true)) {
         throw new Problem('This tool reads pages of ' . SITE . ' only.');
     }
-    $path = strtolower(preg_replace('~(index\.(html|md))?/*$~i', '', $parts['path'] ?? '/')) . '/';
+    $path = rtrim(strtolower(preg_replace('~/index\.(html|md)$~i', '', $parts['path'] ?? '/')), '/') . '/';
     if (preg_match('~^/([a-z0-9-]+/)*$~', $path) && is_file(__DIR__ . "{$path}index.md")) {
         return file_get_contents(__DIR__ . "{$path}index.md");
     }
@@ -149,13 +158,14 @@ function inches(string $text): float
 
 function flange_standard(string $text): string
 {
-    $s = preg_replace('/[^a-z0-9]/', '', strtolower($text));
+    $text = strtolower($text);
+    $s = preg_replace('/[^a-z0-9]/', '', $text);
     return match (true) {
         (bool) preg_match('/en1092|din|bs4504|^(bs)?en$/', $s) => 'EN 1092-1',
         (bool) preg_match('/jis|b2220/', $s) => 'JIS B2220',
-        (bool) preg_match('/bs10(?!\d)/', $s) => 'BS 10',
-        (bool) preg_match('/b1647.*b$|api605/', $s) => 'ASME B16.47 Series B',
-        (bool) preg_match('/b1647.*a$|sp44/', $s) => 'ASME B16.47 Series A',
+        (bool) preg_match('/bs[\s-]*10(?!\d)/', $text) => 'BS 10',
+        (bool) preg_match('/series[\s-]*b\b|16\.?47[\s-]*b\b|api[\s-]*605/', $text) => 'ASME B16.47 Series B',
+        (bool) preg_match('/series[\s-]*a\b|16\.?47[\s-]*a\b|sp[\s-]*44/', $text) => 'ASME B16.47 Series A',
         str_contains($s, 'b1647') => throw new Problem('ASME B16.47 has two bolt patterns. Say "ASME B16.47 Series A" or "ASME B16.47 Series B".'),
         (bool) preg_match('/b165|asme|ansi/', $s) => 'ASME B16.5',
         default => throw new Problem('Unknown standard. This tool knows ASME B16.5, ASME B16.47 Series A, ASME B16.47 Series B, EN 1092-1 (also for DIN 2501 and BS 4504), JIS B2220 and BS 10.'),
@@ -180,7 +190,7 @@ function flange_dimensions(array $input): string
     }
 
     ['dn' => $dn, 'standards' => $standards] = data('flanges');
-    ['rating' => $ratingWord, 'size' => $sizeWord, 'sizes' => $ratings, 'chart' => $chart, 'note' => $note] = $standards[$name];
+    ['rating' => $ratingWord, 'size' => $sizeWord, 'sizes' => $ratings, 'chart' => $chart] = $standards[$name];
     $label = fn(string $rating) => $ratingWord === 'JIS' ? $rating : "$ratingWord $rating";
 
     // the rating: a number, 10K, or the letter of a BS 10 table
@@ -204,7 +214,9 @@ function flange_dimensions(array $input): string
     if ($size === null) {
         $other = $name === 'ASME B16.5' && $number >= 26 ? ' ASME B16.5 ends at NPS 24. From NPS 26 use ASME B16.47 Series A or Series B.' : '';
         $other = str_starts_with($name, 'ASME B16.47') && $number <= 24 ? ' Up to NPS 24 use ASME B16.5.' : $other;
-        throw new Problem("$name {$label($rating)} has no size \"$asked\" in this table. It holds $sizeWord " . implode(', ', array_keys($sizes)) . ".$other");
+        $held = array_map('strval', array_keys($sizes));
+        usort($held, fn($a, $b) => inches($a) <=> inches($b));
+        throw new Problem("$name {$label($rating)} has no size \"$asked\" in this table. It holds $sizeWord " . implode(', ', $held) . ".$other");
     }
 
     $entry = $sizes[$size];
@@ -217,7 +229,7 @@ function flange_dimensions(array $input): string
         default => "DN $size",
     };
     $out = ["# $title", $lines($entry['rows'])];
-    $notes = array_filter([$entry['note'] ?? '', $note]);
+    $notes = array_filter([$entry['note'] ?? '', $standards[$name]['note'] ?? '']);
     if ($type !== null) {
         $match = array_filter($types, fn($t) => str_ends_with($t, $type), ARRAY_FILTER_USE_KEY);
         if (!$match) {
