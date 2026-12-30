@@ -157,14 +157,16 @@ const COUNTRY = /^\/export\/([a-z-]+)\/$/;
 const name = (slug) => slug.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
 
 /** pages: every address of the sitemap */
+/** The addresses that llms.txt names one by one: the main pages of the site */
+export const MAIN_PAGES = new Set(Object.values(SECTIONS).flat().map(([path]) => path));
+
 export function llmsTxt({ site, pages }) {
   const known = new Set(pages);
   const link = ([path, label, note]) => {
     if (!known.has(path)) throw new Error(`llms.txt links to ${path}, which is not in the sitemap`);
     return `- [${label}](${site}${path})${note ? `: ${note}` : ''}`;
   };
-  const listed = new Set(Object.values(SECTIONS).flat().map(([path]) => path));
-  const countries = pages.filter((p) => COUNTRY.test(p) && !listed.has(p)).sort().map((p) => [p, name(p.match(COUNTRY)[1]), '']);
+  const countries = pages.filter((p) => COUNTRY.test(p) && !MAIN_PAGES.has(p)).sort().map((p) => [p, name(p.match(COUNTRY)[1]), '']);
   const sections = { ...SECTIONS, Export: [...SECTIONS.Export, ...countries] };
 
   return `# Remax Forge & Fittings

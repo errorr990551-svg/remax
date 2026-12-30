@@ -103,6 +103,14 @@ ErrorDocument 410 /404.html
     Header set X-Robots-Tag "noindex"
   </FilesMatch>
 
+  # The card of the MCP server for AI tools (mcp.php): readable from any website
+  <FilesMatch "^server-card\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET"
+    Header set Access-Control-Allow-Headers "Content-Type, If-None-Match"
+    Header set Access-Control-Expose-Headers "ETag"
+  </FilesMatch>
+
   # Images
   <FilesMatch "\.(webp|jpg|jpeg|png|gif|svg|ico)$">
     Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=86400"
@@ -214,6 +222,12 @@ ErrorDocument 410 /404.html
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^(.*)$ https://remaxforge.com/$1 [R=301,L]
+
+  # 3g-2. The MCP server for AI tools and its card (mcp.php). Before 3h, because a redirect would lose a POST.
+  #       /agent/ holds its data files, which are not for visitors.
+  RewriteRule ^mcp/?$ mcp.php [L]
+  RewriteRule ^mcp/server-card/?$ mcp.php?card [L]
+  RewriteRule ^agent(/|$) - [R=404,L]
 
   # 3h. Force trailing slash on URLs without extensions
   RewriteCond %{REQUEST_FILENAME} !-f

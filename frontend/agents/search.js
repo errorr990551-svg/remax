@@ -1,0 +1,22 @@
+// The list that the MCP tool "search_pages" looks through (public/mcp.php).
+import { MAIN_PAGES } from './llms.js';
+
+const HALVES = { '½': ' 1/2', '¼': ' 1/4', '¾': ' 3/4' };
+
+/** The words of a text: lower case, letters and numbers apart (A105 -> a 105), no plural s. words() in mcp.php does the same. */
+export const words = (text) => ` ${text.replace(/[½¼¾]/g, (c) => HALVES[c]).toLowerCase()
+  .replace(/[^a-z0-9]+/g, ' ')
+  .replace(/(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])/g, ' ')
+  .replace(/(?<=[a-z]{3})s\b/g, '')
+  .trim()} `;
+
+const headings = (markdown) => [...markdown.matchAll(/^#{2,4} (.+)$/gm)].map(([, h]) => h.replace(/\]\([^)]*\)/g, ' ')).join(' ');
+
+// Main pages come first. Pages of single towns are for a search that names the town.
+const TOWN = /^\/(market-area\/|export\/[^/]+\/[^/]+\/)/;
+const weight = (page) => (MAIN_PAGES.has(page) ? 1.3 : TOWN.test(page) ? 0.8 : 1);
+
+/** [address, title, description, weight, words of the title, the H1, the headings and the description] */
+export const pageIndex = (pages) => pages.map(({ page, title, h1, description, text }) => [
+  page, title, description, weight(page), words(title), words(h1), words(headings(text)), words(description),
+]);

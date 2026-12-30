@@ -9,7 +9,8 @@ const BIG = Object.keys(B47.A['150']);
 
 // One flange's dimensions in a common shape: B16.5 values are [inch, mm], B16.47 values inch only
 const pickDims = (std, c, s, t) => {
-  if (std !== 'B16.5') return B47[std][c][s];
+  // Our B16.47 tables hold the thickness of the weld neck flange. Blind flanges have their own, so none is shown.
+  if (std !== 'B16.5') return t === 'B' ? { ...B47[std][c][s], tf: null } : B47[std][c][s];
   const r = B16[c][s];
   return { ...r, R: RF[s], tf: t === 'L' && r.tfL ? r.tfL : r.tf, Y: { W: r.Ywn, S: r.Yso, T: r.Yso, K: r.Yso, L: r.Ylj }[t] };
 };
@@ -66,7 +67,7 @@ const FlangeDimensionFinder = () => {
           <>
             <Result rows={[
               ['Outside diameter (O)', dim(d.O, unit)],
-              ['Minimum thickness (tf)', dim(d.tf, unit)],
+              d.tf && ['Minimum thickness (tf)', dim(d.tf, unit)],
               f === 'RF' && ['Raised face diameter (R)', dim(d.R, unit)],
               f === 'RF' && [is5 ? 'Raised face height, added to tf' : 'Raised face height', rfH],
               t === 'L' && ['Stub end lap diameter (R)', dim(d.R, unit)],
@@ -87,6 +88,7 @@ const FlangeDimensionFinder = () => {
               t === 'T' && +c >= 600 && 'Pipe threaded into Class 600 and higher flanges must be Schedule 80 or heavier (B16.5 Mandatory Appendix I).',
               t === 'W' && 'The weld neck bore follows the pipe: state the pipe schedule or bore on your order.',
               is5 && 'Thickness tf does not include the raised face. Holes are 1/8 in larger than the bolts. Bolt circle tolerance is ±1.5 mm and the spacing between adjacent holes ±0.8 mm.',
+              !d.tf && 'ASME B16.47 gives blind flanges their own minimum thickness, which can be more than that of the weld neck flange. We state it in the quote.',
               !is5 && unit === 'mm' && 'Millimetre values here are converted from the inch tables.',
               !is5 && 'Series A and Series B flanges of the same size and class are drilled differently and do not bolt together.',
             ]} />
@@ -107,7 +109,7 @@ const FlangeDimensionFinder = () => {
           <table className="w-full text-sm text-center whitespace-nowrap">
             <thead className="bg-slate-100 text-[#0F172A]">
               <tr>
-                {['NPS', 'OD (O)', 'Thickness (tf)', 'Bolt circle (W)', 'Holes', 'Bolts', ...(hub ? ['Hub length (Y)'] : []), ...(is5 ? ['RTJ ring'] : [])].map((h) => (
+                {['NPS', 'OD (O)', ...(d.tf ? ['Thickness (tf)'] : []), 'Bolt circle (W)', 'Holes', 'Bolts', ...(hub ? ['Hub length (Y)'] : []), ...(is5 ? ['RTJ ring'] : [])].map((h) => (
                   <th key={h} scope="col" className="px-3 py-2 border border-slate-300">{h}</th>
                 ))}
               </tr>
@@ -119,7 +121,7 @@ const FlangeDimensionFinder = () => {
                   <tr key={x} className={x === s ? 'bg-red-50 font-semibold' : 'odd:bg-white even:bg-slate-50'}>
                     <th scope="row" className="px-3 py-2 border border-slate-200">{x}</th>
                     <td className="px-3 py-2 border border-slate-200">{dim(r.O, unit)}</td>
-                    <td className="px-3 py-2 border border-slate-200">{dim(r.tf, unit)}</td>
+                    {r.tf && <td className="px-3 py-2 border border-slate-200">{dim(r.tf, unit)}</td>}
                     <td className="px-3 py-2 border border-slate-200">{dim(r.W, unit)}</td>
                     <td className="px-3 py-2 border border-slate-200">{r.n} × {r.h.toFixed(3).replace(/0$/, '')}</td>
                     <td className="px-3 py-2 border border-slate-200">{frac(r.b)} in</td>

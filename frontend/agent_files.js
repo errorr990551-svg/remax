@@ -2,6 +2,12 @@
 //
 //   index.md next to every index.html   the page as Markdown (agents/markdown.js)
 //   llms.txt                            what the site holds and how to ask for a quote (agents/llms.js)
+//   agent/server.json                   name, instructions and tools of the MCP server (agents/mcp.js)
+//   agent/pages.json                    its list of pages to search (agents/search.js)
+//   agent/flanges.json                  its flange sizes (agents/flanges.js)
+//   .well-known/mcp/server-card.json    the card by which AI tools find that server
+//
+// The MCP server itself is public/mcp.php. It only looks things up in these files.
 //
 // The build stops if a page has no copy, or if a file links to a page that does not exist.
 // check_contact_gate.js runs after this step and also reads these files.
@@ -11,6 +17,9 @@ import process from 'process';
 import { fileURLToPath } from 'url';
 import { toMarkdown } from './agents/markdown.js';
 import { llmsTxt } from './agents/llms.js';
+import { serverFile, serverCard } from './agents/mcp.js';
+import { pageIndex } from './agents/search.js';
+import { flangeTable, DN_NPS } from './agents/flanges.js';
 
 const SITE = 'https://remaxforge.com';
 const DIST = fileURLToPath(new URL('./dist', import.meta.url));
@@ -46,4 +55,11 @@ const pages = entries.map(({ path: page, updated }) => {
 
 write('llms.txt', llmsTxt({ site: SITE, pages: pages.map((p) => p.page) }));
 
-console.log(`🤖 agent files: ${pages.length} Markdown copies and llms.txt`);
+const standards = flangeTable();
+if (/undefined|NaN|null/.test(JSON.stringify(standards))) fail('a flange size is missing in agents/flanges.js');
+write('agent/server.json', JSON.stringify(serverFile()));
+write('agent/pages.json', JSON.stringify(pageIndex(pages)));
+write('agent/flanges.json', JSON.stringify({ dn: DN_NPS, standards }));
+write('.well-known/mcp/server-card.json', `${JSON.stringify(serverCard(), null, 2)}\n`);
+
+console.log(`🤖 agent files: ${pages.length} Markdown copies, llms.txt and the files of the MCP server`);

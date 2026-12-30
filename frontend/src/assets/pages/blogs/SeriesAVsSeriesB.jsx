@@ -53,7 +53,7 @@ const sections = [
             ['NPS 36 Class 150: outside diameter', '46.00 in', '41.62 in'],
             ['NPS 36 Class 150: bolt circle', '42.75 in', '39.75 in'],
             ['NPS 36 Class 150: bolts', '32 × 1-1/2 in', '44 × 7/8 in'],
-            ['NPS 36 Class 150: thickness', '3.50 in', '2.00 in'],
+            ['NPS 36 Class 150: weld neck thickness', '3.50 in', '2.00 in'],
           ]}
         />
         <P>The two patterns were separate standards before ASME put them in one book. That is why the same size and class can mean two different flanges, and why an order that says only &ldquo;B16.47&rdquo; is not complete.</P>
