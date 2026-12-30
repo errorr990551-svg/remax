@@ -103,6 +103,8 @@ const SEOManager = () => {
       'url': 'https://remaxforge.com/',
       'logo': `${baseUrl}/images/REMAX_FORGE_AND_FITTINGS-01.webp`,
       'description': 'ISO 9001:2015 certified manufacturer of forged flanges, buttweld fittings and pipe fittings in Mumbai, India.',
+      'taxID': '27FFLPP0007K1ZA', // GSTIN, as on /certification/
+      'founder': { '@type': 'Person', 'name': 'Revaram Purohit' },
       'address': {
         '@type': 'PostalAddress',
         'streetAddress': '135, New Madhav Baug, C.P. Tank Road, Bhuleshwar',
@@ -134,7 +136,6 @@ const SEOManager = () => {
       'name': 'Remax Forge & Fittings',
       'image': `${baseUrl}/images/REMAX_FORGE_AND_FITTINGS-01.webp`,
       'url': 'https://remaxforge.com/',
-      'priceRange': '$$',
       'address': {
         '@type': 'PostalAddress',
         'streetAddress': '135, New Madhav Baug, C.P. Tank Road, Bhuleshwar',

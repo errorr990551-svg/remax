@@ -217,7 +217,6 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
         product_name: subject || undefined,
         request_type: mode,
         page_url: window.location.href,
-        ga_client_id: document.cookie.match(/_ga=([^;]+)/)?.[1] || '',
       }, file, (part) => update({ percent: Math.round(part * 100) }));
       if (mode === 'brochure') trackStep('brochure_download', { form_id: id, route });
       else trackLead(id, { product_name: about, route, with_file: state === 'arrived' || state === 'sending' });
@@ -371,7 +370,7 @@ const QuoteForm = ({ id, mode = 'quote', product, title, titleId, onSent, onClos
         <div className="space-y-1 text-[13px] leading-snug text-slate-600">
           <p className="flex items-start gap-1.5">
             <Lock size={14} aria-hidden="true" className="mt-0.5 shrink-0" />
-            <span>Your details stay private.{mode !== 'contact' && !isUnlocked && ' Our phone number and email appear after you send the form.'}</span>
+            <span>Your details stay private (<a href="/privacy-policy/" target="_blank" className="underline underline-offset-2 hover:text-slate-900">privacy policy</a>).{mode !== 'contact' && !isUnlocked && ' Our phone number and email appear after you send the form.'}</span>
           </p>
           {badges && <IncentiveTerms />}
         </div>

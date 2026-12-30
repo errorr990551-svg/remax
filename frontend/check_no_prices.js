@@ -6,7 +6,7 @@ import fs from 'fs';
 import path from 'path';
 import process from 'process';
 
-const BANNED = /"@type":\s*"(Offer|AggregateOffer|AggregateRating|Review)"|"(lowPrice|highPrice|price|offerCount|availability|ratingValue|reviewCount)":/;
+const BANNED = /"@type":\s*"(Offer|AggregateOffer|AggregateRating|Review)"|"(priceRange|lowPrice|highPrice|price|offerCount|availability|ratingValue|reviewCount)":/;
 // Unit prices such as "₹115–140/kg", "Rs 250 per piece" or "USD 9/kg"; thresholds like "above Rs 50,000" don't match
 const PRICE = /(?:₹|\bRs\.?|\bINR|US\$|\bUSD|\$)\s?\d[\d,.]*(?:\s?[–-]\s?(?:₹|\bRs\.?|\bINR|US\$|\bUSD|\$)?\s?\d[\d,.]*)?\s?(?:\/|per\s)\s?(?:kg|kilo|piece|pcs|pc|nos|unit|tonne|ton|mt)\b/i;
 for (const [s, want] of [['₹115–140/kg', true], ['Rs 250 per piece', true], ['USD 9/kg', true], ['e-way bill above Rs 50,000', false], ['about Rs 1 lakh crore', false], ['24 hours 5 per unit', false]]) {

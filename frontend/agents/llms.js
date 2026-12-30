@@ -150,16 +150,18 @@ const SECTIONS = {
     ['/about/iso-9001-certified-flange-manufacturer/', 'What the ISO 9001:2015 system covers', 'tests and papers for bulk orders'],
     ['/quality/', 'Quality checks', 'chemical, mechanical and size tests'],
     ['/brochure/', 'Product catalogue', 'PDF download'],
+    ['/terms/', 'Terms of use', 'from enquiry to order, and what the size tables are for'],
+    ['/privacy-policy/', 'Privacy policy', 'what happens to the details in a form'],
   ],
 };
 
 const COUNTRY = /^\/export\/([a-z-]+)\/$/;
 const name = (slug) => slug.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
 
-/** pages: every address of the sitemap */
 /** The addresses that llms.txt names one by one: the main pages of the site */
 export const MAIN_PAGES = new Set(Object.values(SECTIONS).flat().map(([path]) => path));
 
+/** pages: every address of the sitemap */
 export function llmsTxt({ site, pages }) {
   const known = new Set(pages);
   const link = ([path, label, note]) => {

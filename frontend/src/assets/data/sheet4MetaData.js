@@ -362,6 +362,18 @@ export const sheet4MetaData = {
     "h1": "About Remax Forge & Fittings",
     "priority": "P2"
   },
+  "/privacy-policy/": {
+    "title": "Privacy Policy | Remax Forge & Fittings",
+    "description": "What happens to your details on remaxforge.com: what a form sends us, which companies handle it, what the website counts, and how to have it deleted.",
+    "h1": "Privacy Policy",
+    "priority": "P3"
+  },
+  "/terms/": {
+    "title": "Terms of Use | Remax Forge & Fittings",
+    "description": "How an enquiry on remaxforge.com becomes an order, what our size tables and tools are for, and whose standards and trademarks the website names.",
+    "h1": "Terms of Use",
+    "priority": "P3"
+  },
   "/quality/": {
     "title": "Quality Policy | Zero-Defect Manufacturing | Remax Forge",
     "description": "Our zero-defect QMS: hydrostatic, UT, RT, PMI & spectro testing in-house. ISO 9001:2015 certified. EN 10204 3.1/3.2 MTC with every order.",

@@ -255,6 +255,10 @@ const Footer = () => {
           <p className="text-slate-400 text-sm text-center">
             © {new Date().getFullYear()} <span className="text-white font-bold">Remax Forge AND Fittings</span> All Rights Reserved.
           </p>
+          <p className="flex flex-wrap items-center justify-center gap-x-4 text-sm text-slate-400">
+            <Link to="/terms/" className="inline-block py-1.5 hover:text-white">Terms of Use</Link>
+            <Link to="/privacy-policy/" className="inline-block py-1.5 hover:text-white">Privacy Policy</Link>
+          </p>
           
           <div className="pt-2">
             <a 

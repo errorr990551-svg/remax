@@ -76,6 +76,7 @@ const MechanicalProperties = lazyPage(() => import('./assets/pages/tech-info/Mec
 const WeightChart = lazyPage(() => import('./assets/pages/tech-info/WeightChart.jsx'));
 const Certification = lazyPage(() => import('./assets/pages/Certification.jsx'));
 const CareerPage = lazyPage(() => import('./assets/pages/Career.jsx'));
+const LegalPage = lazyPage(() => import('./assets/pages/LegalPage.jsx'));
 const DimensionChart = lazyPage(() => import('./assets/pages/tech-info/DimensionChart.jsx'));
 const FlangeDimensionCharts = lazyPage(() => import('./assets/pages/tech-info/FlangeDimensionCharts.jsx'));
 const FlangeDimensionFinder = lazyPage(() => import('./assets/pages/tech-info/FlangeDimensionFinder.jsx'));
@@ -295,6 +296,10 @@ export const appRoutes = (
     <Route path='/certificates/' element={<Navigate to="/certification/" replace />} />
     <Route path='/career' element={<CareerPage />} />
     <Route path='/career/' element={<CareerPage />} />
+    <Route path='/privacy-policy' element={<LegalPage />} />
+    <Route path='/privacy-policy/' element={<LegalPage />} />
+    <Route path='/terms' element={<LegalPage />} />
+    <Route path='/terms/' element={<LegalPage />} />
     <Route path='/brochure' element={<BrochureGating />} />
     <Route path='/brochure/' element={<BrochureGating />} />
 

@@ -28,7 +28,7 @@ const FIXED = {
   '/udaipur-tripura/': 'Flanges for Udaipur, Tripura',
 };
 // One-word addresses that are not a town
-const NOT_A_TOWN = ['about', 'about-us', 'blogs', 'brochure', 'career', 'certification', 'contact', 'export', 'market-area', 'quality', 'thank-you', 'complaint', '404.html'];
+const NOT_A_TOWN = ['about', 'about-us', 'blogs', 'brochure', 'career', 'certification', 'contact', 'export', 'market-area', 'privacy-policy', 'quality', 'terms', 'thank-you', 'complaint', '404.html'];
 const SMALL = ['and', 'for', 'of', 'in', 'on', 'or', 'vs'];
 
 export const slugWords = (slug = '') => slug.split('-')
