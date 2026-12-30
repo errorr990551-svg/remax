@@ -88,7 +88,7 @@ const Row = ({ hidden }) => (
 );
 
 const ClientLogos = () => (
-  <div className="relative w-full overflow-hidden">
+  <div data-screen-only className="relative w-full overflow-hidden">
     <style>
       {`
         @keyframes infinite-scroll {

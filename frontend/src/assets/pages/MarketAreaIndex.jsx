@@ -129,7 +129,7 @@ const MarketAreaIndex = () => {
           </div>
 
           {/* Quick City Selector Bar */}
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 mb-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-sm">
+          <div data-screen-only className="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 mb-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-sm">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-red-100 text-[#D71920] flex items-center justify-center shrink-0">
                 <MapPin size={22} />

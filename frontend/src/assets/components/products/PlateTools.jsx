@@ -29,7 +29,7 @@ export const PlateWeight = () => {
   const size = `${v.t} × ${v.w} × ${v.l} ${unit}`;
 
   return (
-    <div className={box}>
+    <div data-screen-only className={box}>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <Pick label="Grade" value={v.grade} onChange={set('grade')} options={['Hardox 400', 'Hardox 450', 'Hardox 500', 'Hardox 500 Tuf', 'Any mill, 400 grade', 'Any mill, 450 grade', 'Any mill, 500 grade']} />
         <Pick label="Units" value={unit} onChange={change} options={[['mm', 'Millimetres'], ['in', 'Inches']]} />
@@ -77,7 +77,7 @@ export const OfferCompare = () => {
     : `${pa < pb ? 'Offer A' : 'Offer B'} costs ${diff}% less for each month it runs.`;
 
   return (
-    <div className={box}>
+    <div data-screen-only className={box}>
       <div className="grid gap-6 md:grid-cols-2">
         {[['Offer A', a, setA], ['Offer B', b, setB]].map(([name, o, setO]) => (
           <fieldset key={name} className="rounded-lg border border-slate-300 bg-white p-5">

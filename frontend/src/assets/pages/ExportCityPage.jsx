@@ -193,7 +193,7 @@ const ExportCityPage = () => {
             </section>
 
             {table && (
-              <section className={card}>
+              <section data-screen-only className={card}>
                 <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2"><Calculator className="text-red-600" size={22} /> Flange weight lookup for freight planning</h2>
                 <p className="text-xs text-slate-500">Approximate carbon steel weights from our ASME B16.5 tables. Your quotation states the exact shipping weight.</p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

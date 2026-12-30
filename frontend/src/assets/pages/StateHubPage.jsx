@@ -190,7 +190,7 @@ const StateHubPage = ({ forcedKey }) => {
           </div>
 
           {/* Quick City Selector on State Hub */}
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 mb-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
+          <div data-screen-only className="bg-slate-50 border border-slate-200 rounded-2xl p-5 mb-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-red-100 text-[#D71920] flex items-center justify-center shrink-0">
                 <MapPin size={20} />
@@ -283,11 +283,6 @@ const StateHubPage = ({ forcedKey }) => {
                             {cl.name} <ChevronRight size={12} />
                           </Link>
                         ))}
-                      </div>
-                    )}
-                    {sec.dev_note && (
-                      <div className="text-xs text-slate-500 italic">
-                        {sec.dev_note}
                       </div>
                     )}
                   </div>

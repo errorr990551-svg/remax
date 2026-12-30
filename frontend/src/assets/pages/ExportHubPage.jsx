@@ -318,7 +318,7 @@ const ExportHubPage = ({ slugOverride }) => {
         </section>
 
         {/* Client Logos */}
-        <section className="mb-12 bg-white rounded-2xl p-6 border border-slate-200">
+        <section data-screen-only className="mb-12 bg-white rounded-2xl p-6 border border-slate-200">
           <h3 className="text-center text-sm font-semibold text-slate-500 uppercase tracking-wider mb-6">
             Trusted by Global Engineering & EPC Contractors
           </h3>

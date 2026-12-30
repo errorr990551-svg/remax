@@ -39,7 +39,7 @@ const HardoxSizeCheck = () => {
   };
 
   return (
-    <div className="rounded-xl border border-slate-300 bg-slate-50 p-5 sm:p-7">
+    <div data-screen-only className="rounded-xl border border-slate-300 bg-slate-50 p-5 sm:p-7">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
         <Pick label="Grade" value={v.grade} onChange={set('grade')} options={GRADES.map((g) => [g, `Hardox ${g}`])} />
         <Num label="Thickness (mm)" value={v.t} onChange={set('t')} min="0" step="any" />

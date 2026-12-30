@@ -91,7 +91,7 @@ const FlangeListBuilder = () => {
   };
 
   return (
-    <div className="rounded-xl border border-slate-300 bg-slate-50 p-5 sm:p-7">
+    <div data-screen-only className="rounded-xl border border-slate-300 bg-slate-50 p-5 sm:p-7">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <Pick label="Flange type" value={type} onChange={set('type')} options={Object.entries(TYPES)} />
         <Pick label="Pipe size" value={nps} onChange={set('nps')} options={sizes.map((n) => [n, `NPS ${n}`])} />
