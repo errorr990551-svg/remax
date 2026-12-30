@@ -5,6 +5,11 @@ DirectoryIndex index.html
 ErrorDocument 404 /404.html
 ErrorDocument 410 /404.html
 
+# Markdown copies of the pages for AI assistants (agent_files.js)
+<IfModule mod_mime.c>
+  AddType "text/markdown; charset=utf-8" .md
+</IfModule>
+
 # ----------------------------------------------------------------------
 # 1. High-Performance Compression (Gzip / Deflate / Brotli)
 # ----------------------------------------------------------------------
@@ -12,6 +17,7 @@ ErrorDocument 410 /404.html
   AddOutputFilterByType DEFLATE text/html
   AddOutputFilterByType DEFLATE text/css
   AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/markdown
   AddOutputFilterByType DEFLATE text/xml
   AddOutputFilterByType DEFLATE text/javascript
   AddOutputFilterByType DEFLATE application/javascript
@@ -41,9 +47,12 @@ ErrorDocument 410 /404.html
   # HTML: always revalidate so deployments update immediately
   ExpiresByType text/html "access plus 0 seconds"
 
-  # sitemap.xml and robots.txt: can change with any deployment, so crawlers should not keep them for a month
+  # sitemap.xml, robots.txt and the files for AI assistants: can change with any deployment, so crawlers should not
+  # keep them for a month
   ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType application/json "access plus 1 hour"
   ExpiresByType text/plain "access plus 1 hour"
+  ExpiresByType text/markdown "access plus 1 hour"
 
   # CSS & JavaScript (Vite hashed bundles): 1 Year
   ExpiresByType text/css "access plus 1 year"
@@ -79,6 +88,19 @@ ErrorDocument 410 /404.html
   # serve it while refreshing in the background, instead of hitting the origin on every visit
   <FilesMatch "\.(html|htm)$">
     Header set Cache-Control "public, max-age=0, s-maxage=600, stale-while-revalidate=3600"
+    # The same address answers in Markdown when an assistant asks for it (rule 3h-2)
+    Header append Vary "Accept"
+  </FilesMatch>
+
+  # The home page points AI assistants to the site overview and to its Markdown copy
+  <IfModule mod_setenvif.c>
+    SetEnvIf Request_URI "^/(index\.html)?$" HOME_PAGE
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=HOME_PAGE
+  </IfModule>
+
+  # The Markdown copies are for AI assistants. Search engines index the pages themselves.
+  <FilesMatch "\.md$">
+    Header set X-Robots-Tag "noindex"
   </FilesMatch>
 
   # Images
@@ -198,6 +220,11 @@ ErrorDocument 410 /404.html
   RewriteCond %{REQUEST_URI} !(\.[a-zA-Z0-9]{1,5})$
   RewriteCond %{REQUEST_URI} !/$
   RewriteRule ^(.*)$ https://remaxforge.com/$1/ [R=301,L]
+
+  # 3h-2. "Accept: text/markdown": the Markdown copy of the page instead of the page (markdown.php)
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{REQUEST_FILENAME}/index.md -f
+  RewriteRule ^ markdown.php [L]
 
   # 3i. If requested URL exists as a physical file or directory with index.html, serve it directly
   RewriteCond %{REQUEST_FILENAME} -f

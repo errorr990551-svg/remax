@@ -1,4 +1,6 @@
+# Content-Signal: this site may be shown in search results and used as a source for AI answers
 User-agent: *
+Content-Signal: search=yes, ai-input=yes
 Allow: /
 Disallow: /api/
 
