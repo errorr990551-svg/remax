@@ -184,7 +184,7 @@ const Footer = () => {
             <span className="text-slate-700">•</span>
             <Link to="/blogs/pipe-flanges-guide/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Pipe Flanges Guide</Link>
             <span className="text-slate-700">•</span>
-            <Link to="/oil-gas-pipe-fittings/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Oil & Gas Pipe Fittings & Flanges</Link>
+            <Link to="/oil-gas-pipe-fittings/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Oil & Gas and Refinery Pipe Fittings</Link>
             <span className="text-slate-700">•</span>
             <Link to="/blogs/oil-and-gas-pipe-fittings-guide/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Oil & Gas Fittings Guide</Link>
             <span className="text-slate-700">•</span>

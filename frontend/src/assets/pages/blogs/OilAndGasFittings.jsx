@@ -1,211 +1,172 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
-import MetaTags from '../../components/common/MetaTags.jsx';
-import { useQuotePopup } from '../../context/QuotePopupContext';
-import HeroQuote from '../../components/common/HeroQuote.jsx';
+import BuyerGuide, { A, P, H3, Tbl, Ticks, Steps, Callout } from '../../components/common/BuyerGuide.jsx';
 
-const OilAndGasFittings = () => {
-  const { openQuotePopup } = useQuotePopup();
-  return (
-    <div className="min-h-screen bg-slate-50 pt-20 font-sans">
-      <MetaTags 
-        title="Oil & Gas Pipe Fittings: NACE MR0175 Sour Service Explained"
-        description="Specifying fittings for H2S service? NACE MR0175 / ISO 15156 hardness limits (22 HRC), pressure class selection, material specs and the inspection refineries ask for."
-        keywords="Oil and Gas Pipe Fittings, High-pressure forged components, ASME B16.11 standards, material test certificates (MTC), upstream and downstream piping, Remax Forge & Fittings"
-      />
-      
-      {/* Breadcrumb Header */}
-      <div className="bg-[#0F172A] text-white py-12">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2 text-sm text-slate-400 mb-6">
-            <Link to="/" aria-label="Home" className="hover:text-[#D71920] transition-colors"><Home size={14} aria-hidden="true" /></Link>
-            <ChevronRight size={14} />
-            <Link to="/blogs/" className="hover:text-[#D71920] transition-colors">Blogs</Link>
-            <ChevronRight size={14} />
-            <span className="text-[#f87171] font-medium truncate">Oil & Gas Pipe Fittings</span>
-          </div>
-          <div className="inline-block bg-[#D71920] text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
-            Oil & Gas Sector Technical Reference
-          </div>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            The Complete Guide to Oil Refinery Fittings and Pipe Components
-          </h1>
-          <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
-            <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
-            <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Oil & Gas Sector Technical Reference</span>
-          </div>
-          <HeroQuote className="mt-6 hidden lg:flex" />
-        </div>
-      </div>
+// Information page. The buying page for these searches is /oil-gas-pipe-fittings/: product ranges,
+// refinery units and the order checklist live there and must not be repeated here.
 
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        
-        <div className="bg-white rounded-2xl shadow-lg p-6 md:p-12">
-          
-          {/* Primary Image: High-pressure refinery piping system */}
-          <div className="mb-10 rounded-xl overflow-hidden shadow-md max-w-2xl mx-auto">
-            <img 
-              src="/images/b4-1.jpeg" 
-              alt="high-pressure oil and gas refinery piping system with industrial valves and forged pipe fittings" 
-              className="w-full h-auto"
-            />
-          </div>
+const MONEY = '/oil-gas-pipe-fittings/';
 
-          <div className="prose prose-slate max-w-none">
-            
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Essential Oil Refinery Fittings and Applications</h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              In oil refineries, specialized pipe fittings must withstand high temperatures, corrosive hydrocarbons, hydrogen attack, and extreme operating pressures. Downstream processing units—such as crude distillation units (CDU), vacuum distillation (VDU), fluid catalytic cracking (FCCU), hydrotreaters, and delayed cokers—demand uncompromising pipe fittings designed to strict ASME B16.9 and ASME B16.11 specifications.
-            </p>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Key oil refinery fittings manufactured and supplied by Remax Forge include:
-            </p>
-            <ul className="list-disc pl-6 text-slate-600 mb-6 space-y-2">
-              <li><strong>Alloy Steel WP11, WP22 & WP91 Fittings:</strong> Engineered for high-temperature catalytic cracking and steam reformer units where high-temperature creep strength is mandatory.</li>
-              <li><strong>ASTM A105 / A234 WPB Carbon Steel Fittings:</strong> Standard workhorses for atmospheric transfer lines, cooling loops, and high-pressure steam utility piping.</li>
-              <li><strong>Sour Service Fittings (NACE MR0175 / ISO 15156 in production, MR0103 / ISO 17945 in refineries):</strong> Forged and butt weld fittings with controlled hardness to resist sulfide stress cracking (SSC) in sour crude, sour water and amine units.</li>
-              <li><strong>ASME B16.48 Spectacle Blinds & Spades:</strong> Positive mechanical isolation devices code-mandated during unit turnarounds and maintenance operations.</li>
-            </ul>
+// The first thing after the answer, so buyers go straight to the buying page
+const ToBuyers = () => (
+  <aside className="rounded-xl border border-slate-300 border-l-4 border-l-[#D71920] bg-slate-50 p-5 md:p-6 max-w-3xl">
+    <p className="font-bold text-[#0F172A] text-lg">Buying for an oil, gas or refinery job?</p>
+    <p className="mt-1">This page explains the rules. For product ranges, matching grades, what each refinery unit needs and a quote, go to our page for <A to={MONEY}>oil and gas and refinery pipe fittings</A>.</p>
+    <Link to={MONEY} className="mt-4 inline-block rounded-lg bg-[#0F172A] px-5 py-3 font-bold text-white hover:bg-slate-800">See oil refinery pipe fittings</Link>
+  </aside>
+);
 
-            <div className="my-10 rounded-xl border border-slate-200 border-l-4 border-l-[#D71920] bg-slate-50 p-5 md:p-6">
-              <p className="font-bold text-[#0F172A] text-lg mb-1">Buying fittings or flanges for an oil &amp; gas or refinery job?</p>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Our <Link to="/oil-gas-pipe-fittings/" className="text-[#D71920] font-semibold hover:underline">oil &amp; gas and refinery pipe fittings and flanges</Link> page lists what to order for each service: wellheads, sour gas lines, pipelines, and refinery units from the crude unit to HF alkylation, with grades, NACE MR0175 or MR0103 requirements and an RFQ checklist.
-              </p>
-              <div className="flex flex-wrap gap-3">
-                <Link to="/oil-gas-pipe-fittings/" className="inline-flex items-center gap-1 rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-bold uppercase tracking-wider text-white hover:bg-slate-800">
-                  What to order per service <ChevronRight size={14} />
-                </Link>
-                <button onClick={() => openQuotePopup('Oil & Gas Pipe Fittings & Flanges')} className="rounded-lg bg-[#D71920] px-4 py-2 text-xs font-bold uppercase tracking-wider text-white hover:bg-red-700">
-                  Get a written quote in 30 minutes
-                </button>
-              </div>
-            </div>
+const sections = [
+  {
+    id: 'which-standard',
+    title: 'Which standard covers which part of the job',
+    body: (
+      <>
+        <ToBuyers />
+        <P>Oil and gas is not one service. The standard changes as the product moves from the well to the refinery, and a part that is right in one place can be wrong in the next.</P>
+        <Tbl
+          label="Standards for oil and gas pipe fittings by part of the plant"
+          head={['Part of the plant', 'Fittings and flanges', 'Sour service rule']}
+          rows={[
+            ['Wellhead and Christmas tree', 'API 6A equipment, with working pressures up to 20,000 psi. ASME B16.5 and B16.11 parts are not a substitute.', 'NACE MR0175 / ISO 15156'],
+            ['Flowlines, manifolds, gas plants', 'ASME B16.9 butt weld fittings, B16.11 forged fittings, B16.5 flanges', 'NACE MR0175 / ISO 15156'],
+            ['Cross-country pipelines', 'MSS SP-75 high-yield fittings, B16.5 and B16.47 flanges', 'NACE MR0175 / ISO 15156, if the gas or oil is sour'],
+            ['Refineries', 'ASME B16.9, B16.11, B16.5 and B16.48 line blinds', 'NACE MR0103 / ISO 17945'],
+          ]}
+          note="The project specification decides. Where it names another edition or standard, that one applies."
+        />
+      </>
+    ),
+  },
+  {
+    id: 'classes',
+    title: 'What Class 3000 means on a forged fitting',
+    body: (
+      <>
+        <P>The class on a forged fitting is not a pressure in psi. ASME B16.11 ties each class to a pipe wall: the fitting is as strong as seamless pipe of that wall and grade. So the class has to follow the pipe schedule of the line.</P>
+        <Tbl
+          label="ASME B16.11 fitting class and matching pipe wall"
+          head={['Fitting class', 'Socket weld: pipe wall', 'Threaded: pipe wall']}
+          rows={[
+            ['Class 2000', 'Not made', 'Schedule 80 / XS'],
+            ['Class 3000', 'Schedule 80 / XS', 'Schedule 160'],
+            ['Class 6000', 'Schedule 160', 'XXS'],
+            ['Class 9000', 'XXS', 'Not made'],
+          ]}
+          note="Pipe walls the ratings are based on, ASME B16.11. The table shows why a threaded and a socket weld fitting of the same class are not rated alike: the thread takes wall away from the pipe."
+        />
+        <P>Butt weld fittings to ASME B16.9 carry no class at all. They are ordered with the schedule of the pipe and are rated like seamless pipe of the same wall and grade. Flanges to ASME B16.5 do carry a class, but it means something else again: see the <A to="/blogs/flange-pressure-class-guide/">flange pressure class guide</A>.</P>
+        <Callout title="Common mistake">
+          <p>Pairing a Class 3000 socket weld elbow with Schedule 160 pipe. The fitting is then the weakest part of the line. Schedule 160 pipe takes Class 6000 socket weld fittings.</p>
+        </Callout>
+      </>
+    ),
+  },
+  {
+    id: 'sour-service',
+    title: 'Sour service: what hydrogen sulphide does to a fitting',
+    body: (
+      <>
+        <P>Wet hydrogen sulphide (H2S) puts hydrogen into the steel. Hard steel under tension can then crack without warning, sometimes soon after start-up. This is sulphide stress cracking. Hardness is the one property that decides it for carbon steel, so both NACE standards work with a hardness limit.</P>
+        <Tbl
+          label="NACE MR0175 compared with NACE MR0103"
+          head={['', 'NACE MR0175 / ISO 15156', 'NACE MR0103 / ISO 17945']}
+          rows={[
+            ['Used for', 'Oil and gas production: wells, flowlines, gas plants, pipelines', 'Refineries and similar plants'],
+            ['When a line counts as sour', 'Judged by the H2S partial pressure, starting at 0.3 kPa (0.05 psi), and by the pH of the water', 'Judged mainly by the H2S dissolved in the water, with the pH and cyanides'],
+            ['Carbon steel hardness', '22 HRC in general, 187 HBW for A105 forgings', 'Its own limits, with more attention to the weld and the zone beside it'],
+            ['Interchangeable?', 'No', 'No. A certificate to one does not prove the other'],
+          ]}
+          note="A summary for buyers. The owner's process engineer decides whether a line is sour and which standard applies."
+        />
+        <H3>HIC is a separate question</H3>
+        <P>Hydrogen-induced cracking starts at flat inclusions inside rolled steel. It mostly concerns pipe and fittings made from plate, less so forgings. A NACE hardness limit does not cover it. If the specification asks for HIC testing, write the test standard and the acceptance limits on the order, because the test is done on the heat you will receive.</P>
+      </>
+    ),
+  },
+  {
+    id: 'certificate',
+    title: 'How to read the certificate of a sour service fitting',
+    body: (
+      <>
+        <P>A stamp that says NACE proves nothing on its own. Take the EN 10204 3.1 certificate and check these points in order:</P>
+        <Steps items={[
+          'The heat number on the certificate is the one stamped on the fitting.',
+          'The standard is named in full: MR0175 / ISO 15156 or MR0103 / ISO 17945, as on your order.',
+          'The hardness is given as a measured value, not as “complies”. For A105 forgings to MR0175 it must be 187 HBW or lower.',
+          'The heat treatment is stated: normalised for A105N, quenched and tempered or normalised and tempered for low-alloy grades.',
+          'The chemistry is inside the grade limits and inside any tighter limit on your order, such as carbon equivalent.',
+          'The impact test temperature and values are there, if the line is also a low-temperature line.',
+        ]} />
+        <P>The <A to="/blogs/mtc-en10204-explained/">test certificate guide</A> explains the difference between 3.1 and 3.2 and what each field means.</P>
+      </>
+    ),
+  },
+  {
+    id: 'inspection',
+    title: 'Inspection points that oil and gas buyers write into orders',
+    body: (
+      <>
+        <P>An inspection plan names who looks at what, and whether the work has to wait for them. Agree it before the order is placed, because a witness point added later moves the delivery date.</P>
+        <Tbl
+          label="Usual inspection points for oil and gas fittings"
+          head={['Stage', 'What is checked', 'Usual arrangement']}
+          rows={[
+            ['Raw material', 'Mill certificate and heat number against the order', 'Document review'],
+            ['After heat treatment', 'Furnace chart, hardness', 'Review, or witness for sour service'],
+            ['Mechanical and impact tests', 'Tensile, Charpy values at the ordered temperature', 'Witness when a 3.2 certificate is ordered'],
+            ['Finished parts', 'Dimensions, surface, marking', 'Witness on a sample or on every piece'],
+            ['Alloy and stainless parts', 'Positive material identification (PMI)', 'Every piece, or the share your specification names'],
+            ['Before dispatch', 'Certificates, packing, marking against the packing list', 'Final release by the inspector'],
+          ]}
+        />
+        <Ticks items={[
+          'A hold point stops the work until the inspector signs. A witness point goes ahead on the agreed date if the inspector does not come.',
+          'Name the inspection agency and who pays for it on the enquiry.',
+          'PMI finds a mix-up between alloys. It does not measure hardness or heat treatment, so it does not replace the hardness test.',
+        ]} />
+      </>
+    ),
+  },
+];
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4">Where the Stakes Are Highest</h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              The oil and gas industry operates at the intersection of extreme conditions and extreme consequences. Wellheads generating pressures exceeding 15,000 psi. Subsea equipment at water depths where ambient pressure is crushing. Process trains handling hydrocarbons that ignite at room temperature. Sour gas streams where a single stressed component can fracture without warning.
-            </p>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              In this environment, pipe fittings are not commodity items. Every socket-weld elbow on a high-pressure Christmas tree, every threaded coupling on an HP flare system, every forged tee on a gas compression train is a critical component whose failure could initiate a fire, explosion, or environmental incident.
-            </p>
-            <p className="text-slate-600 leading-relaxed mb-10">
-              Remax Forge & Fittings has supplied high-pressure pipe fittings to oil & gas clients across India, the Middle East, Southeast Asia, and Africa. This article draws on that experience to explain what makes a fitting genuinely suitable for oil & gas service — not just nominally compliant, but engineered for reliability.
-            </p>
+const faqs = [
+  { q: 'What is the difference between oil and gas fittings and normal pipe fittings?', a: 'Often the shape is the same: an ASME B16.9 elbow is an ASME B16.9 elbow. The difference is in the grade, the heat treatment, the hardness limit for sour lines, the testing and the certificate.' },
+  { q: 'What does NACE MR0175 mean on a pipe fitting?', a: 'That the material, its heat treatment and its hardness meet NACE MR0175 / ISO 15156, the standard for metals in oil and gas production where hydrogen sulphide is present. For A105 forgings the limit is 187 HBW.' },
+  { q: 'Which NACE standard applies in a refinery?', a: 'Normally NACE MR0103 / ISO 17945. MR0175 / ISO 15156 is written for oil and gas production. Look at the line class, because it names the one the refinery uses.' },
+  { q: 'Is a Class 3000 fitting good for 3000 psi?', a: 'Not as a rule. The class follows a pipe wall, Schedule 80 for socket weld and Schedule 160 for threaded. The pressure a joint can carry depends on the size, the grade and the temperature.' },
+  { q: 'Which fittings do oil refineries use?', a: 'Butt weld fittings to ASME B16.9 on process lines, forged socket weld and threaded fittings to ASME B16.11 on small lines, and spectacle blinds to ASME B16.48 at isolation points. The grade changes with the unit.', more: [`${MONEY}#refinery`, 'What each refinery unit needs'] },
+];
 
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">The Pressure Rating Challenge in Oil & Gas</h2>
-            <p className="text-slate-600 leading-relaxed mb-6">
-              Oil and gas pressure systems span an enormous range. Understanding where your application falls is the first step in correct fitting selection.
-            </p>
-
-            <h3 className="text-xl font-bold text-[#0F172A] mb-3">Surface Production Pressure Classifications</h3>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Wellhead and Christmas tree equipment is governed primarily by <strong>API 6A</strong>, which defines working pressure ratings up to 20,000 psi. These ratings far exceed the ranges covered by ASME B16.11, meaning that fittings for wellhead service require specialized engineering and additional testing.
-            </p>
-
-            <h3 className="text-xl font-bold text-[#0F172A] mb-3">ASME B16.11 Pressure Classes in Oil & Gas Context</h3>
-            <div className="mb-8 rounded-xl overflow-hidden shadow-sm">
-              <img loading="lazy" decoding="async" 
-                src="/images/b4-2.jpeg" 
-                alt="ASME B16.11 forged pipe fitting dimensions and pressure class technical specification chart" 
-                className="w-full h-auto"
-              />
-            </div>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Standard forged pipe fittings per ASME B16.11 are available in Classes 2000#, 3000#, and 6000#. For high-pressure oil and gas service, 3000# and 6000# are the most commonly specified classes. The actual pressure capability depends on the pipe schedule it is mated with and the allowable stresses of the material at the operating temperature.
-            </p>
-
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Sour Service — The H₂S Challenge</h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Perhaps no service condition is more demanding than sour service: the presence of hydrogen sulfide (H₂S) in quantities sufficient to cause hydrogen embrittlement or sulfide stress cracking (SSC).
-            </p>
-
-            <div className="mb-8 rounded-xl overflow-hidden shadow-sm">
-              <img loading="lazy" decoding="async" 
-                src="/images/b4-3.jpeg" 
-                alt="severe corrosion damage in oil and gas pipeline caused by hydrogen sulfide sour service exposure" 
-                className="w-full h-auto"
-              />
-            </div>
-
-            <h3 className="text-xl font-bold text-[#0F172A] mb-3">NACE MR0175 / ISO 15156 — The Governing Standard</h3>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              For carbon and low-alloy steel fittings in sour service, NACE MR0175 imposes strict requirements:
-            </p>
-            <ul className="list-disc pl-6 mb-10 space-y-2 text-slate-600 marker:text-[#D71920]">
-              <li><strong>Maximum Hardness:</strong> Generally 22 HRC (about 237 HBW), and 187 HBW for A105 forgings, to prevent SSC.</li>
-              <li><strong>Heat Treatment:</strong> Specific cycles like Quench and Temper are often required.</li>
-              <li><strong>Chemistry:</strong> Restrictions on Carbon Equivalent (CE), sulfur, and phosphorus.</li>
-            </ul>
-            <p className="text-slate-600 leading-relaxed -mt-6 mb-10">
-              Inside a refinery the governing document is usually <strong>NACE MR0103 / ISO 17945</strong>, not MR0175. It covers refinery equipment and piping, puts more weight on welding, and decides whether a stream is sour by different rules, so a fitting certified to MR0175 is not automatically compliant with MR0103. See <Link to="/oil-gas-pipe-fittings/#refinery" className="text-[#D71920] font-semibold hover:underline">what each refinery unit needs</Link>.
-            </p>
-
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Specification Requirements for Oil & Gas Fittings</h2>
-            <h3 className="text-xl font-bold text-[#D71920] mb-3">Positive Material Identification (PMI)</h3>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              For alloy-containing fittings, PMI is typically mandatory. It verifies that each fitting is made from the specified alloy, catching any alloy mix-up before installation.
-            </p>
-
-            <h3 className="text-xl font-bold text-[#D71920] mb-3">Material Test Certificates (MTCs)</h3>
-            <p className="text-slate-600 leading-relaxed mb-10">
-              The heat treatment condition and compliance with NACE MR0175 must be documented on the MTC. Remax Forge & Fittings performs Brinell hardness testing on all sour-service fittings, documenting results for full traceability.
-            </p>
-
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Third-Party Inspection and Certification — What Oil & Gas Buyers Demand</h2>
-            <div className="mb-8 rounded-xl overflow-hidden shadow-sm">
-              <img loading="lazy" decoding="async" 
-                src="/images/b4-4.jpeg" 
-                alt="quality inspection of high-pressure oil and gas pipeline fitting by industrial safety engineer" 
-                className="w-full h-auto"
-              />
-            </div>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Major oil and gas operators often designate third-party inspection (TPI) agencies like Bureau Veritas, Lloyd's Register, or SGS to witness manufacturing. Standard witness points include:
-            </p>
-            <ul className="list-disc pl-6 mb-10 space-y-2 text-slate-600 marker:text-[#D71920]">
-              <li>Chemical and Mechanical analysis witness</li>
-              <li>Dimensional and Surface inspection</li>
-              <li>Final documentation and MTC review</li>
-            </ul>
-
-
-            <div className="bg-[#0F172A] text-white p-8 md:p-10 rounded-2xl relative overflow-hidden shadow-xl mt-12">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-[#D71920] opacity-20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
-              
-              <h2 className="text-2xl font-bold text-white mb-4 relative z-10">Conclusion: Fittings You Can Stake Your Facility's Safety On</h2>
-              <p className="text-slate-300 leading-relaxed mb-6 relative z-10">
-                High-pressure oil and gas service makes no allowances for substandard components. The fittings that connect your production system must be manufactured, tested, and documented to standards that match the severity of the service.
-              </p>
-              <p className="text-slate-300 leading-relaxed mb-8 relative z-10 font-medium">
-                Remax Forge & Fittings delivers forged pipe fittings and flanges engineered for the most demanding oil and gas applications — from onshore production to offshore installations worldwide. See our <Link to="/oil-gas-pipe-fittings/" className="text-white underline">oil and gas flanges and fittings range</Link>.
-              </p>
-              
-              <Link 
-                to="/contact/" 
-                className="inline-flex items-center gap-2 bg-[#D71920] text-white font-bold px-6 py-3 rounded-lg hover:bg-white hover:text-[#D71920] transition-colors relative z-10 shadow-lg"
-              >
-                Contact Remax Forge & Fittings <ChevronRight size={18} />
-              </Link>
-            </div>
-
-          </div>
-          
-          <div className="mt-12 pt-8 border-t border-slate-100 flex items-center justify-between">
-             <Link to="/blogs/" className="flex items-center gap-2 text-slate-500 hover:text-[#D71920] font-medium transition-colors">
-               <ArrowLeft size={16} /> Back to Blogs
-             </Link>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  );
-};
+const OilAndGasFittings = () => (
+  <BuyerGuide
+    crumbs={[['/blogs/', 'Guides']]}
+    crumb="Oil and gas pipe fittings"
+    h1="Oil and Gas Pipe Fittings Explained: Classes, Sour Service and Inspection"
+    answer="An oil and gas pipe fitting usually has the same shape as any other. What changes is the class, which must follow the pipe wall, the hardness limit where hydrogen sulphide is present, and the certificate that proves both. This guide explains the three, so you can write or check a specification."
+    quote={{
+      product: 'Oil & Gas Pipe Fittings',
+      message: 'Fitting type and size:\nSchedule or class:\nGrade:\nSour service (NACE MR0175 or MR0103), if any:\nCertificate (3.1 or 3.2):\nQuantity:\nDelivery place:',
+    }}
+    sections={sections}
+    faqs={faqs}
+    related={[
+      [MONEY, 'Oil and gas and refinery pipe fittings', 'Product ranges, matching grades, refinery units and quote'],
+      ['/products/flanges/sour-service-nace-flange/', 'Sour service flanges to NACE', 'Grades and hardness limits'],
+      ['/products/buttweld-fittings/', 'Butt weld fittings', 'Types, sizes and grades'],
+      ['/products/socket-weld-fittings/', 'Socket weld fittings', 'Class 3000 to 9000'],
+      ['/blogs/a105-vs-a350-lf2/', 'A105 or A350 LF2', 'When the line needs impact tests'],
+    ]}
+    sources={[
+      ['https://webstore.ansi.org/preview-pages/NACE/preview_MR0103-2010.pdf', 'NACE MR0103, preview pages', 'Scope: refinery environments, and its relation to MR0175.'],
+      ['https://www.dnv.com/energy/services/laboratories-test-facilities/article/three-ways-to-overcome-materials-challenges-in-sour-service-fields/', 'DNV, Sour service materials', 'H2S partial pressure of 0.3 kPa and the part played by pH.'],
+      ['https://twi-global.com/technical-knowledge/job-knowledge/complying-with-nace-hardness-requirements-119', 'TWI, Complying with NACE hardness requirements', 'Hardness limits for carbon steel and welds.'],
+      ['https://www.valvemagazine.com/articles/nace-mr0103-material-compliance', 'Valve Magazine, NACE MR0103 material compliance', 'How MR0103 differs from MR0175.'],
+      ['https://www.firgelliauto.com/blogs/engineering-calculators/forged-fitting-class-rating-basis-lookup', 'Firgelli, Forged fitting class and rating basis', 'Class and pipe wall pairs of ASME B16.11.'],
+    ]}
+    checked={['2026-12-31', '31 December 2026']}
+    closing={{ title: 'Have a line list to price?', text: 'Send it with the line class and the NACE standard. The written quotation follows your list line by line.' }}
+  />
+);
 
 export default OilAndGasFittings;

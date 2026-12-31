@@ -3,6 +3,8 @@ import { ShieldCheck, CheckCircle2, ChevronRight, FileText, ArrowRight } from 'l
 import { Link } from 'react-router-dom';
 import TrustBar from '../components/common/TrustBar.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext';
+import usePageSchema, { faqSchema } from '../components/common/usePageSchema.js';
+import { QuoteCard } from '../components/common/QuoteSection.jsx';
 
 const serviceTable = [
   { service: 'Wellhead, flowlines and manifolds', parts: 'Weld neck and blind flanges Class 900–2500, RTJ facing; 3000# / 6000# / 9000# forged fittings', material: 'A105N, A350 LF2 (low temp), A182 F51 / F53 duplex for sour or CO2 service', url: '/products/flanges/high-pressure-flange-manufacturer/' },
@@ -38,6 +40,26 @@ const refineryRows = [
   { unit: 'Isolation points in every unit', attack: 'Positive isolation needed for vessel entry and turnaround work.', spec: 'Spectacle blinds, spades and spacers to ASME B16.48, in the same material and pressure class as the line.', url: '/products/flanges/spectacle-blind-flange/', link: 'Spectacle blinds' },
 ];
 
+// Product ranges: only what the product pages already state (content-plan/FACTS.md)
+const productRows = [
+  { type: 'Butt weld fittings', items: 'Elbows 45°, 90° and 180°, straight and reducing tees, concentric and eccentric reducers, caps, bends', std: 'ASME B16.9, MSS SP-75 for pipelines', grades: 'A234 WPB, WP11, WP22, WP91; A403 WP304L, WP316L; A815 duplex', range: '1/2" to 48", Schedule 10 to XXS', url: '/products/buttweld-fittings/' },
+  { type: 'Socket weld and threaded fittings', items: 'Elbows, tees, crosses, couplings, unions, plugs, caps, nipples, reducer inserts', std: 'ASME B16.11, MSS SP-83 for unions', grades: 'A105N, A350 LF2, A182 F11, F22, F304L, F316L, F51', range: '1/8" to 4", Class 2000 to 9000', url: '/products/socket-weld-fittings/' },
+  { type: 'Flanges', items: 'Weld neck, slip-on, blind, socket weld, threaded, lap joint, long weld neck', std: 'ASME B16.5, ASME B16.47 Series A and B', grades: 'A105N, A350 LF2, A182 F5 to F91, F304L, F316L, F51, F53', range: '1/2" to 48", Class 150 to 2500, RF or RTJ', url: '/products/flanges/' },
+  { type: 'Line blinds', items: 'Spectacle blinds, spades and ring spacers', std: 'ASME B16.48', grades: 'Same grade as the line flanges', range: 'Class 150 to 2500', url: '/products/flanges/spectacle-blind-flange/' },
+  { type: 'Alloy steel pipe', items: 'Seamless chrome-moly pipe for hot refinery lines', std: 'ASTM A335, ASME B36.10M', grades: 'P5, P9, P11, P22, P91', range: 'By line list', url: '/products/pipes/alloy-steel-pipes/' },
+];
+
+// Which grade goes with which: pipe, butt weld fitting, forged fitting and flange of one line
+const gradeRows = [
+  ['General hydrocarbon, up to 425 °C', 'A106 Gr. B', 'A234 WPB', 'A105N'],
+  ['Low temperature, to −46 °C', 'A333 Gr. 6', 'A420 WPL6', 'A350 LF2 Class 1'],
+  ['Hot refinery lines, 1¼Cr-½Mo', 'A335 P11', 'A234 WP11', 'A182 F11'],
+  ['Hydrogen and hot high-pressure lines, 2¼Cr-1Mo', 'A335 P22', 'A234 WP22', 'A182 F22'],
+  ['Steam and high-temperature creep service, 9Cr-1Mo-V', 'A335 P91', 'A234 WP91', 'A182 F91'],
+  ['Corrosive or clean service', 'A312 TP316L', 'A403 WP316L', 'A182 F316L'],
+  ['Chlorides with CO2 or H2S', 'A790 S31803', 'A815 S31803', 'A182 F51'],
+];
+
 const rfqList = [
   'Line class or piping spec sheet (or the P&ID line number)',
   'Size, schedule and pressure class per line, with quantities',
@@ -52,13 +74,23 @@ const rfqList = [
 // https://www.valvemagazine.com/articles/nace-mr0103-material-compliance
 const naceRows = [
   { item: 'When it applies', value: 'NACE MR0175 / ISO 15156 applies to oil and gas production equipment in H2S service; sour service starts when the H2S partial pressure exceeds 0.3 kPa (0.05 psia). Refinery sour service is covered by NACE MR0103.' },
-  { item: 'Carbon steel flanges', value: 'ASTM A105 forgings: 187 HBW maximum. General carbon steel limit: 22 HRC. Welds and heat-affected zones: 22 HRC maximum, confirmed by hardness survey when specified.' },
+  { item: 'Carbon steel fittings and flanges', value: 'ASTM A105 forgings: 187 HBW maximum. General carbon steel limit: 22 HRC. Welds and heat-affected zones: 22 HRC maximum, confirmed by hardness survey when specified.' },
   { item: 'Low temperature', value: 'A350 LF2 for sour lines that also need Charpy impact testing at -46°C.' },
   { item: 'Stainless and duplex', value: 'A182 F316/F316L and duplex F51 supplied in the solution annealed condition, within the hardness limits for each grade.' },
   { item: 'What the certificate shows', value: 'EN 10204 3.1 MTC with heat number, chemistry, mechanical properties and the measured hardness, so compliance can be checked line by line.' },
 ];
 
+const faqs = [
+  { q: 'What standards govern oil & gas pipe fittings and flanges?', a: 'ASME B16.5 for flanges up to 24", ASME B16.47 for flanges from 26" to 60", ASME B16.9 for butt weld fittings, ASME B16.11 for forged socket weld and threaded fittings, and MSS SP-75 for high-yield pipeline fittings.' },
+  { q: 'What does NACE MR0175 sour service compliance mean?', a: 'NACE MR0175 / ISO 15156 restricts hardness levels and chemistry in metallic materials to prevent sulfide stress cracking (SSC) and hydrogen-induced cracking (HIC) in environments containing hydrogen sulfide (H2S).' },
+  { q: 'Do you provide third-party inspection (TPI) like SGS or Bureau Veritas?', a: 'Yes, we regularly host TPI agencies (SGS, TUV, Bureau Veritas, DNV) for EN 10204 3.2 inspection witnessing on international oil & gas export orders.' },
+  { q: 'What is the lead time for sour-service flanges and fittings?', a: 'The dispatch date for each line is stated on the written quote. Lots that need NACE hardness testing, HIC testing or impact testing at low temperature take longer, because the tests are done on the actual heat supplied; the lead time is stated on the written quote.' },
+  { q: 'Can one order combine flanges, fittings and pipe in the same grade?', a: 'Yes. Flanges, butt weld fittings, forged fittings and alloy pipe are supplied from the same Mumbai works, so a complete line class can be shipped together with one set of test certificates and one packing list.' },
+  { q: 'Which pressure classes and sizes do you cover?', a: 'Flanges from 1/2" to 48" in Class 150 to 2500 (ASME B16.5 and B16.47), butt weld fittings from 1/2" to 48" in schedules 10 to XXS, and forged socket weld or threaded fittings from 1/8" to 4" in 2000#, 3000#, 6000# and 9000#.' },
+];
+
 const OilGasLanding = () => {
+  usePageSchema([faqSchema(faqs)]);
   const { openQuotePopup } = useQuotePopup();
   return (
     <div className="min-h-screen bg-white text-slate-900 pt-24 font-sans">
@@ -71,10 +103,10 @@ const OilGasLanding = () => {
               Sour Service to NACE MR0175 / ISO 15156 on Request
             </span>
             <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
-              Oil & Gas and Refinery Pipe Fittings & Flanges
+              Oil & Gas and Refinery Pipe Fittings Manufacturer
             </h1>
             <p className="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
-              ISO 9001:2015 certified manufacturer of high-pressure forged flanges, butt weld fittings, and heavy-wall alloy pipe fittings engineered for upstream, midstream, and downstream refinery operations.
+              Butt weld, socket weld and threaded pipe fittings, with the matching flanges and line blinds, for wells, pipelines, gas plants and refineries. Made to your line class, to NACE MR0175 or MR0103 where the line is sour, and sent from Mumbai with an EN 10204 3.1 certificate for every heat.
             </p>
             <div className="flex flex-wrap gap-4 justify-center md:justify-start">
               <button
@@ -111,6 +143,36 @@ const OilGasLanding = () => {
       <section className="max-w-6xl mx-auto px-4 py-16">
         <TrustBar className="mb-12" />
 
+        {/* Product types */}
+        <div className="mb-16" id="products">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3 text-center">
+            Oil & Gas and Refinery Pipe Fittings We Make
+          </h2>
+          <p className="text-slate-600 text-sm md:text-base text-center max-w-3xl mx-auto mb-8">
+            One line list usually needs all five groups. Send it as it is: fittings, flanges, blinds and pipe are quoted together, line by line, so the grades and schedules match.
+          </p>
+          <div className="overflow-x-auto rounded-2xl border border-slate-200" tabIndex={0} role="region" aria-label="Pipe fittings for oil, gas and refineries: types, standards, grades and sizes">
+            <table className="w-full text-xs md:text-sm text-left border-collapse">
+              <thead>
+                <tr className="bg-[#0F172A] text-white">
+                  {['Product', 'Types', 'Standard', 'Usual grades', 'Range'].map((h) => <th key={h} className="px-4 py-4 font-bold uppercase tracking-wider">{h}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {productRows.map((r, i) => (
+                  <tr key={r.type} className={`border-b border-slate-200 ${i % 2 === 0 ? 'bg-slate-50' : 'bg-white'}`}>
+                    <td className="px-4 py-4 font-bold align-top"><Link to={r.url} className="text-[#B3141A] underline underline-offset-2 hover:text-[#0F172A]">{r.type}</Link></td>
+                    <td className="px-4 py-4 text-slate-700 align-top leading-relaxed">{r.items}</td>
+                    <td className="px-4 py-4 text-slate-700 align-top leading-relaxed">{r.std}</td>
+                    <td className="px-4 py-4 text-slate-700 align-top leading-relaxed">{r.grades}</td>
+                    <td className="px-4 py-4 text-slate-700 align-top leading-relaxed">{r.range}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         {/* Industry Sectors */}
         <div className="mb-16">
           <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-6 text-center">
@@ -131,7 +193,7 @@ const OilGasLanding = () => {
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:shadow-md transition-shadow">
               <h3 className="text-lg font-bold text-[#0F172A] mb-2">2. Midstream Pipeline Transmission</h3>
               <p className="text-xs text-slate-600 mb-4">
-                Seamless MSS SP-75 high-yield butt weld elbows, tees, and concentric/eccentric reducers engineered for long-distance oil and natural gas cross-country pipelines.
+                MSS SP-75 high-yield butt weld elbows, tees and reducers for cross-country oil and natural gas pipelines, in WPHY 42 to 65.
               </p>
               <Link to="/products/buttweld-fittings/" className="text-xs font-bold text-[#D71920] flex items-center gap-1 hover:underline">
                 Explore Butt Weld Fittings <ChevronRight className="w-4 h-4" />
@@ -184,7 +246,7 @@ const OilGasLanding = () => {
         {/* Refinery units */}
         <div className="mb-16" id="refinery">
           <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3 text-center">
-            Refinery Pipe Fittings and Flanges: What Each Unit Needs
+            Oil Refinery Fittings: What Each Unit Needs
           </h2>
           <p className="text-slate-600 text-sm md:text-base text-center max-w-3xl mx-auto mb-8">
             Refinery piping fails in a few well-known ways, and each one changes what goes on the flange and fitting order. Use this as a checklist for the RFQ; the refinery's own line class always governs.
@@ -222,6 +284,35 @@ const OilGasLanding = () => {
           </div>
         </div>
 
+        {/* Matching grades */}
+        <div className="mb-16" id="materials">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3 text-center">
+            Matching Grades for Pipe, Fittings and Flanges
+          </h2>
+          <p className="text-slate-600 text-sm md:text-base text-center max-w-3xl mx-auto mb-8">
+            Each product form has its own ASTM number, although the steel is the same. If your list gives only the pipe grade, use this table to complete the other columns.
+          </p>
+          <div className="overflow-x-auto rounded-2xl border border-slate-200" tabIndex={0} role="region" aria-label="Matching ASTM grades for pipe, butt weld fittings, forged fittings and flanges">
+            <table className="w-full text-xs md:text-sm text-left border-collapse">
+              <thead>
+                <tr className="bg-[#0F172A] text-white">
+                  {['Service', 'Seamless pipe', 'Butt weld fittings', 'Forged fittings and flanges'].map((h) => <th key={h} className="px-4 py-4 font-bold uppercase tracking-wider">{h}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {gradeRows.map((r, i) => (
+                  <tr key={r[0]} className={`border-b border-slate-200 ${i % 2 === 0 ? 'bg-slate-50' : 'bg-white'}`}>
+                    {r.map((c, j) => <td key={j} className={`px-4 py-3 align-top ${j ? 'text-slate-700' : 'font-bold text-[#0F172A]'}`}>{c}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-slate-600 mt-4 max-w-3xl mx-auto text-center">
+            Chemistry for each grade is in the <Link to="/tech-info/chemical-composition/" className="text-[#B3141A] font-semibold underline underline-offset-2">chemical composition chart</Link>. Pipe sizes and schedules are in the <Link to="/tech-info/dimensions/" className="text-[#B3141A] font-semibold underline underline-offset-2">dimension charts</Link>.
+          </p>
+        </div>
+
         {/* RFQ checklist + commercial terms */}
         <div className="grid md:grid-cols-2 gap-8 mb-16">
           <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
@@ -245,6 +336,16 @@ const OilGasLanding = () => {
               Request a Quote
             </button>
           </div>
+        </div>
+
+        {/* RFQ form */}
+        <div className="mb-16 grid gap-8 rounded-3xl bg-slate-100 p-4 sm:p-8 lg:grid-cols-5" id="rfq">
+          <div className="lg:col-span-2">
+            <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-4">Request a Quote for Oil & Gas Fittings</h2>
+            <p className="text-slate-700 leading-relaxed mb-4">Attach the MTO, line list or drawing, or type the sizes. Tell us the line class, the NACE standard if the line is sour, and the port or site.</p>
+            <p className="text-slate-700 leading-relaxed">The quotation comes back in writing with a price and a dispatch date for each line.</p>
+          </div>
+          <QuoteCard id="oil_gas_quote_form" className="lg:col-span-3" />
         </div>
 
         {/* Material Capabilities & Quality Assurance */}
@@ -281,9 +382,9 @@ const OilGasLanding = () => {
         </div>
 
         {/* NACE compliant forged flanges */}
-        <div className="mb-16">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3">NACE Compliant Forged Flanges (MR0175 / ISO 15156)</h2>
-          <p className="text-sm text-slate-600 mb-6">Specify NACE MR0175 / ISO 15156 on the RFQ and every flange in the lot is made, tested and certified to the hardness limits below. State the sour service conditions or the line class so the right grade and tests are quoted.</p>
+        <div className="mb-16" id="sour-service">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3">NACE MR0175 Fittings and Flanges for Sour Service</h2>
+          <p className="text-sm text-slate-600 mb-6">Write NACE MR0175 / ISO 15156 on the RFQ, and every fitting and flange in the lot is made, tested and certified to the hardness limits below. State the sour service conditions or the line class so the right grade and tests are quoted.</p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-slate-200">
               <tbody>
@@ -296,40 +397,22 @@ const OilGasLanding = () => {
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-slate-600 mt-4">Related: <Link to="/blogs/pipe-flanges-guide/" className="text-[#D71920] font-semibold hover:underline">pipe flange materials</Link>, <Link to="/blogs/a105-vs-a350-lf2/" className="text-[#D71920] font-semibold hover:underline">A105 vs A350 LF2</Link>, <Link to="/standards/asme-b16-5/" className="text-[#D71920] font-semibold hover:underline">ASME B16.5 flanges</Link>.</p>
-          <button onClick={() => openQuotePopup('NACE Compliant Forged Flanges')} className="mt-6 bg-[#D71920] hover:bg-red-700 text-white font-bold py-3 px-6 rounded-xl text-xs uppercase tracking-wider">
-            Get Quote for NACE Flanges
+          <p className="text-sm text-slate-600 mt-4">Related: <Link to="/blogs/oil-and-gas-pipe-fittings-guide/" className="text-[#D71920] font-semibold hover:underline">how to read a sour service certificate</Link>, <Link to="/blogs/pipe-flanges-guide/" className="text-[#D71920] font-semibold hover:underline">pipe flange materials</Link>, <Link to="/blogs/a105-vs-a350-lf2/" className="text-[#D71920] font-semibold hover:underline">A105 vs A350 LF2</Link>, <Link to="/standards/asme-b16-5/" className="text-[#D71920] font-semibold hover:underline">ASME B16.5 flanges</Link>.</p>
+          <button onClick={() => openQuotePopup('NACE MR0175 Fittings and Flanges')} className="mt-6 bg-[#D71920] hover:bg-red-700 text-white font-bold py-3 px-6 rounded-xl text-xs uppercase tracking-wider">
+            Get Quote for NACE Fittings
           </button>
         </div>
 
         {/* Frequently Asked Questions */}
         <div>
           <h2 className="text-2xl font-extrabold text-slate-900 mb-6">Frequently Asked Questions (Oil & Gas Piping)</h2>
-          <div className="space-y-4 text-xs md:text-sm">
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">What standards govern oil & gas pipe fittings and flanges?</h3>
-              <p className="text-slate-600">Oil & gas piping systems are designed to ASME B16.5 (flanges up to 24"), ASME B16.47 (large diameter flanges 26"-60"), ASME B16.9 (butt weld fittings), and ASME B16.11 (forged socket weld/threaded fittings).</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">What does NACE MR0175 sour service compliance mean?</h3>
-              <p className="text-slate-600">NACE MR0175 / ISO 15156 restricts hardness levels and chemistry in metallic materials to prevent sulfide stress cracking (SSC) and hydrogen-induced cracking (HIC) in environments containing hydrogen sulfide (H2S).</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">Do you provide third-party inspection (TPI) like SGS or Bureau Veritas?</h3>
-              <p className="text-slate-600">Yes, we regularly host TPI agencies (SGS, TUV, Bureau Veritas, DNV) for EN 10204 3.2 inspection witnessing on international oil & gas export orders.</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">What is the lead time for sour-service flanges and fittings?</h3>
-              <p className="text-slate-600">The dispatch date for each line is stated on the written quote. Lots that need NACE hardness testing, HIC testing or impact testing at low temperature take longer, because the tests are done on the actual heat supplied; the lead time is stated on the written quote.</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">Can one order combine flanges, fittings and pipe in the same grade?</h3>
-              <p className="text-slate-600">Yes. Flanges, butt weld fittings, forged fittings and alloy pipe are supplied from the same Mumbai works, so a complete line class can be shipped together with one set of test certificates and one packing list.</p>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-              <h3 className="font-bold text-slate-900 mb-1">Which pressure classes and sizes do you cover?</h3>
-              <p className="text-slate-600">Flanges from 1/2" to 48" in Class 150 to 2500 (ASME B16.5 and B16.47), butt weld fittings from 1/2" to 48" in schedules 10 to XXS, and forged socket weld or threaded fittings from 1/8" to 4" in 2000#, 3000#, 6000# and 9000#.</p>
-            </div>
+          <div className="space-y-4 text-sm">
+            {faqs.map((f) => (
+              <div key={f.q} className="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                <h3 className="font-bold text-slate-900 mb-1">{f.q}</h3>
+                <p className="text-slate-600">{f.a}</p>
+              </div>
+            ))}
           </div>
         </div>
 

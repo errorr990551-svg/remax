@@ -95,8 +95,8 @@ const Blogs = () => {
     },
     {
       id: 'oil-and-gas-pipe-fittings-guide',
-      title: 'High-Pressure Pipe Fittings for Oil & Gas: Safety & Standards',
-      excerpt: 'Discover essential oil refinery fittings and oil and gas pipe components. Read our complete guide for material specifications and applications.',
+      title: 'Oil and Gas Pipe Fittings Explained: Classes, Sour Service and Inspection',
+      excerpt: 'Which fitting class matches which pipe schedule, NACE MR0175 against MR0103, and how to read the certificate of a sour service fitting.',
       image: '/images/b4-1.jpeg',
       date: 'Oil & Gas Sector',
       author: 'Remax Forge & Fittings',

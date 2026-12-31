@@ -103,7 +103,7 @@ const SECTIONS = {
     ['/blogs/stainless-steel-grades-explained/', 'Stainless steel grades', '304, 316, 316L and duplex'],
     ['/blogs/mtc-en10204-explained/', 'EN 10204 certificates', '2.1, 2.2, 3.1 and 3.2'],
     ['/blogs/ibr-approved-fittings-guide/', 'IBR certificates for steam lines', 'which form to ask for under the 2026 rules in India'],
-    ['/blogs/oil-and-gas-pipe-fittings-guide/', 'Refinery fittings', 'H2S service, NACE limits and classes'],
+    ['/blogs/oil-and-gas-pipe-fittings-guide/', 'Oil and gas fittings explained', 'classes, sour service, certificates and inspection'],
     ['/blogs/alloy-steel-power-gen-guide/', 'Alloy steel for power plants', 'F11, F22 and P91'],
     ['/blogs/butt-weld-fittings-guide/', 'Butt weld fittings', 'types, standards and schedules'],
     ['/blogs/forged-vs-wrought-fittings/', 'Forged or wrought fittings', 'ordered by class or by schedule'],
@@ -114,7 +114,7 @@ const SECTIONS = {
   ],
   Industries: [
     ['/industries/oil-and-gas/', 'Oil and gas', 'sour service, offshore and pipelines'],
-    ['/oil-gas-pipe-fittings/', 'Refinery and gas plant fittings', 'what to order for each unit'],
+    ['/oil-gas-pipe-fittings/', 'Oil and gas and refinery pipe fittings', 'product ranges, matching grades and what to order for each unit'],
     ['/industries/chemical-processing/', 'Chemical processing', '316L, Hastelloy and Inconel'],
     ['/industries/power-generation/', 'Power generation', 'F11, F22 and F91 for steam'],
     ['/industries/water-infrastructure/', 'Water and wastewater', 'pumping stations and treatment plants'],

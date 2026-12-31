@@ -21,7 +21,7 @@ const FIXED = {
   '/standards/din-2501/': 'DIN 2501 Flanges',
   '/standards/en-1092-1/': 'EN 1092-1 Flanges',
   '/standards/jis-b2220/': 'JIS B2220 Flanges',
-  '/oil-gas-pipe-fittings/': 'Oil and Gas Pipe Fittings',
+  '/oil-gas-pipe-fittings/': 'Oil and Gas and Refinery Pipe Fittings',
   '/buttweld-fittings-exporter-india/': 'Butt Weld Fittings',
   '/pipe-fittings-manufacturer-india/': 'Pipe Fittings',
   '/udaipur-rajasthan/': 'Flanges for Udaipur, Rajasthan',

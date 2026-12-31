@@ -41,7 +41,7 @@ const QuoteSection = () => {
 };
 
 // Pages that already show the form higher up, or where nobody asks for a quote. check_quote_form.js knows this list too.
-const OWN_FORM = /^\/($|contact\/|brochure\/|career\/|visakhapatnam\/|vijayawada\/|guntur\/|kurnool\/|nellore\/|itanagar\/|market-area\/($|andhra-pradesh\/|arunachal-pradesh\/))/;
+const OWN_FORM = /^\/($|contact\/|brochure\/|career\/|visakhapatnam\/|vijayawada\/|guntur\/|kurnool\/|nellore\/|itanagar\/|oil-gas-pipe-fittings\/|market-area\/($|andhra-pradesh\/|arunachal-pradesh\/))/;
 
 // At the end of every other page (App.jsx)
 export const SitewideQuoteSection = () => {

@@ -12,9 +12,10 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/blogs/oil-and-gas-pipe-fittings-guide/": {
-    "title": "Oil & Gas Pipe Fittings: NACE MR0175 Sour Service Explained",
-    "description": "Specifying fittings for H2S service? NACE MR0175 / ISO 15156 hardness limits (22 HRC), pressure class selection, material specs and the inspection refineries ask for.",
-    "h1": "The Complete Guide to Oil Refinery Fittings and Pipe Components",
+    "title": "Oil & Gas Pipe Fittings Guide: Sour Service and Classes",
+    "description": "How oil and gas pipe fittings are chosen: B16.11 class against pipe schedule, NACE MR0175 or MR0103, inspection points and how to read the certificate.",
+    "h1": "Oil and Gas Pipe Fittings Explained: Classes, Sour Service and Inspection",
+    "article": { "datePublished": "2025-10-10", "dateModified": "2026-12-31" },
     "priority": "P0"
   },
   "/blogs/stainless-steel-grades-explained/": {
@@ -1442,14 +1443,14 @@ export const sheet4MetaData = {
     "h1": "Import Forged Flanges from India to the USA"
   },
   "/oil-gas-pipe-fittings/": {
-    "title": "Oil & Gas and Refinery Pipe Fittings & Flanges | NACE",
-    "description": "Pipe fittings and flanges for oil & gas fields, pipelines and refineries: what to order per unit, NACE MR0175 vs MR0103, Class 150-2500. Quote in 30 min.",
-    "h1": "Oil & Gas and Refinery Pipe Fittings & Flanges"
+    "title": "Oil & Gas and Refinery Pipe Fittings Manufacturer | Remax",
+    "description": "Pipe fittings and flanges for oil, gas and refinery lines, NACE MR0175 / MR0103. ISO 9001 maker in Mumbai, 3.1 certificates, export. Quote in 30 minutes.",
+    "h1": "Oil & Gas and Refinery Pipe Fittings Manufacturer"
   },
   "/oil-gas-pipe-fittings": {
-    "title": "Oil & Gas and Refinery Pipe Fittings & Flanges | NACE",
-    "description": "Pipe fittings and flanges for oil & gas fields, pipelines and refineries: what to order per unit, NACE MR0175 vs MR0103, Class 150-2500. Quote in 30 min.",
-    "h1": "Oil & Gas and Refinery Pipe Fittings & Flanges"
+    "title": "Oil & Gas and Refinery Pipe Fittings Manufacturer | Remax",
+    "description": "Pipe fittings and flanges for oil, gas and refinery lines, NACE MR0175 / MR0103. ISO 9001 maker in Mumbai, 3.1 certificates, export. Quote in 30 minutes.",
+    "h1": "Oil & Gas and Refinery Pipe Fittings Manufacturer"
   },
   "/pipe-fittings-manufacturer-india": {
     "title": "Pipe Fittings Manufacturer in India | Remax Forge",
