@@ -6,7 +6,7 @@ import PageGuide from '../components/common/PageGuide.jsx';
 import QuoteForm from '../components/common/QuoteForm.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
 
-const PDF = '/remax-forge-fittings-brochure.pdf';
+const PDF = '/remax-brochure.pdf';
 
 const BrochureGating = () => {
   const { openQuotePopup } = useQuotePopup();

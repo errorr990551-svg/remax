@@ -119,7 +119,7 @@ ErrorDocument 410 /404.html
 
   # The Udyam certificate prints the company mobile & email: keep it out of search results
   # (contact details are gated behind the quote form - see CLAUDE.md "Contact gate")
-  <FilesMatch "^udyam-registration-certificate\.pdf$">
+  <FilesMatch "^(udyam-registration-certificate|remax-brochure)\.pdf$">
     Header set X-Robots-Tag "noindex, nofollow"
   </FilesMatch>
 
@@ -190,7 +190,9 @@ ErrorDocument 410 /404.html
   RewriteRule ^products/forged-fittings/socket-weld-(elbow|tee)/?$ https://remaxforge.com/products/socket-weld-fittings/socket-weld-$1-fittings/ [R=301,L]
   RewriteRule ^products/forged-fittings/.+$ https://remaxforge.com/products/forged-fittings/ [R=301,L]
   RewriteRule ^blogs/forged-v-s-cast-fittings/?$ https://remaxforge.com/blogs/forged-vs-cast-fittings/ [R=301,L]
+  # The catalogue prints contact details, so old PDF addresses go to the form page, never straight to the file
   RewriteRule ^Remax(\s|%20)Brochure\.pdf$ https://remaxforge.com/brochure/ [R=301,L]
+  RewriteRule ^remax-forge-fittings-brochure\.pdf$ https://remaxforge.com/brochure/ [R=301,L]
   RewriteRule ^Remax(\s|%20)GST(\s|%20)Certificate\.pdf$ https://remaxforge.com/remax-gst-certificate.pdf [R=301,L]
   RewriteRule ^Udyam\.pdf$ https://remaxforge.com/udyam-registration-certificate.pdf [R=301,L]
 

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Download } from 'lucide-react';
 import { useQuotePopup } from '../../context/QuotePopupContext.jsx';
 
-// There is one catalogue, not one per product (public/remax-forge-fittings-brochure.pdf). Say only what is in it.
+// There is one catalogue, not one per product (public/remax-brochure.pdf). Say only what is in it.
 const CatalogueCta = () => {
   const { openQuotePopup } = useQuotePopup();
   return (
