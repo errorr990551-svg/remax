@@ -27,7 +27,7 @@ const ButtWeldBendsFittings = () => {
             <ChevronRight size={14} />
             <span className="text-[#D71920] font-medium">Butt weld Bends Fittings</span>
           </div>
-          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Butt weld Bends Fittings</h1>
+          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Butt Weld Pipe Bend Manufacturer in India (3D, 5D)</h1>
           <HeroQuote />
         </div>
       </div>

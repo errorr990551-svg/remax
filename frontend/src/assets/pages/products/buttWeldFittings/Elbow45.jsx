@@ -27,7 +27,7 @@ const Elbow45 = () => {
             <ChevronRight size={14} />
             <span className="text-[#D71920] font-medium">45° Elbow</span>
           </div>
-          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">45° Elbow</h1>
+          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">45° Butt Weld Elbow Manufacturer in India</h1>
           <HeroQuote />
         </div>
       </div>

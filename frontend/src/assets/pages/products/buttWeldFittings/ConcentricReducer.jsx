@@ -115,44 +115,6 @@ const ConcentricReducer = () => {
             {activeTab === 'description' && (
               <div className="space-y-6 text-slate-600 leading-relaxed animate-in fade-in slide-in-from-bottom-4 duration-500 text-justify">
                 <FittingIntro slug="concentric-reducer" />
-
-                <h3 className="text-xl font-bold text-[#0F172A] mt-8 mb-4 border-b border-slate-200 pb-2">
-                  What Is Difference Between Concentric Reducer & Eccentric Reducer?
-                </h3>
-                <p>
-                  REMAX FORGE & FITTINGS is known for the quality of concentric reducers produced. At REMAX FORGE & FITTINGS the Concentric reducers are manufactured with the small and large diameters on opposite ends and joined by a cone shaped transition section. They are available in both seamless and welded construction.
-                </p>
-
-                <h3 className="text-xl font-bold text-[#0F172A] mt-6 mb-4">
-                  What is the application of concentric reducers?
-                </h3>
-                <p className="font-semibold text-slate-800">Some uses of concentric reducers are as follows:</p>
-                <ul className="list-disc pl-5 space-y-2">
-                   <li>Concentric reducers will transition gracefully between the piping and the pump.</li>
-                   <li>The concentric reducers help in transporting slurries or abrasive liquids.</li>
-                   <li>They are useful in services where cavitation is present.</li>
-                   <li>When transporting between flanges or pipes of different ratings and wear protection is necessary, concentric reducers are ideal.</li>
-                   <li>Concentric reducers are used in discharge of the pump.</li>
-                </ul>
-
-                <h3 className="text-xl font-bold text-[#0F172A] mt-8 mb-4 border-b border-slate-200 pb-2">
-                  Eccentric Reducer
-                </h3>
-                <p>
-                  REMAX FORGE & FITTINGS is known for the quality of eccentric reducers produced. At REMAX FORGE & FITTINGS the eccentric pipe reducer fitting is manufactured with the smaller outlet off center to the larger end, which allows it to align with only one side of the inlet. The reducer must be installed with straight side up so that it can prevent trapping air at the pump suction. The eccentric pipe reducers allow simple connection of different sized pipes.
-                </p>
-
-                <h3 className="text-xl font-bold text-[#0F172A] mt-6 mb-4">
-                  What is the application of eccentric reducers?
-                </h3>
-                <ul className="list-disc pl-5 space-y-2">
-                   <li>Keeping big pipes and small pipes together.</li>
-                   <li>Reducing noise and vibration at the same time.</li>
-                   <li>Requires less installation space.</li>
-                   <li>Absorbs pipe wall and fluid borne noise.</li>
-                   <li>Less turbulence or material entrapment.</li>
-                   <li>Eccentric reducer are used with flat side up in pump suction to avoid cavitation.</li>
-                </ul>
               </div>
             )}
 

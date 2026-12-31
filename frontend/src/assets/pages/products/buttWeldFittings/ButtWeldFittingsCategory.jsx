@@ -1,4 +1,5 @@
 import React from 'react';
+import { ButtWeldChart } from '../../../components/products/ButtWeldSizes.jsx';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, ChevronRight, ClipboardList, Home } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
@@ -187,6 +188,23 @@ const ButtWeldFittingsCategory = () => {
                 </span>
               </Link>
             ))}
+          </div>
+        </section>
+
+        {/* Sizes */}
+        <section id="dimensions" className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-8 md:p-12 shadow-sm mb-12 scroll-mt-24">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-[#0F172A] border-l-4 border-[#D71920] pl-3 mb-3">
+            Butt Weld Fitting Dimensions (ASME B16.9)
+          </h2>
+          <p className="text-slate-600 mb-4 max-w-3xl leading-relaxed">
+            The sizes are the same for every schedule and grade. In NPS 6, a 90° long radius elbow is 229 mm from centre to end, an equal tee 143 mm, a reducer 140 mm long and a cap 89 mm. Weights, reducing sizes and offsets are on each fitting’s own page.
+          </p>
+          <ButtWeldChart />
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+            {[['reducing-tee', 'Reducing tee sizes'], ['butt-weld-reducers-fittings', 'Reducer sizes'], ['eccentric-reducer', 'Eccentric reducer offsets'], ['45-elbow', '45° elbow offsets'], ['oval-caps', 'Cap length by schedule'], ['butt-weld-bends-fittings', '3D and 5D bend sizes']].map(([slug, label]) => (
+              <Link key={slug} to={`${BASE}${slug}/`} className="text-[#B3141A] underline underline-offset-2">{label}</Link>
+            ))}
+            <Link to="/tech-info/dimensions/#pipes" className="text-[#B3141A] underline underline-offset-2">Pipe sizes and schedules</Link>
           </div>
         </section>
 

@@ -87,7 +87,7 @@ export const fittingGuides = {
   'butt-weld-bends-fittings': {
     family: 'bw', name: 'Butt Weld Pipe Bend',
     intro: [
-      'A pipe bend is a section of pipe bent to a larger radius than a standard elbow, usually 3D, 5D or a custom radius, where D is the pipe outside diameter. REMAX FORGE & FITTINGS supplies hot induction bends and cold bends, with tangent lengths at each end so the bend can be welded directly into the line. Induction bends for transportation and distribution pipelines are made to ASME B16.49.',
+      'A pipe bend is a section of pipe bent to a larger radius than a standard elbow, usually 3D, 5D or a custom radius, where D is the pipe size. REMAX FORGE & FITTINGS supplies hot induction bends and cold bends, with tangent lengths at each end so the bend can be welded directly into the line. Induction bends for transportation and distribution pipelines are made to ASME B16.49.',
       'Bending thins the wall on the outside of the bend and thickens it on the inside. We therefore select the mother pipe so that the minimum wall after bending meets your design, and check ovality, wall thickness and bend angle on every piece. U bends and multi-plane bends can be supplied to drawing.',
     ],
     uses: ['Oil and gas pipelines that must be pigged (3D and larger)', 'Low pressure-drop routing in slurry and gas lines', 'U bends for heat exchangers and coils', 'Long-radius changes of direction in plant piping'],

@@ -27,7 +27,7 @@ const OvalCaps = () => {
             <ChevronRight size={14} />
             <span className="text-[#D71920] font-medium">Oval Caps</span>
           </div>
-          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Oval Caps</h1>
+          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Butt Weld Cap (Oval Cap) Manufacturer in India</h1>
           <HeroQuote />
         </div>
       </div>

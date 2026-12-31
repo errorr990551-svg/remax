@@ -3,6 +3,10 @@ import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
+import { A, QuoteButton, Tbl } from '../../components/common/BuyerGuide.jsx';
+import { BW } from '../../data/buttWeldSizes.js';
+
+const BASE = '/products/buttweld-fittings/';
 
 const ButtWeldFittingsGuide = () => {
   return (
@@ -27,7 +31,7 @@ const ButtWeldFittingsGuide = () => {
             Piping Engineering Reference
           </div>
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            Butt-Weld Fittings: The Complete Engineering and Procurement Guide
+            Butt Weld Fittings Guide: Types, ASME B16.9 Sizes, Grades and Welding
           </h1>
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
@@ -55,20 +59,28 @@ const ButtWeldFittingsGuide = () => {
 
           <div className="prose prose-slate max-w-none text-slate-600">
             
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 italic">When the Joint Is the Weakest Link — Or the Strongest</h2>
+            <div className="mb-10 rounded-xl border-l-4 border-[#D71920] bg-slate-50 p-5 sm:p-6">
+              <p className="text-lg font-bold text-[#0F172A] mb-2">Buying butt weld fittings?</p>
+              <p className="text-slate-700 leading-relaxed mb-4">
+                Butt weld fittings are elbows, tees, reducers and caps that are welded straight onto the pipe. They are made to ASME B16.9 and ordered by size, schedule and grade. Our <A to={BASE}>butt weld pipe fittings</A> page has all 12 types with dimensions, matching pipe and flange grades and a list of what to put on the order.
+              </p>
+              <QuoteButton product="Butt Weld Fittings" message="Butt weld fittings to ASME B16.9: type __, NPS __, schedule __, grade __, seamless / welded, qty __" label="Get a quote for butt weld fittings" />
+            </div>
+
+            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 italic">Why the Joint Matters</h2>
             <p className="leading-relaxed mb-4">
               In any piping system, every joint is a potential point of failure. The choice of how to make pipe-to-fitting connections — through welding, threading, or mechanical coupling — has profound implications for the system's integrity, maintainability, and cost of ownership.
             </p>
             <p className="leading-relaxed mb-4">
-              Butt-weld fittings, joined to the pipe by full-penetration groove welds, represent the gold standard for permanent, high-integrity piping connections. When properly welded and inspected, a butt-welded joint is at least as strong as the adjacent pipe, with no reduction in bore area and no crevice or mechanical stress concentration at the connection.
+              Butt-weld fittings, joined to the pipe by full-penetration groove welds, are the usual choice for permanent piping that carries pressure. When properly welded and inspected, a butt-welded joint is at least as strong as the adjacent pipe, with no reduction in bore area and no crevice or mechanical stress concentration at the connection.
             </p>
             <p className="leading-relaxed mb-10">
               This guide covers the engineering fundamentals, dimensional standards, material options, welding considerations, and quality requirements for butt-weld fittings across the full spectrum of industrial applications.
             </p>
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Why Butt-Weld? The Engineering Case</h2>
+            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Why Pipe Is Butt Welded</h2>
             <p className="leading-relaxed mb-6">
-              Before diving into product specifics, it's worth articulating why butt-welded construction is specified for the vast majority of high-integrity industrial piping.
+              Most process piping in plants is butt welded. These are the reasons.
             </p>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Full Bore Continuity</h3>
@@ -84,12 +96,12 @@ const ButtWeldFittingsGuide = () => {
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Radiographic Inspection Capability</h3>
             <p className="leading-relaxed mb-4">
-              Full-penetration butt welds can be examined by radiography (X-ray or gamma ray), providing a permanent photographic record of the weld's internal integrity. This capability is mandatory in many piping codes for high-consequence services. A seamless butt-weld elbow joined to pipe with a complete penetration weld, radiographically examined, provides a level of confidence that no other joining method can match.
+              Full-penetration butt welds can be examined by radiography (X-ray or gamma ray), providing a permanent photographic record of the weld's internal integrity. This capability is mandatory in many piping codes for high-consequence services. A seamless butt-weld elbow joined to pipe with a complete penetration weld, radiographically examined, can be proved sound along its whole length, which a threaded or socket weld joint cannot.
             </p>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">No Leak Path at the Joint</h3>
             <p className="leading-relaxed mb-4">
-              A properly made full-penetration butt weld, with the root fully fused, eliminates the inherent leak paths associated with threaded joints (thread form imperfections, thread engagement gaps) and socket welds (the gap between pipe OD and socket ID). For services where even a pinhole leak represents a safety, environmental, or product loss concern, butt-weld construction is the only reliable option.
+              A properly made full-penetration butt weld, with the root fully fused, eliminates the inherent leak paths associated with threaded joints (thread form imperfections, thread engagement gaps) and socket welds (the gap between pipe OD and socket ID). For services where even a pinhole leak represents a safety, environmental, or product loss concern, most piping specifications ask for butt welds.
             </p>
 
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Fatigue Performance</h3>
@@ -111,52 +123,52 @@ const ButtWeldFittingsGuide = () => {
               />
             </div>
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Types of Butt-Weld Fittings — Product Catalogue</h2>
+            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Types of Butt Weld Fittings</h2>
             
             <h3 className="text-xl font-bold text-[#D71920] mb-3">Elbows</h3>
             <p className="leading-relaxed mb-4">
-              Elbows redirect the flow direction. They are characterized by their bend radius (expressed as a multiple of the pipe nominal diameter), deflection angle, and end dimensions.
+              <A to={`${BASE}butt-weld-elbow-fittings/`}>Butt weld elbows</A> change the direction of the line. They are characterized by their bend radius (expressed as a multiple of the pipe nominal diameter), deflection angle, and end dimensions.
             </p>
             <ul className="list-disc pl-6 mb-6 space-y-2 marker:text-[#D71920]">
               <li><strong>Long Radius (LR) Elbow:</strong> The standard elbow for most applications. The centerline radius equals 1.5× the pipe nominal diameter (e.g., a 6-inch LR elbow has a 9-inch centerline radius). Long radius elbows minimize pressure drop and erosion by providing a gradual direction change. They are the default specification in virtually all process piping.</li>
               <li><strong>Short Radius (SR) Elbow:</strong> Centerline radius equals 1× the pipe nominal diameter. Short radius elbows fit in tighter spaces but create higher pressure drop and are more susceptible to erosion on the outer wall of the bend at high velocities or with particulate-laden fluids. They are specified only when space constraints make LR elbows impractical.</li>
-              <li><strong>Standard angles:</strong> 90° and 45° are the stock angles for butt-weld elbows. Other angles (30°, 60°, 180° — return bends) are available but typically require longer lead times.</li>
+              <li><strong>Standard angles:</strong> <A to={`${BASE}90-elbow/`}>90° elbows</A> and <A to={`${BASE}45-elbow/`}>45° elbows</A> cover most lines. <A to={`${BASE}180-elbow/`}>180° returns</A> are also in ASME B16.9. Other angles, such as 30° and 60°, are cut or made to order.</li>
             </ul>
 
             <h3 className="text-xl font-bold text-[#D71920] mb-3">Tees</h3>
             <p className="leading-relaxed mb-4">
-              Tees create branch connections at 90° to the run pipe. They are characterized as "equal tees" (all three openings of the same nominal diameter) or "reducing tees" (branch smaller than the run diameter).
+              <A to={`${BASE}butt-weld-tee-fittings/`}>Butt weld tees</A> make a branch at 90° to the run pipe. They are characterized as "equal tees" (all three openings of the same nominal diameter) or "reducing tees" (branch smaller than the run diameter).
             </p>
             <ul className="list-disc pl-6 mb-6 space-y-2 marker:text-[#D71920]">
-              <li><strong>Equal tee:</strong> All outlets the same size. The most commonly stocked type.</li>
-              <li><strong>Reducing tee:</strong> The branch outlet is a smaller nominal size than the run. Rather than stocking every combination, many suppliers offer equal tees and install reducing pipe-to-pipe reducers in the branch, though this adds a weld. A one-piece reducing tee avoids that extra weld.</li>
+              <li><strong>Equal tee:</strong> All three ends are the same size. See <A to={`${BASE}straight-tee/`}>equal tee sizes</A>.</li>
+              <li><strong>Reducing tee:</strong> The branch outlet is a smaller nominal size than the run. Rather than stocking every combination, many suppliers offer equal tees and install reducing pipe-to-pipe reducers in the branch, though this adds a weld. A one-piece <A to={`${BASE}reducing-tee/`}>reducing tee</A> avoids that extra weld.</li>
             </ul>
 
             <h3 className="text-xl font-bold text-[#D71920] mb-3">Reducers</h3>
             <p className="leading-relaxed mb-4">
-              Reducers transition between two different pipe nominal diameters. They are classified as:
+              <A to={`${BASE}butt-weld-reducers-fittings/`}>Butt weld reducers</A> join two pipe sizes. There are two shapes:
             </p>
             <ul className="list-disc pl-6 mb-6 space-y-2 marker:text-[#D71920]">
-              <li><strong>Concentric reducers:</strong> The centerlines of both ends are coaxial. Used mostly in vertical lines, and wherever the centreline has to stay the same.</li>
-              <li><strong>Eccentric reducers:</strong> One side is flat, and the other tapers. Used where the pipe bottom (or top) must remain level — critical in pump suction piping to prevent air pockets (flat side up) or liquid pockets (flat side down).</li>
+              <li><strong>Concentric reducers:</strong> The centerlines of both ends are coaxial. Used mostly in vertical lines, and wherever the centreline has to stay the same. See <A to={`${BASE}concentric-reducer/`}>concentric reducer sizes</A>.</li>
+              <li><strong>Eccentric reducers:</strong> One side is flat, and the other tapers. Used where the pipe bottom (or top) must remain level — critical in pump suction piping to prevent air pockets (flat side up) or liquid pockets (flat side down). See <A to={`${BASE}eccentric-reducer/`}>eccentric reducer sizes and offsets</A>.</li>
             </ul>
 
             <h3 className="text-xl font-bold text-[#D71920] mb-3">Caps</h3>
             <p className="leading-relaxed mb-6">
-              Pipe caps close the end of a pipe or fitting. They are the butt-weld equivalent of a plug. Used to permanently seal pipe ends, isolate unused branches, and facilitate pressure testing.
+              <A to={`${BASE}oval-caps/`}>Butt weld caps</A> close the end of a pipe for good. They are used on header ends, unused branches and test spools. If the end has to be opened later, use a <A to="/products/flanges/blind-flange/">blind flange</A>.
             </p>
 
             <h3 className="text-xl font-bold text-[#D71920] mb-3">Stub Ends (Lap Joint Stub Ends)</h3>
             <p className="leading-relaxed mb-6">
-              Stub ends are used with lap joint flanges. The stub end is butt-welded to the pipe, and the lap joint flange backing ring (loose) slides over the pipe before welding. The stub end face provides the sealing surface against the gasket. This arrangement is advantageous when the flange must rotate for bolt-hole alignment, the flange material is different from (and potentially less expensive than) the piping material, or the joint requires frequent dismantling.
+              Stub ends are used with <A to="/products/flanges/lap-joint-flange/">lap joint flanges</A>. The stub end is butt-welded to the pipe, and the lap joint flange backing ring (loose) slides over the pipe before welding. The stub end face provides the sealing surface against the gasket. This arrangement is advantageous when the flange must rotate for bolt-hole alignment, the flange material is different from (and potentially less expensive than) the piping material, or the joint requires frequent dismantling.
             </p>
 
             <h3 className="text-xl font-bold text-[#D71920] mb-10">Returns (180° Elbows)</h3>
             <p className="leading-relaxed">
-              U-bends used in heat exchangers (return bends), pipe coils, and expansion loops.
+              Returns join two parallel pipes in heat exchangers, heater coils and expansion loops. For a larger radius, 3D or 5D, order a <A to={`${BASE}butt-weld-bends-fittings/`}>pipe bend</A> instead.
             </p>
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Key Standards — Dimensional and Material Requirements</h2>
+            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Standards and Material Grades</h2>
             
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">ASME B16.9 — Factory-Made Wrought Butt-Welding Fittings</h3>
             <p className="leading-relaxed mb-6">
@@ -205,7 +217,7 @@ const ButtWeldFittingsGuide = () => {
               />
             </div>
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">Manufacturing Processes — How Butt-Weld Fittings Are Made</h2>
+            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2">How Butt Weld Fittings Are Made</h2>
             
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Hot Forming Over a Mandrel (for Elbows)</h3>
             <p className="leading-relaxed mb-6">
@@ -219,7 +231,7 @@ const ButtWeldFittingsGuide = () => {
               <li><strong>Forged Butt-Weld Fittings:</strong> For small sizes (typically 2" and below), fittings can be manufactured by forging, offering metallurgical advantages like refined grain structure.</li>
             </ul>
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2 mt-12">Welding Butt-Weld Fittings — Critical Practices</h2>
+            <h2 className="text-2xl font-bold text-[#0F172A] mb-4 border-b pb-2 mt-12">Welding Butt Weld Fittings</h2>
             
             <h3 className="text-xl font-bold text-[#0F172A] mb-3">Bevel Preparation & Alignment</h3>
             <p className="leading-relaxed mb-4">
@@ -254,7 +266,18 @@ const ButtWeldFittingsGuide = () => {
               </ul>
             </div>
 
-            <h3 className="text-xl font-bold text-[#0F172A] mb-3">ASME B16.9 Schedules & Dimensional Specifications</h3>
+            <h3 className="text-xl font-bold text-[#0F172A] mb-3">ASME B16.9 Fitting Sizes</h3>
+            <div className="mb-10 text-slate-700">
+              <p className="mb-3">The size of a fitting depends on the pipe size, not on the schedule or the grade. These are common sizes in mm:</p>
+              <Tbl
+                label="Common ASME B16.9 butt weld fitting sizes in mm"
+                head={['Size', '90° long radius', '45° long radius', 'Equal tee', 'Reducer', 'Cap']}
+                rows={['2', '3', '4', '6', '8', '10', '12', '16', '24'].map((n) => { const [lr, , b, c, h, e] = BW[n]; return [`NPS ${n}`, lr, b, c, h, e]; })}
+                note="Elbows and tees: centre to end. Reducer (by large end) and cap: full length."
+              />
+              <p className="mt-3">All 20 sizes from NPS 1/2 to 24 are in the <A to={`${BASE}#dimensions`}>butt weld fitting dimension chart</A>.</p>
+            </div>
+            <h3 className="text-xl font-bold text-[#0F172A] mb-3">Schedules and Bevels by Size</h3>
             <p className="leading-relaxed mb-4">
               Butt-weld pipe fittings are dimensioned to ASME B16.9 (NPS ½" to 48") and manufactured to match pipe wall thicknesses across ASME B36.10M (carbon/alloy) and ASME B36.19M (stainless steel):
             </p>
@@ -270,7 +293,7 @@ const ButtWeldFittingsGuide = () => {
                 </thead>
                 <tbody className="divide-y divide-slate-200">
                   <tr className="bg-white"><td className="p-2 border font-semibold">½" to 1½" (Small Bore)</td><td className="p-2 border">Sch 40, 80, 160, XXS</td><td className="p-2 border">Plain bevel (37.5° ± 2.5°)</td><td className="p-2 border">ASME B16.9 / ASTM A234 WPB / A403 WP316L</td></tr>
-                  <tr className="bg-slate-50"><td className="p-2 border font-semibold">2" to 12" (Standard Process)</td><td className="p-2 border">Sch 10, 20, 40 (STD), 80 (XS), 160</td><td className="p-2 border">37.5° bevel per ASME B16.25</td><td className="p-2 border">ASME B16.9 / ASTM A234 / A420 WPL6</td></tr>
+                  <tr className="bg-slate-50"><td className="p-2 border font-semibold">2" to 12" (Standard Process)</td><td className="p-2 border">Sch 10, 20, STD, 40, XS, 80, 160</td><td className="p-2 border">37.5° bevel per ASME B16.25</td><td className="p-2 border">ASME B16.9 / ASTM A234 / A420 WPL6</td></tr>
                   <tr className="bg-white"><td className="p-2 border font-semibold">14" to 24" (Large Bore)</td><td className="p-2 border">STD, XS, Sch 40 to 120</td><td className="p-2 border">Compound bevel (t &gt; 22mm)</td><td className="p-2 border">MSS SP-75 / ASME B16.9</td></tr>
                   <tr className="bg-slate-50"><td className="p-2 border font-semibold">26" to 48" (Pipelines & Headers)</td><td className="p-2 border">Custom specified wall (t)</td><td className="p-2 border">Compound J/V-bevel per welding WPS</td><td className="p-2 border">MSS SP-75 / ASME B16.9</td></tr>
                 </tbody>
@@ -308,12 +331,12 @@ const ButtWeldFittingsGuide = () => {
             <div className="bg-[#0F172A] text-white p-8 md:p-10 rounded-2xl relative overflow-hidden shadow-xl mt-12">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#D71920] opacity-20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
               
-              <h2 className="text-2xl font-bold text-white mb-4 relative z-10">Conclusion: Butt-Weld Fittings as a System Investment</h2>
+              <h2 className="text-2xl font-bold text-white mb-4 relative z-10">Before You Order</h2>
               <p className="text-slate-300 leading-relaxed mb-4 relative z-10">
-                A butt-welded piping system, built with quality fittings and proper welds, is designed for a service life of 20, 30, or 40 years with minimal maintenance. The incremental cost of specifying quality fittings is negligible compared to the avoided cost of premature failures and unplanned shutdowns.
+                A butt-welded piping system, built with quality fittings and proper welds, is designed for a service life of 20, 30, or 40 years with minimal maintenance. A wrong grade or schedule costs far more after the line is welded than before, so check the certificate and the marking on arrival.
               </p>
               <p className="text-slate-300 leading-relaxed mb-8 relative z-10">
-                Remax Forge & Fittings manufactures and supplies a comprehensive range of butt-weld fittings in carbon steel, stainless steel, alloy steel, and exotic alloys. Our products are manufactured to ASME B16.9, EN 10253, and other applicable standards. For export orders, see our <Link to="/buttweld-fittings-exporter-india/" className="text-white underline hover:text-[#fbe8e9]">butt weld fittings exporter page</Link>.
+                Remax Forge & Fittings makes <Link to="/products/buttweld-fittings/" className="text-white underline underline-offset-2">butt weld fittings</Link> in carbon, alloy, stainless, duplex and nickel alloy grades to ASME B16.9. For export orders, see our <Link to="/buttweld-fittings-exporter-india/" className="text-white underline hover:text-[#fbe8e9]">butt weld fittings exporter page</Link>.
               </p>
               
               <Link 

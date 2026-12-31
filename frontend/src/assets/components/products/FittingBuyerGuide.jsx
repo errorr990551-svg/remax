@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, ClipboardList, FileCheck2, Truck } from 'luci
 import { useQuotePopup } from '../../context/QuotePopupContext';
 import { fittingGuides, BW_FAMILY, SW_FAMILY } from '../../data/fittingGuides';
 import { fittingBuyContent } from '../../data/fittingBuyContent.js';
+import ButtWeldSizes from './ButtWeldSizes.jsx';
 import { PageSchema, faqSchema } from '../common/usePageSchema.js';
 
 const familyMeta = {
@@ -37,6 +38,7 @@ const FittingBuyerGuide = ({ slug }) => {
   return (
     <div className="mt-12 space-y-10">
       <PageSchema schemas={[faqSchema(faqs)]} />
+      {g.family === 'bw' && <ButtWeldSizes slug={slug} />}
       {buy && (
         <section className="bg-white rounded-xl border border-slate-200 p-8 md:p-10">
           <h2 className="text-2xl font-bold text-[#0F172A] mb-5">{buy.h2}</h2>

@@ -27,7 +27,7 @@ const ButtWeldReducersFittings = () => {
             <ChevronRight size={14} />
             <span className="text-[#D71920] font-medium">Butt weld Reducers Fittings</span>
           </div>
-          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Butt weld Reducers Fittings</h1>
+          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Butt Weld Reducer Manufacturer in India</h1>
           <HeroQuote />
         </div>
       </div>
