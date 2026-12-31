@@ -519,73 +519,73 @@ export const sheet4MetaData = {
   "/materials/carbon-steel-flanges/": {
     "title": "Carbon Steel Flanges Manufacturer: A105, LF2 | Remax",
     "description": "Carbon steel flange manufacturer, Mumbai. ASTM A105 (ambient/elevated temp) & A350 LF2 (low-temp, Charpy tested). All flange types, Class 150-2500.",
-    "h1": "Carbon Steel Flanges — ASTM A105 & A350 LF2 Manufacturer",
+    "h1": "Carbon Steel Flanges Manufacturer: ASTM A105 and A350 LF2",
     "priority": "P1"
   },
   "/materials/stainless-steel-304-flanges/": {
     "title": "SS 304 304L Flange Manufacturer India | ASTM A182 F304",
     "description": "SS 304/304L flange manufacturer, Mumbai. ASTM A182 F304/F304L, food/pharma/general chemical grade. All flange types, Class 150-2500. Get a written quote.",
-    "h1": "Stainless Steel 304/304L Flanges — ASTM A182 F304/F304L",
+    "h1": "Stainless Steel 304/304L Flanges: ASTM A182 F304/F304L",
     "priority": "P1"
   },
   "/materials/stainless-steel-316-flanges/": {
     "title": "SS 316 & 316L Flanges Manufacturer | ASTM A182 | Remax",
     "description": "SS 316, 316L and dual-certified flanges to ASTM A182, Class 150 to 2500. ISO 9001 maker in Mumbai, 3.1 test certificate, export. Quote in 30 minutes.",
-    "h1": "Stainless Steel 316/316L Flanges — ASTM A182 F316/F316L",
+    "h1": "Stainless Steel 316/316L Flanges: ASTM A182 F316/F316L",
     "priority": "P1"
   },
   "/materials/stainless-steel-321-347-flanges/": {
     "title": "SS 321 347 Flange Manufacturer India | Stabilized Grades",
     "description": "SS 321 and 347 flanges from a Mumbai manufacturer: Ti and Nb stabilised for hot welded service and refinery furnace piping. Class 150-2500. Get a quote.",
-    "h1": "Stainless Steel 321/347 Flanges — Stabilized Grades",
+    "h1": "Stainless Steel 321 and 347 Flanges: ASTM A182 F321, F347",
     "priority": "P1"
   },
   "/materials/duplex-2205-flanges/": {
     "title": "Duplex 2205 Flange Manufacturer India | ASTM A182 F51",
     "description": "Duplex 2205 flange manufacturer, Mumbai. ASTM A182 F51, S31803/S32205, ~2x yield strength of 316L. All flange types, Class 150-2500. Get a written quote.",
-    "h1": "Duplex 2205 Flanges — ASTM A182 F51 (S31803/S32205)",
+    "h1": "Duplex 2205 Flanges: ASTM A182 Grade F51 / F60",
     "priority": "P1"
   },
   "/materials/super-duplex-2507-flanges/": {
     "title": "F53 Super Duplex 2507 Flanges (UNS S32750), Class 150-2500",
     "description": "ASTM A182 F53 (UNS S32750) super duplex flanges, PREN 40+, for sour gas, subsea tie-ins, firewater and warm seawater lines. Class 150-2500, 3.1 MTC.",
-    "h1": "Super Duplex 2507 Flanges — ASTM A182 F53 (S32750)",
+    "h1": "Super Duplex 2507 Flanges: ASTM A182 Grade F53",
     "priority": "P1"
   },
   "/materials/super-duplex-zeron-100-flanges/": {
     "title": "Zeron 100 Super Duplex Flange Manufacturer | ASTM A182 F55",
     "description": "Super duplex Zeron 100 flanges, ASTM A182 F55 / UNS S32760, for seawater, firewater and chloride lines. Class 150–2500, EN 10204 3.1 MTC. Get a quote.",
-    "h1": "Super Duplex Zeron 100 Flanges — ASTM A182 F55 (S32760)",
+    "h1": "Super Duplex Zeron 100 Flanges: ASTM A182 Grade F55",
     "priority": "P1"
   },
   "/materials/alloy-steel-f11-f22-flanges/": {
     "title": "F11 & F22 Alloy Steel Flanges for Power Plant Steam Lines",
     "description": "ASTM A182 F11 (1.25Cr-0.5Mo) and F22 (2.25Cr-1Mo) flanges for main steam lines, boiler nozzles and hydrocrackers up to 593°C. Class 150-2500, 3.1 MTC.",
-    "h1": "Alloy Steel F11/F22 Flanges — Cr-Mo High-Temperature Grade",
+    "h1": "Alloy Steel F11 and F22 Flanges: ASTM A182",
     "priority": "P1"
   },
   "/materials/alloy-steel-f91-flanges/": {
     "title": "Alloy Steel F91 Flange Manufacturer India | 9Cr-1Mo-V",
     "description": "Alloy steel F91 flange manufacturer, Mumbai. Modified 9Cr-1Mo-V, ultra-supercritical power & refinery fired-heater service to 650°C. Get a written quote.",
-    "h1": "Alloy Steel F91 Flanges — 9Cr-1Mo-V, Ultra-Supercritical Grade",
+    "h1": "Alloy Steel F91 Flanges: ASTM A182 F91 (9Cr-1Mo-V)",
     "priority": "P1"
   },
   "/materials/inconel-625-flanges/": {
     "title": "Inconel 625 Flange Manufacturer India | ASTM B564 N06625",
     "description": "Inconel 625 flange manufacturer, Mumbai. ASTM B564, N06625, offshore riser & chemical reactor grade. All flange types. MTC 3.1/3.2. Get a written quote.",
-    "h1": "Inconel 625 Flanges — ASTM B564 (UNS N06625)",
+    "h1": "Inconel 625 Flanges: ASTM B564 UNS N06625",
     "priority": "P1"
   },
   "/materials/hastelloy-c276-flanges/": {
     "title": "Hastelloy C276 Flange Manufacturer India | ASTM B564 N10276",
     "description": "Hastelloy C-276 flange manufacturer, Mumbai. ASTM B564, N10276, FGD & wet chlorine service, among the most corrosion-resistant alloys. Get a quote.",
-    "h1": "Hastelloy C-276 Flanges — ASTM B564 (UNS N10276)",
+    "h1": "Hastelloy C-276 Flanges: ASTM B564 UNS N10276",
     "priority": "P1"
   },
   "/materials/monel-400-flanges/": {
     "title": "Monel 400 Flanges (ASTM B564 N04400) for HF & Seawater",
     "description": "Monel 400 (UNS N04400) flanges to ASTM B564 for HF alkylation, flowing seawater, desalination brine heaters and caustic. All flange types, 3.1/3.2 MTC.",
-    "h1": "Monel 400 Flanges — ASTM B564 (UNS N04400)",
+    "h1": "Monel 400 Flanges: ASTM B564 UNS N04400",
     "priority": "P1"
   },
   "/standards/asme-b16-5/": {
