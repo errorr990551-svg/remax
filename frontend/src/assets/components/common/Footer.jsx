@@ -76,7 +76,7 @@ const Footer = () => {
                 { name: 'Home', path: '/' },
                 { name: 'About Us', path: '/about-us/' },
                 { name: 'Quality Policy', path: '/quality/' },
-                { name: 'Tech Info', path: '/tech-info/dimension-chart/' },
+                { name: 'Tech Info', path: '/tech-info/dimensions/' },
                 { name: 'Certificates', path: '/certification/' },
                 { name: 'Careers', path: '/career/' },
                 { name: 'Blogs', path: '/blogs/' },
@@ -198,7 +198,7 @@ const Footer = () => {
             <span className="text-slate-700">•</span>
             <Link to="/tech-info/chemical-composition/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Chemical Composition</Link>
             <span className="text-slate-700">•</span>
-            <Link to="/tech-info/pipe-dimensions/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Pipe Dimensions Guide</Link>
+            <Link to="/tech-info/dimensions/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Flange and Pipe Dimensions</Link>
             <span className="text-slate-700">•</span>
             <Link to="/tech-info/flange-dimension-finder/" className="inline-block py-1.5 hover:text-[#D71920] transition-colors">Flange Dimension Finder</Link>
             <span className="text-slate-700">•</span>

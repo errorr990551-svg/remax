@@ -99,7 +99,7 @@ const ChemicalComposition = () => {
             <ol className="flex items-center gap-2 text-sm text-slate-400">
               <li><Link to="/" aria-label="Home" className="hover:text-[#D71920] transition-colors"><Home size={14} /></Link></li>
               <li aria-hidden="true"><ChevronRight size={14} /></li>
-              <li><Link to="/tech-info/dimension-chart/" className="hover:text-[#D71920] transition-colors">Tech Info</Link></li>
+              <li><Link to="/tech-info/dimensions/" className="hover:text-[#D71920] transition-colors">Tech Info</Link></li>
               <li aria-hidden="true"><ChevronRight size={14} /></li>
               <li aria-current="page" className="text-[#f87171] font-medium">Chemical Composition</li>
             </ol>

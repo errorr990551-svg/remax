@@ -45,7 +45,7 @@ const SECTIONS = {
     ['/standards/din-2501/', 'DIN 2501', 'bolt patterns for PN 6 to PN 40, DN 10 to DN 600'],
     ['/standards/jis-b2220/', 'JIS B2220', '5K, 10K, 16K and 20K up to 600A'],
     ['/standards/bs-10-bs-4504/', 'BS 10 and BS 4504', 'Tables D, E, F and H in millimetres and inches'],
-    ['/tech-info/dimensions/', 'Class 150 and 300 dimension charts', 'ASME B16.5 sizes in millimetres and inches'],
+    ['/tech-info/dimensions/', 'Flange and pipe dimension charts', 'ASME B16.5 Class 150 and 300 flanges, and pipe wall and weight per metre to ASME B36.10M and B36.19M'],
   ],
   'Flange tools and technical charts': [
     ['/tech-info/flange-dimension-finder/', 'Flange dimension finder', 'outside diameter, thickness, bolt circle, holes and hub of any ASME B16.5 or B16.47 flange'],
@@ -53,8 +53,6 @@ const SECTIONS = {
     ['/tech-info/flange-bolt-gasket-chart/', 'Bolt and gasket chart', 'stud count, size and length, gasket type, RTJ ring and groove'],
     ['/tech-info/flange-compatibility-checker/', 'Flange compatibility checker', 'whether two flanges of different standards bolt together'],
     ['/tech-info/flange-material-selector/', 'Flange material selector', 'a grade from fluid, chlorides and temperature'],
-    ['/tech-info/pipe-dimensions/', 'Pipe sizes and schedules', 'ASME B36.10M and B36.19M'],
-    ['/tech-info/dimension-chart/', 'Pipe weight chart', 'wall thickness and weight, Schedule 5S to XXS'],
     ['/tech-info/weight-chart/', 'Weight formulas', 'pipe, sheet, plate and bar'],
     ['/tech-info/chemical-composition/', 'Chemical composition', 'stainless, duplex, carbon and alloy grades'],
     ['/tech-info/mechanical-properties/', 'Mechanical properties', 'tensile strength, yield strength, elongation and hardness'],

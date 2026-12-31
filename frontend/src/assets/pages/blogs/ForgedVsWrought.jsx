@@ -101,7 +101,7 @@ const sections = [
           ]}
           note="Wall thickness from ASME B36.10M. For other sizes and schedules, see the pipe dimension chart."
         />
-        <P><A to="/tech-info/pipe-dimensions/">Open the pipe dimension chart</A></P>
+        <P><A to="/tech-info/dimensions/">Open the pipe dimension chart</A></P>
       </>
     ),
   },

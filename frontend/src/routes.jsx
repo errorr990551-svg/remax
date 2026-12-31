@@ -65,7 +65,6 @@ const DinVsEn = lazyPage(() => import('./assets/pages/blogs/DinVsEn.jsx'));
 const DuplexVs316 = lazyPage(() => import('./assets/pages/blogs/DuplexVs316.jsx'));
 const ForgedVsWrought = lazyPage(() => import('./assets/pages/blogs/ForgedVsWrought.jsx'));
 const OilGasLanding = lazyPage(() => import('./assets/pages/OilGasLanding.jsx'));
-const PipeDimensions = lazyPage(() => import('./assets/pages/tech-info/PipeDimensions.jsx'));
 const ExportUAE = lazyPage(() => import('./assets/pages/ExportUAE.jsx'));
 const ExportUSA = lazyPage(() => import('./assets/pages/ExportUSA.jsx'));
 const ExportDuqm = lazyPage(() => import('./assets/pages/ExportDuqm.jsx'));
@@ -77,7 +76,6 @@ const WeightChart = lazyPage(() => import('./assets/pages/tech-info/WeightChart.
 const Certification = lazyPage(() => import('./assets/pages/Certification.jsx'));
 const CareerPage = lazyPage(() => import('./assets/pages/Career.jsx'));
 const LegalPage = lazyPage(() => import('./assets/pages/LegalPage.jsx'));
-const DimensionChart = lazyPage(() => import('./assets/pages/tech-info/DimensionChart.jsx'));
 const FlangeDimensionCharts = lazyPage(() => import('./assets/pages/tech-info/FlangeDimensionCharts.jsx'));
 const FlangeDimensionFinder = lazyPage(() => import('./assets/pages/tech-info/FlangeDimensionFinder.jsx'));
 const FlangePTRating = lazyPage(() => import('./assets/pages/tech-info/FlangePTRating.jsx'));
@@ -168,8 +166,12 @@ export const legacyProductRedirects = {
   '/industries/': '/industries/oil-and-gas/',
   '/product-details': '/product-details/boiler-quality-plate/',
   '/product-details/': '/product-details/boiler-quality-plate/',
-  '/tech-info': '/tech-info/dimension-chart/',
-  '/tech-info/': '/tech-info/dimension-chart/',
+  '/tech-info': '/tech-info/dimensions/',
+  '/tech-info/': '/tech-info/dimensions/',
+  '/tech-info/dimension-chart': '/tech-info/dimensions/',
+  '/tech-info/dimension-chart/': '/tech-info/dimensions/',
+  '/tech-info/pipe-dimensions': '/tech-info/dimensions/',
+  '/tech-info/pipe-dimensions/': '/tech-info/dimensions/',
   '/about': '/about-us/',
   '/about/': '/about-us/',
   '/certificates': '/certification/',
@@ -306,8 +308,6 @@ export const appRoutes = (
     {/* Commercial & Technical Landing Pages */}
     <Route path='/oil-gas-pipe-fittings' element={<OilGasLanding />} />
     <Route path='/oil-gas-pipe-fittings/' element={<OilGasLanding />} />
-    <Route path='/tech-info/pipe-dimensions' element={<PipeDimensions />} />
-    <Route path='/tech-info/pipe-dimensions/' element={<PipeDimensions />} />
     <Route path='/export/uae' element={<ExportUAE />} />
     <Route path='/export/uae/' element={<ExportUAE />} />
     <Route path='/export/usa' element={<ExportUSA />} />
@@ -397,8 +397,6 @@ export const appRoutes = (
     <Route path='/tech-info/mechanical-properties/' element={<MechanicalProperties />} />
     <Route path='/tech-info/weight-chart' element={<WeightChart />} />
     <Route path='/tech-info/weight-chart/' element={<WeightChart />} />
-    <Route path='/tech-info/dimension-chart' element={<DimensionChart />} />
-    <Route path='/tech-info/dimension-chart/' element={<DimensionChart />} />
     <Route path='/tech-info/dimensions' element={<FlangeDimensionCharts />} />
     <Route path='/tech-info/dimensions/' element={<FlangeDimensionCharts />} />
     <Route path='/tech-info/flange-dimension-finder' element={<FlangeDimensionFinder />} />

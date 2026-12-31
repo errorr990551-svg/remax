@@ -279,7 +279,7 @@ function generateCategoryRedirects() {
     { dir: 'materials', target: '/materials/carbon-steel-flanges/' },
     { dir: 'industries', target: '/industries/oil-and-gas/' },
     { dir: 'product-details', target: '/product-details/boiler-quality-plate/' },
-    { dir: 'tech-info', target: '/tech-info/dimension-chart/' },
+    { dir: 'tech-info', target: '/tech-info/dimensions/' },
     { dir: 'about', target: '/about-us/' },
     { dir: 'certificates', target: '/certification/' }
   ];

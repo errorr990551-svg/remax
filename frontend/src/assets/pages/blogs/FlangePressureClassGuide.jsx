@@ -187,7 +187,7 @@ const FlangePressureClassGuide = () => {
                 <Link to="/products/flanges/" className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
                   Explore Flanges Catalog
                 </Link>
-                <Link to="/tech-info/dimension-chart/" className="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors border border-slate-700">
+                <Link to="/tech-info/dimensions/" className="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors border border-slate-700">
                   Flange Dimension Chart
                 </Link>
                 <Link to="/contact/" className="bg-white hover:bg-slate-100 text-slate-900 font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">

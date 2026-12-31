@@ -212,7 +212,7 @@ const Navbar = () => {
                 onMouseEnter={() => setTechDropdownOpen(true)}
                 onMouseLeave={() => setTechDropdownOpen(false)}
               >
-                <Link to="/tech-info/dimension-chart/" className="whitespace-nowrap flex items-center font-medium text-base hover:text-[#D71920]">
+                <Link to="/tech-info/dimensions/" className="whitespace-nowrap flex items-center font-medium text-base hover:text-[#D71920]">
                   Tech Info
                   <ChevronDown size={18} className={`ml-1 transition-transform ${techDropdownOpen ? 'rotate-180' : ''}`} />
                 </Link>
@@ -231,8 +231,8 @@ const Navbar = () => {
                   <Link to="/tech-info/weight-chart/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
                     Weight Chart
                   </Link>
-                  <Link to="/tech-info/dimension-chart/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
-                    Dimension Chart
+                  <Link to="/tech-info/dimensions/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
+                    Flange and Pipe Dimensions
                   </Link>
                   <Link to="/tech-info/flange-dimension-finder/" onClick={closeAllMenus} className="block px-4 py-3 text-sm hover:text-[#D71920] hover:bg-slate-50">
                     Flange Dimension Finder
@@ -403,7 +403,7 @@ const Navbar = () => {
               <Link to="/tech-info/chemical-composition/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Chemical Composition</Link>
               <Link to="/tech-info/mechanical-properties/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Mechanical Properties</Link>
               <Link to="/tech-info/weight-chart/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Weight Chart</Link>
-              <Link to="/tech-info/dimension-chart/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Dimension Chart</Link>
+              <Link to="/tech-info/dimensions/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Flange and Pipe Dimensions</Link>
               <Link to="/tech-info/flange-dimension-finder/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Flange Dimension Finder</Link>
               <Link to="/tech-info/flange-pressure-temperature-rating/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Pressure-Temperature Rating</Link>
               <Link to="/tech-info/flange-bolt-gasket-chart/" onClick={closeAllMenus} className="block px-4 py-2.5 text-sm text-slate-600 hover:text-[#D71920]">Bolt and Gasket Chart</Link>

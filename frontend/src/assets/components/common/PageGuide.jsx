@@ -38,7 +38,7 @@ const PageGuide = ({ path, bare = false, withFaqSchema = true }) => {
       {guide.faqs && (
         <div className="space-y-4">
           {withFaqSchema && <PageSchema schemas={[faqSchema(guide.faqs)]} />}
-          <h2 className="text-2xl font-bold text-[#0F172A]">Common questions</h2>
+          <h2 className="text-2xl font-bold text-[#0F172A]">{guide.faqTitle || 'Common questions'}</h2>
           {guide.faqs.map((f) => (
             <div key={f.q} className="border-t border-slate-200 pt-3">
               <h3 className="font-semibold text-slate-900">{f.q}</h3>

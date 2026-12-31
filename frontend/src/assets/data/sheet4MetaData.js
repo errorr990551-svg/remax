@@ -102,9 +102,9 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/tech-info/dimensions/": {
-    "title": "ASME B16.5 Flange Dimensions Chart in mm: Class 150 & 300",
-    "description": "Flange OD, thickness, bolt circle (PCD) and bolts for ASME B16.5 Class 150 and 300, NPS 1/2 to 24, in mm and inches, with pressure ratings in bar.",
-    "h1": "Flange Dimension Charts (ASME B16.5)",
+    "title": "Flange Dimensions Chart in mm, Pipe Sizes & Schedules",
+    "description": "Flange OD, PCD, thickness and bolts for ASME B16.5 Class 150 and 300, plus pipe OD, wall and kg per metre for every schedule, NPS 1/8 to 36, in mm.",
+    "h1": "Flange and Pipe Dimension Charts in mm",
     "priority": "P0"
   },
   "/product-details/hardox-plate/": {
@@ -1450,26 +1450,6 @@ export const sheet4MetaData = {
     "title": "Oil & Gas and Refinery Pipe Fittings & Flanges | NACE",
     "description": "Pipe fittings and flanges for oil & gas fields, pipelines and refineries: what to order per unit, NACE MR0175 vs MR0103, Class 150-2500. Quote in 30 min.",
     "h1": "Oil & Gas and Refinery Pipe Fittings & Flanges"
-  },
-  "/tech-info/pipe-dimensions/": {
-    "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",
-    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 36.",
-    "h1": "Pipe Dimensions & Schedule Chart"
-  },
-  "/tech-info/pipe-dimensions": {
-    "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",
-    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 36.",
-    "h1": "Pipe Dimensions & Schedule Chart"
-  },
-  "/tech-info/dimension-chart/": {
-    "title": "Flange Dimension Chart | ASME B16.5 Classes | Remax Forge",
-    "description": "Complete ASME B16.5 flange dimension tables for Class 150 to 2500#. Outer diameters, bolt circle diameters, hole counts, and thicknesses from 1/2\" to 24\".",
-    "h1": "Flange Dimension Chart"
-  },
-  "/tech-info/dimension-chart": {
-    "title": "Flange Dimension Chart | ASME B16.5 Classes | Remax Forge",
-    "description": "Complete ASME B16.5 flange dimension tables for Class 150 to 2500#. Outer diameters, bolt circle diameters, hole counts, and thicknesses from 1/2\" to 24\".",
-    "h1": "Flange Dimension Chart"
   },
   "/pipe-fittings-manufacturer-india": {
     "title": "Pipe Fittings Manufacturer in India | Remax Forge",

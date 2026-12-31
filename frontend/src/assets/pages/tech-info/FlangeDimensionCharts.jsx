@@ -2,8 +2,11 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight } from 'lucide-react';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import { PageSchema, faqSchema } from '../../components/common/usePageSchema.js';
+import { pageGuides } from '../../data/pageGuides.js';
 import { QuoteCta } from '../../components/common/FlangeToolShell.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
+import { PIPE_SIZES, SCHEDULES, S_SCHEDULES, kgPerMetre, kgText } from '../../data/pipeSizes.js';
 
 // ASME B16.5, inches. OD, bolt circle and drilling cross-checked in two published B16.5 tables; thickness from one.
 // [NPS, OD, min. thickness, bolt circle, holes, hole dia]
@@ -49,6 +52,22 @@ const MM_300 = [
 ];
 const HEAD_MM = ['Nominal size (NPS)', 'DN', 'Flange OD (mm)', 'Min. thickness (mm)', 'Bolt circle / PCD (mm)', 'Bolts (number × size)'];
 
+// Pipe: walls and weights by schedule (data/pipeSizes.js)
+const DASH = '–';
+const named = (s) => (/^\d/.test(s) ? `Sch ${s}` : s);
+const PIPE_HEAD = ['NPS (in)', 'DN', 'OD (mm)'];
+const PIPE_WALLS = PIPE_SIZES.map(([nps, dn, od, walls]) => [nps, dn, od.toFixed(1), ...walls.map((t) => (t ? t.toFixed(2) : DASH))]);
+const PIPE_KG = PIPE_SIZES.map(([nps, dn, od, walls]) => [nps, dn, od.toFixed(1), ...walls.map((t) => (t ? kgText(kgPerMetre(od, t)) : DASH))]);
+const STAINLESS = PIPE_SIZES.filter(([, , , , walls]) => walls.some(Boolean))
+  .map(([nps, dn, od, , walls]) => [nps, dn, od.toFixed(1), ...walls.map((t) => (t ? `${t.toFixed(2)} / ${kgText(kgPerMetre(od, t))}` : DASH))]);
+
+const JUMP = [
+  ['#flange-sizes', 'Flange sizes, Class 150 and 300'],
+  ['#pipe-sizes', 'Pipe wall thickness by schedule'],
+  ['#pipe-weights', 'Pipe weight per metre'],
+  ['#stainless-pipe', 'Stainless pipe, 5S to 80S'],
+];
+
 const LINKS = [
   ['/tech-info/flange-dimension-finder/', 'Flange dimension finder', 'Every flange type and class to NPS 24, plus B16.47 Series A and B.'],
   ['/tech-info/flange-bolt-gasket-chart/', 'Flange bolt and gasket chart', 'Stud size, length and ring-joint ring for each size and class.'],
@@ -59,15 +78,15 @@ const LINKS = [
   ['/products/flanges/weld-neck-flange/', 'Weld neck flange', 'Hub and bore details for butt-welded joints.'],
   ['/products/flanges/slip-on-flange/', 'Slip-on flange', 'Uses, ends and ordering notes for slip-on flanges.'],
   ['/products/flanges/blind-flange/', 'Blind flange', 'Closures for pipe ends and nozzles.'],
-  ['/tech-info/pipe-dimensions/', 'Pipe dimensions and schedules', 'Pipe OD and wall thickness by schedule (ASME B36.10M / B36.19M).'],
-  ['/tech-info/dimension-chart/', 'Pipe properties chart', 'Metal area, moment of inertia and weight per foot by schedule.'],
+  ['/products/buttweld-fittings/', 'Butt weld fittings', 'Elbows, tees and reducers ordered by the same size and schedule.'],
   ['/tech-info/weight-chart/', 'Weight chart', 'Approximate weights for estimating freight and handling.'],
 ];
 
-const Table = ({ title, rows, head = HEAD }) => (
-  <section className="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-10">
+const Table = ({ id, title, rows, head = HEAD }) => (
+  <section id={id} className="scroll-mt-28 bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-10">
     <h2 className="px-6 py-4 bg-[#0F172A] text-lg font-bold text-white">{title}</h2>
-    <div className="overflow-x-auto">
+    <p className="px-4 pt-3 text-sm text-slate-600 sm:hidden">Swipe sideways to see every column.</p>
+    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={title}>
       <table className="w-full text-sm text-center whitespace-nowrap">
         <thead className="bg-slate-100 text-[#0F172A]">
           <tr>{head.map((h) => <th key={h} scope="col" className="px-3 py-2 border border-slate-300">{h}</th>)}</tr>
@@ -95,9 +114,15 @@ const FlangeDimensionCharts = () => (
           <ChevronRight size={14} aria-hidden="true" />
           <span>Tech Info</span>
           <ChevronRight size={14} aria-hidden="true" />
-          <span aria-current="page" className="text-white font-medium">Flange Dimension Charts</span>
+          <span aria-current="page" className="text-white font-medium">Flange and Pipe Dimensions</span>
         </nav>
-        <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Flange Dimension Charts (ASME B16.5)</h1>
+        <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Flange and Pipe Dimension Charts in mm</h1>
+        <p className="mt-3 max-w-3xl text-slate-300">Flange sizes to ASME B16.5, and pipe outside diameter, wall thickness and weight per metre to ASME B36.10M and B36.19M.</p>
+        <ul className="mt-5 flex flex-wrap gap-2">
+          {JUMP.map(([to, label]) => (
+            <li key={to}><a href={to} className="inline-block rounded-full border border-slate-500 px-4 py-2 text-sm text-white hover:border-white">{label}</a></li>
+          ))}
+        </ul>
         <HeroQuote className="mt-6 hidden lg:flex" />
       </div>
     </div>
@@ -105,17 +130,28 @@ const FlangeDimensionCharts = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <section className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 mb-10 space-y-4 text-slate-700 leading-relaxed">
         <h2 className="text-2xl font-bold text-[#0F172A]">How to Read These Flange Dimension Tables</h2>
-        <p>ASME B16.5 sets the dimensions of pipe flanges from NPS 1/2 to NPS 24 in pressure classes 150, 300, 400, 600, 900, 1500 and 2500. The two tables below give the Class 150 and Class 300 figures buyers ask for most: flange outside diameter, minimum flange thickness, bolt circle diameter and the number and size of bolt holes. The first two tables are in inches, the units in which B16.5 tables are usually quoted. The two after them give the same flanges in millimetres: outside diameter and thickness are the metric values of B16.5, the bolt circle (PCD) is converted from inches and rounded to 0.1 mm, and bolt sizes are given in inches.</p>
+        <p>ASME B16.5 sets the dimensions of pipe flanges from NPS 1/2 to NPS 24 in pressure classes 150, 300, 400, 600, 900, 1500 and 2500. The tables below give the Class 150 and Class 300 figures buyers ask for most: flange outside diameter, minimum flange thickness, bolt circle diameter and the number and size of bolt holes. The first two tables are in millimetres: outside diameter and thickness are the metric values of B16.5, the bolt circle (PCD) is converted from inches and rounded to 0.1 mm, and bolt sizes are given in inches. The two after them give the same flanges in inches. Pipe sizes, schedules and weights follow further down.</p>
         <p>For a given size and class, the outside diameter, bolt circle and drilling are the same for weld neck, slip-on, socket weld, threaded, lap joint and blind flanges, so any two of them bolt together. Hub dimensions vary by flange type. The minimum thickness is the same for every type except Class 150 and 300 lap joint flanges, which are thicker, and it does not include the raised face. Each bolt hole is 1/8 inch larger than the bolt it takes, so a 0.62 in hole takes a 1/2 in bolt.</p>
         <p>Flanges above NPS 24 are covered by ASME B16.47, whose Series A and Series B drillings differ from each other. Use these tables to check fit-up and to prepare an enquiry. For design and inspection, work from the current edition of the standard.</p>
       </section>
 
+      <Table id="flange-sizes" title="ASME B16.5 Class 150 Flange Dimensions (mm)" rows={MM_150} head={HEAD_MM} />
+      <Table title="ASME B16.5 Class 300 Flange Dimensions (mm)" rows={MM_300} head={HEAD_MM} />
       <Table title="ASME B16.5 Class 150 Flange Dimensions (inches)" rows={CLASS_150} />
       <Table title="ASME B16.5 Class 300 Flange Dimensions (inches)" rows={CLASS_300} />
-      <Table title="ASME B16.5 Class 150 Flange Dimensions (mm)" rows={MM_150} head={HEAD_MM} />
-      <Table title="ASME B16.5 Class 300 Flange Dimensions (mm)" rows={MM_300} head={HEAD_MM} />
       <QuoteCta product="ASME B16.5 flanges" message="From the flange dimension chart. Sizes, class, type, facing, grade and quantity: " label="Quote flanges to these dimensions" />
-      <PageGuide path="/tech-info/dimensions/" />
+      <PageGuide path="/tech-info/dimensions/" withFaqSchema={false} />
+
+      <section className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 mb-10 space-y-4 text-slate-700 leading-relaxed">
+        <h2 className="text-2xl font-bold text-[#0F172A]">Pipe Sizes: Outside Diameter, Wall Thickness and Weight</h2>
+        <p>The first two tables cover carbon and alloy steel pipe to ASME B36.10M, from NPS 1/8 to NPS 36: wall thickness in mm, then weight in kg per metre. The third covers stainless pipe to ASME B36.19M. Find the size on the left, then read across to the schedule. A dash means the standard has no such wall for that size.</p>
+        <p>Weights are for plain-end steel pipe at 7.85 g/cm³, worked out from the outside diameter and the nominal wall. Austenitic stainless such as 304L and 316L is about 2% heavier.</p>
+      </section>
+      <Table id="pipe-sizes" title="Pipe Wall Thickness by Schedule in mm (ASME B36.10M)" rows={PIPE_WALLS} head={[...PIPE_HEAD, ...SCHEDULES.map(named)]} />
+      <Table id="pipe-weights" title="Pipe Weight by Schedule in kg per Metre (ASME B36.10M)" rows={PIPE_KG} head={[...PIPE_HEAD, ...SCHEDULES.map(named)]} />
+      <Table id="stainless-pipe" title="Stainless Pipe: Wall in mm / Weight in kg per Metre (ASME B36.19M)" rows={STAINLESS} head={[...PIPE_HEAD, ...S_SCHEDULES.map(named)]} />
+      <PageGuide path="/tech-info/dimensions/#pipes" withFaqSchema={false} />
+      <PageSchema schemas={[faqSchema([...pageGuides['/tech-info/dimensions/'].faqs, ...pageGuides['/tech-info/dimensions/#pipes'].faqs])]} />
 
       <section className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
         <h2 className="text-2xl font-bold text-[#0F172A] mb-6">More Dimension Charts and Flange Pages</h2>

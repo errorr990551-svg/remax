@@ -121,28 +121,6 @@ export const pageGuides = {
       { q: 'Why does hardness matter for flanges?', a: 'Hardness is a quick check that heat treatment was correct, and sour-service rules limit it to reduce the risk of sulphide stress cracking.' },
     ],
   },
-  '/tech-info/pipe-dimensions/': {
-    sections: [
-      { h2: 'NPS, DN and outside diameter', paras: [
-        'Pipe sizes are given as Nominal Pipe Size (NPS) in inches or Diameter Nominal (DN) in millimetres. For NPS 1/8 to 12 the nominal size is only a name: NPS 2 pipe has an outside diameter of 60.3 mm, not 2 inches. From NPS 14 upward the outside diameter equals the nominal size in inches, so NPS 14 is 355.6 mm (14 inches) OD.',
-        'The outside diameter stays fixed for each size, and the wall thickness changes with schedule. A thicker schedule therefore has a smaller bore.'] },
-      { h2: 'Common NPS to DN conversions', table: { head: ['NPS', 'DN', 'Outside diameter'], rows: [
-        ['1/2', '15', '21.3 mm'], ['1', '25', '33.4 mm'], ['2', '50', '60.3 mm'], ['4', '100', '114.3 mm'], ['6', '150', '168.3 mm'], ['8', '200', '219.1 mm'], ['10', '250', '273.1 mm'], ['12', '300', '323.8 mm'],
-      ] } },
-      { h2: 'Schedules and standards', list: [
-        'ASME B36.10M covers welded and seamless wrought steel pipe, with schedules such as 10, 20, 40, 80, 160 and the weight classes STD, XS and XXS.',
-        'ASME B36.19M covers stainless steel pipe with schedules 5S, 10S, 40S and 80S.',
-        'Schedule 40 and STD are the same wall up to NPS 10; schedule 80 and XS are the same up to NPS 8. Above those sizes they differ.',
-        'Material specifications such as ASTM A106 and A312 allow a wall thickness under-tolerance, commonly 12.5%, which matters when wall thickness is calculated close to the minimum.'] },
-      { h2: 'Why the pipe schedule matters when ordering flanges', paras: [
-        'A weld neck flange is bored to match the inside diameter of the pipe it is welded to, so a smooth bore runs through the joint. A socket weld flange bore is also matched to the pipe schedule. Give the pipe schedule or wall thickness with every weld neck and socket weld flange order; a flange bored for schedule 40 will leave a step on schedule 80 pipe.'] },
-      { h2: 'Ordering pipe and flanges to these dimensions', list: [
-        'Order by nominal pipe size and schedule together, for example 6 inch Sch 40, not by outside diameter alone: NPS fixes the outside diameter and the schedule sets the wall.',
-        'For weld neck flanges and butt weld fittings, give the pipe schedule so the bore of the flange or fitting matches the bore of the pipe.',
-        'For stainless pipe, say whether the wall is an ASME B36.19M S schedule (10S, 40S, 80S) or an ASME B36.10M schedule; from 12 inch upward some walls with the same number differ.',
-        'Send the line list with size, schedule and grade for each line, and the quotation for pipe, flanges and fittings is itemised to match.'] },
-    ],
-  },
   '/tech-info/dimensions/': {
     sections: [
       { h2: 'Identify an unknown flange from three measurements', paras: [
@@ -160,22 +138,6 @@ export const pageGuides = {
         list: [
           'Give the design pressure and temperature with your enquiry, and the quotation states the class for the grade you choose.',
           'For other temperatures, and for Classes 400 to 2500, use the pressure-temperature rating checker.'] },
-      { h2: 'Ordering flanges from this chart', list: [
-        'Give the size and class together, for example NPS 4 Class 150 or 6 inch Class 300: the size alone does not fix the drilling.',
-        'Name the flange type (weld neck, slip-on, blind, socket weld, threaded or lap joint); all of them share the drilling shown here.',
-        'Give the facing (raised face, flat face or ring-type joint) and, for weld neck flanges, the pipe schedule the bore has to match.',
-        'State the grade, such as A105, F316L or F51, and the quantity per size; every line is quoted with its EN 10204 3.1 certificate.'] },
-    ],
-    faqs: [
-      { q: 'What is the PCD of a 4 inch Class 150 flange?', a: '190.5 mm (7.5 in), with 8 bolt holes of 3/4 in for 5/8 in bolts and a 230 mm outside diameter. A 4 inch Class 300 flange has a 200 mm (7.88 in) PCD with 8 holes for 3/4 in bolts.' },
-      { q: 'What is the outside diameter of a 6 inch flange in mm?', a: 'Under ASME B16.5 it is 280 mm (11 in) for Class 150 and 320 mm (12.5 in) for Class 300. The Class 150 flange takes 8 bolts of 3/4 in on a 241.3 mm bolt circle; the Class 300 flange takes 12 bolts of 3/4 in on a 269.9 mm circle.' },
-      { q: 'What is the pressure rating of a Class 150 flange in bar?', a: 'For A105 carbon steel, 19.6 bar from −29 to 38 °C, 17.7 bar at 100 °C and 13.8 bar at 200 °C. F316L stainless is rated lower, at 15.9 bar up to 38 °C, which is why a class has to be read together with the material and the temperature.' },
-      { q: 'What bolts does a 2 inch Class 150 flange take?', a: 'Four 5/8 in bolts on a 120.7 mm (4.75 in) bolt circle, through 3/4 in holes. A 2 inch Class 300 flange takes eight 5/8 in bolts on a 127 mm (5 in) circle. Stud lengths are in the bolt and gasket chart.' },
-      { q: 'Is a Class 150 flange the same as PN 16?', a: 'No. They look alike, but the drilling differs: at NPS 4 and DN 100 both have 8 holes, yet the Class 150 bolt circle is 190.5 mm and the EN 1092-1 PN 16 bolt circle is 180 mm, so the bolts will not line up. Use one standard on both sides of a joint.' },
-    ],
-  },
-  '/tech-info/dimension-chart/': {
-    sections: [
       { h2: 'Key dimensions on a flange drawing', table: { head: ['Dimension', 'Meaning'], rows: [
         ['O (outside diameter)', 'Overall diameter of the flange'],
         ['tf (thickness)', 'Thickness of the flange ring; check whether the table includes the raised face'],
@@ -186,26 +148,47 @@ export const pageGuides = {
         ['Y (length through hub)', 'Overall length from face to end of hub'],
         ['B (bore)', 'Inside diameter, matched to the pipe for weld neck flanges'],
       ] } },
-      { h2: 'Identifying an unknown flange', list: [
-        'Measure the outside diameter and flange thickness.',
-        'Count the bolt holes and measure their diameter.',
-        'Measure the bolt circle: on flanges with an even number of holes, measure centre to centre across opposite holes.',
-        'Check the face: raised face, flat face or ring groove.',
-        'Compare the set of measurements with ASME B16.5, EN 1092-1, BS 10 or JIS B2220 tables. Bolt circle and hole count usually identify the standard and class.'] },
       { h2: 'Tolerances and what to put on an RFQ', paras: [
         'Flange standards set tolerances on outside diameter, thickness, bore and bolt circle. Tables give nominal values, so a measured flange will not always match to the millimetre. When matching existing equipment, send measured values or a drawing with the RFQ, plus the standard, class and face type if known, and the dimensions are confirmed before machining.'] },
-      { h2: 'Turning the dimension chart into a purchase order', list: [
-        'Name the flange standard: ASME B16.5 up to 24 inch, or ASME B16.47 Series A or Series B above it. In Class 150 and 300, Series A and Series B flanges of the same size have different outside diameters and bolting, so they are not interchangeable.',
-        'Give flange type, nominal size, class and facing (RF, FF or RTJ), and for weld neck flanges the bore or the pipe schedule.',
-        'If the flange must mate with an existing flange on site, send the measured outside diameter, bolt circle diameter and the number and size of bolt holes; they are compared with the standard before quoting.',
-        'State the material grade and certificate type on each line.'] },
+      { h2: 'Ordering flanges from this chart', list: [
+        'Give the size and class together, for example NPS 4 Class 150 or 6 inch Class 300: the size alone does not fix the drilling.',
+        'Name the flange type (weld neck, slip-on, blind, socket weld, threaded or lap joint); all of them share the drilling shown here.',
+        'Give the facing (raised face, flat face or ring-type joint) and, for weld neck flanges, the pipe schedule the bore has to match.',
+        'State the grade, such as A105, F316L or F51, and the quantity per size; every line is quoted with its EN 10204 3.1 certificate.'] },
     ],
     faqs: [
       { q: 'What flange size do I need?', a: 'Flange size follows the nominal pipe size (NPS) of the line, not the pipe outside diameter: an NPS 4 pipe takes an NPS 4 flange. Then choose the class from the design pressure and temperature, and for weld neck flanges give the pipe schedule so the bore matches the pipe.' },
-      { q: 'How do I measure a flange?', a: 'Measure the outside diameter, the thickness, the bolt circle (centre to centre across opposite holes) and the number and diameter of bolt holes, and note the face type. Bolt circle and hole count usually identify the standard and class; compare them with the tables on this page.' },
-      { q: 'Which standard covers which flange sizes?', a: 'ASME B16.5 covers NPS ½ to 24 in Classes 150 to 2500. ASME B16.47 covers NPS 26 to 60 in two series, A and B, which have different outside diameters and bolting, so the series must be stated on the order.' },
-      { q: 'Are Class 150 and Class 300 dimensions the same?', a: 'No. A Class 300 flange of the same size is thicker, has a larger bolt circle and in many sizes more or larger bolts, so it will not bolt to a Class 150 flange.' },
-      { q: 'Do you have dimensions for spectacle blinds and RTJ flanges?', a: 'Spectacle blinds and paddle blinds are dimensioned to ASME B16.48 and RTJ groove sizes to ASME B16.5 with ring gaskets to ASME B16.20. Send the size, class and facing with your enquiry and the quote is made to the matching standard.' },
+      { q: 'What is the PCD of a 4 inch Class 150 flange?', a: '190.5 mm (7.5 in), with 8 bolt holes of 3/4 in for 5/8 in bolts and a 230 mm outside diameter. A 4 inch Class 300 flange has a 200 mm (7.88 in) PCD with 8 holes for 3/4 in bolts.' },
+      { q: 'What is the outside diameter of a 6 inch flange in mm?', a: 'Under ASME B16.5 it is 280 mm (11 in) for Class 150 and 320 mm (12.5 in) for Class 300. The Class 150 flange takes 8 bolts of 3/4 in on a 241.3 mm bolt circle; the Class 300 flange takes 12 bolts of 3/4 in on a 269.9 mm circle.' },
+      { q: 'What is the pressure rating of a Class 150 flange in bar?', a: 'For A105 carbon steel, 19.6 bar from −29 to 38 °C, 17.7 bar at 100 °C and 13.8 bar at 200 °C. F316L stainless is rated lower, at 15.9 bar up to 38 °C, which is why a class has to be read together with the material and the temperature.' },
+      { q: 'What bolts does a 2 inch Class 150 flange take?', a: 'Four 5/8 in bolts on a 120.7 mm (4.75 in) bolt circle, through 3/4 in holes. A 2 inch Class 300 flange takes eight 5/8 in bolts on a 127 mm (5 in) circle. Stud lengths are in the bolt and gasket chart.' },
+      { q: 'Is a Class 150 flange the same as PN 16?', a: 'No. They look alike, but the drilling differs: at NPS 4 and DN 100 both have 8 holes, yet the Class 150 bolt circle is 190.5 mm and the EN 1092-1 PN 16 bolt circle is 180 mm, so the bolts will not line up. Use one standard on both sides of a joint.' },
+    ],
+  },
+  // Second half of /tech-info/dimensions/ (merged from the two old pipe pages, 31 Dec 2026)
+  '/tech-info/dimensions/#pipes': {
+    sections: [
+      { h2: 'NPS, DN and outside diameter', paras: [
+        'Pipe sizes are given as Nominal Pipe Size (NPS) in inches or Diameter Nominal (DN) in millimetres. For NPS 1/8 to 12 the nominal size is only a name: NPS 2 pipe has an outside diameter of 60.3 mm, not 2 inches. From NPS 14 upward the outside diameter equals the nominal size in inches, so NPS 14 is 355.6 mm (14 inches).',
+        'The outside diameter stays the same for each size, and the wall changes with the schedule. A thicker schedule therefore has a smaller bore. To get the bore, take the outside diameter and subtract the wall twice: NPS 4 Schedule 40 is 114.3 − 2 × 6.02 = 102.3 mm.'] },
+      { h2: 'Which schedules are the same wall', list: [
+        'Schedule 40 and STD are the same wall up to NPS 10. From NPS 12 they differ: STD stays at 9.53 mm, while Schedule 40 at NPS 12 is 10.31 mm.',
+        'Schedule 80 and XS are the same wall up to NPS 8. From NPS 10 XS stays at 12.70 mm, while Schedule 80 at NPS 10 is 15.09 mm.',
+        'XXS is thicker than Schedule 160 up to NPS 6. At NPS 8, 10 and 12 Schedule 160 is the thicker one.',
+        'Stainless schedules carry an S. 40S and 80S follow STD and XS, so from NPS 10 an 80S pipe is thinner than a Schedule 80 pipe.',
+        'Pipe specifications such as ASTM A106 and A312 allow the wall to be up to 12.5% under the nominal figure. Keep that in mind when the calculated wall is close to the minimum.'] },
+      { h2: 'Why the pipe schedule matters when you order flanges and fittings', paras: [
+        'A weld neck flange is bored to match the inside diameter of the pipe it is welded to, so the joint is smooth inside. A flange bored for Schedule 40 leaves a step on Schedule 80 pipe. The same goes for butt weld elbows, tees and reducers, and for socket weld flanges.'],
+        list: [
+        'Give the size and the schedule together, for example 6 inch Sch 40. The outside diameter alone does not fix the wall.',
+        'For stainless lines, say whether the wall is an S schedule (10S, 40S, 80S) or a B36.10M schedule.',
+        'Send the line list with size, schedule, grade and quantity, and the quotation follows it line by line.'] },
+    ],
+    faqTitle: 'Questions about pipe sizes',
+    faqs: [
+      { q: 'What is the outside diameter of a 2 inch pipe in mm?', a: '60.3 mm (2.375 in), whatever the schedule. The wall is 3.91 mm in Schedule 40 and 5.54 mm in Schedule 80, which gives 5.44 kg and 7.48 kg per metre in carbon steel.' },
+      { q: 'How do I work out the weight of a pipe per metre?', a: 'Take the outside diameter minus the wall, multiply by the wall and then by 0.02466, all in mm. For NPS 6 Schedule 40: (168.3 − 7.11) × 7.11 × 0.02466 = 28.3 kg per metre. Add about 2% for 304L or 316L stainless.' },
+      { q: 'Is Schedule 40 pipe the same as STD?', a: 'Up to NPS 10, yes. From NPS 12 they are different walls: at NPS 12, STD is 9.53 mm and Schedule 40 is 10.31 mm. Write one of the two on the order, not both.' },
     ],
   },
   '/tech-info/weight-chart/': {

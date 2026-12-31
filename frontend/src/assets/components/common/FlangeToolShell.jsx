@@ -20,7 +20,7 @@ const RELATED = [
   ['/standards/din-2501/', 'DIN 2501 flange dimensions'],
   ['/standards/jis-b2220/', 'JIS B2220 flange dimensions'],
   ['/standards/bs-10-bs-4504/', 'BS 10 Table D and E sizes'],
-  ['/tech-info/dimensions/', 'Class 150 and 300 dimension charts'],
+  ['/tech-info/dimensions/', 'Flange and pipe dimension charts'],
   ['/products/flanges/weld-neck-flange/', 'Weld neck flanges'],
 ];
 
