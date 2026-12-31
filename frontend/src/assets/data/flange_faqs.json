@@ -517,32 +517,6 @@
       "answer": "Up to 150mm in IS 2002 and A516 grades."
     }
   ],
-  "hardox-plate": [
-    {
-      "question": "Is your Hardox plate made by SSAB?",
-      "answer": "Yes. The Hardox plate we supply is made by SSAB and comes with SSAB’s certificate. The plate number on the certificate matches the number marked on the plate, so you can check it when it arrives."
-    },
-    {
-      "question": "What is the difference between Hardox 450 and Hardox 500?",
-      "answer": "Hardox 450 is 425 to 475 HBW and Hardox 500 is 470 to 530 HBW up to 32 mm thick. Hardox 500 resists sliding wear better. Hardox 450 bends more easily, needs less preheat and is the safer choice where there are hard knocks."
-    },
-    {
-      "question": "Does Hardox plate need preheating before welding?",
-      "answer": "It depends on the grade and the thickness of a single plate. SSAB asks for no preheat on Hardox 400 up to 20 mm, Hardox 450 up to 25 mm and Hardox 500 up to 13 mm. Thicker plates need 75°C to 200°C. Add 25°C in damp air or below 5°C."
-    },
-    {
-      "question": "What is the difference between Hardox and generic AR400/AR500 plate?",
-      "answer": "AR400 and AR500 are general names that any mill can use, and there is no single standard behind them. Hardox is SSAB’s brand, with published hardness ranges, for example 370 to 430 HBW for Hardox 400. If you accept AR plate, ask for the mill’s name and the hardness on the certificate."
-    },
-    {
-      "question": "What is the maximum thickness of Hardox 450?",
-      "answer": "SSAB makes Hardox 450 plate from 3.2 to 160 mm. What can be supplied in India at a given time is less than that, so send the thickness and size you need."
-    },
-    {
-      "question": "Can you cut and profile Hardox plates to size?",
-      "answer": "Hardox can be cut by laser, plasma, gas or water jet. Send the sizes, and the quote will say if we can supply it cut. Ask for the plate number on every piece, because the stamp can stay on the leftover steel."
-    }
-  ],
   "pipe-fittings-manufacturer-india": [
     {
       "question": "What types of pipe fittings does Remax Forge manufacture?",

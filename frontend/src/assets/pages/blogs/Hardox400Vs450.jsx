@@ -1,182 +1,174 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { Home, ChevronRight, Clock, User, Shield, CheckCircle2, Hammer } from 'lucide-react';
-import MetaTags from '../../components/common/MetaTags.jsx';
-import TrustBar from '../../components/common/TrustBar.jsx';
-import HeroQuote from '../../components/common/HeroQuote.jsx';
+import BuyerGuide, { A, P, Tbl, Ticks, Choose, OrderText } from '../../components/common/BuyerGuide.jsx';
+import { plateKg } from '../../data/plateWeight.js';
 
-const Hardox400Vs450 = () => {
-  return (
-    <div className="min-h-screen bg-slate-50 pt-20 font-sans">
-      <MetaTags 
-        title="Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax"
-        description="Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life."
-        keywords="Hardox 400 vs Hardox 450, abrasion resistant steel plate, wear plate comparison, Brinell hardness steel, mining excavator liner plate, Hardox supplier India"
-      />
-      
-      {/* Breadcrumb Header */}
-      <div className="bg-[#0F172A] text-white py-12">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2 text-sm text-slate-400 mb-6">
-            <Link to="/" aria-label="Home" className="hover:text-[#D71920] transition-colors"><Home size={14} aria-hidden="true" /></Link>
-            <ChevronRight size={14} />
-            <Link to="/blogs/" className="hover:text-[#D71920] transition-colors">Blogs</Link>
-            <ChevronRight size={14} />
-            <span className="text-[#f87171] font-medium truncate">Hardox 400 vs Hardox 450</span>
-          </div>
-          <div className="inline-block bg-[#D71920] text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
-            Abrasion Resistant Wear Plate Metallurgy
-          </div>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            Hardox 400 vs. Hardox 450: Hardness, Impact Toughness & Wear Life Comparison
-          </h1>
-          <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
-            <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Special Steels & Plate Division</span>
-            <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • Wear Resistant Steel Metallurgy</span>
-          </div>
-          <HeroQuote className="mt-6 hidden lg:flex" />
-        </div>
-      </div>
+// All Hardox figures are SSAB's. The owner confirmed on 24 December 2026 that the Hardox plate they supply is made by
+// SSAB. That covers Hardox only, not Strenx or AR plate, and they have not said they are an SSAB dealer.
+// The full comparisons with Weldox (Strenx) and AR400 have their own pages: keep the two sections here short.
 
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        <div className="bg-white rounded-2xl shadow-lg p-6 md:p-12">
-          
-          <div className="prose prose-slate max-w-none">
-            <p className="text-lg text-slate-700 leading-relaxed font-medium mb-6">
-              In heavy mining, quarrying, cement manufacturing, and material handling applications, equipment components face continuous gouging, scraping, and sliding abrasion. <strong>Hardox 400</strong> and <strong>Hardox 450</strong> are two quenched and tempered wear steels made by SSAB. They are only 50 Brinell points apart, but that is enough to change how long a part lasts and how it bends and welds.
-            </p>
+const kg = (x) => Math.round(x).toLocaleString('en-US');
 
-            <TrustBar className="my-8" />
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              1. Hardness & Service Life: The Extra 50 HBW Advantage
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Harder plate normally lasts longer in sliding wear. In a cost example SSAB published for quarry linings, plate at 450 HBW lasted about <strong>40% longer</strong> than plate at 400 HBW. Your own gain depends on the material, its size and how it moves, so use that figure as a guide only:
-            </p>
-            <div className="grid md:grid-cols-2 gap-6 my-6 not-prose">
-              <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs font-bold text-[#D71920] uppercase block mb-1">General All-Round Wear Plate</span>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">Hardox 400</h3>
-                <p className="text-sm text-slate-600 mb-3">
-                  Delivers a nominal hardness of <strong>400 HBW (range 370–430 HBW)</strong>. The easier of the two to bend and machine.
-                </p>
-                <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Typical yield strength: 1100 MPa (160 ksi)</li>
-                  <li>Plate from 4 to 130 mm thick</li>
-                  <li>No preheat needed for welding up to 20 mm</li>
-                </ul>
-              </div>
-
-              <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs font-bold text-[#D71920] uppercase block mb-1">High-Endurance Wear Steel</span>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">Hardox 450</h3>
-                <p className="text-sm text-slate-600 mb-3">
-                  Delivers a nominal hardness of <strong>450 HBW (range 425–475 HBW)</strong>. A common choice for tipper bodies and excavator buckets.
-                </p>
-                <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                  <li>Typical yield strength: 1250 MPa (181 ksi)</li>
-                  <li>Plate from 3.2 to 160 mm thick</li>
-                  <li>No preheat needed for welding up to 25 mm</li>
-                </ul>
-              </div>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              2. Chemical Composition & Mechanical Property Comparison
-            </h2>
-            <div className="overflow-x-auto my-6 not-prose">
-              <table className="w-full text-sm text-left border border-slate-200 rounded-lg overflow-hidden">
-                <thead className="bg-[#0F172A] text-white">
-                  <tr>
-                    <th className="p-3">Property</th>
-                    <th className="p-3">Hardox 400</th>
-                    <th className="p-3">Hardox 450</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-200">
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Brinell Hardness (HBW)</td>
-                    <td className="p-3 text-slate-700">370 – 430 HBW</td>
-                    <td className="p-3 font-bold text-[#D71920]">425 – 475 HBW</td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">Carbon (C) % max</td>
-                    <td className="p-3 text-slate-700">0.32%</td>
-                    <td className="p-3 text-slate-700">0.26%</td>
-                  </tr>
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Preheat for welding (thickness of a single plate)</td>
-                    <td className="p-3 text-slate-700">None up to 20 mm, 75°C up to 45 mm</td>
-                    <td className="p-3 text-slate-700">None up to 25 mm, 125°C up to 40 mm</td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">Typical impact energy at -40°C</td>
-                    <td className="p-3 font-bold text-emerald-700">45 Joules (33 ft-lbs)</td>
-                    <td className="p-3 font-bold text-emerald-700">50 Joules (37 ft-lbs)</td>
-                  </tr>
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">Minimum punch radius, plate 8 mm to under 20 mm (t = thickness)</td>
-                    <td className="p-3 text-slate-700">3.0 × t across the rolling direction, 4.0 × t along it</td>
-                    <td className="p-3 text-slate-700">3.5 × t across the rolling direction, 4.5 × t along it</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              3. Weight Savings Through Down-Gauging
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Hardox 450 has about 14% higher typical yield strength than Hardox 400 and wears more slowly, so some tipper bodies and mixer drums use a thinner plate. Going from 8 mm to 6 mm takes <strong>25% off the plate weight</strong>, and that weight can be carried as load instead. Ask the body builder to check denting and wear life before you go thinner.
-            </p>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              If you have settled on 450, see <Link to="/product-details/hardox-450-plate/" className="text-[#D71920] font-semibold underline underline-offset-2">Hardox 450 plate</Link> for its impact test, thin sheet and bend radius, and <Link to="/product-details/hardox-plate-sizes/" className="text-[#D71920] font-semibold underline underline-offset-2">check your plate size</Link> against what SSAB makes. The next questions are brand and cost. Read <Link to="/blogs/hardox-vs-ar400/" className="text-[#D71920] font-semibold underline underline-offset-2">Hardox vs AR400, AR450 and AR500</Link> before you accept plate from another mill, and <Link to="/product-details/hardox-plate-price/" className="text-[#D71920] font-semibold underline underline-offset-2">how Hardox plate is priced</Link> before you compare quotes. For a site in or around Delhi, see <Link to="/product-details/hardox-plate-delhi-ncr/" className="text-[#D71920] font-semibold underline underline-offset-2">Hardox plate for Delhi NCR</Link>.
-            </p>
-
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              Frequently Asked Questions
-            </h2>
-            <div className="space-y-6 my-6 not-prose">
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">Can Hardox 400 and Hardox 450 be welded with standard welding wire?</h3>
-                <p className="text-sm text-slate-600">
-                  Yes. Both grades can be welded to standard mild or high-strength steel using standard unalloyed or low-alloy GMAW/SMAW consumables (e.g. AWS E7018 or ER70S-6). Preheating is generally not required for plate thicknesses under 20 mm, provided ambient temperature is above 5°C and low-hydrogen practices are maintained.
-                </p>
-              </div>
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">What is the maximum operating temperature for Hardox steel?</h3>
-                <p className="text-sm text-slate-600">
-                  Hardox 400 and 450 are quenched and tempered martensitic steels. Exposure to temperatures exceeding 250°C (482°F) will temper the microstructure, permanently reducing hardness and wear resistance. For high-temperature abrasive service (up to 500°C), specialized grades like Hardox HiTemp are required.
-                </p>
-              </div>
-            </div>
-
-            {/* CTAs */}
-            <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">
-              <h3 className="text-2xl font-bold mb-3">Get a Quote for Wear Plate or Boiler Plate</h3>
-              <p className="text-slate-300 text-sm max-w-xl mx-auto mb-6">
-                The Hardox plate we supply is made by SSAB and comes with SSAB&rsquo;s certificate. Send the grade, thickness, size and quantity, or a cutting drawing.
-              </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <Link to="/product-details/hardox-plate/" className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Hardox Plate Specifications
-                </Link>
-                <Link to="/product-details/boiler-quality-plate/" className="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors border border-slate-700">
-                  Boiler Quality Plate
-                </Link>
-                <Link to="/contact/" className="bg-white hover:bg-slate-100 text-slate-900 font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Get a Custom Quote
-                </Link>
-              </div>
-            </div>
-            <p className="mt-6 text-sm text-slate-600">Hardox&reg; is a trademark of the SSAB group of companies.</p>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+const QUOTE = {
+  product: 'Hardox 400 or Hardox 450 plate',
+  message: 'Grade: Hardox 400 / Hardox 450 / quote both. Thickness __ mm, size __ × __ mm, quantity __. Bent, welded or bolted: __. Used for: __. Delivery place: __. Needed by: __.',
+  label: 'Get a quote for 400 and 450',
+  note: 'The quote comes in writing, with the delivery date on it.',
 };
+
+const ORDER = `Please quote both grades, SSAB Hardox only:
+Option A: Hardox 400, 12 mm × 2000 mm × 6000 mm: 6 plates
+Option B: Hardox 450, 10 mm × 2000 mm × 6000 mm: 6 plates
+
+Used for: hopper lining, stone up to 100 mm
+Plates will be: bent / welded / bolted
+Certificate: from SSAB, with the plate number marked on every plate
+Delivery place:
+Needed by:`;
+
+const sections = [
+  {
+    id: 'compare',
+    title: 'Hardox 400 and Hardox 450 side by side',
+    body: (
+      <>
+        <Tbl
+          label="Hardox 400 compared with Hardox 450"
+          head={['', 'Hardox 400', 'Hardox 450']}
+          rows={[
+            ['Hardness', '370 to 430 HBW', '425 to 475 HBW up to 80 mm'],
+            ['Plate thickness SSAB makes', '4 to 130 mm', '3.2 to 160 mm'],
+            ['Sheet thickness', '2 to 8 mm', '0.8 to 8 mm'],
+            ['Typical yield strength', '1100 MPa', '1250 MPa'],
+            ['Typical impact energy at -40 °C', '45 J', '50 J'],
+            ['Highest carbon content', '0.32%', '0.26%'],
+            ['Welds without preheat up to', '20 mm', '25 mm'],
+            ['Smallest punch radius, 10 mm plate, across', '30 mm', '35 mm'],
+            ['Smallest punch radius, 10 mm plate, along', '40 mm', '45 mm'],
+          ]}
+          note="From SSAB’s data sheets. SSAB guarantees the hardness. Strength and impact figures are typical. Across means that the bend line crosses the rolling direction."
+        />
+        <P>One line surprises many buyers: 450 is harder, but it is <em>not</em> harder to weld. It has less carbon, so it can be welded without preheat in thicker plate than 400.</P>
+      </>
+    ),
+  },
+  {
+    id: 'choose',
+    title: 'Which one should you buy?',
+    body: (
+      <>
+        <Choose cards={[
+          ['Choose Hardox 400 when', [
+            'The part has many holes, threads or machined faces.',
+            'It has tight bends and the press is already near its limit.',
+            'Wear is light, and the plate is there mainly for its toughness.',
+          ]],
+          ['Choose Hardox 450 when', [
+            'The plate is scraped every day: tipper bodies, buckets, hoppers.',
+            'You want a thinner, lighter body with the same life.',
+            'You weld plate of 20 to 25 mm and want to skip the preheat.',
+          ]],
+        ]} />
+        <P>If neither is hard enough and the plate is bolted on, look at Hardox 500. See <A to="/product-details/hardox-plate/#uses">which grade suits which wear</A>.</P>
+      </>
+    ),
+  },
+  {
+    id: 'life',
+    title: 'How much longer does Hardox 450 last?',
+    body: (
+      <>
+        <P><strong>In a cost example SSAB published for quarry linings, plate at 450 HBW lasted about 40% longer than plate at 400 HBW.</strong> SSAB makes the plate, so take that as a guide. Your own gain depends on the stone, its size and how it moves.</P>
+        <Ticks items={[
+          <><strong>Sliding sand and small stone:</strong> the harder plate shows its advantage most clearly.</>,
+          <><strong>Large rock that drops:</strong> the difference is smaller, because dents and cracks matter as much as wear.</>,
+          <><strong>Not sure?</strong> Line half the area with each grade and measure the thickness after a month.</>,
+        ]} />
+      </>
+    ),
+  },
+  {
+    id: 'weight',
+    title: 'Can you go thinner with 450?',
+    body: (
+      <>
+        <P>Often. A plate of 2 m × 6 m weighs {kg(plateKg(8, 2000, 6000))} kg at 8 mm and {kg(plateKg(6, 2000, 6000))} kg at 6 mm. That is 25% less steel to buy, and on a tipper body the truck can carry that weight as load instead.</P>
+        <P>Ask the body builder to check for dents before you go thinner. A thin plate wears as slowly as a thick one of the same grade, but there is less of it to wear.</P>
+      </>
+    ),
+  },
+  {
+    id: 'weldox',
+    title: 'Hardox vs Weldox',
+    body: (
+      <>
+        <P><strong>Hardox resists wear. Weldox carries load.</strong> SSAB renamed Weldox to Strenx in 2015. Its number is the minimum yield strength in MPa, so Weldox 700 is now Strenx 700. The number in Hardox is the rough Brinell hardness.</P>
+        <P>A tipper uses both: Hardox for the body, Strenx for the chassis. Do not swap one for the other. SSAB does not guarantee the strength of Hardox, and Strenx 700 is softer than Hardox 400, so it wears away sooner. The <A to="/blogs/hardox-vs-weldox-strenx/">full comparison of Weldox (Strenx) and Hardox</A> has the grade names, parts and preheat.</P>
+      </>
+    ),
+  },
+  {
+    id: 'ar400',
+    title: 'Hardox 400 vs AR400',
+    body: (
+      <>
+        <P><strong>AR400 is a general name that any mill can use. Hardox 400 is one maker’s plate with published limits.</strong> There is no ASTM standard behind AR400, and mills sell it with a hardness anywhere from about 360 to 440 HBW.</P>
+        <P>AR400 can be the right buy for light wear. Ask for the mill’s name and the hardness measured on your heat, and compare those with 370 to 430 HBW. See <A to="/blogs/hardox-vs-ar400/">Hardox vs AR400, AR450 and AR500</A> for wear tests and the wording to use on the order.</P>
+      </>
+    ),
+  },
+  {
+    id: 'order',
+    title: 'Ask for both prices',
+    body: (
+      <>
+        <P>The simplest way to decide is to have both grades quoted for the same job. Change the sizes and send this:</P>
+        <OrderText product={QUOTE.product} text={ORDER} />
+      </>
+    ),
+  },
+];
+
+const faqs = [
+  { q: 'What is the difference between Hardox 400 and Hardox 450?', a: 'Hardox 400 has 370 to 430 HBW and Hardox 450 has 425 to 475 HBW. The 450 wears more slowly and welds without preheat up to 25 mm. The 400 bends to a smaller radius and is easier to drill and machine.' },
+  { q: 'Is Hardox 450 more brittle than Hardox 400?', a: 'No. SSAB gives a typical impact energy of 50 J at -40 °C for Hardox 450 and 45 J for Hardox 400. These are typical values, so order an impact test if your part needs a guaranteed figure.' },
+  { q: 'What electrode is used for Hardox 400 and 450?', a: 'A soft, low-hydrogen one, such as AWS E7018, or ER70S-6 wire for gas-shielded welding. The weld is softer than the plate, which lowers the risk of cracks.' },
+  { q: 'What temperature can Hardox 400 and 450 take?', a: 'Up to about 250 °C. Above that they lose hardness, and it does not come back. For hot material at 300 to 500 °C, SSAB makes Hardox HiTemp.' },
+  { q: 'Is Hardox 400 cheaper than Hardox 450?', a: 'Per kg the gap is usually small, and it changes with the thickness and quantity. Compare the cost per month of use, or ask for both in one quote.', more: ['/product-details/hardox-plate-price/', 'See what the price of Hardox plate depends on'] },
+];
+
+const related = [
+  ['/product-details/hardox-plate/', 'Hardox plate', 'All grades, weights and how to order.'],
+  ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'Hardness, impact test, sheet, bending and welding.'],
+  ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes', 'Check any size against what SSAB makes.'],
+  ['/product-details/hardox-plate-price/', 'Hardox plate price', 'Weight chart and what moves the rate.'],
+  ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, delivery and truck rules.'],
+  ['/product-details/hardox-plate-faridabad/', 'Hardox plate for Faridabad', 'For bucket makers, body builders and workshops.'],
+];
+
+const sources = [
+  ['https://www.ssab.com/en/brands-and-products/hardox/product-program/400', 'SSAB, Hardox 400', 'Hardness, thickness, carbon and typical strength.'],
+  ['https://www.ssab.com/en/brands-and-products/hardox/product-program/450', 'SSAB, Hardox 450', 'The same for 450, and the 250 °C limit.'],
+  ['https://www.ssab.com/-/media/files/en/hardox/bending-hardox-wear-plate-105-en-v3-2024.pdf', 'SSAB, Bending Hardox (PDF)', 'Punch radius.'],
+  ['https://www.ssab.com/en/support/how-to-process/how-to-weld/preheating-and-interpass-temperature/recommended-interpass-preheating-temperature', 'SSAB, Recommended preheating temperature', 'Preheat by grade and thickness.'],
+  ['https://www.ssab.com/-/media/files/en/hardox/hardox_on_site_in_quarry_open_pit_mine-121-v5-2023.pdf', 'SSAB, Hardox in quarries and open-pit mines (PDF)', 'The wear life example for quarry linings.'],
+  ['https://www.ssab.com/en-gb/brands-and-products/hardox/product-program/hitemp', 'SSAB, Hardox HiTemp', 'Temperature range.'],
+];
+
+const Hardox400Vs450 = () => (
+  <BuyerGuide
+    crumbs={[['/blogs/', 'Blogs']]}
+    crumb="Hardox 400 vs 450"
+    h1="Hardox 400 vs Hardox 450: Which Wear Plate to Buy"
+    answer="Hardox 450 is harder and lasts longer, and it welds without preheat in thicker plate. Hardox 400 bends to a tighter radius and is easier to drill. For tipper bodies, buckets and hoppers, most buyers start with 450. This guide also explains how Hardox differs from Weldox and from AR400."
+    quote={QUOTE}
+    sections={sections}
+    faqs={faqs}
+    related={related}
+    sources={sources}
+    checked={['2026-12-31', '31 December 2026']}
+    closing={{ title: 'Need Hardox 400 or 450 plate?', text: 'The Hardox plate we supply is made by SSAB and comes with SSAB’s certificate. Send the thickness, size and quantity, and ask for both grades if you are still deciding.' }}
+    notice="Hardox® is a trademark of the SSAB group of companies."
+  />
+);
 
 export default Hardox400Vs450;

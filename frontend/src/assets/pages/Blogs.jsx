@@ -191,8 +191,8 @@ const Blogs = () => {
     },
     {
       id: 'hardox-400-vs-450',
-      title: 'Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison',
-      excerpt: 'Abrasion resistant wear plate metallurgy. The 50 HBW hardness difference, sliding wear life gains, impact toughness, cold bending, and truck body down-gauging.',
+      title: 'Hardox 400 vs Hardox 450: Which Wear Plate to Buy',
+      excerpt: 'Hardness, wear life, bending and welding of the two grades compared, and how Hardox differs from Weldox and AR400.',
       image: '/images/hardox-plate.webp',
       date: 'Wear Steels',
       author: 'Remax Forge & Fittings',

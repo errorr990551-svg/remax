@@ -109,9 +109,9 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/product-details/hardox-plate/": {
-    "title": "Hardox Plate Supplier in India: 400, 450, 500 | Remax",
-    "description": "Hardox plate made by SSAB, sent from Mumbai with SSAB’s own certificate. Compare 400, 450 and 500: hardness, thickness, sizes, uses. Ask for a quote.",
-    "h1": "Hardox Plate Supplier in India",
+    "title": "Hardox Plate Supplier in India: 400, 450 & 500 | Remax",
+    "description": "SSAB Hardox plate from Mumbai with SSAB’s certificate. Compare 400, 450 and 500 by hardness, size, weight and use, then send your size for a quote.",
+    "h1": "Hardox Plate Supplier in India: Hardox 400, 450 and 500",
     "product": {
       "name": "Hardox Wear Plate 400, 450, 500 and 600",
       "category": "Wear-Resistant Steel Plate",
@@ -1552,15 +1552,15 @@ export const sheet4MetaData = {
     "h1": "ASME B16.5 vs. ASME B16.47: Complete Standards Comparison"
   },
   "/blogs/hardox-400-vs-450/": {
-    "title": "Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax",
-    "description": "Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life.",
-    "h1": "Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison",
-    "article": { "dateModified": "2026-12-24" }
+    "title": "Hardox 400 vs 450: Hardness, Wear Life and AR400",
+    "description": "Hardox 400 or 450? Compare hardness, wear life, bending and welding, and see how Hardox differs from Weldox and AR400. Ask for a quote on both grades.",
+    "h1": "Hardox 400 vs Hardox 450: Which Wear Plate to Buy",
+    "article": { "dateModified": "2026-12-31" }
   },
   "/blogs/hardox-400-vs-450": {
-    "title": "Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax",
-    "description": "Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life.",
-    "h1": "Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison"
+    "title": "Hardox 400 vs 450: Hardness, Wear Life and AR400",
+    "description": "Hardox 400 or 450? Compare hardness, wear life, bending and welding, and see how Hardox differs from Weldox and AR400. Ask for a quote on both grades.",
+    "h1": "Hardox 400 vs Hardox 450: Which Wear Plate to Buy"
   },
   "/products/flanges/bulk-flange-orders/": {
     "title": "Bulk Flange Orders & Wholesale: List Builder and RFQ",
@@ -1589,12 +1589,28 @@ export const sheet4MetaData = {
     ]
   },
   "/product-details/hardox-plate-delhi-ncr/": {
-    "title": "Hardox Plate Supplier for Delhi NCR & Faridabad | Remax",
+    "title": "Hardox Plate Supplier in Delhi NCR: Grades, Delivery",
     "description": "SSAB Hardox plate for Faridabad, Gurugram, Noida, Ghaziabad and Delhi. Which grade for which job, truck rules, checks on arrival and a written quote.",
-    "h1": "Hardox Plate Supplier for Delhi NCR and Faridabad",
+    "h1": "Hardox Steel Plate Supplier in Delhi NCR",
     "article": {
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-31"
+    },
+    "guide": true,
+    "crumbs": [
+      {
+        "name": "Hardox Plate",
+        "path": "/product-details/hardox-plate/"
+      }
+    ]
+  },
+  "/product-details/hardox-plate-faridabad/": {
+    "title": "Hardox Plate Supplier in Faridabad: Hardox 500, 450",
+    "description": "Hardox 500 and 450 plate for Faridabad, Ballabgarh and Palwal workshops: which part needs which grade, press force, bend radius and a written quote.",
+    "h1": "Hardox Plate Supplier for Faridabad: Hardox 500 and 450",
+    "article": {
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31"
     },
     "guide": true,
     "crumbs": [

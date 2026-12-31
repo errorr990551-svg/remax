@@ -21,7 +21,7 @@ Hardox 450 plate, 8 mm × 2000 mm × 6000 mm: 4 plates (about ${kg(plateKg(8, 20
 
 Brand: SSAB Hardox only
 Certificate: from SSAB, with the plate number marked on every piece
-Site: Faridabad, Haryana (outside Delhi)
+Site: Gurugram, Haryana (outside Delhi)
 Unloading: crane, 3 tonnes
 Please show separately: plate, cutting, freight, GST
 Needed by:`;
@@ -51,6 +51,7 @@ const sections = [
             <><strong>Not sure? Start with 450.</strong> It is the usual choice for parts that are bent, welded or hit. <A to="/blogs/hardox-400-vs-450/">See 450 against 400</A>, or <A to="/product-details/hardox-450-plate/">all the data for 450</A>.</>,
             <><strong>500 and 600</strong> suit plates that are bolted on and mostly scraped. The harder the plate, the less it likes heavy blows.</>,
             <><strong>400</strong> is the easiest to bend and machine. It suits mining and quarry parts with lighter wear.</>,
+            <><strong>Do you make buckets, bodies or attachments?</strong> The <A to="/product-details/hardox-plate-faridabad/">Faridabad page</A> has press forces, bend radii and drawing notes for workshops.</>,
             <><strong>Jaw plates and cone liners are a different material.</strong> They are normally cast manganese steel. Order plate for the hoppers, feeders and chutes around the crusher.</>,
           ]}
         />
@@ -91,24 +92,6 @@ const sections = [
         <Callout title="Ask before you weld during a stop order">
           <p>Stage III also bans major welding and gas cutting on construction sites. Ask your state pollution control board if that covers a welded repair at your crusher. Liners that bolt on need far less welding.</p>
         </Callout>
-      </>
-    ),
-  },
-  {
-    id: 'workshops',
-    title: 'What should a Faridabad workshop check before ordering?',
-    body: (
-      <>
-        <P>Faridabad is known for tractors, construction machinery, auto parts and light engineering. If you make buckets, blades, tipper bodies or attachments, settle these points before the plate is cut:</P>
-        <Ticks
-          items={[
-            <><strong>Bend radius.</strong> For 10&nbsp;mm plate, SSAB&rsquo;s smallest punch radius is 30&nbsp;mm for Hardox 400, 35&nbsp;mm for 450 and 40&nbsp;mm for 500. That is for a bend across the rolling direction. A bend along it needs a larger radius.</>,
-            <><strong>Rolling direction.</strong> Mark it on the drawing. A part cut the wrong way round can crack when you bend it.</>,
-            <><strong>Nesting.</strong> Send all the parts together. They can be cut from the same plate, and you pay for less scrap.</>,
-            <><strong>Repeat work.</strong> If you need the same parts every month, send the yearly quantity and ask for monthly deliveries on one order.</>,
-          ]}
-        />
-        <P>For plate weights and what moves the rate, see <A to="/product-details/hardox-plate-price/">how Hardox plate is priced</A>.</P>
       </>
     ),
   },
@@ -191,7 +174,7 @@ const sections = [
 ];
 
 const faqs = [
-  { q: 'Are you a Hardox stockist in Faridabad?', a: 'We send Hardox plate to Faridabad from Mumbai, not from a local yard. The delivery date is confirmed in writing on the quote, so you can weigh it against a local offer. Whoever you buy from, check that the plate number on the steel matches SSAB’s certificate.' },
+  { q: 'Are you a Hardox stockist in Delhi?', a: 'We send Hardox plate to Delhi NCR from Mumbai, not from a local yard. The delivery date is confirmed in writing on the quote, so you can weigh it against a local offer. Whoever you buy from, check that the plate number on the steel matches SSAB’s certificate.' },
   { q: 'Which places in NCR do you deliver to?', a: 'Delhi and the NCR towns around it. In Haryana: Faridabad, Ballabgarh, Palwal, Gurugram, Manesar, Rewari, Jhajjar, Rohtak, Sonipat, Panipat, Charkhi Dadri and Narnaul. In Uttar Pradesh: Noida, Greater Noida, Ghaziabad, Hapur and Meerut. In Rajasthan: Bhiwadi and Alwar.', more: ['/market-area/', 'See the places we deliver to outside NCR'] },
   { q: 'Which Hardox grade is best for stone crusher liners?', a: 'For hoppers, feeders and chutes in quarries, SSAB suggests Hardox 500 Tuf, 550 or 600. Use 600 where stone slides, and a tougher grade where it drops. The jaw plates and cone liners inside the crusher are normally cast manganese steel, not plate.' },
   { q: 'Can I order one plate or a few cut pieces?', a: 'Send the exact size and quantity, even for one plate, and the quote will say if a minimum applies. Freight from Mumbai is a bigger share of a small order, so put nearby sites on one order if you can.' },
@@ -200,6 +183,7 @@ const faqs = [
 ];
 
 const related = [
+  ['/product-details/hardox-plate-faridabad/', 'Hardox plate for Faridabad', 'Bending, drawings and grades for machine builders and workshops.'],
   ['/product-details/hardox-plate/', 'Hardox plate', 'Grades, thickness range and cutting.'],
   ['/product-details/hardox-plate-price/', 'Hardox plate price', 'Weight chart, calculator and what moves the rate.'],
   ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'Hardness, impact test, sheet, bending and welding.'],
@@ -225,10 +209,8 @@ const sources = [
   ['https://ncrpb.nic.in/ncrconstituent.html', 'NCR Planning Board', 'The districts that make up NCR.'],
   ['https://www.pib.gov.in/PressReleasePage.aspx?PRID=1533604', 'Press Information Bureau, Eastern Peripheral Expressway', 'The two expressways that take traffic round Delhi.'],
   ['https://pib.gov.in/PressReleasePage.aspx?PRID=1635681', 'Press Information Bureau, vehicle dimensions', 'The 2.6 m width limit in rule 93 of the motor vehicle rules.'],
-  ['https://dcmsme.gov.in/dips/2016-17/DIP%20Faridabad.pdf', 'Ministry of MSME, Faridabad profile (PDF)', 'What Faridabad’s factories make.'],
   ['https://nth.gov.in/contact-details/ghaziabad', 'National Test House, Ghaziabad', 'The government laboratory near Delhi.'],
   ['https://www.ssab.com/en-us/-/media/files/en/hardox/155--en--hardox-guarantees--v4--2024.pdf?m=20241024110822', 'SSAB, Hardox Guarantees (PDF)', 'Stamping, paint, certificate and how long the primer lasts.'],
-  ['https://www.ssab.com/en/brands-and-products/hardox/guarantee/thickness-flatness-bending', 'SSAB, Thickness, flatness and bending', 'Bend radius by grade and thickness.'],
   ['https://www.ssab.com/-/media/files/en/hardox/machining-of-hardox-wear-plate104env22024.pdf', 'SSAB, Machining Hardox (PDF)', 'Drilling limits.'],
   ['https://www.ssab.com/en/-/media/files/en/hardox/hardox-welding-103env52024.pdf', 'SSAB, Welding of Hardox (PDF)', 'Preheat, damp air and cold weather.'],
   ['https://www.ssab.com/-/media/Handbooks/Welding%20Handbook/ssab-welding-handbook-ed2.pdf', 'SSAB, Welding handbook (PDF)', 'When to check a weld for cracks.'],
@@ -239,8 +221,8 @@ const HardoxPlateDelhiNcr = () => (
   <BuyerGuide
     crumbs={[['/product-details/hardox-plate/', 'Hardox Plate']]}
     crumb="Delhi NCR"
-    h1="Hardox Plate Supplier for Delhi NCR and Faridabad"
-    answer="Remax supplies SSAB Hardox plate to Faridabad, Gurugram, Noida, Ghaziabad, Delhi and the rest of NCR. It goes by road from Mumbai with SSAB’s certificate. If you run a stone crusher, get your liners in before November: pollution orders have stopped NCR’s crushers four times since November 2025."
+    h1="Hardox Steel Plate Supplier in Delhi NCR"
+    answer="Remax supplies SSAB Hardox plate to Delhi, Gurugram, Noida, Ghaziabad, Faridabad and the rest of NCR. It goes by road from Mumbai with SSAB’s certificate. If you run a stone crusher, get your liners in before November: pollution orders have stopped NCR’s crushers four times since November 2025."
     quote={QUOTE}
     sections={sections}
     faqs={faqs}

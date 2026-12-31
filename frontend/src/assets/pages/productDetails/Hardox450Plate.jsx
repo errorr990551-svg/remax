@@ -278,7 +278,8 @@ const related = [
   ['/product-details/hardox-plate-price/', 'Hardox plate price', 'Weight chart, calculator and what moves the rate.'],
   ['/blogs/hardox-400-vs-450/', 'Hardox 400 vs 450', 'Hardness, bending and wear life compared.'],
   ['/blogs/hardox-vs-ar400/', 'Hardox vs AR400, AR450 and AR500', 'When plate from another mill will do.'],
-  ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, and delivery to Faridabad and the rest of NCR.'],
+  ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Grades by job, delivery and truck rules.'],
+  ['/product-details/hardox-plate-faridabad/', 'Hardox plate for Faridabad', 'Hardox 500 and 450 for machine builders and workshops.'],
 ];
 
 const sources = [

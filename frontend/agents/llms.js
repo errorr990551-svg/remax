@@ -78,7 +78,9 @@ const SECTIONS = {
     ['/product-details/hardox-450-plate/', 'Hardox 450 plate', 'hardness, sizes, bending and welding'],
     ['/product-details/hardox-plate-sizes/', 'Hardox plate sizes', 'thickness by grade, width, flatness and tolerance'],
     ['/product-details/hardox-plate-price/', 'How Hardox plate is priced', 'what moves the rate and how to compare offers. No price list'],
-    ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Faridabad, Gurugram, Noida, Ghaziabad and Delhi'],
+    ['/product-details/hardox-plate-delhi-ncr/', 'Hardox plate for Delhi NCR', 'Delhi, Gurugram, Noida, Ghaziabad and Faridabad'],
+    ['/product-details/hardox-plate-faridabad/', 'Hardox plate for Faridabad', 'Hardox 500 and 450 for machine builders and workshops'],
+    ['/product-details/hardox-plate-uae/', 'Hardox plate for the UAE', 'container sizes, duty and papers'],
     ['/product-details/boiler-quality-plate/', 'Boiler quality plate', 'SA516 Gr 60 and 70, IS 2002'],
   ],
   'Guides for buyers': [

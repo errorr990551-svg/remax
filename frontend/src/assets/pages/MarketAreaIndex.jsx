@@ -211,7 +211,7 @@ const MarketAreaIndex = () => {
 
           <p className="mt-8 text-sm sm:text-base text-slate-700">
             Buying wear plate for a site in Delhi, Haryana or the rest of NCR? See{' '}
-            <Link to="/product-details/hardox-plate-delhi-ncr/" className="font-semibold text-[#D71920] underline underline-offset-2">Hardox plate for Delhi NCR and Faridabad</Link>.
+            <Link to="/product-details/hardox-plate-delhi-ncr/" className="font-semibold text-[#D71920] underline underline-offset-2">Hardox plate for Delhi NCR</Link>, or <Link to="/product-details/hardox-plate-faridabad/" className="font-semibold text-[#D71920] underline underline-offset-2">Hardox plate for Faridabad</Link> if you build machines there.
           </p>
         </div>
       </section>
