@@ -73,7 +73,7 @@ const PRIVACY = {
         />
         <P>You do not have to take part. Block or delete cookies in your browser, or use a browser that blocks such services. The website and its forms work without them.</P>
         <P>
-          More from the companies: <Out href="https://policies.google.com/technologies/partner-sites">how Google uses this data</Out>, <Out href="https://tools.google.com/dlpage/gaoptout">Google’s browser add-on that switches Google Analytics off</Out>, <Out href="https://privacy.microsoft.com/privacystatement">Microsoft’s privacy statement</Out>.
+          More from the companies: <Out href="https://policies.google.com/technologies/partner-sites">how Google uses this data</Out>, <Out href="https://tools.google.com/dlpage/gaoptout">Google’s browser add-on that switches Google Analytics off</Out>, <Out href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft’s privacy statement</Out>.
         </P>
       </>
     )],

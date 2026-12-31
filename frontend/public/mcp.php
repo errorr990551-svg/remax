@@ -53,7 +53,7 @@ function text_input(array $input, string $name, int $max): string
 /** Same as words() in agents/search.js */
 function words(string $text): string
 {
-    $text = strtolower(strtr($text, ['½' => ' 1/2', '¼' => ' 1/4', '¾' => ' 3/4']));
+    $text = strtolower(strtr($text, ['½' => ' 1/2', '¼' => ' 1/4', '¾' => ' 3/4', 'İ' => 'I', 'ğ' => 'g']));
     $text = preg_replace(['/[^a-z0-9]+/', '/(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])/', '/(?<=[a-z]{3})s\b/'], [' ', ' ', ''], $text);
     return ' ' . trim($text) . ' ';
 }

@@ -1,10 +1,10 @@
 // The list that the MCP tool "search_pages" looks through (public/mcp.php).
 import { MAIN_PAGES } from './llms.js';
 
-const HALVES = { '½': ' 1/2', '¼': ' 1/4', '¾': ' 3/4' };
+const SIGNS = { '½': ' 1/2', '¼': ' 1/4', '¾': ' 3/4', 'İ': 'I', 'ğ': 'g' };
 
 /** The words of a text: lower case, letters and numbers apart (A105 -> a 105), no plural s. words() in mcp.php does the same. */
-export const words = (text) => ` ${text.replace(/[½¼¾]/g, (c) => HALVES[c]).toLowerCase()
+export const words = (text) => ` ${text.replace(/[½¼¾İğ]/g, (c) => SIGNS[c]).toLowerCase()
   .replace(/[^a-z0-9]+/g, ' ')
   .replace(/(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])/g, ' ')
   .replace(/(?<=[a-z]{3})s\b/g, '')
