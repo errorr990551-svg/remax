@@ -19,61 +19,61 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/blogs/stainless-steel-grades-explained/": {
-    "title": "SS 304 vs 316 vs 316L vs Duplex: Which Grade Should You Use?",
+    "title": "SS 304 vs 316 vs 316L vs Duplex: Which Grade to Use?",
     "description": "Every stainless steel grade compared - 304/304L, 316/316L, 321, 347, duplex & super duplex. Composition, properties & selection chart from Remax Forge.",
     "h1": "Stainless Steel Grades Explained (304, 316, Duplex + Chart)",
     "priority": "P0"
   },
   "/market-area/gujarat/": {
-    "title": "Flange Supplier in Gujarat | Jamnagar, Vadodara, Hazira | Remax",
-    "description": "Forged flanges for Gujarat refineries, ports and steel plants: Jamnagar, Vadinar, Vadodara, Hazira, Dahej, Mundra. ASME B16.5 / B16.47, EN 10204 3.1. Written quote.",
+    "title": "Flange Supplier in Gujarat: Jamnagar, Hazira | Remax",
+    "description": "Forged flanges for Gujarat refineries, ports and steel plants: Jamnagar, Vadodara, Hazira, Dahej, Mundra. ASME B16.5 and B16.47, 3.1 MTC. Written quote.",
     "h1": "Flange Supplier in Gujarat",
     "priority": "P1"
   },
   "/market-area/maharashtra/": {
-    "title": "Flange Supplier in Maharashtra | Mumbai Works, Pune, Nagpur | Remax",
-    "description": "Flanges from our Mumbai works for Maharashtra refineries, JNPA and Mumbai port terminals, and steel plants at Dolvi, Tarapur, Nagpur and Chandrapur. Written quote.",
+    "title": "Flange Supplier in Maharashtra: Mumbai, Pune | Remax",
+    "description": "Flanges from our Mumbai works for Maharashtra refineries, port terminals and the steel plants at Dolvi, Tarapur, Nagpur and Chandrapur. Written quote.",
     "h1": "Flange Supplier in Maharashtra",
     "priority": "P1"
   },
   "/market-area/tamil-nadu/": {
-    "title": "Flange Supplier in Tamil Nadu | Chennai, Ennore, Salem | Remax",
-    "description": "Forged flanges for Tamil Nadu: CPCL Manali and Nagapattinam refineries, Chennai, Kamarajar and Thoothukudi ports, Salem steel plants. ASME / EN flanges, 3.1 MTC.",
+    "title": "Flange Supplier in Tamil Nadu: Chennai, Ennore | Remax",
+    "description": "Forged flanges for Tamil Nadu: Manali and Nagapattinam refineries, Chennai, Kamarajar and Thoothukudi ports, Salem steel. ASME and EN flanges, 3.1 MTC.",
     "h1": "Flange Supplier in Tamil Nadu",
     "priority": "P1"
   },
   "/market-area/karnataka/": {
-    "title": "Flange Supplier in Karnataka | Mangaluru, Ballari, Bengaluru | Remax",
-    "description": "Flanges for Karnataka: ONGC MRPL Mangalore refinery, New Mangalore Port, JSW and SAIL steel plants at Ballari and Bhadravati, Bengaluru industry. Written quote.",
+    "title": "Flange Supplier in Karnataka: Mangaluru, Ballari | Remax",
+    "description": "Flanges for Karnataka: the Mangalore refinery, New Mangalore Port, the steel plants at Ballari and Bhadravati, and Bengaluru industry. Written quote.",
     "h1": "Flange Supplier in Karnataka",
     "priority": "P1"
   },
   "/market-area/kerala/": {
-    "title": "Flange Supplier in Kerala | Kochi Refinery, Vizhinjam Port | Remax",
-    "description": "Forged flanges for Kerala: BPCL Kochi refinery, Cochin Port and the Vizhinjam deepwater port, plus Thrissur, Kollam and Kozhikode industry. 3.1 MTC, written quote.",
+    "title": "Flange Supplier in Kerala: Kochi, Vizhinjam | Remax",
+    "description": "Forged flanges for Kerala: Kochi refinery, Cochin Port, the Vizhinjam deepwater port, and Thrissur, Kollam and Kozhikode industry. 3.1 MTC, written quote.",
     "h1": "Flange Supplier in Kerala",
     "priority": "P1"
   },
   "/market-area/odisha/": {
-    "title": "Flange Supplier in Odisha | Paradip, Kalinganagar, Angul | Remax",
-    "description": "Flanges for Odisha: Indian Oil Paradip refinery, Paradip and Dhamra ports, steel plants at Kalinganagar, Angul, Rourkela and Jajpur. B16.47 and plate flanges. Quote.",
+    "title": "Flange Supplier in Odisha: Paradip, Kalinganagar | Remax",
+    "description": "Flanges for Odisha: Paradip refinery, Paradip and Dhamra ports, steel plants at Kalinganagar, Angul, Rourkela and Jajpur. B16.47 and plate flanges.",
     "h1": "Flange Supplier in Odisha",
     "priority": "P1"
   },
   "/market-area/west-bengal/": {
-    "title": "Flange Supplier in West Bengal | Haldia, Kolkata, Durgapur | Remax",
-    "description": "Forged flanges for West Bengal: Indian Oil Haldia refinery, Haldia and Kolkata docks, SAIL Durgapur and IISCO Asansol steel plants. ASME / EN flanges, 3.1 MTC.",
+    "title": "Flange Supplier in West Bengal: Haldia, Kolkata | Remax",
+    "description": "Forged flanges for West Bengal: Haldia refinery, Haldia and Kolkata docks, Durgapur and Burnpur steel plants. ASME and EN flanges, 3.1 MTC. Get a quote.",
     "h1": "Flange Supplier in West Bengal",
     "priority": "P1"
   },
   "/market-area/jharkhand/": {
-    "title": "Flange Supplier in Jharkhand | Jamshedpur, Bokaro, Dhanbad | Remax",
-    "description": "Flanges for Jharkhand steel plants: Tata Steel Jamshedpur, SAIL Bokaro, Electrosteel, JSPL Patratu. Large-bore B16.47 and plate flanges, blinds, 3.1 MTC. Written quote.",
+    "title": "Flange Supplier in Jharkhand: Jamshedpur, Bokaro | Remax",
+    "description": "Flanges for Jharkhand steel plants: Jamshedpur, Bokaro and Patratu. Large-bore B16.47 and plate flanges, line blinds, 3.1 MTC. Send your list for a quote.",
     "h1": "Flange Supplier in Jharkhand",
     "priority": "P1"
   },
   "/tech-info/flange-dimension-finder/": {
-    "title": "Flange Dimension Finder: ASME B16.5 & B16.47 Sizes",
+    "title": "Flange Dimension Finder: ASME B16.5 & B16.47 Sizes | Remax",
     "description": "Free flange dimension finder: OD, thickness, raised face, bolt circle, holes and hub for every B16.5 and B16.47 type, class and size, in inches or mm.",
     "h1": "Flange Dimension Finder",
     "priority": "P0"
@@ -109,8 +109,8 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/product-details/hardox-plate/": {
-    "title": "Buy SSAB Hardox Plate in India: 400 vs 450 vs 500 | Remax",
-    "description": "Hardox wear plate made by SSAB, sent from Mumbai with SSAB’s certificate. Compare 400, 450, 500 and 600, check that plate is genuine and get a quote.",
+    "title": "Hardox Plate Supplier in India: 400, 450, 500 | Remax",
+    "description": "Hardox plate made by SSAB, sent from Mumbai with SSAB’s own certificate. Compare 400, 450 and 500: hardness, thickness, sizes, uses. Ask for a quote.",
     "h1": "Hardox Plate Supplier in India",
     "product": {
       "name": "Hardox Wear Plate 400, 450, 500 and 600",
@@ -128,8 +128,8 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/products/flanges/spectacle-blind-flange/": {
-    "title": "Spectacle Blind Dimensions Chart: ASME B16.48, All Classes",
-    "description": "Need figure-8 blind sizes fast? Full ASME B16.48 table, NPS 1/2 to 24, Class 150-2500, RF/FF/RTJ, plus how to swing one safely and spectacle vs paddle blind.",
+    "title": "Spectacle Blind Flange: B16.48 Dimensions, Weight | Remax",
+    "description": "Spectacle blind (figure 8), spade and spacer sizes and weights to ASME B16.48, NPS 1/2 to 24, Class 150 to 2500. 3.1 certificates. Quote in 30 minutes.",
     "h1": "Spectacle Blind Flange Manufacturer (Figure-8 Blind, ASME B16.48)",
     "product": {
       "name": "Spectacle Blind Flange (Figure-8 Blind)",
@@ -147,8 +147,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/blind-flange/": {
-    "title": "Blind Flange (BL/BLRF) Thickness & Weight Chart | ASME B16.5",
-    "description": "BL, BLRF, BLFF, BLRTJ blind flanges: thickness and weight (kg) charts for Class 150 and 300, NPS ½\"-24\" to Class 2500, A105, 316L, duplex. Quote in 30 min.",
+    "title": "Blind Flange (BL, BLRF): Thickness, Weight Chart | Remax",
+    "description": "BL, BLRF, BLFF and BLRTJ blind flanges: thickness and weight charts for Class 150 and 300, sizes to Class 2500, A105, 316L, duplex. Quote in 30 minutes.",
     "h1": "Blind Flange Manufacturer in India (ASME B16.5 / B16.47)",
     "product": {
       "name": "Blind Flange (ASME B16.5 / B16.47)",
@@ -186,7 +186,7 @@ export const sheet4MetaData = {
   },
   "/products/flanges/slip-on-flange/": {
     "title": "Slip On Flange (SORF) | ASME B16.5 Dimensions & Grades",
-    "description": "Slip-on flanges (SORF) to ASME B16.5, Class 150-1500, in A105, SS 304/316L and alloys: dimensions table, uses and limits. 3.1 MTC. Written quote in 30 minutes.",
+    "description": "Slip-on flanges (SORF) to ASME B16.5, Class 150-1500, in A105, SS 304/316L and alloys: dimensions, uses and limits. 3.1 MTC. Quote in 30 minutes.",
     "h1": "Slip On Flange Manufacturer (SORF) - ASME B16.5",
     "priority": "P1"
   },
@@ -197,14 +197,14 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/flanges/threaded-flange/": {
-    "title": "Threaded (Screwed) Flange NPT & BSPT | ASME B16.5 Dimensions",
+    "title": "Threaded (Screwed) Flange NPT & BSPT Dimensions | Remax",
     "description": "Screwed flanges to ASME B16.5, NPT (ASME B1.20.1) or BSPT (ISO 7-1) threads, Class 150-1500, A105 and SS 316L: dimensions, uses, limits. Quote in 30 min.",
     "h1": "Threaded Flange Manufacturer (NPT / BSP)",
     "priority": "P1"
   },
   "/products/flanges/lap-joint-flange/": {
     "title": "LJ / LJFF Flange: Lap Joint Flange & Stub End | ASME B16.5",
-    "description": "LJ = lap joint flange, LJFF = lap joint flat face. How it works with a stub end, B16.5 Class 150-2500, A105 backing flange, SS or duplex stub end. 3.1 MTC.",
+    "description": "LJ = lap joint flange, LJFF = lap joint flat face. How it works with a stub end, B16.5 Class 150-2500, A105 backing flange, stainless stub end. 3.1 MTC.",
     "h1": "Lap Joint Flange (LJ / LJFF) Manufacturer",
     "priority": "P1"
   },
@@ -220,7 +220,7 @@ export const sheet4MetaData = {
     "h1": "Butt Weld Pipe Fittings: ASME B16.9 Elbows, Tees, Reducers & Caps"
   },
   "/products/buttweld-fittings/butt-weld-elbow-fittings/": {
-    "title": "Butt Weld Elbow Manufacturer | 45/90/180 LR SR | Remax Forge",
+    "title": "Butt Weld Elbow Manufacturer: 45°, 90°, 180° | Remax",
     "description": "Buttweld elbows 45/90/180 deg, LR & SR, seamless & welded. ASME B16.9, SS/CS/alloy, 1/2\" to 48\". \"Supply of butt weld elbows\", MTC 3.1, written quote.",
     "h1": "Butt Weld Elbow Fittings Manufacturer (ASME B16.9)",
     "priority": "P1"
@@ -244,7 +244,7 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/buttweld-fittings/straight-tee/": {
-    "title": "Equal / Straight Tee Manufacturer | ASME B16.9 | Remax Forge",
+    "title": "Equal / Straight Tee Manufacturer | ASME B16.9 | Remax",
     "description": "Buttweld equal tees ASME B16.9, SS/CS/alloy, seamless & welded, all schedules. Factory-direct from Mumbai with MTC 3.1. Request a written quotation.",
     "h1": "Straight (Equal) Tee Manufacturer",
     "priority": "P2"
@@ -307,19 +307,19 @@ export const sheet4MetaData = {
     "priority": "P2"
   },
   "/tech-info/chemical-composition/": {
-    "title": "Steel Chemical Composition Chart: SS, Duplex, A105, F22",
-    "description": "Chemical composition of stainless steel 304/316L/321, duplex F51/F53/F55, A105, A350 LF2, A234 WPB and alloy F11/F22/F91, with PREN and element guide.",
+    "title": "Chemical Composition Chart: SS 304, 316, Duplex, A105, F22",
+    "description": "Chemical composition of SS 304, 316L, 321, duplex F51 and F53, A105, LF2, WPB, F11, F22 and F91 in one chart. Check your test certificate line by line.",
     "h1": "Steel Chemical Composition Chart (Stainless, Duplex, Carbon & Alloy Steel)",
     "priority": "P1"
   },
   "/tech-info/mechanical-properties/": {
     "title": "SS Mechanical Properties Chart: 304, 316L Tensile & Yield",
-    "description": "Minimum tensile strength, yield strength, elongation and hardness (BHN, Rb) for stainless steel 304, 304L, 316, 316L, 321, 410 and more, and how to read an MTC.",
+    "description": "Minimum tensile strength, yield strength, elongation and hardness of stainless steel 304, 304L, 316, 316L, 321, 410 and more, and how to read an MTC.",
     "h1": "Mechanical Properties Chart - All Steel Grades",
     "priority": "P2"
   },
   "/tech-info/weight-chart/": {
-    "title": "Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m)",
+    "title": "Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m) | Remax",
     "description": "Weight formulas for stainless and carbon steel pipe, sheet, plate, round, hex and square bar, plus copper, lead and aluminium, with worked examples.",
     "h1": "Flange & Pipe Weight Chart (kg)",
     "priority": "P2"
@@ -332,8 +332,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/blogs/butt-weld-fittings-guide/": {
-    "title": "Butt Weld Fittings: Types, B16.9 Standards & Grades Explained",
-    "description": "Elbows, tees, reducers and caps on one page: ASME B16.9 vs MSS SP-75, A234 WPB vs A403 vs A420, schedules and bevel prep, explained in plain words.",
+    "title": "Butt Weld Fittings Guide: Types, Sizes, Grades | Remax",
+    "description": "Butt weld elbows, tees, reducers and caps explained: ASME B16.9 sizes, A234 WPB or A403 grades, schedules and bevels. Then send your list for a quote.",
     "h1": "The Complete Guide to Butt Weld Pipe Fittings",
     "priority": "P1",
     "article": { "dateModified": "2026-12-24" }
@@ -358,8 +358,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/about-us/": {
-    "title": "About Remax Forge & Fittings | Flange Manufacturer, Mumbai",
-    "description": "ISO 9001:2015 certified manufacturer of flanges and forged and buttweld fittings in Mumbai. EN 10204 3.1 MTC with every order. Send an RFQ for a written quote.",
+    "title": "About Us: Flange Manufacturer in Mumbai | Remax Forge",
+    "description": "ISO 9001:2015 certified maker of flanges, forged and butt weld fittings in Mumbai. EN 10204 3.1 certificate with every order. Send your list for a quote.",
     "h1": "About Remax Forge & Fittings",
     "priority": "P2"
   },
@@ -382,7 +382,7 @@ export const sheet4MetaData = {
     "priority": "P2"
   },
   "/certification/": {
-    "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
+    "title": "ISO 9001:2015, GST & Udyam Certificates | Remax Forge",
     "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
   },
@@ -517,7 +517,7 @@ export const sheet4MetaData = {
     "priority": "P2"
   },
   "/materials/carbon-steel-flanges/": {
-    "title": "Carbon Steel Flange Manufacturer | ASTM A105, A350 LF2 India",
+    "title": "Carbon Steel Flanges Manufacturer: A105, LF2 | Remax",
     "description": "Carbon steel flange manufacturer, Mumbai. ASTM A105 (ambient/elevated temp) & A350 LF2 (low-temp, Charpy tested). All flange types, Class 150-2500.",
     "h1": "Carbon Steel Flanges — ASTM A105 & A350 LF2 Manufacturer",
     "priority": "P1"
@@ -529,14 +529,14 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/materials/stainless-steel-316-flanges/": {
-    "title": "SS 316/316L Flanges: A182 F316 vs F316L, Class 150-2500",
-    "description": "ASTM A182 F316, F316L and dual-certified 316/316L flanges in every flange type, Class 150-2500, 3.1 MTC. Which grade to order, and when to move to duplex.",
+    "title": "SS 316 & 316L Flanges Manufacturer | ASTM A182 | Remax",
+    "description": "SS 316, 316L and dual-certified flanges to ASTM A182, Class 150 to 2500. ISO 9001 maker in Mumbai, 3.1 test certificate, export. Quote in 30 minutes.",
     "h1": "Stainless Steel 316/316L Flanges — ASTM A182 F316/F316L",
     "priority": "P1"
   },
   "/materials/stainless-steel-321-347-flanges/": {
     "title": "SS 321 347 Flange Manufacturer India | Stabilized Grades",
-    "description": "SS 321/347 flange manufacturer, Mumbai. Ti/Nb-stabilized for high-temp welded service, refinery furnace outlet piping. Class 150-2500. Get a written quote.",
+    "description": "SS 321 and 347 flanges from a Mumbai manufacturer: Ti and Nb stabilised for hot welded service and refinery furnace piping. Class 150-2500. Get a quote.",
     "h1": "Stainless Steel 321/347 Flanges — Stabilized Grades",
     "priority": "P1"
   },
@@ -554,7 +554,7 @@ export const sheet4MetaData = {
   },
   "/materials/super-duplex-zeron-100-flanges/": {
     "title": "Zeron 100 Super Duplex Flange Manufacturer | ASTM A182 F55",
-    "description": "Buy super duplex Zeron 100 flanges, ASTM A182 F55 / UNS S32760, for seawater, firewater and chloride service. Class 150–2500, EN 10204 3.1 MTC. Get a quote.",
+    "description": "Super duplex Zeron 100 flanges, ASTM A182 F55 / UNS S32760, for seawater, firewater and chloride lines. Class 150–2500, EN 10204 3.1 MTC. Get a quote.",
     "h1": "Super Duplex Zeron 100 Flanges — ASTM A182 F55 (S32760)",
     "priority": "P1"
   },
@@ -625,7 +625,7 @@ export const sheet4MetaData = {
     "article": { "datePublished": "2026-08-17", "dateModified": "2026-12-27" }
   },
   "/standards/bs-10-bs-4504/": {
-    "title": "BS 10 Table D, E, F, H Flange Sizes & BS 4504 PN 16",
+    "title": "BS 10 Table D, E, F, H Flange Sizes & BS 4504 PN 16 | Remax",
     "description": "BS 10 Table D, E, F and H flange dimensions in mm and inches, what FF PSO means, Table D vs E, and how BS 4504 PN 16 matches EN 1092-1.",
     "h1": "BS 10 Flange Tables D, E, F and H, and BS 4504",
     "priority": "P1",
@@ -634,7 +634,7 @@ export const sheet4MetaData = {
   },
   "/industries/oil-and-gas/": {
     "title": "Oil & Gas Flange Supplier India | NACE MR0175 Sour Service",
-    "description": "Flanges & fittings for oil & gas: upstream, midstream, downstream. NACE MR0175 sour service, duplex/super duplex, third-party inspection. Get a written quote.",
+    "description": "Flanges and fittings for oil and gas: wells, pipelines, refineries. NACE MR0175 sour service, duplex grades, third-party inspection. Get a written quote.",
     "h1": "Pipe Flanges & Fittings for Oil & Gas — Upstream to Downstream",
     "priority": "P1"
   },
@@ -646,7 +646,7 @@ export const sheet4MetaData = {
   },
   "/industries/power-generation/": {
     "title": "Power Plant Flange Supplier India | F11 F22 F91 Alloy Steel",
-    "description": "Flanges & fittings for power generation: thermal, nuclear-adjacent balance-of-plant, F11/F22/F91 alloy steel for high-temp steam service. Get a written quote.",
+    "description": "Flanges and fittings for power plants: F11, F22 and F91 alloy steel for steam lines, Class 150 to 2500, 3.1 test certificates. Get a written quote.",
     "h1": "Pipe Flanges & Fittings for Power Generation",
     "priority": "P1"
   },
@@ -700,12 +700,12 @@ export const sheet4MetaData = {
   },
   "/products/flanges/blind-flange-for-water-infrastructure/": {
     "title": "Blind Flange for Water Pipelines | Remax Forge",
-    "description": "Blind flanges for water mains, treatment plants and desalination: ASME B16.5/B16.47, EN 1092-1, flat or raised face, A105, SS316L, duplex. 3.1 MTC. Get a quote.",
+    "description": "Blind flanges for water mains, treatment plants and desalination: ASME B16.5, B16.47 or EN 1092-1, A105, SS316L, duplex. 3.1 MTC. Get a written quote.",
     "h1": "Blind Flanges for Water Mains and Pump Houses"
   },
   "/products/flanges/blind-flange-for-water-infrastructure": {
     "title": "Blind Flange for Water Pipelines | Remax Forge",
-    "description": "Blind flanges for water mains, treatment plants and desalination: ASME B16.5/B16.47, EN 1092-1, flat or raised face, A105, SS316L, duplex. 3.1 MTC. Get a quote.",
+    "description": "Blind flanges for water mains, treatment plants and desalination: ASME B16.5, B16.47 or EN 1092-1, A105, SS316L, duplex. 3.1 MTC. Get a written quote.",
     "h1": "Blind Flanges for Water Mains and Pump Houses"
   },
   "/products/flanges/blind-flange-for-oil-and-gas/": {
@@ -759,12 +759,12 @@ export const sheet4MetaData = {
     "h1": "Weld Neck Flanges for Ships and Marine Piping"
   },
   "/products/flanges/slip-on-flange-for-water-infrastructure/": {
-    "title": "Slip-On Flange for Water Infrastructure | ASME B16.5 | Remax",
+    "title": "Slip-On Flange for Water Infrastructure | Remax",
     "description": "Forged slip-on flanges for water infrastructure service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
     "h1": "Slip-On Flanges for Water Supply and Treatment"
   },
   "/products/flanges/slip-on-flange-for-water-infrastructure": {
-    "title": "Slip-On Flange for Water Infrastructure | ASME B16.5 | Remax",
+    "title": "Slip-On Flange for Water Infrastructure | Remax",
     "description": "Forged slip-on flanges for water infrastructure service. ASME B16.5, EN 10204 3.1 MTC, 3rd-party inspection. Written quote.",
     "h1": "Slip-On Flanges for Water Supply and Treatment"
   },
@@ -860,22 +860,22 @@ export const sheet4MetaData = {
   },
   "/products/flanges/spectacle-blind-flange-for-petrochemical/": {
     "title": "Spectacle Blind for Petrochemical Plants | Remax Forge",
-    "description": "Spectacle blinds, paddle blanks and spacers for petrochemical isolation and turnarounds. ASME B16.48, Class 150–2500, RF/RTJ, A105, LF2, NACE. Get a quote.",
+    "description": "Spectacle blinds, paddle blanks and spacers for petrochemical isolation and shutdowns. ASME B16.48, Class 150–2500, RF or RTJ, A105, LF2. Get a quote.",
     "h1": "Spectacle Blinds for Petrochemical Plants"
   },
   "/products/flanges/spectacle-blind-flange-for-petrochemical": {
     "title": "Spectacle Blind for Petrochemical Plants | Remax Forge",
-    "description": "Spectacle blinds, paddle blanks and spacers for petrochemical isolation and turnarounds. ASME B16.48, Class 150–2500, RF/RTJ, A105, LF2, NACE. Get a quote.",
+    "description": "Spectacle blinds, paddle blanks and spacers for petrochemical isolation and shutdowns. ASME B16.48, Class 150–2500, RF or RTJ, A105, LF2. Get a quote.",
     "h1": "Spectacle Blinds for Petrochemical Plants"
   },
   "/products/flanges/spectacle-blind-flange-for-power-generation/": {
     "title": "Spectacle Blind for Power Plants | ASME B16.48 | Remax",
-    "description": "Spectacle blinds, paddle blanks and spacers for power plant isolation, to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.",
+    "description": "Spectacle blinds, paddle blanks and spacers for power plants to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.",
     "h1": "Spectacle Blinds for Power Plants"
   },
   "/products/flanges/spectacle-blind-flange-for-power-generation": {
     "title": "Spectacle Blind for Power Plants | ASME B16.48 | Remax",
-    "description": "Spectacle blinds, paddle blanks and spacers for power plant isolation, to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.",
+    "description": "Spectacle blinds, paddle blanks and spacers for power plants to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.",
     "h1": "Spectacle Blinds for Power Plants"
   },
   "/products/flanges/rtj-flange-ring-type-joint-for-oil-and-gas/": {
@@ -910,12 +910,12 @@ export const sheet4MetaData = {
   },
   "/products/flanges/lap-joint-flange-for-water-infrastructure/": {
     "title": "Lap Joint Flange for Water Pipelines | Remax Forge",
-    "description": "Lap joint flanges for water treatment and desalination piping: carbon steel backing flange with SS316L or duplex stub end. ASME B16.5 / EN 1092-1. Get a quote.",
+    "description": "Lap joint flanges for water treatment and desalination: carbon steel backing flange with SS316L or duplex stub end, ASME B16.5 or EN 1092-1. Get a quote.",
     "h1": "Lap Joint Flanges for Water and Desalination Plants"
   },
   "/products/flanges/lap-joint-flange-for-water-infrastructure": {
     "title": "Lap Joint Flange for Water Pipelines | Remax Forge",
-    "description": "Lap joint flanges for water treatment and desalination piping: carbon steel backing flange with SS316L or duplex stub end. ASME B16.5 / EN 1092-1. Get a quote.",
+    "description": "Lap joint flanges for water treatment and desalination: carbon steel backing flange with SS316L or duplex stub end, ASME B16.5 or EN 1092-1. Get a quote.",
     "h1": "Lap Joint Flanges for Water and Desalination Plants"
   },
   "/products/flanges/threaded-flange-for-marine/": {
@@ -949,12 +949,12 @@ export const sheet4MetaData = {
     "h1": "Flanges for Rajkot and Saurashtra, Made in Mumbai"
   },
   "/products/flanges/weld-neck-flange-manufacturer-mumbai/": {
-    "title": "Weld Neck Flange Manufacturer in Mumbai | ASME B16.5 | Remax",
+    "title": "Weld Neck Flange Manufacturer in Mumbai | Remax",
     "description": "Forged weld neck flanges from our Mumbai works. ASME B16.5 & B16.47 sizes, EN 10204 3.1 mill certs, 3rd-party inspection on request.",
     "h1": "Weld Neck Flange Manufacturer in Mumbai"
   },
   "/products/flanges/weld-neck-flange-manufacturer-mumbai": {
-    "title": "Weld Neck Flange Manufacturer in Mumbai | ASME B16.5 | Remax",
+    "title": "Weld Neck Flange Manufacturer in Mumbai | Remax",
     "description": "Forged weld neck flanges from our Mumbai works. ASME B16.5 & B16.47 sizes, EN 10204 3.1 mill certs, 3rd-party inspection on request.",
     "h1": "Weld Neck Flange Manufacturer in Mumbai"
   },
@@ -989,22 +989,22 @@ export const sheet4MetaData = {
     "h1": "Duplex and Super Duplex Blind Flanges"
   },
   "/products/flanges/carbon-slip-on-flange-manufacturer/": {
-    "title": "Carbon Steel A105 Slip-On Flange Manufacturer | ASME | Remax",
+    "title": "Carbon Steel A105 Slip-On Flange Manufacturer | Remax",
     "description": "Forged slip-on flanges in Carbon Steel A105. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
     "h1": "Carbon Steel A105 Slip-On Flanges"
   },
   "/products/flanges/carbon-slip-on-flange-manufacturer": {
-    "title": "Carbon Steel A105 Slip-On Flange Manufacturer | ASME | Remax",
+    "title": "Carbon Steel A105 Slip-On Flange Manufacturer | Remax",
     "description": "Forged slip-on flanges in Carbon Steel A105. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry. Mumbai manufacturer.",
     "h1": "Carbon Steel A105 Slip-On Flanges"
   },
   "/products/flanges/alloy-weld-neck-flange-manufacturer/": {
-    "title": "Alloy Steel F11 Weld Neck Flange Manufacturer | ASME | Remax",
+    "title": "Alloy Steel F11 Weld Neck Flange Manufacturer | Remax",
     "description": "Forged weld neck flanges in Alloy Steel F11/F22. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry.",
     "h1": "Alloy Steel Weld Neck Flanges: F5, F9, F11, F22 and F91"
   },
   "/products/flanges/alloy-weld-neck-flange-manufacturer": {
-    "title": "Alloy Steel F11 Weld Neck Flange Manufacturer | ASME | Remax",
+    "title": "Alloy Steel F11 Weld Neck Flange Manufacturer | Remax",
     "description": "Forged weld neck flanges in Alloy Steel F11/F22. Full chemical & mechanical traceability per EN 10204 3.1. PMI-verified alloy chemistry.",
     "h1": "Alloy Steel Weld Neck Flanges: F5, F9, F11, F22 and F91"
   },
@@ -1060,7 +1060,7 @@ export const sheet4MetaData = {
   },
   "/blogs/rtj-vs-raised-face-flange/": {
     "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
-    "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
+    "description": "RTJ or raised face? How each one seals, the pressure and temperature it suits, the gasket it needs and what ASME B16.5 says, with tips for your order.",
     "h1": "RTJ or Raised Face Flange: Which One Do You Need?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1069,7 +1069,7 @@ export const sheet4MetaData = {
   },
   "/blogs/rtj-vs-raised-face-flange": {
     "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
-    "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
+    "description": "RTJ or raised face? How each one seals, the pressure and temperature it suits, the gasket it needs and what ASME B16.5 says, with tips for your order.",
     "h1": "RTJ or Raised Face Flange: Which One Do You Need?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1093,7 +1093,7 @@ export const sheet4MetaData = {
   },
   "/blogs/class-150-vs-class-300-flange/": {
     "title": "Class 150 vs Class 300 Flange — What Changes | Remax Forge",
-    "description": "Class 150 vs Class 300 flanges compared: pressure-temperature ratings, wall thickness, bolt count, weight and cost per ASME B16.5, and when to specify each.",
+    "description": "Class 150 vs Class 300 flanges: pressure in bar by temperature, thickness, bolts, weight and cost to ASME B16.5, and when to choose each. Get a quote.",
     "h1": "Class 150 or Class 300 Flange?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1102,7 +1102,7 @@ export const sheet4MetaData = {
   },
   "/blogs/class-150-vs-class-300-flange": {
     "title": "Class 150 vs Class 300 Flange — What Changes | Remax Forge",
-    "description": "Class 150 vs Class 300 flanges compared: pressure-temperature ratings, wall thickness, bolt count, weight and cost per ASME B16.5, and when to specify each.",
+    "description": "Class 150 vs Class 300 flanges: pressure in bar by temperature, thickness, bolts, weight and cost to ASME B16.5, and when to choose each. Get a quote.",
     "h1": "Class 150 or Class 300 Flange?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1111,7 +1111,7 @@ export const sheet4MetaData = {
   },
   "/blogs/socket-weld-vs-threaded-flange/": {
     "title": "Socket Weld vs Threaded Flange — Strength & Application",
-    "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and NPS limits per ASME B16.5, and which suits high-pressure, vibrating or flammable service.",
+    "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and ASME B16.5 size limits, and which one suits high-pressure, vibrating or flammable lines.",
     "h1": "Socket Weld or Threaded Flange?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1120,7 +1120,7 @@ export const sheet4MetaData = {
   },
   "/blogs/socket-weld-vs-threaded-flange": {
     "title": "Socket Weld vs Threaded Flange — Strength & Application",
-    "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and NPS limits per ASME B16.5, and which suits high-pressure, vibrating or flammable service.",
+    "description": "Socket weld vs threaded flanges: strength, leak risk, fatigue and ASME B16.5 size limits, and which one suits high-pressure, vibrating or flammable lines.",
     "h1": "Socket Weld or Threaded Flange?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1146,8 +1146,8 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/weld-neck-vs-slip-on-flange/": {
-    "title": "Weld Neck vs Slip On Flange (WNRF vs SORF): Which to Buy",
-    "description": "WNRF vs SORF flanges: strength, weight chart, welding details, sizes and cost. Can they bolt together? Yes, in the same size and class. Get both quoted.",
+    "title": "Weld Neck vs Slip On Flange (WNRF vs SORF) | Remax",
+    "description": "Weld neck for high pressure, heat or vibration; slip-on for low-pressure lines. Strength, weight, welds and Class limits side by side. Get both quoted.",
     "h1": "Weld Neck vs Slip On Flange: WNRF or SORF?",
     "article": {
       "datePublished": "2026-08-17",
@@ -1155,8 +1155,8 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/weld-neck-vs-slip-on-flange": {
-    "title": "Weld Neck vs Slip On Flange (WNRF vs SORF): Which to Buy",
-    "description": "WNRF vs SORF flanges: strength, weight chart, welding details, sizes and cost. Can they bolt together? Yes, in the same size and class. Get both quoted.",
+    "title": "Weld Neck vs Slip On Flange (WNRF vs SORF) | Remax",
+    "description": "Weld neck for high pressure, heat or vibration; slip-on for low-pressure lines. Strength, weight, welds and Class limits side by side. Get both quoted.",
     "h1": "Weld Neck vs Slip On Flange: WNRF or SORF?",
     "article": {
       "datePublished": "2026-08-17",
@@ -1164,7 +1164,7 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/blind-flange-vs-blank-flange/": {
-    "title": "Blind Flange vs Blank Flange — Is There a Difference | Remax",
+    "title": "Blind Flange vs Blank Flange: The Difference | Remax",
     "description": "Blind flange vs blank flange terminology explained. ASME B16.5 bolted blind discs vs paddle blanks / spade blinds, testing methods, and piping specs.",
     "h1": "Blind Flange or Blank Flange: Is It the Same Part?",
     "article": {
@@ -1173,7 +1173,7 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/blind-flange-vs-blank-flange": {
-    "title": "Blind Flange vs Blank Flange — Is There a Difference | Remax",
+    "title": "Blind Flange vs Blank Flange: The Difference | Remax",
     "description": "Blind flange vs blank flange terminology explained. ASME B16.5 bolted blind discs vs paddle blanks / spade blinds, testing methods, and piping specs.",
     "h1": "Blind Flange or Blank Flange: Is It the Same Part?",
     "article": {
@@ -1222,8 +1222,8 @@ export const sheet4MetaData = {
     "h1": "Flanges for Offshore Platforms, FPSOs and Subsea Piping"
   },
   "/about/iso-9001-certified-flange-manufacturer/": {
-    "title": "ISO 9001:2015 Certified Flange Manufacturer, Mumbai | Remax",
-    "description": "Buying flanges in bulk? See what our ISO 9001:2015 system covers: EN 10204 3.1 MTC, PMI, UT and size checks to ASME B16.5 and B16.47. Get a written quote.",
+    "title": "ISO 9001 Certified Forged Flanges for Bulk Orders | Remax",
+    "description": "ISO 9001:2015 certified forged flanges, made in Mumbai for bulk and export orders. EN 10204 3.1 certificate with every lot. Written quote in 30 minutes.",
     "h1": "ISO 9001 Certified Flange Manufacturer in Mumbai"
   },
   "/about/iso-9001-certified-flange-manufacturer": {
@@ -1374,12 +1374,12 @@ export const sheet4MetaData = {
   },
   "/products/buttweld-fittings/butt-weld-tee-fittings/": {
     "title": "Butt Weld Tee Fittings | Straight & Reducing | Remax",
-    "description": "Seamless and fabricated buttweld straight and reducing tees per ASME B16.9. Sizes 1/2\" to 36\" in WPB, WP316L, and Duplex 2205. Certified quality from Mumbai.",
+    "description": "Seamless and fabricated butt weld tees, straight and reducing, to ASME B16.9: 1/2\" to 36\" in WPB, WP316L and duplex 2205. 3.1 certificates. Get a quote.",
     "h1": "Butt Weld Tee Fittings"
   },
   "/products/buttweld-fittings/butt-weld-tee-fittings": {
     "title": "Butt Weld Tee Fittings | Straight & Reducing | Remax",
-    "description": "Seamless and fabricated buttweld straight and reducing tees per ASME B16.9. Sizes 1/2\" to 36\" in WPB, WP316L, and Duplex 2205. Certified quality from Mumbai.",
+    "description": "Seamless and fabricated butt weld tees, straight and reducing, to ASME B16.9: 1/2\" to 36\" in WPB, WP316L and duplex 2205. 3.1 certificates. Get a quote.",
     "h1": "Butt Weld Tee Fittings"
   },
   "/brochure/": {
@@ -1393,27 +1393,27 @@ export const sheet4MetaData = {
     "h1": "Remax Technical Product Brochure"
   },
   "/career/": {
-    "title": "Careers at Remax Forge & Fittings | Job Openings Mumbai",
-    "description": "Join the engineering and forging team at Remax Forge & Fittings. Current job vacancies in production, CNC machining, sales engineering, and quality control.",
+    "title": "Careers and Job Openings in Mumbai | Remax Forge",
+    "description": "Work with a flange and forged fittings maker in Mumbai. Openings in production, CNC machining, sales engineering and quality control. Send your CV online.",
     "h1": "Careers at Remax Forge & Fittings"
   },
   "/career": {
-    "title": "Careers at Remax Forge & Fittings | Job Openings Mumbai",
-    "description": "Join the engineering and forging team at Remax Forge & Fittings. Current job vacancies in production, CNC machining, sales engineering, and quality control.",
+    "title": "Careers and Job Openings in Mumbai | Remax Forge",
+    "description": "Work with a flange and forged fittings maker in Mumbai. Openings in production, CNC machining, sales engineering and quality control. Send your CV online.",
     "h1": "Careers at Remax Forge & Fittings"
   },
   "/certification": {
-    "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
+    "title": "ISO 9001:2015, GST & Udyam Certificates | Remax Forge",
     "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
   },
   "/certificates/": {
-    "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
+    "title": "ISO 9001:2015, GST & Udyam Certificates | Remax Forge",
     "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
   },
   "/certificates": {
-    "title": "Remax Forge Certificates | ISO 9001:2015, GST & Udyam",
+    "title": "ISO 9001:2015, GST & Udyam Certificates | Remax Forge",
     "description": "Remax Forge's ISO 9001:2015 certificate, GST and MSME Udyam registration, and the EN 10204 3.1/3.2 mill test certificates supplied with flanges.",
     "h1": "Accreditations & Certificates"
   },
@@ -1520,8 +1520,8 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/flange-pressure-class-guide/": {
-    "title": "Flange Pressure Class Chart: 150 to 2500 Ratings Explained",
-    "description": "ASME B16.5 flange classes 150 to 2500: pressure-temperature ratings, A105 derating worked example, hydrostatic test pressures, and why class is not PN.",
+    "title": "Flange Pressure Rating Chart: Class 150 to 2500 in Bar, PSI",
+    "description": "How many bar is Class 150, 300, 600, 900, 1500 or 2500? Pressure in bar and psi from 38 to 400 °C for carbon and stainless flanges, and the nearest PN.",
     "h1": "Flange Pressure Classes Explained: Class 150 to 2500#"
   },
   "/blogs/flange-pressure-class-guide": {
@@ -1646,7 +1646,7 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/hardox-vs-weldox-strenx/": {
-    "title": "Weldox vs Hardox: Strenx Grades, Uses and Welding",
+    "title": "Weldox vs Hardox: Strenx Grades, Uses and Welding | Remax",
     "description": "Weldox is now Strenx, structural steel for loads. Hardox is wear steel for scraping and impact. See grades, preheat, old names and which part needs which.",
     "h1": "Weldox (Strenx) vs Hardox: Which Steel for Which Part",
     "article": {
@@ -1664,7 +1664,7 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/raised-face-vs-flat-face-flange/": {
-    "title": "Raised Face vs Flat Face Flange: When to Use Each",
+    "title": "Raised Face vs Flat Face Flange: When to Use Each | Remax",
     "description": "Raised face for steel, flat face for cast iron and plastic. See step height, gaskets, raised face size chart, and if an RF flange can bolt to a flat one.",
     "h1": "Raised Face vs Flat Face Flange: Which One to Order",
     "article": {
@@ -1683,7 +1683,7 @@ export const sheet4MetaData = {
   },
   "/blogs/din-2633-vs-en-1092-1/": {
     "title": "DIN 2633 vs EN 1092-1: Do They Fit? PN 16 Flange Chart",
-    "description": "EN 1092-1 Type 11 replaced DIN 2633. They bolt together except at DN 65 PN 16 (4 or 8 holes). See DIN to EN numbers, PN 10 and 16 sizes, and order wording.",
+    "description": "EN 1092-1 Type 11 replaced DIN 2633. They bolt together except at DN 65 PN 16 (4 or 8 holes). DIN to EN numbers, PN 10 and 16 sizes, order wording.",
     "h1": "DIN 2633 vs EN 1092-1: Will the Flanges Fit?",
     "article": {
       "datePublished": "2026-12-24",
@@ -1701,7 +1701,7 @@ export const sheet4MetaData = {
   },
   "/blogs/forged-vs-wrought-fittings/": {
     "title": "Forged vs Wrought Fittings: B16.11 vs B16.9 Explained",
-    "description": "Forged fittings are socket weld or threaded, ordered by class. Wrought fittings are butt weld, ordered by schedule. See class, schedule and material tables.",
+    "description": "Forged fittings are socket weld or threaded, ordered by class. Wrought fittings are butt weld, ordered by schedule. Class, schedule and material tables.",
     "h1": "Forged vs Wrought Fittings: Which One to Order",
     "article": {
       "datePublished": "2026-12-24",

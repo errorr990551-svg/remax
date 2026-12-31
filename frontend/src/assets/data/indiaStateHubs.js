@@ -6,8 +6,8 @@ const S = 'https://en.wikipedia.org/wiki/Iron_and_steel_industry_in_India';
 export const INDIA_STATE_HUBS = {
   gujarat: {
     name: 'Gujarat',
-    title: 'Flange Supplier in Gujarat | Jamnagar, Vadodara, Hazira | Remax',
-    description: 'Forged flanges for Gujarat refineries, ports and steel plants: Jamnagar, Vadinar, Vadodara, Hazira, Dahej, Mundra. ASME B16.5 / B16.47, EN 10204 3.1. Written quote.',
+    title: 'Flange Supplier in Gujarat: Jamnagar, Hazira | Remax',
+    description: 'Forged flanges for Gujarat refineries, ports and steel plants: Jamnagar, Vadodara, Hazira, Dahej, Mundra. ASME B16.5 and B16.47, 3.1 MTC. Written quote.',
     h1: 'Flange Supplier in Gujarat',
     intro: 'Gujarat has three large refineries (Jamnagar, Vadinar and Vadodara) and two mega ports (Kandla and Mundra), so most flange enquiries from the state are for hydrocarbon, terminal and chemical piping. We supply them from our Mumbai works, a short road haul up the western coast, against your line list or drawing.',
     sections: [
@@ -29,8 +29,8 @@ export const INDIA_STATE_HUBS = {
 
   maharashtra: {
     name: 'Maharashtra',
-    title: 'Flange Supplier in Maharashtra | Mumbai Works, Pune, Nagpur | Remax',
-    description: 'Flanges from our Mumbai works for Maharashtra refineries, JNPA and Mumbai port terminals, and steel plants at Dolvi, Tarapur, Nagpur and Chandrapur. Written quote.',
+    title: 'Flange Supplier in Maharashtra: Mumbai, Pune | Remax',
+    description: 'Flanges from our Mumbai works for Maharashtra refineries, port terminals and the steel plants at Dolvi, Tarapur, Nagpur and Chandrapur. Written quote.',
     h1: 'Flange Supplier in Maharashtra',
     intro: 'Our flange works are in Mumbai, so Maharashtra buyers deal with the plant directly: drawings, inspection visits and collections happen in the same state. Demand here comes from the two Mumbai refineries, the JNPA and Mumbai port terminals, and a steel belt that runs from Raigad to Vidarbha.',
     sections: [
@@ -52,8 +52,8 @@ export const INDIA_STATE_HUBS = {
 
   'tamil-nadu': {
     name: 'Tamil Nadu',
-    title: 'Flange Supplier in Tamil Nadu | Chennai, Ennore, Salem | Remax',
-    description: 'Forged flanges for Tamil Nadu: CPCL Manali and Nagapattinam refineries, Chennai, Kamarajar and Thoothukudi ports, Salem steel plants. ASME / EN flanges, 3.1 MTC.',
+    title: 'Flange Supplier in Tamil Nadu: Chennai, Ennore | Remax',
+    description: 'Forged flanges for Tamil Nadu: Manali and Nagapattinam refineries, Chennai, Kamarajar and Thoothukudi ports, Salem steel. ASME and EN flanges, 3.1 MTC.',
     h1: 'Flange Supplier in Tamil Nadu',
     intro: 'Tamil Nadu buys flanges for two CPCL refineries, three major ports on a long coastline and stainless and alloy steel plants at Salem. We ship from Mumbai to the Chennai belt and the southern districts against a written quote.',
     sections: [
@@ -76,8 +76,8 @@ export const INDIA_STATE_HUBS = {
 
   karnataka: {
     name: 'Karnataka',
-    title: 'Flange Supplier in Karnataka | Mangaluru, Ballari, Bengaluru | Remax',
-    description: 'Flanges for Karnataka: ONGC MRPL Mangalore refinery, New Mangalore Port, JSW and SAIL steel plants at Ballari and Bhadravati, Bengaluru industry. Written quote.',
+    title: 'Flange Supplier in Karnataka: Mangaluru, Ballari | Remax',
+    description: 'Flanges for Karnataka: the Mangalore refinery, New Mangalore Port, the steel plants at Ballari and Bhadravati, and Bengaluru industry. Written quote.',
     h1: 'Flange Supplier in Karnataka',
     intro: 'Karnataka has one large coastal refinery and port at Mangaluru and a steel belt inland around Ballari and Hospet. Bengaluru and the northern districts add utility and process piping. All orders are supplied from our Mumbai works. Bengaluru, Mysuru, Mangaluru, Hubballi-Dharwad and Belagavi each have their own city page below.',
     sections: [
@@ -100,8 +100,8 @@ export const INDIA_STATE_HUBS = {
 
   kerala: {
     name: 'Kerala',
-    title: 'Flange Supplier in Kerala | Kochi Refinery, Vizhinjam Port | Remax',
-    description: 'Forged flanges for Kerala: BPCL Kochi refinery, Cochin Port and the Vizhinjam deepwater port, plus Thrissur, Kollam and Kozhikode industry. 3.1 MTC, written quote.',
+    title: 'Flange Supplier in Kerala: Kochi, Vizhinjam | Remax',
+    description: 'Forged flanges for Kerala: Kochi refinery, Cochin Port, the Vizhinjam deepwater port, and Thrissur, Kollam and Kozhikode industry. 3.1 MTC, written quote.',
     h1: 'Flange Supplier in Kerala',
     intro: 'Kerala\'s flange demand is concentrated at Kochi, around the BPCL refinery and Cochin Port, with a new deepwater container port at Vizhinjam near Thiruvananthapuram.',
     sections: [
@@ -125,8 +125,8 @@ export const INDIA_STATE_HUBS = {
 
   odisha: {
     name: 'Odisha',
-    title: 'Flange Supplier in Odisha | Paradip, Kalinganagar, Angul | Remax',
-    description: 'Flanges for Odisha: Indian Oil Paradip refinery, Paradip and Dhamra ports, steel plants at Kalinganagar, Angul, Rourkela and Jajpur. B16.47 and plate flanges. Quote.',
+    title: 'Flange Supplier in Odisha: Paradip, Kalinganagar | Remax',
+    description: 'Flanges for Odisha: Paradip refinery, Paradip and Dhamra ports, steel plants at Kalinganagar, Angul, Rourkela and Jajpur. B16.47 and plate flanges.',
     h1: 'Flange Supplier in Odisha',
     intro: 'Odisha has a long list of steel plants and a large refinery and mega port at Paradip. Most enquiries we get from the state are for large-bore steel plant flanges and for refinery-grade weld neck and RTJ flanges. City pages for Bhubaneswar, Cuttack, Rourkela, Sambalpur and Berhampur cover the local buyers in more detail.',
     sections: [
@@ -149,8 +149,8 @@ export const INDIA_STATE_HUBS = {
 
   'west-bengal': {
     name: 'West Bengal',
-    title: 'Flange Supplier in West Bengal | Haldia, Kolkata, Durgapur | Remax',
-    description: 'Forged flanges for West Bengal: Indian Oil Haldia refinery, Haldia and Kolkata docks, SAIL Durgapur and IISCO Asansol steel plants. ASME / EN flanges, 3.1 MTC.',
+    title: 'Flange Supplier in West Bengal: Haldia, Kolkata | Remax',
+    description: 'Forged flanges for West Bengal: Haldia refinery, Haldia and Kolkata docks, Durgapur and Burnpur steel plants. ASME and EN flanges, 3.1 MTC. Get a quote.',
     h1: 'Flange Supplier in West Bengal',
     intro: 'West Bengal combines a refinery and port complex at Haldia with the old steel and engineering belt of Durgapur and Asansol. Kolkata and Howrah add fabrication shops and process plants that buy flanges in smaller lots. Our six West Bengal city pages run from Siliguri in the north through Durgapur and Asansol to Kharagpur, Howrah and Kolkata.',
     sections: [
@@ -173,8 +173,8 @@ export const INDIA_STATE_HUBS = {
 
   jharkhand: {
     name: 'Jharkhand',
-    title: 'Flange Supplier in Jharkhand | Jamshedpur, Bokaro, Dhanbad | Remax',
-    description: 'Flanges for Jharkhand steel plants: Tata Steel Jamshedpur, SAIL Bokaro, Electrosteel, JSPL Patratu. Large-bore B16.47 and plate flanges, blinds, 3.1 MTC. Written quote.',
+    title: 'Flange Supplier in Jharkhand: Jamshedpur, Bokaro | Remax',
+    description: 'Flanges for Jharkhand steel plants: Jamshedpur, Bokaro and Patratu. Large-bore B16.47 and plate flanges, line blinds, 3.1 MTC. Send your list for a quote.',
     h1: 'Flange Supplier in Jharkhand',
     intro: 'Jharkhand\'s flange demand is driven by steel. Tata Steel\'s Jamshedpur works and SAIL\'s Bokaro plant anchor it, and Ranchi and Dhanbad add engineering and utility buyers. Separate pages for Jamshedpur, Bokaro, Dhanbad, Ranchi and Deoghar describe the flange types, pressure classes and test certificates quoted in each of those districts.',
     sections: [

@@ -915,7 +915,7 @@ export const cityStrategyData = {
     },
     "name": "Guntur",
     "canonical": "https://remaxforge.com/guntur/",
-    "title": "Flange Supplier in Guntur | Flanges Manufacturer",
+    "title": "Flange Supplier in Guntur | Flanges Manufacturer | Remax",
     "meta_desc": "Steel flanges for Guntur cold storages, ammonia refrigeration, mill boilers and capital-region projects. A105, LF2 and SS grades. Quotes by email.",
     "h1": "Flange Supplier in Guntur",
     "subline": "Flanges manufacturer in Mumbai supplying cold chain, agro-processing and capital-region projects in Guntur district.",
@@ -926,7 +926,7 @@ export const cityStrategyData = {
           "@type": "WebPage",
           "@id": "https://remaxforge.com/guntur/#webpage",
           "url": "https://remaxforge.com/guntur/",
-          "name": "Flange Supplier in Guntur | Flanges Manufacturer",
+          "name": "Flange Supplier in Guntur | Flanges Manufacturer | Remax",
           "description": "Steel flanges for Guntur cold storages, ammonia refrigeration, mill boilers and capital-region projects. A105, LF2 and SS grades. Quotes by email.",
           "isPartOf": {
             "@id": "https://remaxforge.com/#website"
@@ -1344,7 +1344,7 @@ export const cityStrategyData = {
     },
     "name": "Nellore",
     "canonical": "https://remaxforge.com/nellore/",
-    "title": "Flange Supplier in Nellore | Flanges Manufacturer",
+    "title": "Flange Supplier in Nellore | Flanges Manufacturer | Remax",
     "meta_desc": "Flanges for Nellore power plants, Krishnapatnam port, seafood processors and the Ramayapatnam refinery supply chain. NACE, LF2 and alloy grades.",
     "h1": "Flange Supplier in Nellore, Krishnapatnam & Ramayapatnam",
     "subline": "Flanges manufacturer in Mumbai supplying Nellore's power, port, seafood and refinery-project buyers.",
@@ -1355,7 +1355,7 @@ export const cityStrategyData = {
           "@type": "WebPage",
           "@id": "https://remaxforge.com/nellore/#webpage",
           "url": "https://remaxforge.com/nellore/",
-          "name": "Flange Supplier in Nellore | Flanges Manufacturer",
+          "name": "Flange Supplier in Nellore | Flanges Manufacturer | Remax",
           "description": "Flanges for Nellore power plants, Krishnapatnam port, seafood processors and the Ramayapatnam refinery supply chain. NACE, LF2 and alloy grades.",
           "isPartOf": {
             "@id": "https://remaxforge.com/#website"
@@ -1781,7 +1781,7 @@ export const cityStrategyData = {
     },
     "name": "Kurnool",
     "canonical": "https://remaxforge.com/kurnool/",
-    "title": "Flange Supplier in Kurnool | Flanges Manufacturer",
+    "title": "Flange Supplier in Kurnool | Flanges Manufacturer | Remax",
     "meta_desc": "Flanges for Kurnool pumped storage, lift irrigation, solar parks and cement plants. Large-bore, AWWA, EN and IS drilling. Written quotes by email.",
     "h1": "Flange Supplier in Kurnool",
     "subline": "Flanges manufacturer in Mumbai supplying pumped-storage, irrigation, renewable and industrial projects around Kurnool.",
@@ -1792,7 +1792,7 @@ export const cityStrategyData = {
           "@type": "WebPage",
           "@id": "https://remaxforge.com/kurnool/#webpage",
           "url": "https://remaxforge.com/kurnool/",
-          "name": "Flange Supplier in Kurnool | Flanges Manufacturer",
+          "name": "Flange Supplier in Kurnool | Flanges Manufacturer | Remax",
           "description": "Flanges for Kurnool pumped storage, lift irrigation, solar parks and cement plants. Large-bore, AWWA, EN and IS drilling. Written quotes by email.",
           "isPartOf": {
             "@id": "https://remaxforge.com/#website"

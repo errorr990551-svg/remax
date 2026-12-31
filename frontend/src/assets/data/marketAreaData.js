@@ -5081,7 +5081,7 @@ export const marketAreaData = {
     "primaryKeyword": "flange manufacturer in muzaffarpur",
     "secondaryKeywords": "flange manufacturer in Muzaffarpur; forged fittings supplier Muzaffarpur; ASME B16.5 flanges Muzaffarpur; pipe fittings Muzaffarpur; pipe flanges Muzaffarpur",
     "meta": {
-      "title": "Flange Manufacturer & Supplier for Muzaffarpur | Remax Forge",
+      "title": "Flange Manufacturer & Supplier for Muzaffarpur | Remax",
       "description": "Flanges & forged fittings for Muzaffarpur's food & agro and power & boiler units: SS 304/316, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Muzaffarpur; forged fittings supplier Muzaffarpur; ASME B16.5 flanges Muzaffarpur; pipe fittings Muzaffarpur; pipe flanges Muzaffarpur"
     },
@@ -7318,7 +7318,7 @@ export const marketAreaData = {
     "primaryKeyword": "flange manufacturer in gandhinagar",
     "secondaryKeywords": "flange manufacturer in Gandhinagar; forged fittings supplier Gandhinagar; ASME B16.5 flanges Gandhinagar; pipe fittings Gandhinagar; forged fittings 3000# Gandhinagar",
     "meta": {
-      "title": "Flange Manufacturer & Supplier for Gandhinagar | Remax Forge",
+      "title": "Flange Manufacturer & Supplier for Gandhinagar | Remax",
       "description": "Flanges & forged fittings for Gandhinagar's water & utility and engineering units: A105, SS 304/316, ASME B16.5, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Gandhinagar; forged fittings supplier Gandhinagar; ASME B16.5 flanges Gandhinagar; pipe fittings Gandhinagar; forged fittings 3000# Gandhinagar"
     },
@@ -9221,7 +9221,7 @@ export const marketAreaData = {
     "primaryKeyword": "flange manufacturer in dharamshala",
     "secondaryKeywords": "flange manufacturer in Dharamshala; forged fittings supplier Dharamshala; ASME B16.5 flanges Dharamshala; pipe fittings Dharamshala; large bore flanges Dharamshala",
     "meta": {
-      "title": "Flange Manufacturer & Supplier for Dharamshala | Remax Forge",
+      "title": "Flange Manufacturer & Supplier for Dharamshala | Remax",
       "description": "Flanges & forged fittings for Dharamshala's water & utility and hydro power units. ASME B16.5/B16.11, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Dharamshala; forged fittings supplier Dharamshala; ASME B16.5 flanges Dharamshala; pipe fittings Dharamshala; large bore flanges Dharamshala"
     },
@@ -23209,8 +23209,8 @@ export const marketAreaData = {
     "primaryKeyword": "flange manufacturer in dimapur",
     "secondaryKeywords": "flange manufacturer in Dimapur; forged fittings supplier Dimapur; ASME B16.5 flanges Dimapur; pipe fittings Dimapur; forged fittings 3000# Dimapur",
     "meta": {
-      "title": "Flange Supplier in Dimapur, Nagaland | Remax Forge",
-      "description": "Flange Supplier in Dimapur: slip-on, blind and SS 304 flanges for Ganeshnagar food units and NIDC estate sheds. ASME B16.5, EN 1092-1, 3.1 MTC.",
+      "title": "Flange Supplier in Dimapur, Nagaland | ISO 9001 | Remax",
+      "description": "Flanges for Dimapur: SS 304, slip-on and blind flanges from an ISO 9001 maker in Mumbai, with 3.1 test certificates. Send sizes. Quote in 30 minutes.",
       "keywords": "flange manufacturer in Dimapur; forged fittings supplier Dimapur; ASME B16.5 flanges Dimapur; pipe fittings Dimapur; forged fittings 3000# Dimapur"
     },
     "banner": {
@@ -26103,7 +26103,7 @@ export const marketAreaData = {
     "primaryKeyword": "flange manufacturer in bhubaneswar",
     "secondaryKeywords": "flange manufacturer in Bhubaneswar; forged fittings supplier Bhubaneswar; ASME B16.5 flanges Bhubaneswar; pipe fittings Bhubaneswar; RTJ flanges Bhubaneswar",
     "meta": {
-      "title": "Flange Manufacturer & Supplier for Bhubaneswar | Remax Forge",
+      "title": "Flange Manufacturer & Supplier for Bhubaneswar | Remax",
       "description": "Flanges & forged fittings for Bhubaneswar's water & utility and refinery units. ASME B16.5/B16.11, EN 10204 3.1 MTC.",
       "keywords": "flange manufacturer in Bhubaneswar; forged fittings supplier Bhubaneswar; ASME B16.5 flanges Bhubaneswar; pipe fittings Bhubaneswar; RTJ flanges Bhubaneswar"
     },

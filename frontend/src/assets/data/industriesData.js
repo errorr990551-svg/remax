@@ -221,7 +221,7 @@ export const industriesData = {
     "name": "Power Generation Industry Flanges",
     "h1": "Pipe Flanges & Fittings for Power Generation",
     "metaTitle": "Power Plant Flange Supplier India | F11 F22 F91 Alloy Steel",
-    "metaDesc": "Flanges & fittings for power generation: thermal, nuclear-adjacent balance-of-plant, F11/F22/F91 alloy steel for high-temp steam service. Get a written quote.",
+    "metaDesc": "Flanges and fittings for power plants: F11, F22 and F91 alloy steel for steam lines, Class 150 to 2500, 3.1 test certificates. Get a written quote.",
     "overview": "Forged alloy steel flanges engineered for high-pressure, high-temperature (HPHT) main steam lines, superheater headers, feed-water piping, and balance-of-plant systems in thermal and CCGT power plants.",
     "challenges": [
       "Sustained high temperatures up to 650°C and steam pressures exceeding 170 bar",

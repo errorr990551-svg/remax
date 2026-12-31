@@ -8,8 +8,8 @@ const ButtWeldFittingsGuide = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Butt Weld Fittings: Types, B16.9 Standards & Grades Explained"
-        description="Elbows, tees, reducers and caps on one page: ASME B16.9 vs MSS SP-75, A234 WPB vs A403 vs A420, schedules and bevel prep, explained in plain words."
+        title="Butt Weld Fittings Guide: Types, Sizes, Grades | Remax"
+        description="Butt weld elbows, tees, reducers and caps explained: ASME B16.9 sizes, A234 WPB or A403 grades, schedules and bevels. Then send your list for a quote."
         keywords="Butt-Weld Fittings Specifications, ASTM A234 WPB fittings, Post-Weld Heat Treatment (PWHT), ASME B31.3 welding standards, NDE for pipe fittings, Remax quality verification"
       />
       

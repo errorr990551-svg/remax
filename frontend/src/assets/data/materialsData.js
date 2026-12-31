@@ -5,7 +5,7 @@ export const materialsData = {
     "slug": "carbon-steel-flanges",
     "name": "Carbon Steel Flanges (A105 / A350 LF2)",
     "h1": "Carbon Steel Flanges — ASTM A105 & A350 LF2 Manufacturer",
-    "metaTitle": "Carbon Steel Flange Manufacturer | ASTM A105, A350 LF2 India",
+    "metaTitle": "Carbon Steel Flanges Manufacturer: A105, LF2 | Remax",
     "metaDesc": "Carbon steel flange manufacturer, Mumbai. ASTM A105 (ambient/elevated temp) & A350 LF2 (low-temp, Charpy tested). All flange types, Class 150-2500.",
     "unsNumber": "K03504 (A105) / K03011 (A350 LF2)",
     "governingStandard": "ASTM A105 / ASME SA-105 & ASTM A350 LF2 / ASME SA-350",
@@ -356,8 +356,8 @@ export const materialsData = {
     "slug": "stainless-steel-316-flanges",
     "name": "Stainless Steel 316/316L Flanges",
     "h1": "Stainless Steel 316/316L Flanges — ASTM A182 F316/F316L",
-    "metaTitle": "SS 316/316L Flanges: A182 F316 vs F316L, Class 150-2500",
-    "metaDesc": "ASTM A182 F316, F316L and dual-certified 316/316L flanges in every flange type, Class 150-2500, 3.1 MTC. Which grade to order, and when to move to duplex.",
+    "metaTitle": "SS 316 & 316L Flanges Manufacturer | ASTM A182 | Remax",
+    "metaDesc": "SS 316, 316L and dual-certified flanges to ASTM A182, Class 150 to 2500. ISO 9001 maker in Mumbai, 3.1 test certificate, export. Quote in 30 minutes.",
     "unsNumber": "S31600 (316) / S31603 (316L)",
     "governingStandard": "ASTM A182 / ASME SA-182 Grade F316 / F316L",
     "chemicalComposition": [
@@ -499,7 +499,7 @@ export const materialsData = {
     "name": "Stainless Steel 321/347 Flanges",
     "h1": "Stainless Steel 321/347 Flanges — Stabilized Grades",
     "metaTitle": "SS 321 347 Flange Manufacturer India | Stabilized Grades",
-    "metaDesc": "SS 321/347 flange manufacturer, Mumbai. Ti/Nb-stabilized for high-temp welded service, refinery furnace outlet piping. Class 150-2500. Get a written quote.",
+    "metaDesc": "SS 321 and 347 flanges from a Mumbai manufacturer: Ti and Nb stabilised for hot welded service and refinery furnace piping. Class 150-2500. Get a quote.",
     "unsNumber": "S32100 (321) / S34700 (347)",
     "governingStandard": "ASTM A182 / ASME SA-182 Grade F321 / F347",
     "chemicalComposition": [

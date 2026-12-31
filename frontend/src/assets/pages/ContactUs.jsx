@@ -14,7 +14,7 @@ const ContactUs = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Contact Remax Forge | Fittings & Flanges Manufacturer"
+        title="Contact a Flange & Fittings Manufacturer, Mumbai | Remax"
         description="Request a quote for flanges and forged fittings from Remax Forge & Fittings, Mumbai. Send your requirement online for a written reply."
         keywords="Remax Forge Contact Number, Forged Fittings Supplier Mumbai, Flange Manufacturer Address India, Industrial Fittings Sales Email, Remax Forge Bhuleshwar Mumbai, Custom Forging Quote, Pipe Fittings Exporter Contact."
       />

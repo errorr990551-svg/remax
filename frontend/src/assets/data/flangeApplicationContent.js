@@ -156,7 +156,7 @@ export const flangeApplicationContent = {
 
   '/products/flanges/spectacle-blind-flange-for-power-generation/': {
     title: 'Spectacle Blind for Power Plants | ASME B16.48 | Remax',
-    description: 'Spectacle blinds, paddle blanks and spacers for power plant isolation, to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.',
+    description: 'Spectacle blinds, paddle blanks and spacers for power plants to ASME B16.48, Class 150–2500, in A105, A516, F11, F22 and F91. 3.1 MTC. Get a quote.',
     intro: 'Spectacle blinds (figure-8 blanks), paddle blanks and spacers made to ASME B16.48 for positive isolation of steam, feedwater, fuel gas and auxiliary systems in power plants, supplied in carbon steel and Cr-Mo grades to match the flanges they sit between.',
     sections: [
       {
@@ -212,7 +212,7 @@ export const flangeApplicationContent = {
 
   '/products/flanges/spectacle-blind-flange-for-petrochemical/': {
     title: 'Spectacle Blind for Petrochemical Plants | Remax Forge',
-    description: 'Spectacle blinds, paddle blanks and spacers for petrochemical isolation and turnarounds. ASME B16.48, Class 150–2500, RF/RTJ, A105, LF2, NACE. Get a quote.',
+    description: 'Spectacle blinds, paddle blanks and spacers for petrochemical isolation and shutdowns. ASME B16.48, Class 150–2500, RF or RTJ, A105, LF2. Get a quote.',
     intro: 'Spectacle blinds, paddle blanks and spacers to ASME B16.48 for positive isolation in petrochemical units, used at vessel entries, battery limits, turnarounds and hydrotest break points. Supplied in Classes 150 to 2500, RF or RTJ, in carbon, low-temperature, stainless and sour-service grades.',
     sections: [
       {
@@ -319,7 +319,7 @@ export const flangeApplicationContent = {
 
   '/products/flanges/lap-joint-flange-for-water-infrastructure/': {
     title: 'Lap Joint Flange for Water Pipelines | Remax Forge',
-    description: 'Lap joint flanges for water treatment and desalination piping: carbon steel backing flange with SS316L or duplex stub end. ASME B16.5 / EN 1092-1. Get a quote.',
+    description: 'Lap joint flanges for water treatment and desalination: carbon steel backing flange with SS316L or duplex stub end, ASME B16.5 or EN 1092-1. Get a quote.',
     intro: 'Lap joint backing flanges for stainless steel water piping in water treatment, desalination, pumping stations and process water systems. A carbon steel backing flange is paired with a stainless or duplex stub end, so the wetted material stays corrosion-resistant while the flange costs less.',
     sections: [
       {
@@ -371,7 +371,7 @@ export const flangeApplicationContent = {
 
   '/products/flanges/blind-flange-for-water-infrastructure/': {
     title: 'Blind Flange for Water Pipelines | Remax Forge',
-    description: 'Blind flanges for water mains, treatment plants and desalination: ASME B16.5/B16.47, EN 1092-1, flat or raised face, A105, SS316L, duplex. 3.1 MTC. Get a quote.',
+    description: 'Blind flanges for water mains, treatment plants and desalination: ASME B16.5, B16.47 or EN 1092-1, A105, SS316L, duplex. 3.1 MTC. Get a written quote.',
     intro: 'Blind flanges for water transmission mains, treatment plants, pumping stations and desalination plants: end closures, future tie-in points and hydrotest blanks, forged to ASME B16.5, B16.47 or EN 1092-1 drilling in carbon steel, stainless and duplex grades.',
     sections: [
       {

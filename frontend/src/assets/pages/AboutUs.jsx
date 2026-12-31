@@ -9,8 +9,8 @@ const AboutUs = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="About Remax Forge & Fittings | Flange Manufacturer, Mumbai"
-        description="ISO 9001:2015 certified manufacturer of flanges and forged and buttweld fittings in Mumbai. EN 10204 3.1 MTC with every order. Send an RFQ for a written quote."
+        title="About Us: Flange Manufacturer in Mumbai | Remax Forge"
+        description="ISO 9001:2015 certified maker of flanges, forged and butt weld fittings in Mumbai. EN 10204 3.1 certificate with every order. Send your list for a quote."
         keywords="Industrial Pipe Fittings Manufacturer, Remax Forge History, Forging Industry Experts India, ISO 9001 Certified Forging Company, Metal Manufacturing Experience, Global Fittings Exporter, Precision Engineering Company Mumbai."
       />
       {/* Breadcrumb Header */}

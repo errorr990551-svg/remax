@@ -8,8 +8,8 @@ const StainlessSteelGrades = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="SS 304 vs 316 vs 316L vs Duplex: Which Grade Should You Use?"
-        description="The wrong grade pits or cracks in service. Compare 304, 316, 316L and duplex on corrosion, chlorides, pressure and cost, and see which one suits your line."
+        title="SS 304 vs 316 vs 316L vs Duplex: Which Grade to Use?"
+        description="The wrong grade pits or cracks in service. Compare 304, 316, 316L and duplex on corrosion, chlorides, pressure and cost, and see which suits your line."
         keywords="Stainless Steel Grades for Pipe Fittings, SS 304 vs 316 fittings, industrial grade stainless steel, corrosion resistance in piping, austenitic stainless steel properties, Remax Forge & Fittings materials"
       />
       

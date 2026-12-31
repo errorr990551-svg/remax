@@ -8,7 +8,7 @@ const WeightChart = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m)"
+        title="Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m) | Remax"
         description="Weight formulas for stainless and carbon steel pipe, sheet, plate, round, hex and square bar, plus copper, lead and aluminium, with worked examples."
         keywords="Pipe Weight Calculation Formula, Stainless Steel Sheet Weight Chart, Steel Round Bar Weight Calculator, Metal Weight Formula per Meter, Carbon Steel Plate Weight, Tensile Strength Conversion Table, Remax Forge Technical Tools, Industrial Metal Weight Chart Mumbai."
       />

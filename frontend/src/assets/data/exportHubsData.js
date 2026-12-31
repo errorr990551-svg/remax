@@ -26,7 +26,7 @@ export const exportHubsData = {
     "url": "/export/saudi-arabia/",
     "h1": "Flange Supplier & Exporter to Saudi Arabia | Remax Forge",
     "metaTitle": "Flange Supplier Saudi Arabia | ASME B16.5 | Remax Forge",
-    "metaDescription": "Forged flanges shipped to Saudi Arabia: Weld Neck, Slip On, Blind, Socket Weld. ASME B16.5, SASO & Aramco specs, EN 10204 3.1 MTC, factory-direct from Mumbai.",
+    "metaDescription": "Forged flanges shipped from Mumbai to Saudi Arabia: weld neck, slip-on, blind, socket weld. ASME B16.5, EN 10204 3.1 certificates. Quote in 30 minutes.",
     "keywords": "flange supplier saudi arabia; flange manufacturer serving saudi arabia; flange exporter to saudi arabia; flange wholesaler saudi arabia",
     "linksDownTo": "117 city pages"
   },

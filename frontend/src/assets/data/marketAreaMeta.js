@@ -73,7 +73,7 @@ export const marketAreaMeta = {
     "description": "Flanges & forged fittings for Bhagalpur's textile and power & boiler units: SS 304, A105, ASME B16.5, EN 10204 3.1 MTC."
   },
   "muzaffarpur": {
-    "title": "Flange Manufacturer & Supplier for Muzaffarpur | Remax Forge",
+    "title": "Flange Manufacturer & Supplier for Muzaffarpur | Remax",
     "description": "Flanges & forged fittings for Muzaffarpur's food & agro and power & boiler units: SS 304/316, ASME B16.5, EN 10204 3.1 MTC."
   },
   "darbhanga": {
@@ -101,7 +101,7 @@ export const marketAreaMeta = {
     "description": "Flanges & forged fittings for Durg's engineering and steel & metals units: A105, SS 304/316, ASME B16.5, EN 10204 3.1 MTC."
   },
   "gandhinagar": {
-    "title": "Flange Manufacturer & Supplier for Gandhinagar | Remax Forge",
+    "title": "Flange Manufacturer & Supplier for Gandhinagar | Remax",
     "description": "Flanges & forged fittings for Gandhinagar's water & utility and engineering units: A105, SS 304/316, ASME B16.5, EN 10204 3.1 MTC."
   },
   "ahmedabad": {
@@ -125,7 +125,7 @@ export const marketAreaMeta = {
     "description": "Flanges & forged fittings for Shimla's water & utility and hydro power units. ASME B16.5/B16.11, EN 10204 3.1 MTC."
   },
   "dharamshala": {
-    "title": "Flange Manufacturer & Supplier for Dharamshala | Remax Forge",
+    "title": "Flange Manufacturer & Supplier for Dharamshala | Remax",
     "description": "Flanges & forged fittings for Dharamshala's water & utility and hydro power units. ASME B16.5/B16.11, EN 10204 3.1 MTC."
   },
   "solan": {
@@ -301,8 +301,8 @@ export const marketAreaMeta = {
     "description": "Flange Supplier in Serchhip: threaded, slip-on and Class 150 flanges for water, public works and Thenzawl projects. ASME B16.5, EN 1092-1, 3.1 MTC."
   },
   "dimapur": {
-    "title": "Flange Supplier in Dimapur, Nagaland | Remax Forge",
-    "description": "Flange Supplier in Dimapur: slip-on, blind and SS 304 flanges for Ganeshnagar food units and NIDC estate sheds. ASME B16.5, EN 1092-1, 3.1 MTC."
+    "title": "Flange Supplier in Dimapur, Nagaland | ISO 9001 | Remax",
+    "description": "Flanges for Dimapur: SS 304, slip-on and blind flanges from an ISO 9001 maker in Mumbai, with 3.1 test certificates. Send sizes. Quote in 30 minutes."
   },
   "kohima": {
     "title": "Flange Supplier in Kohima, Nagaland | Remax Forge",
@@ -337,7 +337,7 @@ export const marketAreaMeta = {
     "description": "Flanges & forged fittings for Cuttack's steel & metals and engineering units: A105, SS 304/316, ASME B16.5, EN 10204 3.1 MTC."
   },
   "bhubaneswar": {
-    "title": "Flange Manufacturer & Supplier for Bhubaneswar | Remax Forge",
+    "title": "Flange Manufacturer & Supplier for Bhubaneswar | Remax",
     "description": "Flanges & forged fittings for Bhubaneswar's water & utility and refinery units. ASME B16.5/B16.11, EN 10204 3.1 MTC."
   },
   "bathinda": {

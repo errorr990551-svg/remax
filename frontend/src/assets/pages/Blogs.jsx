@@ -203,7 +203,7 @@ const Blogs = () => {
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
         title="Industrial Blogs & Guides | Remax Forge & Fittings"
-        description="Explore technical engineering guides on flanges, forged fittings, IBR compliance, metallurgy (A105, Duplex), and ASME B16.5 pressure classes from Remax Forge."
+        description="Guides for buyers of flanges and pipe fittings: pressure classes, materials, IBR papers, test certificates and standards, from a Mumbai manufacturer."
       />
       
       {/* Breadcrumb Header */}

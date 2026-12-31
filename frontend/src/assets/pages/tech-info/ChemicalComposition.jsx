@@ -89,8 +89,8 @@ const ChemicalComposition = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags
-        title="Steel Chemical Composition Chart: SS, Duplex, A105, F22"
-        description="Chemical composition of stainless steel 304/316L/321, duplex F51/F53/F55, A105, A350 LF2, A234 WPB and alloy F11/F22/F91, with PREN and element guide."
+        title="Chemical Composition Chart: SS 304, 316, Duplex, A105, F22"
+        description="Chemical composition of SS 304, 316L, 321, duplex F51 and F53, A105, LF2, WPB, F11, F22 and F91 in one chart. Check your test certificate line by line."
       />
       {/* Breadcrumb Header */}
       <div className="bg-[#0F172A] text-white py-12">

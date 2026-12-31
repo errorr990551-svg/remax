@@ -95,8 +95,8 @@ const CareerPage = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Careers at Remax Forge & Fittings | Job Openings Mumbai"
-        description="Join the engineering and forging team at Remax Forge & Fittings. Current job vacancies in production, CNC machining, sales engineering, and quality control."
+        title="Careers and Job Openings in Mumbai | Remax Forge"
+        description="Work with a flange and forged fittings maker in Mumbai. Openings in production, CNC machining, sales engineering and quality control. Send your CV online."
         keywords="Remax Forge Careers, Jobs in Mumbai, Engineering Jobs, Sales Executive Forging Industry, CNC Machinist Jobs"
       />
       

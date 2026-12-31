@@ -10,8 +10,8 @@ const FlangePressureClassGuide = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Flange Pressure Class Chart: 150 to 2500 Ratings Explained"
-        description="ASME B16.5 flange classes 150 to 2500: pressure-temperature ratings, A105 derating worked example, hydrostatic test pressures, and why class is not PN."
+        title="Flange Pressure Rating Chart: Class 150 to 2500 in Bar, PSI"
+        description="How many bar is Class 150, 300, 600, 900, 1500 or 2500? Pressure in bar and psi from 38 to 400 °C for carbon and stainless flanges, and the nearest PN."
         keywords="Flange pressure classes, ASME B16.5 pressure ratings, Class 150 vs Class 300, 600# flange pressure limit, flange pressure temperature derating"
       />
       
