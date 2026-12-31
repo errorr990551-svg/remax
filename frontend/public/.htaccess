@@ -95,7 +95,8 @@ ErrorDocument 410 /404.html
   # The home page points AI assistants to the site overview and to its Markdown copy
   <IfModule mod_setenvif.c>
     SetEnvIf Request_URI "^/(index\.html)?$" HOME_PAGE
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=HOME_PAGE
+    # Single quotes outside: the live server (LiteSpeed) would send \" with its backslash.
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"' env=HOME_PAGE
   </IfModule>
 
   # The Markdown copies are for AI assistants. Search engines index the pages themselves.
