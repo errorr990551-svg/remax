@@ -21,7 +21,8 @@ export const H3 = ({ children }) => <h3 className="text-xl font-bold text-[#0F17
 const cellPad = (cols) => (cols > 3 ? 'px-2.5 sm:px-3' : 'px-1.5 first:pl-2.5 sm:px-3 sm:first:pl-3');
 
 // head: column titles. rows: arrays of cells; the first cell of each row is its heading.
-export const Tbl = ({ label, head, rows, note }) => (
+// narrow: for tables of short numbers with many columns, so that they all fit on a desktop screen.
+export const Tbl = ({ label, head, rows, note, narrow = false }) => (
   <div className="py-2">
     {head.length > 3 && <p className="mb-2 text-sm text-slate-600 sm:hidden">Swipe sideways to see every column.</p>}
     <div className="overflow-x-auto rounded-lg border border-slate-300" tabIndex={0} role="region" aria-label={label}>
@@ -29,7 +30,7 @@ export const Tbl = ({ label, head, rows, note }) => (
         <caption className="sr-only">{label}</caption>
         <thead className="bg-[#0F172A] text-white">
           {/* Up to three columns must fit a 360 px phone; wider tables scroll, and the hint above says so. */}
-          <tr>{head.map((h, i) => <th key={i} scope="col" className={`${cellPad(head.length)} py-3 font-semibold align-bottom ${head.length > 3 ? 'min-w-[7.5rem]' : 'min-w-[5.5rem] sm:min-w-[7.5rem]'}`}>{h}</th>)}</tr>
+          <tr>{head.map((h, i) => <th key={i} scope="col" className={`${cellPad(head.length)} py-3 font-semibold align-bottom ${narrow ? 'min-w-[4.6rem] first:min-w-[7rem]' : head.length > 3 ? 'min-w-[7.5rem]' : 'min-w-[5.5rem] sm:min-w-[7.5rem]'}`}>{h}</th>)}</tr>
         </thead>
         <tbody>
           {rows.map((r, i) => (

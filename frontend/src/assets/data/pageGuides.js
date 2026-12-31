@@ -79,21 +79,29 @@ export const pageGuides = {
     ],
   },
   '/blogs/flange-pressure-class-guide/': {
+    faqTitle: 'Questions buyers ask about flange classes',
     sections: [
       { h2: 'Choosing a class in four steps', list: [
-        'Find the material group of the flange grade in ASME B16.5. A105 carbon steel is Group 1.1; stainless and alloy grades sit in other groups with their own ratings.',
+        'Find the material group of the flange grade in ASME B16.5. A105 carbon steel is Group 1.1, F316 is Group 2.2 and F316L is Group 2.3.',
         'Take the design temperature of the line, not the normal operating temperature.',
-        'Read the rating for each class at that temperature in the table for your material group.',
-        'Pick the lowest class whose rating is at or above the design pressure, then check that valves and equipment nozzles on the line use the same class.'] },
-      { h2: 'Worked example: A105 at 200°C', paras: [
-        'A line in A105 has a design pressure of 30 bar at 200°C. At 200°C, Class 150 for Group 1.1 is rated at 13.8 bar, which is too low. Class 300 is rated at 43.8 bar, which covers 30 bar. The flange is Class 300 even though 30 bar would look like a "low" pressure at ambient temperature.',
-        'If the same line ran in 316 stainless, the result could differ because stainless grades have different ratings. Check the table for the group of the grade you actually order.'] },
-      { h2: 'Pressure class and PN are not interchangeable', paras: [
-        'EN 1092-1 PN ratings and ASME classes are sometimes listed side by side, for example Class 150 next to PN20 and Class 300 next to PN50, but the flanges have different drilling and dimensions. A PN16 flange will not bolt to a Class 150 flange. When a project mixes European and American equipment, state both standards on the RFQ so adaptors or the right drilling are quoted.'] },
+        'Read the rating for each class at that temperature in the table for your material.',
+        'Pick the lowest class whose rating is at or above the design pressure. Then check that the valves and equipment nozzles on the line use the same class.'] },
+      { h2: 'Worked example: 30 bar at 200 °C', paras: [
+        'In A105, Class 150 is rated at 13.8 bar at 200 °C, which is too low. Class 300 is rated at 43.8 bar, so the flange is Class 300.',
+        'In F316, Class 300 is rated at 35.7 bar, which still covers 30 bar. In F316L it is only 29.2 bar, so Class 300 is not enough and the next common class is 600. Flanges certified to both 316 and 316L can use the higher 316 rating, which is why many buyers ask for dual certification.'] },
+      { h2: 'ASME class and PN flanges do not bolt together', paras: [
+        'A PN 16 flange does not fit a Class 150 flange of the same pipe size, even though the pressures look close. The bolt circle, the number of bolts and the outside diameter differ. If a project mixes European and American equipment, name both standards in the enquiry so that the right drilling or an adaptor is quoted.'],
+        links: [['/standards/en-1092-1/', 'EN 1092-1 flange sizes (PN 6 to PN 100)'], ['/tech-info/dimensions/', 'ASME B16.5 flange dimensions chart']] },
     ],
     faqs: [
-      { q: 'Is there a flange pressure-temperature rating chart?', a: 'Yes. ASME B16.5 gives a pressure-temperature table for each material group and class; the table above shows the A105 (Group 1.1) values at key temperatures. Stainless and alloy grades sit in other groups with their own ratings.' },
-      { q: 'Does a Class 150 flange hold 150 psi?', a: 'No. The class is a designation, not the working pressure. An A105 Class 150 flange is rated at about 285 psi at ambient temperature, and the rating falls as the temperature rises.' },
+      { q: 'What is the pressure rating of a Class 150 flange in bar?', a: 'A Class 150 flange in A105 carbon steel is rated at 19.6 bar (285 psi) up to 38 °C. The rating falls to 13.8 bar at 200 °C and 6.5 bar at 400 °C. In 316 stainless steel it starts at 19.0 bar.' },
+      { q: 'What is the pressure rating of a Class 300 flange in bar?', a: 'Class 300 in A105 carbon steel is rated at 51.1 bar (740 psi) up to 38 °C, 43.8 bar at 200 °C and 34.7 bar at 400 °C.' },
+      { q: 'What is the pressure rating of a Class 1500 flange in bar?', a: 'Class 1500 in A105 carbon steel is rated at 255.3 bar (3,705 psi) up to 38 °C, 219.0 bar at 200 °C and 173.6 bar at 400 °C.' },
+      { q: 'What is the pressure rating of a Class 2500 flange in bar?', a: 'Class 2500 in A105 carbon steel is rated at 425.5 bar (6,170 psi) up to 38 °C, 365.0 bar at 200 °C and 289.3 bar at 400 °C. It is the highest class in ASME B16.5.' },
+      { q: 'What is the PN equivalent of an ASME flange class?', a: 'ISO 7005-1 names the ASME classes PN 20 (Class 150), PN 50 (300), PN 110 (600), PN 150 (900), PN 260 (1500) and PN 420 (2500). These are not the same as EN 1092-1 flanges such as PN 16 or PN 40, which have different bolt holes.' },
+      { q: 'Does a Class 150 flange hold 150 psi?', a: 'It holds more than that at normal temperature. The class is only a name. An A105 Class 150 flange is rated at 285 psi up to 100 °F, and the rating drops below 150 psi above about 570 °F (300 °C).' },
+      { q: 'Can you bolt a Class 150 flange to a Class 300 flange?', a: 'No. The bolt circle is different at every size, and in most sizes the number of bolts as well. An NPS 2 flange has 4 bolts in Class 150 and 8 bolts in Class 300.' },
+      { q: 'Why is Class 400 so rare?', a: 'Up to NPS 3-1/2 there is no separate Class 400 flange: B16.5 uses the Class 600 dimensions. In larger sizes most plants go straight to Class 600, so that they stock one class less.' },
     ],
   },
   '/tech-info/mechanical-properties/': {

@@ -1,10 +1,45 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Home, ChevronRight, Clock, User, Gauge, ShieldCheck, CheckCircle2 } from 'lucide-react';
+import { Home, ChevronRight, Clock, User } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
-import TrustBar from '../../components/common/TrustBar.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
+import { A, H3, P, QuoteButton, Tbl } from '../../components/common/BuyerGuide.jsx';
+import { CLASSES, PT } from '../../data/flangeTools.js';
+
+// Ratings come from the same ASME B16.5 tables as the rating checker. The first row covers -29 to 38 °C (-20 to 100 °F).
+const pick = (list, temp, first) => (temp === first ? list[0] : list.find((r) => r[0] === temp)).slice(1);
+const bar = (group, c) => pick(PT[group].bar, c, 38).map((v) => v.toFixed(1));
+const psi = (group, f) => pick(PT[group].psi, f, 100);
+const BAR_TEMPS = [38, 50, 100, 150, 200, 250, 300, 350, 400];
+const PSI_TEMPS = [100, 200, 300, 400, 500, 600, 700, 750, 800];
+
+// Class: [name in ISO 7005-1, EN 1092-1 flange with the nearest pressure]
+const PN = {
+  150: ['PN 20', 'PN 16 or PN 25'], 300: ['PN 50', 'PN 40 or PN 63'], 400: ['-', 'PN 63'], 600: ['PN 110', 'PN 100'],
+  900: ['PN 150', 'PN 160'], 1500: ['PN 260', 'PN 250'], 2500: ['PN 420', 'PN 400'],
+};
+
+const USES = [
+  [150, 'It is the usual class for cooling water, air, low-pressure steam and tank connections. It loses the most with heat: a line at 16 bar and 200 °C already needs Class 300.'],
+  [300, 'It is common on steam, hot oil and refinery lines. Many plants use it as the lowest class for hydrocarbons, because the flange is stiffer and the joint stays tight more easily.'],
+  [600, 'It is used for high-pressure steam, gas transmission and boiler feed water. Slip-on flanges are still made in this class, but most specifications ask for weld neck.'],
+  [900, 'In NPS 1/2 to 2-1/2 there is no separate Class 900 flange: B16.5 uses the Class 1500 dimensions, so order Class 1500 in those sizes. Ring joint (RTJ) faces become common from here on.'],
+  [1500, 'It is used on wellhead lines, hydrocrackers and high-pressure boilers. Slip-on and threaded flanges stop at NPS 2-1/2 in this class, so larger sizes are weld neck or blind.'],
+  [2500, 'It is the highest class in ASME B16.5 and stops at NPS 12. There are no slip-on or socket weld flanges in Class 2500. Order weld neck or blind, usually with an RTJ face.'],
+];
+
+const H2 = ({ id, children }) => <h2 id={id} className="text-2xl font-bold text-[#0F172A] pt-6 pb-2 border-b border-slate-200 scroll-mt-28">{children}</h2>;
+
+const RatingBar = ({ group, name }) => (
+  <Tbl
+    narrow
+    label={`ASME B16.5 pressure ratings in bar for ${name} by temperature`}
+    head={[name, ...CLASSES.map((c) => `Class ${c}`)]}
+    rows={BAR_TEMPS.map((c) => [c === 38 ? '-29 to 38 °C' : `${c} °C`, ...bar(group, c)])}
+    note={`Ratings in bar, ASME B16.5 material group ${group}.`}
+  />
+);
 
 const FlangePressureClassGuide = () => {
   return (
@@ -29,11 +64,11 @@ const FlangePressureClassGuide = () => {
             ASME B16.5 Engineering Reference
           </div>
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            Flange Pressure Classes Explained: Complete Guide to Class 150, 300, 600, 900, 1500 & 2500#
+            Flange Pressure Class Guide: Class 150 to 2500 Ratings in Bar and PSI
           </h1>
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Piping Applications Group</span>
-            <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME B16.5 / B16.47</span>
+            <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> ASME B16.5</span>
           </div>
           <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
@@ -42,160 +77,75 @@ const FlangePressureClassGuide = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
         <div className="bg-white rounded-2xl shadow-lg p-6 md:p-12">
           
-          <div className="prose prose-slate max-w-none">
-            <p className="text-lg text-slate-700 leading-relaxed font-medium mb-6">
-              A common misconception among beginner piping designers is that a "Class 150#" or "Class 300#" flange has an operating limit of exactly 150 psi or 300 psi. Under <strong>ASME B16.5</strong>, a flange's pressure class is a dimensionless designation representing a standardized envelope of <strong>pressure-temperature (P-T) ratings</strong>. The actual maximum allowable working pressure (MAWP) depends on operating temperature and alloy metallurgy.
-            </p>
+          <div className="space-y-5 text-slate-700 leading-relaxed">
+            <P>
+              <strong>The class number is not the pressure.</strong> A Class 300 flange in A105 carbon steel is rated at 51.1 bar (740 psi) up to 38 °C, and the rating falls as the line gets hotter. The rating also depends on the material. The tables below come from ASME B16.5 and cover flanges from NPS 1/2 to 24.
+            </P>
 
-            <TrustBar className="my-8" />
+            <H2 id="chart">Flange class to bar, psi and PN</H2>
+            <Tbl
+              label="Flange pressure class in bar and psi at 38 °C with PN equivalent"
+              head={['Class', 'Bar at 38 °C (A105)', 'PSI at 100 °F (A105)', 'Bar at 38 °C (F316)', 'PN name in ISO 7005-1', 'Closest EN 1092-1 flange']}
+              rows={CLASSES.map((c, i) => [`Class ${c}`, bar('1.1', 38)[i], psi('1.1', 100)[i].toLocaleString('en-US'), bar('2.2', 38)[i], PN[c][0], PN[c][1]])}
+              note="PN 20, 50, 110, 150, 260 and 420 are only other names for the ASME classes. Flanges with an EN 1092-1 PN number have different bolt holes and do not bolt to an ASME flange."
+            />
+            <QuoteButton product="ASME B16.5 Flanges" message="Flanges to ASME B16.5: class __, size NPS __, type __, grade __, facing RF / RTJ, qty __. Design pressure __ bar at __ °C" label="Get a quote for flanges" />
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              1. The Seven Standard ASME B16.5 Pressure Classes
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              ASME B16.5 standardizes flanges from NPS 1/2 through NPS 24 in seven primary pressure classes:
-            </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 my-6 not-prose text-center">
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs text-slate-500 uppercase font-semibold">Class</span>
-                <h4 className="text-xl font-extrabold text-[#D71920]">150#</h4>
-                <p className="text-xs text-slate-600 mt-1">Up to 285 psi ambient</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs text-slate-500 uppercase font-semibold">Class</span>
-                <h4 className="text-xl font-extrabold text-[#D71920]">300#</h4>
-                <p className="text-xs text-slate-600 mt-1">Up to 740 psi ambient</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs text-slate-500 uppercase font-semibold">Class</span>
-                <h4 className="text-xl font-extrabold text-[#D71920]">400#</h4>
-                <p className="text-xs text-slate-600 mt-1">Rarely specified</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs text-slate-500 uppercase font-semibold">Class</span>
-                <h4 className="text-xl font-extrabold text-[#D71920]">600#</h4>
-                <p className="text-xs text-slate-600 mt-1">Up to 1480 psi ambient</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs text-slate-500 uppercase font-semibold">Class</span>
-                <h4 className="text-xl font-extrabold text-[#D71920]">900#</h4>
-                <p className="text-xs text-slate-600 mt-1">Up to 2220 psi ambient</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-                <span className="text-xs text-slate-500 uppercase font-semibold">Class</span>
-                <h4 className="text-xl font-extrabold text-[#D71920]">1500#</h4>
-                <p className="text-xs text-slate-600 mt-1">Up to 3705 psi ambient</p>
-              </div>
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 col-span-2 sm:col-span-1">
-                <span className="text-xs text-slate-500 uppercase font-semibold">Class</span>
-                <h4 className="text-xl font-extrabold text-[#D71920]">2500#</h4>
-                <p className="text-xs text-slate-600 mt-1">Up to 6170 psi ambient</p>
-              </div>
-            </div>
+            <H2 id="bar">Pressure rating in bar by temperature: A105 carbon steel</H2>
+            <P>These values also apply to A350 LF2, the usual low-temperature carbon steel. Values between two temperatures may be read in a straight line.</P>
+            <RatingBar group="1.1" name="A105 carbon steel" />
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              2. Temperature Derating: ASTM A105 Carbon Steel Example
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              As operating temperature increases, material yield strength drops. Consequently, the allowable pressure falls significantly below the ambient rating:
-            </p>
-            <div className="overflow-x-auto my-6 not-prose">
-              <table className="w-full text-sm text-left border border-slate-200 rounded-lg overflow-hidden">
-                <thead className="bg-[#0F172A] text-white">
-                  <tr>
-                    <th className="p-3">Operating Temp</th>
-                    <th className="p-3">Class 150# (psi)</th>
-                    <th className="p-3">Class 300# (psi)</th>
-                    <th className="p-3">Class 600# (psi)</th>
-                    <th className="p-3">Class 900# (psi)</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-200">
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">-29°C to 38°C (-20°F to 100°F)</td>
-                    <td className="p-3 font-bold text-emerald-700">285 psi</td>
-                    <td className="p-3 font-bold text-emerald-700">740 psi</td>
-                    <td className="p-3 font-bold text-emerald-700">1480 psi</td>
-                    <td className="p-3 font-bold text-emerald-700">2220 psi</td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">200°C (392°F)</td>
-                    <td className="p-3 text-slate-700">200 psi</td>
-                    <td className="p-3 text-slate-700">635 psi</td>
-                    <td className="p-3 text-slate-700">1270 psi</td>
-                    <td className="p-3 text-slate-700">1910 psi</td>
-                  </tr>
-                  <tr className="bg-white">
-                    <td className="p-3 font-semibold text-slate-800">300°C (572°F)</td>
-                    <td className="p-3 text-slate-700">140 psi</td>
-                    <td className="p-3 text-slate-700">570 psi</td>
-                    <td className="p-3 text-slate-700">1145 psi</td>
-                    <td className="p-3 text-slate-700">1715 psi</td>
-                  </tr>
-                  <tr className="bg-slate-50">
-                    <td className="p-3 font-semibold text-slate-800">400°C (752°F)</td>
-                    <td className="p-3 text-rose-700 font-medium">80 psi</td>
-                    <td className="p-3 text-rose-700 font-medium">490 psi</td>
-                    <td className="p-3 text-rose-700 font-medium">975 psi</td>
-                    <td className="p-3 text-rose-700 font-medium">1465 psi</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+            <H2 id="psi">Pressure rating in psi by temperature: A105 carbon steel</H2>
+            <Tbl
+              narrow
+              label="ASME B16.5 pressure ratings in psi for A105 carbon steel by temperature"
+              head={['Temperature', ...CLASSES.map((c) => `Class ${c}`)]}
+              rows={PSI_TEMPS.map((f) => [f === 100 ? 'up to 100 °F (38 °C)' : `${f} °F (${Math.round((f - 32) / 1.8)} °C)`, ...psi('1.1', f).map((v) => v.toLocaleString('en-US'))])}
+              note="Ratings in psi. A105 is allowed above 800 °F (425 °C) but not recommended for long use there, because the steel can turn brittle as graphite forms."
+            />
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              3. Hydrostatic Shell Test Pressures
-            </h2>
-            <p className="text-slate-600 leading-relaxed mb-4">
-              Under ASME B16.5 paragraph 7, finished flanges must be capable of withstanding a factory hydrostatic proof test conducted at <strong>1.5 times the 38°C (100°F) pressure rating</strong> rounded to the next higher 25 psi increment:
-            </p>
-            <ul className="list-disc pl-6 mb-6 space-y-2 text-slate-600">
-              <li>Class 150# Hydro Test: <strong>450 psi (31 bar)</strong></li>
-              <li>Class 300# Hydro Test: <strong>1125 psi (77 bar)</strong></li>
-              <li>Class 600# Hydro Test: <strong>2225 psi (153 bar)</strong></li>
-              <li>Class 900# Hydro Test: <strong>3350 psi (231 bar)</strong></li>
-              <li>Class 1500# Hydro Test: <strong>5575 psi (384 bar)</strong></li>
-              <li>Class 2500# Hydro Test: <strong>9275 psi (639 bar)</strong></li>
-            </ul>
+            <H2 id="stainless">Pressure rating in bar: stainless steel 316 and 316L</H2>
+            <P><strong>Stainless flanges are rated lower than carbon steel for most of the range, and 316L lower again.</strong> At 200 °C a Class 300 flange holds 43.8 bar in A105, 35.7 bar in F316 and 29.2 bar in F316L. If you change a line from carbon steel to 316L, check the class again.</P>
+            <RatingBar group="2.2" name="F316 stainless steel" />
+            <RatingBar group="2.3" name="F316L and F304L stainless steel" />
+            <P>For F304, F321, F347, duplex or alloy steel, use the <A to="/tech-info/flange-pressure-temperature-rating/">flange rating checker</A>. Enter the grade, the temperature and the pressure, and it shows the class you need.</P>
 
-            <h2 className="text-2xl font-bold text-[#0F172A] mt-10 mb-4 pb-2 border-b">
-              Frequently Asked Questions
-            </h2>
-            <div className="space-y-6 my-6 not-prose">
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">Can you bolt a Class 150 flange to a Class 300 flange?</h3>
-                <p className="text-sm text-slate-600">
-                  No. The bolt circle diameter (BCD), bolt hole size, and number of bolts differ completely between pressure classes to intentionally prevent mismatched connections in the field.
-                </p>
-              </div>
-              <div className="border border-slate-200 rounded-xl p-5 bg-white">
-                <h3 className="font-bold text-slate-900 mb-2">Why are Class 400 flanges almost never used?</h3>
-                <p className="text-sm text-slate-600">
-                  Historically, Class 400 was introduced as an intermediate rating, but piping engineers found it more practical and cost-effective to standardize on Class 600 to minimize warehouse spares and simplify inventory management.
-                </p>
-              </div>
-            </div>
+            <H2 id="classes">What each class is used for</H2>
+            {USES.map(([c, use]) => {
+              const i = CLASSES.indexOf(c);
+              return (
+                <React.Fragment key={c}>
+                  <H3>{`Class ${c} pressure rating in bar`}</H3>
+                  <P>
+                    <strong>{`Class ${c} is rated at ${bar('1.1', 38)[i]} bar (${psi('1.1', 100)[i].toLocaleString('en-US')} psi) in A105 up to 38 °C, ${bar('1.1', 200)[i]} bar at 200 °C and ${bar('1.1', 400)[i]} bar at 400 °C.`}</strong> {use}
+                  </P>
+                </React.Fragment>
+              );
+            })}
 
-            <PageGuide path="/blogs/flange-pressure-class-guide/" />
-            {/* CTAs */}
-            <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">
-              <h3 className="text-2xl font-bold mb-3">Order ASME B16.5 Flanges Across All Pressure Classes</h3>
-              <p className="text-slate-300 text-sm max-w-xl mx-auto mb-6">
-                Remax Forge manufactures Class 150# through 2500# forged flanges in size ranges from 1/2" to 48", fully hydro-tested and certified to EN 10204 3.1.
+            <H2 id="test">What pressure is used for the hydro test?</H2>
+            <P><strong>ASME B16.5 does not require loose flanges to be pressure tested by the maker.</strong> They are tested later, together with the pipe, when the finished line is hydro tested. B16.5 limits that test to 1.5 times the rating at 38 °C, rounded up to the next 1 bar or 25 psi. The 2025 edition raises the limit to 1.6 times, so check which edition your project names.</P>
+            <Tbl
+              label="Highest hydro test pressure for flanged joints at 1.5 times the A105 rating"
+              head={['Class', 'Test limit in bar', 'Test limit in psi']}
+              rows={CLASSES.map((c, i) => [`Class ${c}`, Math.ceil(bar('1.1', 38)[i] * 1.5 - 1e-6), (Math.ceil(psi('1.1', 100)[i] * 1.5 / 25 - 1e-6) * 25).toLocaleString('en-US')])}
+              note="For A105 flanges, worked out from the ratings above with the 1.5 times rule of the 2013 to 2020 editions. Your piping code sets the actual test pressure of the line."
+            />
+
+            <PageGuide path="/blogs/flange-pressure-class-guide/" bare />
+
+            <div className="rounded-xl bg-[#0F172A] p-6 text-white sm:p-8">
+              <h2 className="text-2xl font-bold mb-3">Send the pressure and temperature with your list</h2>
+              <p className="text-slate-300 mb-5 max-w-2xl">
+                We make forged flanges in Class 150 to 2500 with EN 10204 3.1 certificates. If you give the design pressure and temperature of the line, we can check the class against the grade before we quote.
               </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <Link to="/products/flanges/" className="bg-[#D71920] hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Explore Flanges Catalog
-                </Link>
-                <Link to="/tech-info/dimensions/" className="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors border border-slate-700">
-                  Flange Dimension Chart
-                </Link>
-                <Link to="/contact/" className="bg-white hover:bg-slate-100 text-slate-900 font-bold px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
-                  Request Pricing
-                </Link>
+              <QuoteButton product="Forged Flanges" message="Flanges: class __, size NPS __, type __, grade __, facing __, qty __. Design pressure __ bar at __ °C" label="Send your flange list" />
+              <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+                <Link to="/products/flanges/" className="underline underline-offset-2 hover:text-red-300">All flange types</Link>
+                <Link to="/tech-info/dimensions/" className="underline underline-offset-2 hover:text-red-300">Flange dimensions chart</Link>
+                <Link to="/tech-info/flange-pressure-temperature-rating/" className="underline underline-offset-2 hover:text-red-300">Rating checker</Link>
               </div>
             </div>
-
           </div>
         </div>
       </div>
