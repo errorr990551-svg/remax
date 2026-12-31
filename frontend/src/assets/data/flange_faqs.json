@@ -247,6 +247,18 @@
       "answer": "A spectacle blind is one piece, so the blind and spacer always stay together with the line and the position is visible from the web. A paddle blind (spade) and paddle spacer are two separate pieces that are swapped in and out. Paddle sets are lighter and are normally used in large sizes, typically above NPS 12 to 16, where a one-piece figure-8 becomes too heavy to handle."
     },
     {
+      "question": "How much does a spectacle blind weigh?",
+      "answer": "In carbon steel, a Class 150 spectacle blind weighs about 5.5 kg in NPS 6, 27 kg in NPS 12 and 128 kg in NPS 24. In Class 300 the same sizes weigh about 9.4 kg, 44 kg and 259 kg. These figures are worked out from the ASME B16.48 dimensions, so use them for lifting and freight planning. The table on this page has every size from NPS 1/2 to 24."
+    },
+    {
+      "question": "How thick is a spectacle blind?",
+      "answer": "ASME B16.48 sets the thickness by size and class. An NPS 6 raised face blind is 12.7 mm (0.50 inch) thick in Class 150, 15.7 mm (0.62 inch) in Class 300, 22.4 mm (0.88 inch) in Class 600 and 25.4 mm (1.00 inch) in Class 900. Ring joint (RTJ) blinds are thicker, because of the groove on each face."
+    },
+    {
+      "question": "What is a spec blind?",
+      "answer": "Spec blind is the short name for spectacle blind. It is a flat plate shaped like the number 8, with a solid disc at one end and an open ring at the other. It is bolted between two flanges and turned round to open or close the line."
+    },
+    {
       "question": "What standard covers spectacle blind dimensions?",
       "answer": "ASME B16.48 (Line Blanks) covers figure-8 blinds, paddle blanks and paddle spacers for Class 150, 300, 600, 900, 1500 and 2500, NPS 1/2 to 24, to fit ASME B16.5 flanges. It replaced the withdrawn API 590. Blank thickness for non-standard pressures can be calculated with ASME B31.3 para. 304.5.3."
     },

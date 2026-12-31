@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, Home, Download, AlertTriangle, 
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import { MaterialGradesTable, StandardsTable, FlangeFaceTypes, TestingInspection, DocumentsCertificates, SurfaceFinish, ExportMarkets, IndustriesApplications, WhyChooseRemax, HowToOrder, FlangeDimensionsTable, FlangeFAQs, RelatedFlanges } from '../../../components/products/flanges/FlangeCommonContent.jsx';
 import FlangeNicheUses from '../../../components/products/flanges/FlangeNicheUses.jsx';
+import { SpectacleBlindSizes, LineBlankTypes, SpectacleBlindSupply } from '../../../components/products/flanges/SpectacleBlindSizes.jsx';
 import SpectacleBlindVideo from '../../../components/products/flanges/SpectacleBlindVideo.jsx';
 import HeroQuote from '../../../components/common/HeroQuote.jsx';
 import CatalogueCta from '../../../components/common/CatalogueCta.jsx';
@@ -28,9 +29,10 @@ const SpectacleBlind = () => {
 
   const navItems = [
     { label: "Overview", target: "overview" },
-    { label: "Specifications", target: "specifications" },
+    { label: "Dimensions & Weights", target: "dimensions" },
+    { label: "Blind or Spacer", target: "types" },
     { label: "Material Grades", target: "materials" },
-    { label: "Dimensions", target: "dimensions" },
+    { label: "Supplier", target: "supplier" },
     { label: "How to Swing (Video)", target: "procedure" },
     { label: "Comparison", target: "comparison" },
     { label: "FAQ", target: "faq" }
@@ -111,7 +113,7 @@ const SpectacleBlind = () => {
               <li aria-current="page" className="text-[#f87171] font-medium">Spectacle Blind Flange</li>
             </ol>
           </nav>
-          <h1 className="text-xl md:text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">Spectacle Blind Flange Manufacturer — Figure-8 Blind to ASME B16.48</h1>
+          <h1 className="text-xl md:text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">Spectacle Blind Flange (Spec Blind) Manufacturer: Figure-8 Blinds to ASME B16.48</h1>
           <p className="mt-4 max-w-3xl text-slate-300 text-sm md:text-base leading-relaxed">
             Remax Forge manufactures spectacle blinds (figure-8 blinds) to ASME B16.48 in NPS ½" to 24", Class 150 to 2500, with RF, FF or RTJ facing. We supply carbon steel, stainless, duplex, alloy and nickel alloy grades, with an EN 10204 3.1 MTC and full heat traceability.
           </p>
@@ -190,7 +192,7 @@ const SpectacleBlind = () => {
             <div className="space-y-3">
               {[
                 { num: "1", title: "BLIND DISC", desc: "A solid plate. When it sits between the flanges, it blocks the line completely." },
-                { num: "2", title: "SPACER RING", desc: "An open ring with a bore matched to the pipe. When it sits between the flanges, the line flows normally and the flange gap is kept." },
+                { num: "2", title: "SPACER RING", desc: "An open ring that lets the flow through. When it sits between the flanges, the line flows normally and the flange gap is kept." },
                 { num: "3", title: "WEB (TIE BAR)", desc: "Joins the disc and ring, carries the pivot hole and identification marking, and shows from outside which side is in the line." },
               ].map((c, i) => (
                 <div key={i} className="flex items-start gap-4 bg-slate-50 border border-slate-200 rounded-xl p-4">
@@ -253,6 +255,10 @@ const SpectacleBlind = () => {
           </div>
         </div>
 
+        <SpectacleBlindSizes />
+
+        <LineBlankTypes />
+
         {/* Specs Table */}
         <div id="specifications" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
           <h2 className="text-3xl font-extrabold text-[#0F172A] border-l-4 border-[#D71920] pl-3 mb-4">Spectacle Blind Specifications</h2>
@@ -294,14 +300,14 @@ const SpectacleBlind = () => {
           <StandardsTable />
         </div>
 
-        {/* Dimensions */}
-        <div id="dimensions" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
-          <h2 className="text-3xl font-extrabold text-[#0F172A] border-l-4 border-[#D71920] pl-3 mb-4">Spectacle Blind Dimensions (ASME B16.48)</h2>
+        {/* Mating flanges and special thickness */}
+        <div id="fit-up" className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
+          <h2 className="text-3xl font-extrabold text-[#0F172A] border-l-4 border-[#D71920] pl-3 mb-4">Mating Flanges and Special Thickness</h2>
           <p className="text-slate-600 mb-8 text-sm md:text-base font-medium">
-            A spectacle blind is sized to the flanges it sits between. Its outside diameter fits inside the bolt circle, its bore matches the pipe, and its plate thickness is set by ASME B16.48 for each size and pressure class. The table shows the ASME B16.5 Class 150 mating flange dimensions that a figure-8 blind is made to fit.
+            A spectacle blind sits inside the bolt circle of the two flanges, so check the class of the flange before you order. The table shows the ASME B16.5 Class 150 flanges that a Class 150 blind fits. The <a href="#dimensions" className="font-bold text-[#D71920] hover:underline">sizes and weights of the blinds</a> are higher up on this page.
           </p>
 
-          <h3 className="text-base font-bold text-slate-800 mb-4">Class 150 Fit-Up: Mating Flange Dimensions</h3>
+          <h3 className="text-base font-bold text-slate-800 mb-4">Class 150 Mating Flange Dimensions</h3>
           <div className="mb-8">
             <FlangeDimensionsTable slug="spectacle-blind-flange" altText="Spectacle blind figure-8 drawing showing blind disc, spacer ring and tie bar per ASME B16.48" />
           </div>
@@ -327,7 +333,7 @@ const SpectacleBlind = () => {
               { icon: "📐", note: "Blind disc and spacer ring are the same thickness, so the flange gap stays the same in both positions." },
               { icon: "📏", note: "Check the overall length of the figure-8 and the swing clearance in congested piping. The blind needs room to rotate on its pivot stud." },
               { icon: "⚖️", note: "Above about NPS 12–16, a one-piece figure-8 gets heavy to handle. Paddle blank and spacer sets are normally used instead." },
-              { icon: "📋", note: "Class 300 to 2500 blinds are thicker. We supply a certified dimensional drawing for every size and class you quote." },
+              { icon: "📋", note: "We send a certified dimensional drawing for every size and class you ask us to quote." },
             ].map((n, i) => (
               <div key={i} className="flex items-start gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4">
                 <span className="text-lg shrink-0">{n.icon}</span>
@@ -356,6 +362,8 @@ const SpectacleBlind = () => {
             <button onClick={() => openQuotePopup()} className="mt-6 inline-flex items-center gap-2 px-6 py-3 bg-[#D71920] hover:bg-red-600 text-white font-bold rounded-xl transition-all">Request Quote <ArrowRight size={16} /></button>
           </div>
         </div>
+
+        <SpectacleBlindSupply />
 
         {/* Face Types */}
         <div className="bg-white rounded-2xl border border-slate-200 p-8 md:p-12 shadow-sm mb-12">
