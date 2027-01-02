@@ -2,14 +2,15 @@ import React from 'react';
 import { Home, ChevronRight, Settings } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const MechanicalProperties = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="SS Mechanical Properties Chart: 304, 316L Tensile & Yield"
-        description="Minimum tensile strength, yield strength, elongation and hardness (BHN, Rb) for stainless steel 304, 304L, 316, 316L, 321, 410 and more, and how to read an MTC."
+        title="Stainless Steel Mechanical Properties: Tensile & Yield"
+        description="Stainless steel mechanical properties chart: minimum tensile and yield strength and maximum Brinell and Rockwell hardness for 304, 316L and more grades."
         keywords="Stainless Steel Mechanical Properties, Tensile Strength of SS 304, Yield Strength 316L, Steel Hardness Chart BHN, Elongation Percentage of Steel, ASTM Mechanical Requirements, Industrial Forging Specifications, Remax Forge Tech Info."
       />
       {/* Breadcrumb Header */}
@@ -23,6 +24,7 @@ const MechanicalProperties = () => {
             <span className="text-[#D71920] font-medium">Mechanical Properties</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Mechanical Properties</h1>
+          <CtrIntro path="/tech-info/mechanical-properties/" />
           <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
@@ -103,6 +105,7 @@ const MechanicalProperties = () => {
         </div>
 
         <PageGuide path="/tech-info/mechanical-properties/" />
+        <CtrQuestions path="/tech-info/mechanical-properties/" schema={false} card />
 
       </div>
     </div>

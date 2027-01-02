@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, CheckCircle2, ShieldCheck, Ruler } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
@@ -9,8 +10,8 @@ const AsmeB165VsB1647 = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="ASME B16.5 vs B16.47: Size, Class & Series Differences"
-        description="ASME B16.5 vs B16.47 compared: NPS 24 vs NPS 60 size limits, Series A vs Series B, bolting and when a drawing needs which standard."
+        title="ASME B16.5 vs B16.47: Side-by-Side Comparison Table"
+        description="ASME B16.5 vs B16.47 in one table: NPS 1/2–24 and NPS 26–60, pressure classes, flange types, Series A and B bolting and order details."
         keywords="ASME B16.5 vs ASME B16.47, large diameter flanges, Series A vs Series B, MSS SP-44 vs API 605, large bore flange manufacturer Mumbai"
       />
       
@@ -30,6 +31,7 @@ const AsmeB165VsB1647 = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             ASME B16.5 vs. ASME B16.47: Complete Standards, Size & Series A vs. B Comparison
           </h1>
+          <CtrIntro path="/blogs/asme-b16-5-vs-b16-47/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Large-Diameter Engineering</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME Codes Reference</span>
@@ -146,6 +148,8 @@ const AsmeB165VsB1647 = () => {
                 </p>
               </div>
             </div>
+
+            <CtrQuestions path="/blogs/asme-b16-5-vs-b16-47/" />
 
             {/* CTAs */}
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">

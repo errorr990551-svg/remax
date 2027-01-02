@@ -29,7 +29,7 @@ export const RFQ_CHECKLIST = [
   'For weld neck and socket weld: pipe schedule or bore',
   'Material grade (e.g. ASTM A105, A182 F316L, A350 LF2)',
   'Dimensional standard (ASME B16.5, B16.47 Series A/B, EN 1092-1, ...)',
-  'Required certificates and tests (EN 10204 3.1 / 3.2, NACE MR0175, third-party inspection)',
+  'Required certificates and tests (EN 10204 3.1; EN 10204 3.2, NACE MR0175 and third-party inspection on request)',
   'Delivery point and required date, plus your preferred Incoterm',
 ];
 

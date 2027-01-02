@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, Shield, CheckCircle2, Hammer } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
@@ -9,8 +10,8 @@ const Hardox400Vs450 = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax"
-        description="Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life."
+        title="Hardox 400 vs 450: Brinell Hardness & Plate Thickness"
+        description="Hardox 400 vs 450: compare hardness (370–430 vs 425–475 HBW up to 80 mm), thickness ranges, welding preheat and punch radii before choosing a wear plate."
         keywords="Hardox 400 vs Hardox 450, abrasion resistant steel plate, wear plate comparison, Brinell hardness steel, mining excavator liner plate, Hardox supplier India"
       />
       
@@ -30,6 +31,7 @@ const Hardox400Vs450 = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             Hardox 400 vs. Hardox 450: Hardness, Impact Toughness & Wear Life Comparison
           </h1>
+          <CtrIntro path="/blogs/hardox-400-vs-450/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Special Steels & Plate Division</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • Wear Resistant Steel Metallurgy</span>
@@ -151,6 +153,8 @@ const Hardox400Vs450 = () => {
                 </p>
               </div>
             </div>
+
+            <CtrQuestions path="/blogs/hardox-400-vs-450/" />
 
             {/* CTAs */}
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">

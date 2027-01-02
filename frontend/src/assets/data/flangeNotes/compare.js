@@ -167,7 +167,7 @@ Certificate: EN 10204 3.1`,
       ['What it proves', 'The way of working is written down, checked and corrected'],
       ['What it does not prove', 'That a certain flange meets its standard. The 3.1 certificate does that.'],
       ['Where to check any certificate', 'The certification body\'s register, or IAF CertSearch'],
-      ['Other papers', 'GST, MSME Udyam, EN 10204 3.1 and 3.2'],
+      ['Other papers', 'GST, MSME Udyam, EN 10204 3.1, and 3.2 on request'],
       ['Bulk lists', 'Quoted line by line, in writing'],
     ],
     bulk: ['Adding a flange maker to your vendor list', [
@@ -180,7 +180,7 @@ Certificate: EN 10204 3.1`,
 Vendor papers needed: ISO 9001, GST, Udyam, sample 3.1 certificate, quality plan
 Trial lot: __ pcs of line __
 Inspection plan: sampling to ISO 2859-1 / 100% / your procedure
-Certificate: EN 10204 3.1 / 3.2 by __
+Certificate: EN 10204 3.1, or 3.2 on request by __
 Delivery place and dates:`,
     check: [
       'The scope on the ISO certificate names the manufacture of flanges, and the address is the works.',

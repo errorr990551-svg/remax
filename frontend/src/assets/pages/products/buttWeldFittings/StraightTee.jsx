@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, Home } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import FittingBuyerGuide, { FittingIntro } from '../../../components/products/FittingBuyerGuide.jsx';
 import HeroQuote from '../../../components/common/HeroQuote.jsx';
+import { CtrIntro } from '../../../components/common/CtrCopy.jsx';
 
 const StraightTee = () => {
     const { openQuotePopup } = useQuotePopup();
@@ -28,6 +29,7 @@ const StraightTee = () => {
             <span className="text-[#D71920] font-medium">Straight Tee</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Straight Tee</h1>
+          <CtrIntro path="/products/buttweld-fittings/straight-tee/" />
           <HeroQuote />
         </div>
       </div>
@@ -119,18 +121,8 @@ const StraightTee = () => {
                 <h3 className="text-xl font-bold text-[#0F172A] mt-8 mb-4 border-b border-slate-200 pb-2">
                   What Is Difference Between Straight Tee & Reducing Tee?
                 </h3>
-                <p className="font-semibold text-slate-800">Tees Straight and Reducing</p>
                 <p>
-                  The primary purpose of a Tee is to make a 90° branch from the main run of pipe. Standard there are 2 possibilities, on behalf of the equal tee and reducing tee. The equal tee (or straight tee) is used as the branch has the same diameter as the run-pipe. The reducing tee is used as the branch has a smaller diameter as the run-pipe.
-                </p>
-                <p>
-                  A straight or equal butt welding Tee is available for all common diameters.
-                </p>
-                <p>
-                  A Reducing Tee not, because many diameters are not produced, or cannot be produced.
-                </p>
-                <p>
-                  As an example: a reducing tee NPS 6 x 4 is a standard item for most suppliers, but a reducing tee NPS 16 x 2 is probably not available by any supplier.
+                  Equal tees have three ends of one nominal size and cover all common diameters for headers, ring mains and loops. A reducing tee has a smaller branch and is limited to the run and branch combinations listed in ASME B16.9, unless it is made to order.
                 </p>
               </div>
             )}

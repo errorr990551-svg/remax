@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft, CheckCircle2, AlertTriangle, ShieldCheck } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
@@ -9,8 +10,8 @@ const WeldNeckVsSlipOn = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Weld Neck vs Slip On Flange: Differences & When to Use"
-        description="Weld neck (WNRF) vs slip-on (SORF): hub design, fatigue strength, cost to buy and to weld, ASME B16.5 pressure limits, and when to specify each."
+        title="Slip On vs Weld Neck Flange: Welds, Fatigue & RFQ Lines"
+        description="Weld neck vs slip on flange: compare ASME B16.5 butt and fillet welds, fatigue and NDT, with BOQ line examples for WNRF and SORF flanges."
         keywords="weld neck vs slip on flange, WNRF vs SORF, ASME B16.5 flanges, flange fatigue strength, flange cost comparison, piping engineering"
       />
       
@@ -30,6 +31,7 @@ const WeldNeckVsSlipOn = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             Weld Neck vs. Slip-On Flange: Strength, Fatigue, Cost & Application Analysis
           </h1>
+          <CtrIntro path="/blogs/weld-neck-vs-slip-on-flange/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings Technical Team</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME B16.5 Reference</span>
@@ -178,6 +180,8 @@ const WeldNeckVsSlipOn = () => {
                 </p>
               </div>
             </div>
+
+            <CtrQuestions path="/blogs/weld-neck-vs-slip-on-flange/" />
 
             {/* CTAs */}
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">

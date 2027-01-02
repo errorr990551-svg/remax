@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, CheckCircle2, ShieldCheck, Thermometer } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
@@ -9,8 +10,8 @@ const A105VsA350LF2 = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="A105 vs A350 LF2 Flanges: -46°C Impact Test Difference"
-        description="A105 vs A350 LF2 flanges: LF2 is Charpy tested at -46°C, A105 is not. When to specify LF2 below -29°C, chemistry, heat treatment and ordering."
+        title="A105 vs A350 LF2 Flanges: Impact Tests & Certificates"
+        description="A105 vs A350 LF2 flanges: compare chemistry and heat treatment, see which pipe and fittings match LF2, and learn what to check on the mill certificate."
         keywords="ASTM A105 vs A350 LF2, low temperature forged flanges, A350 LF2 Class 1, Charpy V-notch test, carbon steel forging metallurgy"
       />
       
@@ -30,6 +31,7 @@ const A105VsA350LF2 = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             ASTM A105 vs. ASTM A350 LF2: Low-Temperature Carbon Steel Flange Comparison
           </h1>
+          <CtrIntro path="/blogs/a105-vs-a350-lf2/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Metallurgy Engineering</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 7 min read • ASTM / ASME Reference</span>
@@ -165,6 +167,8 @@ const A105VsA350LF2 = () => {
                 </p>
               </div>
             </div>
+
+            <CtrQuestions path="/blogs/a105-vs-a350-lf2/" />
 
             {/* CTAs */}
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">

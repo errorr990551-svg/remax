@@ -2,14 +2,15 @@ import React from 'react';
 import { Home, ChevronRight, Calculator, RefreshCw } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const WeightChart = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m)"
-        description="Weight formulas for stainless and carbon steel pipe, sheet, plate, round, hex and square bar, plus copper, lead and aluminium, with worked examples."
+        title="Pipe Weight Formula in kg/m: Chart by NPS and Schedule"
+        description="Pipe weight formula in kg from OD and wall thickness, with a chart by NPS and schedule and a worked 20 ft length. Sheet, bar and flange formulas too."
         keywords="Pipe Weight Calculation Formula, Stainless Steel Sheet Weight Chart, Steel Round Bar Weight Calculator, Metal Weight Formula per Meter, Carbon Steel Plate Weight, Tensile Strength Conversion Table, Remax Forge Technical Tools, Industrial Metal Weight Chart Mumbai."
       />
       {/* Breadcrumb Header */}
@@ -23,6 +24,7 @@ const WeightChart = () => {
             <span className="text-[#D71920] font-medium">Weight Chart</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Weight Chart & Formulas</h1>
+          <CtrIntro path="/tech-info/weight-chart/" />
           <HeroQuote className="mt-6 hidden lg:flex" />
         </div>
       </div>
@@ -95,6 +97,7 @@ const WeightChart = () => {
         </div>
 
         <PageGuide path="/tech-info/weight-chart/" />
+        <CtrQuestions path="/tech-info/weight-chart/" schema={false} card />
 
       </div>
     </div>

@@ -2,14 +2,15 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const StainlessSteelGrades = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="SS 304 vs 316 vs 316L vs Duplex: Which Grade Should You Use?"
-        description="The wrong grade pits or cracks in service. Compare 304, 316, 316L and duplex on corrosion, chlorides, pressure and cost, and see which one suits your line."
+        title="Stainless Steel Grades: 304, 316 & Duplex Forging Chart"
+        description="Stainless steel grades explained: 304, 316L, 321 and duplex mapped to ASTM A182 forging grades, with carbon limits for L and H grades."
         keywords="Stainless Steel Grades for Pipe Fittings, SS 304 vs 316 fittings, industrial grade stainless steel, corrosion resistance in piping, austenitic stainless steel properties, Remax Forge & Fittings materials"
       />
       
@@ -29,6 +30,7 @@ const StainlessSteelGrades = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             Stainless Steel Grades Explained: Choosing the Right Grade for Industrial Pipe Fittings and Flanges
           </h1>
+          <CtrIntro path="/blogs/stainless-steel-grades-explained/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Materials Engineering Reference</span>
@@ -241,6 +243,8 @@ const StainlessSteelGrades = () => {
               At temperatures above ~600°C, 316L experiences significant oxidation. Grade 310S offers superior oxidation resistance to ~1150°C. Note that duplex steels are unsuitable above 280°C due to embrittlement.
             </p>
 
+
+            <CtrQuestions path="/blogs/stainless-steel-grades-explained/" />
 
             <div className="bg-[#0F172A] text-white p-8 md:p-10 rounded-2xl relative overflow-hidden shadow-xl mt-12">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#D71920] opacity-20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>

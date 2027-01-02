@@ -12,14 +12,14 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/blogs/oil-and-gas-pipe-fittings-guide/": {
-    "title": "Oil & Gas Pipe Fittings: NACE MR0175 Sour Service Explained",
-    "description": "Specifying fittings for H2S service? NACE MR0175 / ISO 15156 hardness limits (22 HRC), pressure class selection, material specs and the inspection refineries ask for.",
+    "title": "Oil Refinery Pipe Fittings Guide: Forged & Butt Weld Types",
+    "description": "Oil refinery pipe fittings guide: choosing forged socket weld fittings, butt weld elbows and tees to ASME B16.11 and B16.9, with grades by unit.",
     "h1": "The Complete Guide to Oil Refinery Fittings and Pipe Components",
     "priority": "P0"
   },
   "/blogs/stainless-steel-grades-explained/": {
-    "title": "SS 304 vs 316 vs 316L vs Duplex: Which Grade Should You Use?",
-    "description": "Every stainless steel grade compared - 304/304L, 316/316L, 321, 347, duplex & super duplex. Composition, properties & selection chart from Remax Forge.",
+    "title": "Stainless Steel Grades: 304, 316 & Duplex Forging Chart",
+    "description": "Stainless steel grades explained: 304, 316L, 321 and duplex mapped to ASTM A182 forging grades, with carbon limits for L and H grades.",
     "h1": "Stainless Steel Grades Explained (304, 316, Duplex + Chart)",
     "priority": "P0"
   },
@@ -102,8 +102,8 @@ export const sheet4MetaData = {
     "priority": "P0"
   },
   "/tech-info/dimensions/": {
-    "title": "ASME B16.5 Flange Dimensions Chart in mm: Class 150 & 300",
-    "description": "Flange OD, thickness, bolt circle (PCD) and bolts for ASME B16.5 Class 150 and 300, NPS 1/2 to 24, in mm and inches, with pressure ratings in bar.",
+    "title": "ASME B16.5 Flange Dimensions Chart in mm and Inches",
+    "description": "ASME B16.5 flange dimensions chart in mm and inches: OD, thickness, bolt circle and bolts for Class 150 and 300, NPS 1/2 to 24, plus pressure in bar.",
     "h1": "Flange Dimension Charts (ASME B16.5)",
     "priority": "P0"
   },
@@ -247,14 +247,14 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/products/buttweld-fittings/reducing-tee/": {
-    "title": "Reducing Tee Manufacturer | ASME B16.9 | Remax Forge",
-    "description": "Buttweld reducing tees ASME B16.9 in SS, CS & alloy steel. Seamless/welded, 1/2\"-48\". ISO 9001 Mumbai manufacturer, EN 10204 3.1 MTC. Fast quotes.",
+    "title": "Reducing Tee Manufacturer | ASME B16.9 Branch Tees",
+    "description": "ASME B16.9 reducing tees for smaller branch lines, 1/2\"–48\", in A234 WPB, WPL6 and A403. Different run and branch schedules; EN 10204 3.1 MTC.",
     "h1": "Reducing Tee Manufacturer (ASME B16.9)",
     "priority": "P1"
   },
   "/products/buttweld-fittings/straight-tee/": {
-    "title": "Equal / Straight Tee Manufacturer | ASME B16.9 | Remax Forge",
-    "description": "Buttweld equal tees ASME B16.9, SS/CS/alloy, seamless & welded, all schedules. Factory-direct from Mumbai with MTC 3.1. Request a written quotation.",
+    "title": "Equal Tee Manufacturer | Straight Tees 1/2\"–48\" | Remax",
+    "description": "ASME B16.9 equal (straight) tee manufacturer: seamless and welded butt weld tees, checks on centre-to-end dimensions and crotch wall, 3.1 MTC.",
     "h1": "Straight (Equal) Tee Manufacturer",
     "priority": "P2"
   },
@@ -293,8 +293,8 @@ export const sheet4MetaData = {
     "h1": "Socket Weld Elbow Fittings"
   },
   "/products/socket-weld-fittings/socket-weld-tee-fittings/": {
-    "title": "Socket Weld Tee Fittings | Equal & Reducing | Remax",
-    "description": "ASME B16.11 forged socket weld equal tees and reducing tees. Class 3000# and 6000# in A105, SS 304/316, and Alloy Steel with EN 10204 3.1 MTC inspection.",
+    "title": "Socket Weld Tee Manufacturer | ASME B16.11 | Remax",
+    "description": "Forged ASME B16.11 socket weld tees: Class 3000, 6000 and 9000 with matching pipe schedules, A105 and F316L, reducing tees to order, 3.1 MTC.",
     "h1": "Socket Weld Tee Fittings"
   },
   "/products/forged-fittings/": {
@@ -316,59 +316,59 @@ export const sheet4MetaData = {
     "priority": "P2"
   },
   "/tech-info/chemical-composition/": {
-    "title": "Steel Chemical Composition Chart: SS, Duplex, A105, F22",
-    "description": "Chemical composition of stainless steel 304/316L/321, duplex F51/F53/F55, A105, A350 LF2, A234 WPB and alloy F11/F22/F91, with PREN and element guide.",
+    "title": "Steel Chemical Composition Chart: 22 & 25 Chrome Steels",
+    "description": "Steel chemical composition chart with tables for 22 chrome duplex, 25 chrome super duplex, 304/316L, A105 and F22, plus PREN values and PMI checks.",
     "h1": "Steel Chemical Composition Chart (Stainless, Duplex, Carbon & Alloy Steel)",
     "priority": "P1"
   },
   "/tech-info/mechanical-properties/": {
-    "title": "SS Mechanical Properties Chart: 304, 316L Tensile & Yield",
-    "description": "Minimum tensile strength, yield strength, elongation and hardness (BHN, Rb) for stainless steel 304, 304L, 316, 316L, 321, 410 and more, and how to read an MTC.",
+    "title": "Stainless Steel Mechanical Properties: Tensile & Yield",
+    "description": "Stainless steel mechanical properties chart: minimum tensile and yield strength and maximum Brinell and Rockwell hardness for 304, 316L and more grades.",
     "h1": "Mechanical Properties Chart - All Steel Grades",
     "priority": "P2"
   },
   "/tech-info/weight-chart/": {
-    "title": "Steel Weight Formula: Pipe, Sheet, Round Bar (kg/m)",
-    "description": "Weight formulas for stainless and carbon steel pipe, sheet, plate, round, hex and square bar, plus copper, lead and aluminium, with worked examples.",
+    "title": "Pipe Weight Formula in kg/m: Chart by NPS and Schedule",
+    "description": "Pipe weight formula in kg from OD and wall thickness, with a chart by NPS and schedule and a worked 20 ft length. Sheet, bar and flange formulas too.",
     "h1": "Flange & Pipe Weight Chart (kg)",
     "priority": "P2"
   },
   "/blogs/pipe-flanges-guide/": {
-    "title": "Pipe Flange Types, Materials & Abbreviations (WNRF, SORF)",
-    "description": "Every pipe flange type with its drawing abbreviation (WNRF, SORF, BLRF, SWRF, LJFF), RF/FF/RTJ faces, ASME B16.5 classes and materials by service.",
+    "title": "Materials for Pipe Flanges: Forged A105, LF2, F316L & F22",
+    "description": "Materials for forged pipe flanges: A105, A350 LF2, F11/F22/F91 and F316L compared by service, with certificate checks. Sour-service flanges on request.",
     "h1": "The Complete Guide to Pipe Flanges: Types, Standards, Materials, and Selection",
     "article": { "datePublished": "2025-10-10", "dateModified": "2026-12-15" },
     "priority": "P1"
   },
   "/blogs/butt-weld-fittings-guide/": {
-    "title": "Butt Weld Fittings: Types, B16.9 Standards & Grades Explained",
-    "description": "Elbows, tees, reducers and caps on one page: ASME B16.9 vs MSS SP-75, A234 WPB vs A403 vs A420, schedules and bevel prep, explained in plain words.",
+    "title": "Butt Weld Fittings Guide: Types, Sizes & ASTM Grades",
+    "description": "Butt weld fittings guide: elbows, tees, reducers and caps to ASME B16.9, with schedules, end bevels and a comparison of A234, A403 and A420 grades.",
     "h1": "The Complete Guide to Butt Weld Pipe Fittings",
     "priority": "P1",
     "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/forged-vs-cast-fittings/": {
-    "title": "Forged vs Cast Fittings: Strength, Standards & When to Use",
-    "description": "Forged vs cast pipe fittings compared: grain flow, defects, pressure ratings (ASME B16.11 3000#/6000#), standards and which to specify for your service.",
+    "title": "Forged vs Cast Fittings: How to Tell Them Apart",
+    "description": "Forged vs cast fittings: compare A105, A182 and A216 markings, ASME B16.11 pressure classes, typical uses and the tests to request before ordering.",
     "h1": "Forged vs Cast Fittings: Full Comparison",
     "priority": "P2",
     "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/alloy-steel-power-gen-guide/": {
-    "title": "Alloy Steel Fittings for Power Plants: F11, F22, P91 Guide",
-    "description": "Alloy steel fittings for power plants: high-temperature grades F11, F22 and P91, creep and thermal fatigue, flow-accelerated corrosion and IBR compliance.",
+    "title": "Alloy Steel Forged Flanges for Power Generation: F11–F91",
+    "description": "Alloy steel forged flanges for power generation: typical F11/F22/F91 service temperatures, WP11–WP91 fittings, heat treatment records; IBR on request.",
     "h1": "Alloy Steel Grades for Power Generation (P11/P22/P91)",
     "priority": "P2"
   },
   "/contact/": {
-    "title": "Contact Remax Forge | Flange & Fitting Quotes | Mumbai",
-    "description": "Request a written quotation for flanges and pipe fittings. Fill the enquiry form and our engineers take it from there.",
+    "title": "Contact Remax Forge: Flange & Pipe Fittings Quote",
+    "description": "Send Remax Forge your flange and pipe fittings RFQ. Attach an Excel list, PDF, DWG or photo for a written line-by-line quote. EN 10204 3.1 MTC.",
     "h1": "Contact Us for a Written Quote",
     "priority": "P1"
   },
   "/about-us/": {
-    "title": "About Remax Forge & Fittings | Flange Manufacturer, Mumbai",
-    "description": "ISO 9001:2015 certified manufacturer of flanges and forged and buttweld fittings in Mumbai. EN 10204 3.1 MTC with every order. Send an RFQ for a written quote.",
+    "title": "About Remax Forge & Fittings: Forging and Testing",
+    "description": "Remax Forge & Fittings makes ASME, ANSI and DIN flanges and fittings in Mumbai. PMI, ultrasonic and hydro testing; EN 10204 3.1 with each order.",
     "h1": "About Remax Forge & Fittings",
     "priority": "P2"
   },
@@ -595,8 +595,8 @@ export const sheet4MetaData = {
     "priority": "P1"
   },
   "/standards/asme-b16-47/": {
-    "title": "ASME B16.47 Flanges | Series A & B, NPS 26-60 Supply",
-    "description": "ASME B16.47 large diameter flanges NPS 26-60, Class 75-900, Series A and Series B: dimensions, the difference buyers must check, and RFQ checklist.",
+    "title": "ASME B16.47 Flanges: Series A & B, Weld Neck and Blind",
+    "description": "ASME B16.47 weld neck and blind flanges, NPS 26–60, Series A and B, RF, FF and RTJ. Class 150–300 dimensions and 3.1 certificates.",
     "h1": "ASME B16.47 — Large Diameter Flange Standard (NPS 26-60)",
     "priority": "P1"
   },
@@ -1053,8 +1053,8 @@ export const sheet4MetaData = {
     "h1": "Class 150 Flanges to ASME B16.5"
   },
   "/blogs/rtj-vs-raised-face-flange/": {
-    "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
-    "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
+    "title": "RTJ vs Raised Face Flange: Forged Flanges, Classes & Rings",
+    "description": "RTJ vs raised face flange: compare forged flanges from Class 150 to 2500, with raised-face heights, B16.5 ring numbers for NPS 2 to 12 and RFQ details.",
     "h1": "RTJ or Raised Face Flange: Which One Do You Need?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1062,8 +1062,8 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/rtj-vs-raised-face-flange": {
-    "title": "RTJ vs Raised Face (RF) Flange — Which to Specify | Remax",
-    "description": "Compare Ring Type Joint (RTJ) vs Raised Face (RF) flanges. High-pressure sealing mechanics, temperature ratings, gasket selection, and ASME B16.5 standards.",
+    "title": "RTJ vs Raised Face Flange: Forged Flanges, Classes & Rings",
+    "description": "RTJ vs raised face flange: compare forged flanges from Class 150 to 2500, with raised-face heights, B16.5 ring numbers for NPS 2 to 12 and RFQ details.",
     "h1": "RTJ or Raised Face Flange: Which One Do You Need?",
     "article": {
       "datePublished": "2026-08-19",
@@ -1140,13 +1140,13 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/weld-neck-vs-slip-on-flange/": {
-    "title": "Weld Neck vs Slip On Flange: Differences & When to Use",
-    "description": "Weld neck (WNRF) vs slip-on (SORF): hub design, fatigue strength, cost to buy and to weld, ASME B16.5 pressure limits, and when to specify each.",
+    "title": "Slip On vs Weld Neck Flange: Welds, Fatigue & RFQ Lines",
+    "description": "Weld neck vs slip on flange: compare ASME B16.5 butt and fillet welds, fatigue and NDT, with BOQ line examples for WNRF and SORF flanges.",
     "h1": "Weld Neck vs. Slip-On Flange: Strength, Fatigue & Cost Analysis"
   },
   "/blogs/weld-neck-vs-slip-on-flange": {
-    "title": "Weld Neck vs Slip-On Flange: Strength & Cost Guide | Remax",
-    "description": "Compare Weld Neck (WNRF) vs Slip-On (SORF) flanges. Analysis of fatigue strength, welding costs, pressure limits (ASME B16.5), and engineering selection.",
+    "title": "Slip On vs Weld Neck Flange: Welds, Fatigue & RFQ Lines",
+    "description": "Weld neck vs slip on flange: compare ASME B16.5 butt and fillet welds, fatigue and NDT, with BOQ line examples for WNRF and SORF flanges.",
     "h1": "Weld Neck vs. Slip-On Flange: Strength, Fatigue & Cost Analysis"
   },
   "/blogs/blind-flange-vs-blank-flange/": {
@@ -1210,13 +1210,13 @@ export const sheet4MetaData = {
     "h1": "Flanges for Offshore Platforms, FPSOs and Subsea Piping"
   },
   "/about/iso-9001-certified-flange-manufacturer/": {
-    "title": "ISO 9001:2015 Certified Flange Manufacturer, Mumbai | Remax",
-    "description": "Buying flanges in bulk? See what our ISO 9001:2015 system covers: EN 10204 3.1 MTC, PMI, UT and size checks to ASME B16.5 and B16.47. Get a written quote.",
+    "title": "ISO 9001 Certified Forged Flanges for Bulk Orders",
+    "description": "ISO 9001 certified forged flanges for bulk orders: mixed types, sizes and grades to ASME B16.5, B16.47 or EN 1092-1, with 3.1 MTC. Request a quote.",
     "h1": "ISO 9001 Certified Flange Manufacturer in Mumbai"
   },
   "/about/iso-9001-certified-flange-manufacturer": {
-    "title": "ISO 9001 Certified Flanges for Bulk Orders | Remax Forge",
-    "description": "Source ISO 9001 certified forged flanges for bulk orders and industrial procurement. Quality-assured steel forging manufacturer.",
+    "title": "ISO 9001 Certified Forged Flanges for Bulk Orders",
+    "description": "ISO 9001 certified forged flanges for bulk orders: mixed types, sizes and grades to ASME B16.5, B16.47 or EN 1092-1, with 3.1 MTC. Request a quote.",
     "h1": "ISO 9001 Certified Flange Manufacturer in Mumbai"
   },
   "/products/flanges/high-temperature-cryogenic-flange/": {
@@ -1338,8 +1338,8 @@ export const sheet4MetaData = {
     "h1": "Socket Weld Elbow Fittings"
   },
   "/products/socket-weld-fittings/socket-weld-tee-fittings": {
-    "title": "Socket Weld Tee Fittings | Equal & Reducing | Remax",
-    "description": "ASME B16.11 forged socket weld equal tees and reducing tees. Class 3000# and 6000# in A105, SS 304/316, and Alloy Steel with EN 10204 3.1 MTC inspection.",
+    "title": "Socket Weld Tee Manufacturer | ASME B16.11 | Remax",
+    "description": "Forged ASME B16.11 socket weld tees: Class 3000, 6000 and 9000 with matching pipe schedules, A105 and F316L, reducing tees to order, 3.1 MTC.",
     "h1": "Socket Weld Tee Fittings"
   },
   "/products/buttweld-fittings/butt-weld-bends-fittings/": {
@@ -1448,13 +1448,13 @@ export const sheet4MetaData = {
     "h1": "Oil and Gas Pipe Fittings Manufacturer in India"
   },
   "/tech-info/pipe-dimensions/": {
-    "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",
-    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 24.",
+    "title": "Standard Pipe Sizes in mm: Pipe Dimensions Chart",
+    "description": "Standard pipe sizes in mm from NPS 1/8\" to 24\": DN, outside diameter and walls for Sch 10, 40, 80, 160 and XXS to ASME B36.10M, plus notes on B36.19M.",
     "h1": "Pipe Dimensions & Schedule Chart"
   },
   "/tech-info/pipe-dimensions": {
-    "title": "Pipe Dimensions & Schedule Chart | ANSI B36.10 | Remax",
-    "description": "Comprehensive ANSI/ASME B36.10M and B36.19M pipe dimensions chart. Outer diameters, wall thicknesses, and internal diameters from NPS 1/8 to NPS 24.",
+    "title": "Standard Pipe Sizes in mm: Pipe Dimensions Chart",
+    "description": "Standard pipe sizes in mm from NPS 1/8\" to 24\": DN, outside diameter and walls for Sch 10, 40, 80, 160 and XXS to ASME B36.10M, plus notes on B36.19M.",
     "h1": "Pipe Dimensions & Schedule Chart"
   },
   "/tech-info/dimension-chart/": {
@@ -1478,13 +1478,13 @@ export const sheet4MetaData = {
     "h1": "Buttweld Fittings Exporter India"
   },
   "/blogs/a105-vs-a350-lf2/": {
-    "title": "A105 vs A350 LF2 Flanges: -46°C Impact Test Difference",
-    "description": "A105 vs A350 LF2 flanges: LF2 is Charpy tested at -46°C, A105 is not. When to specify LF2 below -29°C, chemistry, heat treatment and ordering.",
+    "title": "A105 vs A350 LF2 Flanges: Impact Tests & Certificates",
+    "description": "A105 vs A350 LF2 flanges: compare chemistry and heat treatment, see which pipe and fittings match LF2, and learn what to check on the mill certificate.",
     "h1": "ASTM A105 vs. ASTM A350 LF2: Low-Temperature Comparison"
   },
   "/blogs/a105-vs-a350-lf2": {
-    "title": "ASTM A105 vs A350 LF2: Low Temp Steel Comparison | Remax",
-    "description": "ASTM A105 vs A350 LF2 comparison for piping engineers. Impact testing (-46°C Charpy V-notch), chemistry, heat treatment, ASME B31.3 low-temp selection.",
+    "title": "A105 vs A350 LF2 Flanges: Impact Tests & Certificates",
+    "description": "A105 vs A350 LF2 flanges: compare chemistry and heat treatment, see which pipe and fittings match LF2, and learn what to check on the mill certificate.",
     "h1": "ASTM A105 vs. ASTM A350 LF2: Low-Temperature Comparison"
   },
   "/blogs/duplex-vs-super-duplex/": {
@@ -1535,46 +1535,46 @@ export const sheet4MetaData = {
     }
   },
   "/blogs/flange-pressure-class-guide/": {
-    "title": "Flange Pressure Class Chart: 150 to 2500 Ratings Explained",
-    "description": "ASME B16.5 flange classes 150 to 2500: pressure-temperature ratings, A105 derating worked example, hydrostatic test pressures, and why class is not PN.",
+    "title": "Flange Pressure Class Chart for Forged Flanges: Bar & psi",
+    "description": "Flange pressure class chart for ASME B16.5 forged flanges, Class 150 to 2500. Compare A105, stainless and duplex ratings at your design temperature.",
     "h1": "Flange Pressure Classes Explained: Class 150 to 2500#"
   },
   "/blogs/flange-pressure-class-guide": {
-    "title": "Flange Pressure Classes: 150# to 2500# Guide | Remax",
-    "description": "ASME B16.5 flange pressure classes explained: 150, 300, 600, 900, 1500, and 2500#. Pressure-temperature ratings, hydrostatic test rules, and selection.",
+    "title": "Flange Pressure Class Chart for Forged Flanges: Bar & psi",
+    "description": "Flange pressure class chart for ASME B16.5 forged flanges, Class 150 to 2500. Compare A105, stainless and duplex ratings at your design temperature.",
     "h1": "Flange Pressure Classes Explained: Class 150 to 2500#"
   },
   "/blogs/flange-face-types/": {
-    "title": "Flange Face Types: RF, FF, RTJ & T&G Guide | Remax Forge",
-    "description": "Guide to flange facing types: Raised Face (RF), Flat Face (FF), Ring Type Joint (RTJ), and Tongue & Groove. Gasket compatibility and surface finish rules.",
+    "title": "Flange Face Types: RF, FF & RTJ Mating and Gasket Chart",
+    "description": "Flange facing chart for RF, FF, RTJ and T&G: which faces bolt together, gaskets and finishes. Raised face is 1.6 mm or 6.4 mm by ASME class.",
     "h1": "Flange Face Types Explained: RF, FF, RTJ & Tongue-and-Groove",
     "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/flange-face-types": {
-    "title": "Flange Face Types: RF, FF, RTJ & T&G Guide | Remax Forge",
-    "description": "Guide to flange facing types: Raised Face (RF), Flat Face (FF), Ring Type Joint (RTJ), and Tongue & Groove. Gasket compatibility and surface finish rules.",
+    "title": "Flange Face Types: RF, FF & RTJ Mating and Gasket Chart",
+    "description": "Flange facing chart for RF, FF, RTJ and T&G: which faces bolt together, gaskets and finishes. Raised face is 1.6 mm or 6.4 mm by ASME class.",
     "h1": "Flange Face Types Explained: RF, FF, RTJ & Tongue-and-Groove"
   },
   "/blogs/asme-b16-5-vs-b16-47/": {
-    "title": "ASME B16.5 vs B16.47: Size, Class & Series Differences",
-    "description": "ASME B16.5 vs B16.47 compared: NPS 24 vs NPS 60 size limits, Series A vs Series B, bolting and when a drawing needs which standard.",
+    "title": "ASME B16.5 vs B16.47: Side-by-Side Comparison Table",
+    "description": "ASME B16.5 vs B16.47 in one table: NPS 1/2–24 and NPS 26–60, pressure classes, flange types, Series A and B bolting and order details.",
     "h1": "ASME B16.5 vs. ASME B16.47: Complete Standards Comparison",
     "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/asme-b16-5-vs-b16-47": {
-    "title": "ASME B16.5 vs B16.47 Flange Standard Guide | Remax Forge",
-    "description": "ASME B16.5 vs ASME B16.47 comparison for piping engineers. Size limits (up to NPS 24 vs NPS 60), Series A vs Series B differences, and bolting requirements.",
+    "title": "ASME B16.5 vs B16.47: Side-by-Side Comparison Table",
+    "description": "ASME B16.5 vs B16.47 in one table: NPS 1/2–24 and NPS 26–60, pressure classes, flange types, Series A and B bolting and order details.",
     "h1": "ASME B16.5 vs. ASME B16.47: Complete Standards Comparison"
   },
   "/blogs/hardox-400-vs-450/": {
-    "title": "Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax",
-    "description": "Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life.",
+    "title": "Hardox 400 vs 450: Brinell Hardness & Plate Thickness",
+    "description": "Hardox 400 vs 450: compare hardness (370–430 vs 425–475 HBW up to 80 mm), thickness ranges, welding preheat and punch radii before choosing a wear plate.",
     "h1": "Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison",
     "article": { "dateModified": "2026-12-24" }
   },
   "/blogs/hardox-400-vs-450": {
-    "title": "Hardox 400 vs Hardox 450: Wear Plate Comparison | Remax",
-    "description": "Hardox 400 vs Hardox 450 wear plate comparison: Brinell hardness, yield strength, impact toughness, weldability, and heavy mining liner service life.",
+    "title": "Hardox 400 vs 450: Brinell Hardness & Plate Thickness",
+    "description": "Hardox 400 vs 450: compare hardness (370–430 vs 425–475 HBW up to 80 mm), thickness ranges, welding preheat and punch radii before choosing a wear plate.",
     "h1": "Hardox 400 vs. Hardox 450: Hardness & Wear Life Comparison"
   },
   "/products/flanges/bulk-flange-orders/": {

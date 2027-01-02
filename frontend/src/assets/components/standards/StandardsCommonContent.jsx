@@ -3,8 +3,10 @@ import { Link } from 'react-router-dom';
 import { CheckCircle, ArrowRight, BookOpen, Send } from 'lucide-react';
 import FlangeRfqBlock from '../common/FlangeRfqBlock.jsx';
 import { PageSchema, faqSchema } from '../common/usePageSchema.js';
+import { CtrQuestions, mergeFaqs } from '../common/CtrCopy.jsx';
 
-const StandardsCommonContent = ({ standard }) => {
+// path: the page's path, for its Phase 3 buyer questions (data/ctrCopy.js), merged into its one FAQPage
+const StandardsCommonContent = ({ standard, path = '' }) => {
   return (
     <div className="space-y-12">
       {/* Scope & Overview */}
@@ -167,7 +169,7 @@ const StandardsCommonContent = ({ standard }) => {
 
       {/* FAQs */}
       <section className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200">
-        <PageSchema schemas={[faqSchema(standard.faqs)]} />
+        <PageSchema schemas={[faqSchema(mergeFaqs(standard.faqs, path))]} />
         <h2 className="text-2xl font-bold text-slate-900 mb-6">Standard Specification FAQs</h2>
         <div className="space-y-4">
           {standard.faqs.map((faq, idx) => (
@@ -178,6 +180,7 @@ const StandardsCommonContent = ({ standard }) => {
           ))}
         </div>
       </section>
+      <CtrQuestions path={path} schema={false} card className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-8" />
     </div>
   );
 };

@@ -1,44 +1,15 @@
 import React, { useMemo } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Home, ChevronRight } from 'lucide-react';
-import { Tbl } from '../components/common/BuyerGuide.jsx';
+import { Text, Block, HERO_LINK } from '../components/common/MdText.jsx';
 import HeroQuote from '../components/common/HeroQuote.jsx';
 import { PageSchema, faqSchema } from '../components/common/usePageSchema.js';
-import { unit } from '../components/common/richText.js';
 import { hubNames } from '../components/common/SEOManager.jsx';
 import { sheet4MetaData } from '../data/sheet4MetaData.js';
-import { parse, inline, plain, faqs } from '../content/markdown.js';
+import { parse, plain, faqs } from '../content/markdown.js';
 
 // A page written in markdown (assets/content, see routes.jsx). Title, description and breadcrumb name come
 // from data/sheet4MetaData.js; the quote form at the end of the page (#rfq) is added for every page by App.jsx.
-
-const LINK = 'font-semibold text-[#B3141A] underline underline-offset-2 hover:text-[#0F172A]';
-const HERO_LINK = 'font-semibold text-white underline underline-offset-2 hover:text-slate-200';
-
-const render = (nodes, linkClass) => nodes.map((n, k) => {
-  if (typeof n === 'string') return unit(n);
-  if (n.b) return <strong key={k}>{render(n.b, linkClass)}</strong>;
-  if (n.i) return <em key={k}>{render(n.i, linkClass)}</em>;
-  if (n.code !== undefined) return <code key={k} className="break-words rounded bg-slate-100 px-1 py-0.5 font-mono text-[0.9em] text-slate-800">{n.code}</code>;
-  return <Link key={k} to={n.to} className={linkClass}>{render(n.label, linkClass)}</Link>;
-});
-
-const Text = ({ text, linkClass = LINK }) => render(inline(text), linkClass);
-
-const H2 = 'pt-8 first:pt-0 text-2xl md:text-3xl font-bold tracking-tight text-[#0F172A]';
-
-const Block = ({ block, label }) => {
-  switch (block.type) {
-    case 'h2': return <h2 className={H2}><Text text={block.text} /></h2>;
-    case 'h3': return <h3 className="pt-4 text-xl font-bold text-[#0F172A]"><Text text={block.text} /></h3>;
-    case 'hr': return <hr className="!my-8 border-slate-200" />;
-    case 'ul': return <ul className="max-w-3xl list-disc space-y-2 pl-6 marker:text-[#D71920]">{block.items.map((t, i) => <li key={i}><Text text={t} /></li>)}</ul>;
-    case 'ol': return <ol start={block.start} className="max-w-3xl list-decimal space-y-2 pl-6 marker:font-bold marker:text-[#B3141A]">{block.items.map((t, i) => <li key={i} className="pl-1"><Text text={t} /></li>)}</ol>;
-    case 'quote': return <blockquote className="max-w-3xl rounded-lg border-l-4 border-[#D71920] bg-slate-50 p-5 text-slate-800"><Text text={block.text} /></blockquote>;
-    case 'table': return <Tbl label={label} head={block.head.map((c, i) => <Text key={i} text={c} />)} rows={block.rows.map((r) => r.map((c, i) => <Text key={i} text={c} />))} />;
-    default: return <p className="max-w-3xl"><Text text={block.text} /></p>;
-  }
-};
 
 const MarkdownPage = ({ markdown }) => {
   const { pathname } = useLocation();

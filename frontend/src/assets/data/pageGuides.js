@@ -289,7 +289,7 @@ export const pageGuides = {
           'Bore or pipe schedule for weld neck and socket weld flanges',
           'Material grade, for example ASTM A105, A350 LF2, A182 F316L or duplex F51',
           'Quantity for each line item',
-          'Testing and certificate: PMI, UT, hydrostatic test, EN 10204 3.1 or 3.2',
+          'Testing and certificate: PMI, UT, hydrostatic test, EN 10204 3.1 (EN 10204 3.2 on request). Add NACE MR0175 / ISO 15156 on request or IBR documentation on request if your specification names them.',
           'Delivery point and the shipping documents your customs or project needs',
         ] },
       { h2: 'What happens after you send it', paras: [

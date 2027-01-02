@@ -4,6 +4,7 @@ import MetaTags from '../components/common/MetaTags.jsx';
 import { useQuotePopup } from '../context/QuotePopupContext.jsx';
 import { getContactDetails } from '../data/contactDetails.js';
 import PageGuide from '../components/common/PageGuide.jsx';
+import { CtrIntro, CtrQuestions } from '../components/common/CtrCopy.jsx';
 import { QuoteCard } from '../components/common/QuoteSection.jsx';
 
 const ContactUs = () => {
@@ -14,8 +15,8 @@ const ContactUs = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Contact Remax Forge | Fittings & Flanges Manufacturer"
-        description="Request a quote for flanges and forged fittings from Remax Forge & Fittings, Mumbai. Send your requirement online for a written reply."
+        title="Contact Remax Forge: Flange & Pipe Fittings Quote"
+        description="Send Remax Forge your flange and pipe fittings RFQ. Attach an Excel list, PDF, DWG or photo for a written line-by-line quote. EN 10204 3.1 MTC."
         keywords="Remax Forge Contact Number, Forged Fittings Supplier Mumbai, Flange Manufacturer Address India, Industrial Fittings Sales Email, Remax Forge Bhuleshwar Mumbai, Custom Forging Quote, Pipe Fittings Exporter Contact."
       />
       {/* Breadcrumb Header */}
@@ -27,6 +28,7 @@ const ContactUs = () => {
             <span className="text-[#D71920] font-medium">Contact Us</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight">Get in Touch</h1>
+          <CtrIntro path="/contact/" />
         </div>
       </div>
 
@@ -110,6 +112,7 @@ const ContactUs = () => {
 
         </div>
         <PageGuide path="/contact/" />
+        <CtrQuestions path="/contact/" schema={false} card />
       </div>
 
       {/* Map Section */}

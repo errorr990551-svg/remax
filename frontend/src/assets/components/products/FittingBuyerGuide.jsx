@@ -5,6 +5,7 @@ import { useQuotePopup } from '../../context/QuotePopupContext';
 import { fittingGuides, BW_FAMILY, SW_FAMILY } from '../../data/fittingGuides';
 import { fittingBuyContent } from '../../data/fittingBuyContent.js';
 import { PageSchema, faqSchema } from '../common/usePageSchema.js';
+import { CtrQuestions, mergeFaqs } from '../common/CtrCopy.jsx';
 
 const familyMeta = {
   bw: { base: '/products/buttweld-fittings/', list: BW_FAMILY, label: 'Butt Weld Fittings', std: 'ASME B16.9 / MSS SP-75', size: 'Nominal size (NPS or DN) and wall schedule or thickness' },
@@ -18,6 +19,7 @@ export const FittingIntro = ({ slug }) => {
 };
 
 const FittingBuyerGuide = ({ slug }) => {
+  const path = `${familyMeta[fittingGuides[slug]?.family]?.base || ''}${slug}/`;
   const { openQuotePopup } = useQuotePopup();
   const g = fittingGuides[slug];
   if (!g) return null;
@@ -27,16 +29,17 @@ const FittingBuyerGuide = ({ slug }) => {
   const rfq = [
     ...g.rfq,
     fam.size,
-    'Material grade, plus NACE MR0175, impact testing or other supplementary requirements',
+    'Material grade, plus NACE MR0175 on request, impact testing or other supplementary requirements',
     `Standard (${fam.std}) and end preparation`,
     'Quantity per size',
-    'Documents required: EN 10204 3.1 or 3.2, third-party inspection agency',
+    'Documents required: EN 10204 3.1, or EN 10204 3.2 on request with the third-party inspection agency named',
     'Delivery destination or port',
   ];
 
   return (
     <div className="mt-12 space-y-10">
-      <PageSchema schemas={[faqSchema(faqs)]} />
+      {/* with the page's Phase 3 buyer questions (data/ctrCopy.js, shown after the FAQs), one FAQPage */}
+      <PageSchema schemas={[faqSchema(mergeFaqs(faqs, path))]} />
       {buy && (
         <section className="bg-white rounded-xl border border-slate-200 p-8 md:p-10">
           <h2 className="text-2xl font-bold text-[#0F172A] mb-5">{buy.h2}</h2>
@@ -67,7 +70,7 @@ const FittingBuyerGuide = ({ slug }) => {
         <div className="space-y-6">
           <div className="bg-slate-50 rounded-xl border border-slate-200 p-6">
             <h3 className="font-bold text-[#0F172A] mb-2 flex items-center gap-2"><FileCheck2 size={20} className="text-[#D71920]" /> Inspection & Documents</h3>
-            <p className="text-sm text-slate-600">Made under an ISO 9001:2015 quality system. Each lot ships with an EN 10204 3.1 certificate traceable to the heat number; EN 10204 3.2 with the third-party inspector named on your order can be arranged. PMI and UT on request.</p>
+            <p className="text-sm text-slate-600">Made under an ISO 9001:2015 quality system. Each lot ships with an EN 10204 3.1 certificate traceable to the heat number; EN 10204 3.2 with the third-party inspector named on your order can be arranged on request. PMI and UT on request.</p>
           </div>
           <div className="bg-slate-50 rounded-xl border border-slate-200 p-6">
             <h3 className="font-bold text-[#0F172A] mb-2 flex items-center gap-2"><Truck size={20} className="text-[#D71920]" /> Delivery & Dispatch</h3>
@@ -88,6 +91,7 @@ const FittingBuyerGuide = ({ slug }) => {
           ))}
         </div>
       </section>
+      <CtrQuestions path={path} schema={false} className="rounded-xl border border-slate-200 bg-white p-8 md:p-10" />
 
       <section className="bg-white rounded-xl border border-slate-200 p-8">
         <h2 className="text-xl font-bold text-[#0F172A] mb-4">Other {fam.label}</h2>

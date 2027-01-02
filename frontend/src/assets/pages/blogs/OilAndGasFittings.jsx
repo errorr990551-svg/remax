@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import { useQuotePopup } from '../../context/QuotePopupContext';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
@@ -10,8 +11,8 @@ const OilAndGasFittings = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Oil & Gas Pipe Fittings: NACE MR0175 Sour Service Explained"
-        description="Specifying fittings for H2S service? NACE MR0175 / ISO 15156 hardness limits (22 HRC), pressure class selection, material specs and the inspection refineries ask for."
+        title="Oil Refinery Pipe Fittings Guide: Forged & Butt Weld Types"
+        description="Oil refinery pipe fittings guide: choosing forged socket weld fittings, butt weld elbows and tees to ASME B16.11 and B16.9, with grades by unit."
         keywords="Oil and Gas Pipe Fittings, High-pressure forged components, ASME B16.11 standards, material test certificates (MTC), upstream and downstream piping, Remax Forge & Fittings"
       />
       
@@ -31,6 +32,7 @@ const OilAndGasFittings = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             The Complete Guide to Oil Refinery Fittings and Pipe Components
           </h1>
+          <CtrIntro path="/blogs/oil-and-gas-pipe-fittings-guide/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Oil & Gas Sector Technical Reference</span>
@@ -174,6 +176,8 @@ const OilAndGasFittings = () => {
               <li>Final documentation and MTC review</li>
             </ul>
 
+
+            <CtrQuestions path="/blogs/oil-and-gas-pipe-fittings-guide/" />
 
             <div className="bg-[#0F172A] text-white p-8 md:p-10 rounded-2xl relative overflow-hidden shadow-xl mt-12">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#D71920] opacity-20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>

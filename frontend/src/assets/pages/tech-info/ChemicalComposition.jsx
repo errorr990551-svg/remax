@@ -4,6 +4,7 @@ import { Home, ChevronRight, FileText } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
 import usePageSchema, { faqSchema } from '../../components/common/usePageSchema.js';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
+import { CtrIntro, CtrQuestions, mergeFaqs } from '../../components/common/CtrCopy.jsx';
 
 const stainlessRows = [
   { g: '301', c: '0.15', mn: '2.00', p: '0.045', s: '0.030', si: '1.00', cr: '16.00 - 18.00', ni: '6.00 - 8.00', mo: '-', n: '0.10', other: '-' },
@@ -84,13 +85,13 @@ const TableCard = ({ title, note, children }) => (
 );
 
 const ChemicalComposition = () => {
-  usePageSchema([faqSchema(faqs)]);
+  usePageSchema([faqSchema(mergeFaqs(faqs, '/tech-info/chemical-composition/'))]);
 
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags
-        title="Steel Chemical Composition Chart: SS, Duplex, A105, F22"
-        description="Chemical composition of stainless steel 304/316L/321, duplex F51/F53/F55, A105, A350 LF2, A234 WPB and alloy F11/F22/F91, with PREN and element guide."
+        title="Steel Chemical Composition Chart: 22 & 25 Chrome Steels"
+        description="Steel chemical composition chart with tables for 22 chrome duplex, 25 chrome super duplex, 304/316L, A105 and F22, plus PREN values and PMI checks."
       />
       {/* Breadcrumb Header */}
       <div className="bg-[#0F172A] text-white py-12">
@@ -105,6 +106,7 @@ const ChemicalComposition = () => {
             </ol>
           </nav>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight">Steel Chemical Composition Chart</h1>
+          <CtrIntro path="/tech-info/chemical-composition/" />
           <p className="mt-4 max-w-3xl text-slate-300 text-sm md:text-base leading-relaxed">
             Chemical composition limits (weight %) for stainless steel, duplex and super duplex, carbon steel and chrome-moly alloy steel grades used for flanges, fittings and plate. Values are maximums unless a range or "min" is shown.
           </p>
@@ -278,6 +280,7 @@ const ChemicalComposition = () => {
             <Link to="/blogs/mtc-en10204-explained/" className="text-[#D71920] font-semibold hover:underline">how to read an EN 10204 MTC</Link>.
           </p>
         </section>
+        <CtrQuestions path="/tech-info/chemical-composition/" schema={false} card />
 
       </div>
     </div>

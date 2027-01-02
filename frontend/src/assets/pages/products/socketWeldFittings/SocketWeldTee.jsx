@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, ChevronRight, Home } from 'lucide-react';
 import { useQuotePopup } from '../../../context/QuotePopupContext';
 import FittingBuyerGuide, { FittingIntro } from '../../../components/products/FittingBuyerGuide.jsx';
 import HeroQuote from '../../../components/common/HeroQuote.jsx';
+import { CtrIntro } from '../../../components/common/CtrCopy.jsx';
 
 const SocketWeldTee = () => {
     const { openQuotePopup } = useQuotePopup();
@@ -28,6 +29,7 @@ const SocketWeldTee = () => {
             <span className="text-[#D71920] font-medium">Socket weld Tee Fittings</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Socket weld Tee Fittings</h1>
+          <CtrIntro path="/products/socket-weld-fittings/socket-weld-tee-fittings/" />
           <HeroQuote />
         </div>
       </div>

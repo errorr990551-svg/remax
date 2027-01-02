@@ -4,14 +4,15 @@ import { Home, ChevronRight, Clock, User, Gauge, ShieldCheck, CheckCircle2 } fro
 import MetaTags from '../../components/common/MetaTags.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const FlangePressureClassGuide = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Flange Pressure Class Chart: 150 to 2500 Ratings Explained"
-        description="ASME B16.5 flange classes 150 to 2500: pressure-temperature ratings, A105 derating worked example, hydrostatic test pressures, and why class is not PN."
+        title="Flange Pressure Class Chart for Forged Flanges: Bar & psi"
+        description="Flange pressure class chart for ASME B16.5 forged flanges, Class 150 to 2500. Compare A105, stainless and duplex ratings at your design temperature."
         keywords="Flange pressure classes, ASME B16.5 pressure ratings, Class 150 vs Class 300, 600# flange pressure limit, flange pressure temperature derating"
       />
       
@@ -29,8 +30,9 @@ const FlangePressureClassGuide = () => {
             ASME B16.5 Engineering Reference
           </div>
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-            Flange Pressure Classes Explained: Complete Guide to Class 150, 300, 600, 900, 1500 & 2500#
+            Flange Pressure Classes Explained: Complete Guide to Class 150, 300, 600, 900, 1500 & 2500
           </h1>
+          <CtrIntro path="/blogs/flange-pressure-class-guide/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Piping Applications Group</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME B16.5 / B16.47</span>
@@ -177,6 +179,7 @@ const FlangePressureClassGuide = () => {
             </div>
 
             <PageGuide path="/blogs/flange-pressure-class-guide/" />
+            <CtrQuestions path="/blogs/flange-pressure-class-guide/" schema={false} />
             {/* CTAs */}
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">
               <h3 className="text-2xl font-bold mb-3">Order ASME B16.5 Flanges Across All Pressure Classes</h3>

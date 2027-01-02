@@ -135,9 +135,11 @@ export const OrderText = ({ product, text, label = 'Put this in the quote form' 
  * sources: [[url, name, what it was used for]]   checked: ['2026-12-23', '23 December 2026']
  * notice: optional small print under the sources, such as a trademark line
  * schemas: optional extra JSON-LD for this page (the FAQPage block is added here)
+ * intro: optional node under the heading; more: optional node after the questions;
+ * schemaFaqs: the FAQPage questions when they are more than faqs (questions shown in more)
  */
-const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related, sources, checked, closing, notice, schemas = [] }) => {
-  usePageSchema([...schemas, faqSchema(faqs)]);
+const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related, sources, checked, closing, notice, schemas = [], intro, more, schemaFaqs = faqs }) => {
+  usePageSchema([...schemas, faqSchema(schemaFaqs)]);
   // Other pages link to a section (such as #check). ScrollToTop has just moved the page to the top, so go there again.
   useEffect(() => { document.getElementById(window.location.hash.slice(1))?.scrollIntoView(); }, []);
   return (
@@ -157,6 +159,7 @@ const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related,
             <span aria-current="page" className="font-medium text-white">{crumb}</span>
           </nav>
           <h1 className="max-w-4xl text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">{h1}</h1>
+          {intro}
           <p className="order-1 mt-6 max-w-3xl text-lg md:text-xl leading-relaxed text-slate-100">{unit(answer)}</p>
           {/* The short quote form on product and town pages, this button on the others (HeroQuote) */}
           <HeroQuote title={quote.label} note={quote.note || 'You get a written quote within 30 minutes of sending the form.'}>
@@ -201,6 +204,7 @@ const BuyerGuide = ({ crumbs, crumb, h1, answer, quote, sections, faqs, related,
               ))}
             </div>
           </section>
+          {more}
 
           <section className="mt-10 rounded-xl bg-[#0F172A] p-6 text-white sm:p-8">
             <h2 className="text-2xl font-bold">{closing.title}</h2>

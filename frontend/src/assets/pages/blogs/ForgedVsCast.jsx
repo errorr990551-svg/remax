@@ -2,14 +2,15 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const ForgedVsCast = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Forged vs Cast Fittings: Strength, Standards & When to Use"
-        description="Forged vs cast pipe fittings compared: grain flow, defects, pressure ratings (ASME B16.11 3000#/6000#), standards and which to specify for your service."
+        title="Forged vs Cast Fittings: How to Tell Them Apart"
+        description="Forged vs cast fittings: compare A105, A182 and A216 markings, ASME B16.11 pressure classes, typical uses and the tests to request before ordering."
         keywords="Forged Fittings vs Cast Fittings, Industrial pipe fittings, High-pressure forged components, Casting vs Forging process, ASME B16.11 standards, Stainless steel fittings manufacturer"
       />
       
@@ -29,6 +30,7 @@ const ForgedVsCast = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             Forged Fittings vs. Cast Fittings: Which Is Right for Your Industrial Application?
           </h1>
+          <CtrIntro path="/blogs/forged-vs-cast-fittings/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Expert Insights for Process Industries</span>
@@ -279,6 +281,8 @@ const ForgedVsCast = () => {
             </div>
 
             {/* Section: Conclusion */}
+            <CtrQuestions path="/blogs/forged-vs-cast-fittings/" />
+
             <div className="bg-[#0F172A] text-white p-8 md:p-10 rounded-2xl relative overflow-hidden shadow-xl">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#D71920] opacity-20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
               

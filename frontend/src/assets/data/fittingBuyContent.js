@@ -88,7 +88,7 @@ export const fittingBuyContent = {
     notes: [
       'An equal (straight) tee has all three ends the same size, so its order line is short: size, schedule, grade, construction and quantity. Because equal tees appear on almost every piping job, the main risk is a mismatch between the tee schedule and the pipe schedule; check the line class before you send the enquiry.',
       'Equal tees also serve as the body for a reduced branch when they are combined with a reducer, but a reducing tee is shorter and has one weld fewer. Ask for both options on the quotation if you are not sure which the layout allows.',
-      'For low-temperature lines, A420 WPL6 equal tees are supplied with Charpy impact results on the mill test certificate. For sour service, state NACE MR0175 / ISO 15156 so the hardness limits are part of the order.',
+      'For low-temperature lines, A420 WPL6 equal tees are supplied with Charpy impact results on the mill test certificate. Equal tees for sour service are available to NACE MR0175 / ISO 15156 on request; state the standard so the hardness limits are part of the order.',
     ],
     faqs: [
       { q: 'What information do you need to quote an equal tee?', a: 'Size, wall schedule, material grade, seamless or welded, quantity and certificate type. Add any supplementary requirements such as impact testing or NACE hardness limits.' },
@@ -171,7 +171,7 @@ export const fittingBuyContent = {
     faqs: [
       { q: 'Can I order reducing socket weld tees?', a: 'Yes. State the size of each socket in the order run, run, branch. Reducing tees are made to order; an equal tee with a reducer insert is an alternative where your specification allows it.' },
       { q: 'Which class of tee matches Schedule 160 pipe?', a: 'Class 6000. Class 3000 matches Schedule 80 and Class 9000 matches XXS pipe.' },
-      { q: 'Can socket weld tees be supplied for sour service?', a: 'Yes. State NACE MR0175 / ISO 15156 on the enquiry so the hardness limits and certificate statements are part of the order.' },
+      { q: 'Can socket weld tees be supplied for sour service?', a: 'Sour-service socket weld tees are available under NACE MR0175 / ISO 15156 on request. Name the standard on the enquiry so the hardness limits and certificate statements are included in the order.' },
       { q: 'How are socket weld tee dimensions checked?', a: 'The centre-to-bottom-of-socket dimension, socket bore, socket depth and wall thickness are checked against ASME B16.11 for the size and class ordered. These checks, together with the marking and the mill test certificate, are what receiving inspection normally verifies when socket weld tees arrive.' },
     ],
   },

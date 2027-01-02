@@ -5,6 +5,7 @@ import MetaTags from '../../components/common/MetaTags.jsx';
 import usePageSchema, { faqSchema } from '../../components/common/usePageSchema.js';
 import FlangeRfqBlock from '../../components/common/FlangeRfqBlock.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
+import { CtrIntro, CtrQuestions, mergeFaqs } from '../../components/common/CtrCopy.jsx';
 
 const flangeTypes = [
   { type: 'Weld Neck (WN)', to: '/products/flanges/weld-neck-flange/', joint: 'Butt weld', sizes: 'NPS ½–60', service: 'High pressure, high / low temperature, cyclic service' },
@@ -35,7 +36,6 @@ const faqs = [
   { q: 'What does flange pressure class mean?', a: 'The class (150, 300, 400, 600, 900, 1500, 2500) is a rating designation, not a pressure in psi. The allowable pressure depends on the class, the material group and the temperature. For example, an A105 Class 150 flange is rated 285 psig at ambient temperature but 170 psig at 500°F.' },
   { q: 'What is the difference between RF, FF and RTJ flange faces?', a: 'A raised face (RF) concentrates bolt load on a raised gasket area and is the most common facing. A flat face (FF) is used against cast iron or FRP flanges with a full-face gasket. A ring type joint (RTJ) has a groove for a metal ring gasket and is used for high pressure and high temperature service, typically Class 600 and above.' },
   { q: 'Which material is best for pipe flanges?', a: 'It depends on the service. A105 carbon steel suits most hydrocarbon, steam and water service; A350 LF2 suits low temperature down to -46°C; F304L / F316L stainless suit corrosive and cryogenic service; F51 / F53 duplex suit chlorides and seawater; and F11 / F22 / F91 alloy steel suit high temperature power and refinery lines.' },
-  { q: 'Which flange material is used for sour (NACE MR0175) service?', a: 'Carbon steel A105 flanges can be used in sour service when the hardness is controlled: NACE MR0175 / ISO 15156 limits A105 forgings to 187 HBW, while the general limit for carbon steel is 22 HRC and welds must also meet 22 HRC. Stainless and duplex flanges must meet the limits for their grade. Ask for the hardness to be reported on the EN 10204 3.1 certificate.' },
 ];
 
 // Materials for pipe flanges (selection table). Sources:
@@ -77,13 +77,13 @@ const toc = [
 ];
 
 const PipeFlangesGuide = () => {
-  usePageSchema([faqSchema(faqs)]);
+  usePageSchema([faqSchema(mergeFaqs(faqs, '/blogs/pipe-flanges-guide/'))]);
 
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Pipe Flange Types, Materials & Abbreviations (WNRF, SORF)"
-        description="Every pipe flange type with its drawing abbreviation (WNRF, SORF, BLRF, SWRF, LJFF), RF/FF/RTJ faces, ASME B16.5 classes and materials by service."
+        title="Materials for Pipe Flanges: Forged A105, LF2, F316L & F22"
+        description="Materials for forged pipe flanges: A105, A350 LF2, F11/F22/F91 and F316L compared by service, with certificate checks. Sour-service flanges on request."
         keywords="Pipe Flanges, Weld Neck Flange, Slip-On Flange, Blind Flange, Flange Facing, ASME B16.5, Industrial Piping, Flange Materials, Remax Forge"
       />
       
@@ -105,6 +105,7 @@ const PipeFlangesGuide = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             The Complete Guide to Pipe Flanges: Types, Standards, Materials, and Selection
           </h1>
+          <CtrIntro path="/blogs/pipe-flanges-guide/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Updated <time dateTime="2026-10-31">31 October 2026</time> · 15 min read</span>
@@ -563,6 +564,7 @@ const PipeFlangesGuide = () => {
                 </div>
               ))}
             </div>
+            <CtrQuestions path="/blogs/pipe-flanges-guide/" schema={false} />
 
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-12">
               <p className="font-bold text-slate-800 mb-3">Related guides</p>

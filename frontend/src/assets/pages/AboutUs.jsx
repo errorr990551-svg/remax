@@ -3,14 +3,15 @@ import { useNavigate } from 'react-router-dom';
 import { Home, ChevronRight, Award, Users, Globe, CheckCircle2, Factory, FileText, ArrowRight } from 'lucide-react';
 import MetaTags from '../components/common/MetaTags.jsx';
 import HeroQuote from '../components/common/HeroQuote.jsx';
+import { CtrIntro, CtrQuestions } from '../components/common/CtrCopy.jsx';
 
 const AboutUs = () => {
   const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="About Remax Forge & Fittings | Flange Manufacturer, Mumbai"
-        description="ISO 9001:2015 certified manufacturer of flanges and forged and buttweld fittings in Mumbai. EN 10204 3.1 MTC with every order. Send an RFQ for a written quote."
+        title="About Remax Forge & Fittings: Forging and Testing"
+        description="Remax Forge & Fittings makes ASME, ANSI and DIN flanges and fittings in Mumbai. PMI, ultrasonic and hydro testing; EN 10204 3.1 with each order."
         keywords="Industrial Pipe Fittings Manufacturer, Remax Forge History, Forging Industry Experts India, ISO 9001 Certified Forging Company, Metal Manufacturing Experience, Global Fittings Exporter, Precision Engineering Company Mumbai."
       />
       {/* Breadcrumb Header */}
@@ -22,6 +23,7 @@ const AboutUs = () => {
             <span className="text-[#D71920] font-medium">About Us</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Building Trust Through Quality</h1>
+          <CtrIntro path="/about-us/" />
           <HeroQuote />
         </div>
       </div>
@@ -216,6 +218,7 @@ const AboutUs = () => {
              <p className="text-sm text-slate-500 mt-4 italic text-center">Certified expertise in precision forging and industrial manufacturing</p>
           </div>
         </div>
+        <CtrQuestions path="/about-us/" card />
 
       </div>
     </div>

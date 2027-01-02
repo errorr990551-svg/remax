@@ -1086,10 +1086,6 @@ export const flangeApplicationContent = {
       {
         "q": "How often is an ISO 9001 certificate audited?",
         "a": "Surveillance audits are held during the three-year certificate cycle, usually once a year, with a full recertification audit every three years."
-      },
-      {
-        "q": "Can I see your ISO 9001 certificate?",
-        "a": "Yes. It is shown on the certification page of this website."
       }
     ],
     "related": [

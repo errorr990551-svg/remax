@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight } from 'lucide-react';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import { QuoteCta } from '../../components/common/FlangeToolShell.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
@@ -98,6 +99,7 @@ const FlangeDimensionCharts = () => (
           <span aria-current="page" className="text-white font-medium">Flange Dimension Charts</span>
         </nav>
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">Flange Dimension Charts (ASME B16.5)</h1>
+          <CtrIntro path="/tech-info/dimensions/" />
         <HeroQuote className="mt-6 hidden lg:flex" />
       </div>
     </div>
@@ -116,6 +118,7 @@ const FlangeDimensionCharts = () => (
       <Table title="ASME B16.5 Class 300 Flange Dimensions (mm)" rows={MM_300} head={HEAD_MM} />
       <QuoteCta product="ASME B16.5 flanges" message="From the flange dimension chart. Sizes, class, type, facing, grade and quantity: " label="Quote flanges to these dimensions" />
       <PageGuide path="/tech-info/dimensions/" />
+      <CtrQuestions path="/tech-info/dimensions/" schema={false} card />
 
       <section className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
         <h2 className="text-2xl font-bold text-[#0F172A] mb-6">More Dimension Charts and Flange Pages</h2>

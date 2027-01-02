@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2 } from 'lucide-react';
 import { pageGuides } from '../../data/pageGuides.js';
 import { PageSchema, faqSchema } from './usePageSchema.js';
+import { mergeFaqs } from './CtrCopy.jsx';
 
 // Extra written guide sections for one page, keyed by canonical path in pageGuides.js.
 // withFaqSchema=false where the page already emits a FAQPage (one per page).
@@ -37,7 +38,8 @@ const PageGuide = ({ path, bare = false, withFaqSchema = true }) => {
       ))}
       {guide.faqs && (
         <div className="space-y-4">
-          {withFaqSchema && <PageSchema schemas={[faqSchema(guide.faqs)]} />}
+          {/* with the page's new buyer questions (CtrQuestions schema={false}), so the page has one FAQPage */}
+          {withFaqSchema && <PageSchema schemas={[faqSchema(mergeFaqs(guide.faqs, path))]} />}
           <h2 className="text-2xl font-bold text-[#0F172A]">Common questions</h2>
           {guide.faqs.map((f) => (
             <div key={f.q} className="border-t border-slate-200 pt-3">

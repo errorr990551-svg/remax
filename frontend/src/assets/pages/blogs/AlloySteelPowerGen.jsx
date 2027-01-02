@@ -2,14 +2,15 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const AlloySteelPowerGen = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Alloy Steel Fittings for Power Plants: F11, F22, P91 Guide"
-        description="Alloy steel fittings for power plants: high-temperature grades F11, F22 and P91, creep and thermal fatigue, flow-accelerated corrosion and IBR compliance."
+        title="Alloy Steel Forged Flanges for Power Generation: F11–F91"
+        description="Alloy steel forged flanges for power generation: typical F11/F22/F91 service temperatures, WP11–WP91 fittings, heat treatment records; IBR on request."
         keywords="Alloy Steel Pipe Fittings for Power Plants, Grade 91 (P91) steel fittings, high-pressure steam piping, IBR approved fittings India, creep-resistant alloy steel, Remax Forge power sector solutions"
       />
       
@@ -29,6 +30,7 @@ const AlloySteelPowerGen = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             Alloy Steel Pipe Fittings for Power Generation: Materials, Standards, and Life Cycle Considerations
           </h1>
+          <CtrIntro path="/blogs/alloy-steel-power-gen-guide/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Technical Reference</span>
@@ -155,6 +157,8 @@ const AlloySteelPowerGen = () => {
             </ul>
 
             {/* Section: Conclusion */}
+            <CtrQuestions path="/blogs/alloy-steel-power-gen-guide/" />
+
             <div className="bg-[#0F172A] text-white p-8 md:p-10 rounded-2xl relative overflow-hidden shadow-xl mt-12">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#D71920] opacity-20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
               

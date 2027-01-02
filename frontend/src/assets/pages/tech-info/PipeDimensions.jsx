@@ -3,6 +3,7 @@ import { Download, FileText, Search } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import PageGuide from '../../components/common/PageGuide.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const PipeDimensions = () => {
@@ -45,6 +46,7 @@ const PipeDimensions = () => {
           <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-3">
             Steel Pipe Dimensions & Schedule Wall Thickness Chart
           </h1>
+          <CtrIntro path="/tech-info/pipe-dimensions/" dark={false} className="mb-3" />
           <p className="text-slate-600 text-sm leading-relaxed mb-6">
             Comprehensive reference chart for Nominal Pipe Size (NPS 1/8" to 24"), Outer Diameter (OD in mm & inches), and nominal wall thickness for Schedule 10, 40, 80, 160 and XXS. STD is the same as Sch 40 up to NPS 10, and XS is the same as Sch 80 up to NPS 8.
           </p>
@@ -108,6 +110,7 @@ const PipeDimensions = () => {
         </div>
 
         <PageGuide path="/tech-info/pipe-dimensions/" />
+        <CtrQuestions path="/tech-info/pipe-dimensions/" card />
             {/* Bottom CTA */}
         <div className="mt-12 bg-white p-8 rounded-3xl border border-slate-200 text-center">
           <h3 className="text-xl font-bold text-slate-900 mb-2">Looking for Flange Dimension Charts?</h3>

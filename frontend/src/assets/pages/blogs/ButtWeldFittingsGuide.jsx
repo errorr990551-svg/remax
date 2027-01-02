@@ -2,14 +2,15 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, ArrowLeft } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
 const ButtWeldFittingsGuide = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Butt Weld Fittings: Types, B16.9 Standards & Grades Explained"
-        description="Elbows, tees, reducers and caps on one page: ASME B16.9 vs MSS SP-75, A234 WPB vs A403 vs A420, schedules and bevel prep, explained in plain words."
+        title="Butt Weld Fittings Guide: Types, Sizes & ASTM Grades"
+        description="Butt weld fittings guide: elbows, tees, reducers and caps to ASME B16.9, with schedules, end bevels and a comparison of A234, A403 and A420 grades."
         keywords="Butt-Weld Fittings Specifications, ASTM A234 WPB fittings, Post-Weld Heat Treatment (PWHT), ASME B31.3 welding standards, NDE for pipe fittings, Remax quality verification"
       />
       
@@ -29,6 +30,7 @@ const ButtWeldFittingsGuide = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             Butt-Weld Fittings: The Complete Engineering and Procurement Guide
           </h1>
+          <CtrIntro path="/blogs/butt-weld-fittings-guide/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge & Fittings</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> Engineering Reference</span>
@@ -305,6 +307,8 @@ const ButtWeldFittingsGuide = () => {
             </p>
 
             {/* Section: Conclusion */}
+            <CtrQuestions path="/blogs/butt-weld-fittings-guide/" />
+
             <div className="bg-[#0F172A] text-white p-8 md:p-10 rounded-2xl relative overflow-hidden shadow-xl mt-12">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#D71920] opacity-20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
               

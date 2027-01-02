@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Home, ChevronRight, Clock, User, Disc, CheckCircle2, ShieldAlert } from 'lucide-react';
 import MetaTags from '../../components/common/MetaTags.jsx';
+import { CtrIntro, CtrQuestions } from '../../components/common/CtrCopy.jsx';
 import TrustBar from '../../components/common/TrustBar.jsx';
 import HeroQuote from '../../components/common/HeroQuote.jsx';
 
@@ -9,8 +10,8 @@ const FlangeFaceTypesGuide = () => {
   return (
     <div className="min-h-screen bg-slate-50 pt-20 font-sans">
       <MetaTags 
-        title="Flange Face Types: RF, FF, RTJ & T&G Guide | Remax Forge"
-        description="Guide to flange facing types: Raised Face (RF), Flat Face (FF), Ring Type Joint (RTJ), and Tongue & Groove. Gasket compatibility and surface finish rules."
+        title="Flange Face Types: RF, FF & RTJ Mating and Gasket Chart"
+        description="Flange facing chart for RF, FF, RTJ and T&G: which faces bolt together, gaskets and finishes. Raised face is 1.6 mm or 6.4 mm by ASME class."
         keywords="Flange face types, Raised Face vs Flat Face, Ring Type Joint RTJ, Tongue and Groove flange, flange surface finish AARH Ra, ASME B16.5 facings"
       />
       
@@ -30,6 +31,7 @@ const FlangeFaceTypesGuide = () => {
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
             Flange Face Types Explained: Raised Face (RF), Flat Face (FF), RTJ & Tongue-and-Groove
           </h1>
+          <CtrIntro path="/blogs/flange-face-types/" className="mb-6" />
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-300">
             <span className="flex items-center gap-2"><User size={16} className="text-[#D71920]" /> Remax Forge Sealing Technologies</span>
             <span className="flex items-center gap-2"><Clock size={16} className="text-[#D71920]" /> 8 min read • ASME B16.5 Facing Standards</span>
@@ -142,6 +144,8 @@ const FlangeFaceTypesGuide = () => {
                 </p>
               </div>
             </div>
+
+            <CtrQuestions path="/blogs/flange-face-types/" />
 
             {/* CTAs */}
             <div className="bg-slate-900 text-white rounded-2xl p-8 mt-12 not-prose text-center">

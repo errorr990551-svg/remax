@@ -5,6 +5,7 @@ import { figureSection } from '../../../components/products/flanges/FlangeFigure
 import { flangeApplicationContent } from '../../../data/flangeApplicationContent.js';
 import { flangeNotes } from '../../../data/flangeNotes/index.js';
 import flangeSources from '../../../data/flangeNotes/sources.js';
+import { CtrIntro, CtrQuestions, mergeFaqs } from '../../../components/common/CtrCopy.jsx';
 
 // One template for the flange pages listed in data/newFlangePagesData.js.
 // The written sections and FAQs are in flangeApplicationContent.js and flangeProductContent.js,
@@ -59,6 +60,7 @@ const CommercialFlangePage = () => {
     { id: 'arrival', title: 'When the flanges arrive', body: <Ticks items={notes.check} /> },
   ];
 
+  const faqs = [...content.faqs, ...(notes.faqs || [])];
   return (
     <BuyerGuide
       crumbs={path.startsWith('/blogs/') ? [['/blogs/', 'Blogs']] : path.startsWith('/about/') ? [] : [['/products/flanges/', 'Flanges']]}
@@ -67,7 +69,10 @@ const CommercialFlangePage = () => {
       answer={notes.answer || content.intro}
       quote={{ product: h1, message: LIST_MESSAGE, label: 'Get a written quote' }}
       sections={sections}
-      faqs={[...content.faqs, ...(notes.faqs || [])]}
+      faqs={faqs}
+      intro={<CtrIntro path={path} className="order-1 mt-6" />}
+      more={<CtrQuestions path={path} schema={false} className="pt-12" />}
+      schemaFaqs={mergeFaqs(faqs, path)}
       related={content.related}
       sources={notes.src.map((key) => flangeSources[key])}
       checked={CHECKED}
