@@ -221,8 +221,8 @@ export const marketAreaMeta = {
     "description": "Flanges & forged fittings for Indore's engineering and pharma units: A105, SS 304/316, ASME B16.5, EN 10204 3.1 MTC."
   },
   "mumbai": {
-    "title": "Flanges Manufacturer in Mumbai | Forged SS, CS & Alloy",
-    "description": "Forged flanges made at our ISO 9001:2015 works in Mumbai: SS 316L, A105, LF2, F11/F22, duplex; ASME B16.5 & B16.47, 3.1 MTC. Quote in 30 min."
+    "title": "Flange Supplier for Mumbai Projects | Forged SS, CS & Alloy",
+    "description": "Flanges for Mumbai projects in MIDC Andheri, Taloja, Rabale and the port zone: weld neck, blind and slip-on flanges in A105, F11/F22 and SS 316L."
   },
   "nagpur": {
     "title": "Flange Manufacturer & Supplier for Nagpur | Remax Forge",

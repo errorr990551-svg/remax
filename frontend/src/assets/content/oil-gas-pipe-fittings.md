@@ -11,7 +11,7 @@ ISO 9001:2015 certified. Every lot ships with an EN 10204 3.1 mill test certific
 | Service | Typical parts | Materials listed for this service |
 | --- | --- | --- |
 | Wellhead, flowlines and manifolds | Weld neck and blind flanges, Class 900 to 2500, RTJ facing; 3000#, 6000# and 9000# forged fittings | A105N, A350 LF2, A182 F51 / F53 duplex |
-| Sour gas (H2S) lines | Flanges and fittings supplied to NACE MR0175 / ISO 15156 hardness limits when specified | A105N (HIC-tested on request), A182 F316L, duplex F51 |
+| Sour gas (H2S) lines | Flanges and fittings supplied to NACE MR0175 / ISO 15156 hardness limits on request | A105N (HIC-tested on request), A182 F316L, duplex F51 |
 | Cross-country pipelines | High-yield butt weld elbows, tees and reducers; matching weld neck flanges | MSS SP-75 WPHY 42 / 52 / 60 / 65, ASTM A234 WPB |
 | Refinery and petrochemical units | Flanges, butt weld fittings and alloy pipe for high-temperature hydrogen and steam | A182 F11 / F22 / F91, A234 WP11 / WP22 / WP91, A335 P11 / P22 / P91 |
 | Offshore platforms and FPSO | Spectacle blinds, weld neck flanges, socket weld fittings for utility lines | A350 LF2, A182 F316L, duplex and super duplex |

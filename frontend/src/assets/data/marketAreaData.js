@@ -16864,8 +16864,8 @@ export const marketAreaData = {
     "primaryKeyword": "flange manufacturer in mumbai",
     "secondaryKeywords": "flange manufacturer in Mumbai; forged fittings supplier Mumbai; ASME B16.5 flanges Mumbai; pipe fittings Mumbai; RTJ flanges Mumbai",
     "meta": {
-      "title": "Flanges Manufacturer in Mumbai | Forged SS, CS & Alloy",
-      "description": "Forged flanges made at our ISO 9001:2015 works in Mumbai: SS 316L, A105, LF2, F11/F22, duplex; ASME B16.5 & B16.47, 3.1 MTC. Quote in 30 min.",
+      "title": "Flange Supplier for Mumbai Projects | Forged SS, CS & Alloy",
+      "description": "Flanges for Mumbai projects in MIDC Andheri, Taloja, Rabale and the port zone: weld neck, blind and slip-on flanges in A105, F11/F22 and SS 316L.",
       "keywords": "flanges manufacturer in Mumbai; flange manufacturer in Mumbai; forged fittings supplier Mumbai; ASME B16.5 flanges Mumbai; pipe fittings Mumbai; RTJ flanges Mumbai"
     },
     "banner": {

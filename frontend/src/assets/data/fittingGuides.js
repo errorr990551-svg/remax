@@ -193,7 +193,7 @@ export const fittingGuides = {
   'socket-weld-elbow-fittings': {
     family: 'sw', name: 'Socket Weld Elbow',
     intro: [
-      'A socket weld elbow changes the direction of small-bore piping. The pipe is pushed into the socket, pulled back about 1/16 inch (1.6 mm) to leave an expansion gap, and sealed with a fillet weld. REMAX FORGE & FITTINGS supplies 90° and 45° socket weld elbows to ASME B16.11, made from bar or forgings with the sockets machined to the bore and depth the standard requires.',
+      'A socket weld elbow changes the direction of small-bore piping. The pipe is pushed into the socket, pulled back about 1/16 inch (1.6 mm) to leave an expansion gap, and sealed with a fillet weld. REMAX FORGE & FITTINGS manufactures 90° and 45° socket weld elbows to ASME B16.11, made from bar or forgings with the sockets machined to the bore and depth the standard requires.',
       'Elbows are made in Class 3000, 6000 and 9000. As a guide, Class 3000 suits Schedule 80 pipe, Class 6000 suits Schedule 160 and Class 9000 suits XXS. Grades include A105, A350 LF2, A182 F11/F22/F91, A182 F304/F316 and duplex F51/F53.',
     ],
     uses: ['Instrument, drain and vent lines', 'Small-bore steam and condensate piping', 'Hydraulic and lube oil systems', 'Chemical injection and sampling lines'],
@@ -258,7 +258,7 @@ export const fittingGuides = {
   'socket-weld-union-fittings': {
     family: 'sw', name: 'Socket Weld Union',
     intro: [
-      'A socket weld union lets a small-bore line be taken apart without cutting the pipe. It has three parts: two ends that are welded to the pipes and a nut that pulls them together. REMAX FORGE & FITTINGS supplies forged unions to MSS SP-83 in Class 3000 and 6000.',
+      'A socket weld union lets a small-bore line be taken apart without cutting the pipe. It has three parts: two ends that are welded to the pipes and a nut that pulls them together. REMAX FORGE & FITTINGS manufactures forged unions to MSS SP-83 in Class 3000 and 6000.',
       'Unions are placed next to equipment that must be removed for maintenance, such as pumps, meters and control valves. The seat can be metal-to-metal or fitted with a seal to suit the service. Carbon, stainless and alloy grades are available.',
     ],
     uses: ['Connections to pumps, meters and valves that need removal', 'Instrument and analyser lines', 'Small-bore utility piping', 'Skid connections that are split for transport'],
