@@ -114,7 +114,7 @@ const testForm = async (route, viewport, label, { open, own = 'ok', direct = 'ok
   // Several pages are open at once: without this only the front one receives what is typed
   await (await page.createCDPSession()).send('Emulation.setFocusEmulationEnabled', { enabled: true });
   // Stop the auto-popup from racing the click; the auto-popup itself is checked separately
-  await page.evaluateOnNewDocument(() => localStorage.setItem('remax_rfq_popup_dismissed', 'true'));
+  await page.evaluateOnNewDocument(() => sessionStorage.setItem('remax_popup_closed_visit', 'true'));
   await page.setRequestInterception(true);
   let state = { own, direct };
   const got = { own: null, direct: null };
@@ -220,16 +220,20 @@ try {
   // A few at a time
   await Promise.all(Array.from({ length: 4 }, async () => { while (tests.length) await tests.shift()(); }));
 
-  // Desktop auto-popup for first-time visitors (opens after 1 s); fresh profile so no "dismissed" flag
-  const ctx = await browser.createBrowserContext();
-  const page = await ctx.newPage();
-  await page.setViewport(DESKTOP);
-  await page.setRequestInterception(true);
-  page.on('request', (req) => (req.url().startsWith(origin) ? req.continue() : req.abort()));
-  await page.goto(origin + '/', { waitUntil: 'networkidle0', timeout: 30000 });
-  await page.waitForFunction(() => [...document.querySelectorAll('.fixed input[name="name"]')].some((el) => el.offsetParent !== null), { timeout: 8000 })
-    .catch(() => { throw new Error('desktop auto-popup did not open on the home page within 8 s'); });
-  await ctx.close();
+  // Auto-popup: opens by itself at once on every visit, computer and phone, also for a visitor who
+  // closed it on an earlier visit (the owner's rule); fresh profile so nothing was closed this visit
+  for (const [label, viewport, route] of [['desktop', DESKTOP, '/'], ['mobile', MOBILE, '/'], ['mobile', MOBILE, testRoutes.find((r) => r.startsWith('/products/')) || '/about-us/']]) {
+    const ctx = await browser.createBrowserContext();
+    const page = await ctx.newPage();
+    await page.setViewport(viewport);
+    await page.evaluateOnNewDocument(() => localStorage.setItem('remax_rfq_popup_dismissed', 'true')); // closed on a visit before 2027
+    await page.setRequestInterception(true);
+    page.on('request', (req) => (req.url().startsWith(origin) ? req.continue() : req.abort()));
+    await page.goto(origin + route, { waitUntil: 'networkidle0', timeout: 30000 });
+    await page.waitForFunction(() => [...document.querySelectorAll('.fixed input[name="name"]')].some((el) => el.offsetParent !== null), { timeout: 8000 })
+      .catch(() => { throw new Error(`${label} auto-popup did not open on ${route} within 8 s`); });
+    await ctx.close();
+  }
 } catch (e) {
   await browser.close();
   server.close();

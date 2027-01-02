@@ -27,6 +27,17 @@ const remembered = (key) => {
   }
 };
 
+// The auto-popup was closed or sent during this visit (this tab). A new key on purpose: the old
+// remax_rfq_popup_dismissed was kept for good and hid the popup from returning visitors.
+const VISIT_KEY = "remax_popup_closed_visit";
+const closedThisVisit = () => {
+  try {
+    return sessionStorage.getItem(VISIT_KEY) === "true";
+  } catch {
+    return false;
+  }
+};
+
 // Is the visitor filling in a quote form right now? Then no popup may open by itself.
 const isTyping = () => !!document.activeElement?.closest?.("form[data-quote-form]");
 
@@ -75,7 +86,11 @@ export const QuotePopupProvider = ({ children }) => {
     const { mode, formId } = current.current;
     current.current = null;
     closedAt.current = Date.now();
-    remember("remax_rfq_popup_dismissed");
+    try {
+      sessionStorage.setItem(VISIT_KEY, "true");
+    } catch {
+      // storage blocked: the popup comes back on the next page load
+    }
     if (mode === "exit") remember("remax_exit_dismissed");
     if (!sent.current) trackStep("quote_form_close", { form_id: formId });
     setPopup(null);
@@ -123,22 +138,20 @@ export const QuotePopupProvider = ({ children }) => {
     };
   }, [openQuotePopup, openCallbackPopup, openFilledQuotePopup]);
 
-  // Auto-show Instant RFQ Popup for first-time visitors (Home page or any other landing page)
+  // Owner (2027-01-02): the quote popup opens at once whenever someone opens the website, on any page,
+  // phone or computer, also for visitors who closed or sent it on an earlier visit. Once closed or sent,
+  // it stays closed while they browse on in this tab. Known risk: Google may rank pages lower on
+  // phones for a popup that covers the page right after a visitor arrives from search.
   useEffect(() => {
     const path = window.location.pathname.toLowerCase();
     // Contact and brochure open with their own form in view
     const isExcluded = path.includes("/thank-you") || path.includes("/contact") || path.includes("/brochure");
-    // No auto-opening full-screen popup on phones/tablets: Google treats it as an intrusive
-    // interstitial (mobile ranking penalty). The sticky bar's "Get Quote" opens it on demand.
-    const isMobile = window.matchMedia("(max-width: 1023px)").matches;
-
     // Not during prerender, or the open modal gets baked into the static HTML.
-    if (remembered("remax_rfq_popup_dismissed") || isExcluded || isMobile || window.__PRERENDER__) return undefined;
+    if (closedThisVisit() || isExcluded || window.__PRERENDER__) return undefined;
     const timer = setTimeout(() => {
-      // isContactUnlocked: this visitor has already sent us a form
-      if (remembered("remax_rfq_popup_dismissed") || current.current || isTyping() || isContactUnlocked()) return;
+      if (closedThisVisit() || current.current || isTyping()) return;
       open("quote", "", "", "automatic");
-    }, 1000); // 1 second: owner wants the quote form shown almost immediately
+    }, 0);
     return () => clearTimeout(timer);
   }, [open]);
 

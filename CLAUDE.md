@@ -39,8 +39,10 @@ and ask the site owner to confirm.
 The Get Quote popup form is the website's **only lead source**. It must open and
 submit on **every page**, on desktop and mobile: the floating "Get Quote" button,
 the mobile sticky bar (Get Quote / Call), the "Request Callback" popup and
-the desktop auto-popup for first-time visitors. A successful submit must `POST
-/contact` with the visitor's name, phone and email.
+the auto-popup, which opens at once whenever someone opens the website, on any page,
+on desktop and mobile (owner's decision of 2027-01-02; not on /contact/, /brochure/
+and thank-you pages, and not again in the same visit once closed or sent).
+A successful submit must `POST /contact` with the visitor's name, phone and email.
 
 Enforcement: `npm run build` runs `node check_quote_form.js`, which fails the build
 (so the deploy stops) if any built page lacks the Get Quote button or sticky bar, or
